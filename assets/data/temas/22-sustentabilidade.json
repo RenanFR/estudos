@@ -1,0 +1,204 @@
+{
+  "id": "sustentabilidade",
+  "numero": 22,
+  "titulo": "Sustentabilidade no Judiciário",
+  "bloco": "gerais",
+  "peso": 1,
+  "aula": "Bloco de conhecimentos gerais",
+  "analogia": {
+    "titulo": "Sustentabilidade na prova é plano, indicador e compra.",
+    "texto": "O tema cai em três formas, quase sempre: o **plano** que o tribunal tem que ter, os **indicadores** que ele tem que medir e publicar, e o **critério de sustentabilidade na contratação**. Quem decora o tripé econômico, social e ambiental e para por aí perde as três. Quem sabe onde cada obrigação mora acerta sem ter lido a resolução inteira."
+  },
+  "cards": [
+    {
+      "id": "c1",
+      "tipo": "mecanismo",
+      "rotulo": "O plano",
+      "titulo": "PLS, o Plano de Logística Sustentável",
+      "itens": [
+        "A política de sustentabilidade do Poder Judiciário está na **Resolução CNJ 400/2021**, que substituiu a Resolução 201/2015.",
+        "Cada órgão deve manter **unidade ou comissão gestora** da sustentabilidade e elaborar seu **PLS**, com objetivos, metas, indicadores e responsáveis.",
+        "O PLS é instrumento de **planejamento com publicidade obrigatória**: plano que não é publicado nem monitorado não cumpre a resolução.",
+        "Os resultados alimentam o acompanhamento nacional feito pelo CNJ."
+      ]
+    },
+    {
+      "id": "c2",
+      "tipo": "numeros",
+      "rotulo": "Agenda 2030",
+      "titulo": "17 objetivos e o ODS 16",
+      "itens": [
+        "A Agenda 2030 da ONU tem **17 Objetivos de Desenvolvimento Sustentável**.",
+        "O **ODS 16** é paz, justiça e instituições eficazes. É o que conecta a agenda ao Judiciário, e por isso é o mais cobrado.",
+        "O CNJ determina o alinhamento das metas nacionais e do planejamento estratégico dos tribunais aos ODS, inclusive com classificação dos processos por objetivo."
+      ]
+    },
+    {
+      "id": "c3",
+      "tipo": "mecanismo",
+      "rotulo": "Indicadores",
+      "titulo": "O que se mede no PLS",
+      "itens": [
+        "Consumo de **papel, água, energia elétrica**, copos descartáveis e material de expediente.",
+        "**Resíduos**: coleta seletiva e destinação, com a destinação de recicláveis a cooperativas de catadores, prevista desde o **Decreto 5.940/2006**.",
+        "**Contratações sustentáveis**, **gestão de frota e deslocamentos**, **qualidade de vida no ambiente de trabalho**.",
+        "Medir consumo por pessoa, e não em valor absoluto, é o que torna a série comparável entre tribunais de tamanhos diferentes."
+      ]
+    },
+    {
+      "id": "c4",
+      "tipo": "pegadinha",
+      "rotulo": "Compras",
+      "titulo": "Sustentabilidade na Lei 14.133",
+      "itens": [
+        "O **desenvolvimento nacional sustentável** é um dos objetivos do processo licitatório, ao lado da seleção da proposta vantajosa, da isonomia e do incentivo à inovação.",
+        "Critério de sustentabilidade pode entrar como **requisito do objeto, critério de julgamento ou obrigação contratual**, desde que não restrinja indevidamente a competição.",
+        "Exigir selo ou certificação específica sem justificativa técnica é restrição indevida: a exigência tem que ser do **resultado ambiental**, não da marca do carimbo.",
+        "**Sustentável não é sinônimo de mais caro**: o critério usual é o **custo ao longo do ciclo de vida**, que inclui consumo, manutenção e descarte."
+      ]
+    }
+  ],
+  "gatilhos": [
+    { "enunciado": "\"plano de logística sustentável\"", "gatilho": "PLS", "abre": "**Resolução CNJ 400/2021**, obrigatório em cada órgão." },
+    { "enunciado": "\"paz, justiça e instituições eficazes\"", "gatilho": "instituições eficazes", "abre": "**ODS 16**, dos 17 da Agenda 2030." },
+    { "enunciado": "\"destinação de recicláveis a cooperativas de catadores\"", "gatilho": "cooperativas", "abre": "**Decreto 5.940/2006**, coleta seletiva solidária." },
+    { "enunciado": "\"desenvolvimento nacional sustentável\"", "gatilho": "desenvolvimento", "abre": "**Objetivo do processo licitatório** na Lei 14.133." },
+    { "enunciado": "\"custo ao longo do ciclo de vida\"", "gatilho": "ciclo de vida", "abre": "Critério econômico que sustenta a compra sustentável." }
+  ],
+  "questoes": [
+    {
+      "id": "sus-q1",
+      "enunciado": "A política de sustentabilidade no âmbito do Poder Judiciário, que prevê a elaboração do Plano de Logística Sustentável pelos órgãos, está disciplinada pela",
+      "alternativas": [
+        "Resolução CNJ 400/2021.",
+        "Resolução CNJ 335/2020.",
+        "Resolução CNJ 396/2021.",
+        "Lei 12.305/2010.",
+        "Resolução CNJ 522/2023."
+      ],
+      "correta": 0,
+      "explicacao": "**400/2021.** As outras resoluções do rol são de PDPJ, segurança cibernética e MoReq-Jus, e todas aparecem na mesma prova, então os números competem entre si.",
+      "card": "c1"
+    },
+    {
+      "id": "sus-q2",
+      "enunciado": "A Agenda 2030 da Organização das Nações Unidas é composta por",
+      "alternativas": [
+        "8 objetivos de desenvolvimento do milênio.",
+        "17 objetivos de desenvolvimento sustentável.",
+        "12 metas nacionais do Poder Judiciário.",
+        "5 eixos temáticos de sustentabilidade.",
+        "20 indicadores socioambientais."
+      ],
+      "correta": 1,
+      "explicacao": "**17 ODS.** Os 8 objetivos da alternativa A são os do Milênio, agenda anterior que terminou em 2015 e continua sendo oferecida como isca.",
+      "card": "c2"
+    },
+    {
+      "id": "sus-q3",
+      "enunciado": "O Objetivo de Desenvolvimento Sustentável mais diretamente relacionado à atuação do Poder Judiciário é o de número",
+      "alternativas": ["4.", "8.", "13.", "16.", "17."],
+      "correta": 3,
+      "explicacao": "**ODS 16, paz, justiça e instituições eficazes.** É por ele que o CNJ ancora a classificação dos processos e das metas nacionais na Agenda 2030.",
+      "card": "c2"
+    },
+    {
+      "id": "sus-q4",
+      "enunciado": "A destinação dos resíduos recicláveis descartados por órgãos da administração pública federal a associações e cooperativas de catadores é tratada",
+      "alternativas": [
+        "pelo Decreto 5.940/2006, que institui a coleta seletiva solidária.",
+        "pela Lei 8.666/1993.",
+        "pela Resolução CNJ 335/2020.",
+        "pela Lei 14.133/2021, como critério de julgamento.",
+        "pela Constituição Federal, em seu art. 225, § 3º."
+      ],
+      "correta": 0,
+      "explicacao": "**Coleta seletiva solidária**, Decreto 5.940/2006. A norma une pauta ambiental e inclusão produtiva, o que explica por que ela aparece nos dois blocos do edital.",
+      "card": "c3"
+    },
+    {
+      "id": "sus-q5",
+      "enunciado": "Entre os objetivos do processo licitatório na Lei 14.133/2021 encontra-se",
+      "alternativas": [
+        "a obtenção do menor preço, em qualquer hipótese.",
+        "o incentivo à inovação e o desenvolvimento nacional sustentável.",
+        "a preferência obrigatória por empresas locais.",
+        "a vedação a critérios ambientais, por restringirem a competição.",
+        "a maximização da arrecadação."
+      ],
+      "correta": 1,
+      "explicacao": "A lei coloca **inovação e desenvolvimento sustentável** entre os objetivos, lado a lado com a proposta vantajosa. A alternativa D inverte isso por completo.",
+      "card": "c4"
+    },
+    {
+      "id": "sus-q6",
+      "enunciado": "A exigência, em edital, de certificação ambiental de marca específica, sem justificativa técnica,",
+      "alternativas": [
+        "é recomendável, por simplificar a avaliação das propostas.",
+        "configura restrição indevida à competitividade.",
+        "é obrigatória em contratações de bens de tecnologia da informação.",
+        "substitui a necessidade de critérios de sustentabilidade no objeto.",
+        "é permitida apenas em contratações de grande vulto."
+      ],
+      "correta": 1,
+      "explicacao": "**Restrição indevida.** A administração pode exigir o resultado ambiental; o que ela não pode é transformar o nome de um certificado em barreira de entrada.",
+      "card": "c4"
+    },
+    {
+      "id": "sus-q7",
+      "enunciado": "Sobre o Plano de Logística Sustentável, é correto afirmar que",
+      "alternativas": [
+        "é documento de elaboração facultativa, a critério de cada tribunal.",
+        "deve conter objetivos, metas, indicadores e responsáveis, com publicidade e monitoramento.",
+        "substitui o planejamento estratégico institucional.",
+        "é elaborado exclusivamente pela área de infraestrutura predial.",
+        "restringe-se ao controle do consumo de papel."
+      ],
+      "correta": 1,
+      "explicacao": "**Plano com meta, indicador e dono, publicado e monitorado.** Sem os quatro elementos, o documento vira declaração de intenções, que é exatamente o que a resolução quis evitar.",
+      "card": "c1"
+    },
+    {
+      "id": "sus-q8",
+      "enunciado": "A avaliação de uma aquisição pelo custo ao longo do ciclo de vida considera",
+      "alternativas": [
+        "apenas o preço de aquisição.",
+        "o preço de aquisição somado aos custos de operação, manutenção e descarte.",
+        "exclusivamente o impacto ambiental da produção.",
+        "o valor de revenda do bem, apenas.",
+        "a média dos preços praticados no mercado nos últimos cinco anos."
+      ],
+      "correta": 1,
+      "explicacao": "**Do berço ao descarte.** É o argumento que desmonta a ideia de que o sustentável é sempre o mais caro: ele costuma ser mais caro só na primeira linha da planilha.",
+      "card": "c4"
+    },
+    {
+      "id": "sus-q9",
+      "enunciado": "Indicadores típicos de um Plano de Logística Sustentável incluem",
+      "alternativas": [
+        "taxa de congestionamento processual e tempo médio de julgamento.",
+        "consumo de papel, água e energia elétrica, geração de resíduos e gestão de frota.",
+        "número de servidores por vara e índice de absenteísmo, apenas.",
+        "arrecadação de custas e despesas de pessoal.",
+        "volume de processos eletrônicos migrados para a PDPJ."
+      ],
+      "correta": 1,
+      "explicacao": "A alternativa A traz indicadores de **desempenho judicial**, que existem e são de outro painel. O PLS mede consumo, resíduo, contratação, frota e qualidade de vida.",
+      "card": "c3"
+    },
+    {
+      "id": "sus-q10",
+      "enunciado": "A medição do consumo de recursos por pessoa, e não em valores absolutos, tem por principal finalidade",
+      "alternativas": [
+        "reduzir o custo de apuração dos dados.",
+        "permitir comparação entre órgãos de portes diferentes e ao longo do tempo.",
+        "atender a exigência da Lei de Responsabilidade Fiscal.",
+        "substituir a necessidade de metas de redução.",
+        "evitar a publicidade dos dados consolidados."
+      ],
+      "correta": 1,
+      "explicacao": "**Comparabilidade.** Tribunal que cresce consome mais em números absolutos sem ter piorado em nada, e só o indicador por pessoa separa crescimento de desperdício.",
+      "card": "c3"
+    }
+  ]
+}

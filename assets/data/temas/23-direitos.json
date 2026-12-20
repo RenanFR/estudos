@@ -1,0 +1,200 @@
+{
+  "id": "direitos",
+  "numero": 23,
+  "titulo": "Direitos humanos e acessibilidade",
+  "bloco": "gerais",
+  "peso": 1,
+  "aula": "Bloco de conhecimentos gerais",
+  "analogia": {
+    "titulo": "A deficiência está na barreira, não na pessoa.",
+    "texto": "O modelo adotado pela Convenção da ONU e pela Lei Brasileira de Inclusão é o **modelo social**: a deficiência resulta da interação entre o impedimento de longo prazo e as **barreiras** que obstruem a participação em igualdade de condições. Isso muda o sujeito da frase: o problema a resolver é o degrau, não a cadeira de rodas. Quase toda questão do tema testa se o candidato entendeu esse deslocamento."
+  },
+  "cards": [
+    {
+      "id": "c1",
+      "tipo": "mecanismo",
+      "rotulo": "A base normativa",
+      "titulo": "A Convenção tem status de emenda constitucional",
+      "itens": [
+        "A **Convenção sobre os Direitos das Pessoas com Deficiência** e seu protocolo facultativo foram incorporados pelo **Decreto 6.949/2009**, com **status de emenda constitucional**, pelo rito do art. 5º, § 3º.",
+        "É o **único tratado** de direitos humanos aprovado por esse rito até hoje, o que faz dessa informação uma questão recorrente.",
+        "A **Lei 13.146/2015**, Lei Brasileira de Inclusão ou Estatuto da Pessoa com Deficiência, regulamenta a Convenção no direito interno.",
+        "A **Declaração Universal dos Direitos Humanos**, de 1948, não é tratado: é resolução da Assembleia Geral da ONU, com força de princípio e enorme influência, mas sem a natureza de norma vinculante por si."
+      ]
+    },
+    {
+      "id": "c2",
+      "tipo": "pegadinha",
+      "rotulo": "Conceitos da LBI",
+      "titulo": "Barreira, desenho universal, adaptação razoável",
+      "itens": [
+        "**Barreira** é todo entrave que limite a participação: ela pode ser **urbanística, arquitetônica, nos transportes, nas comunicações e na informação, atitudinal e tecnológica**.",
+        "**Desenho universal**: concebido desde a origem para ser usado por todos, sem necessidade de adaptação. É a regra.",
+        "**Adaptação razoável**: ajuste necessário em um caso concreto, que não imponha ônus desproporcional. É a exceção, quando o desenho universal não resolveu.",
+        "**Tecnologia assistiva**: produtos, recursos e serviços que ampliam a autonomia, como leitor de tela e linha braile.",
+        "A **avaliação da deficiência**, quando necessária, é **biopsicossocial** e feita por equipe multiprofissional, não por laudo médico isolado."
+      ]
+    },
+    {
+      "id": "c3",
+      "tipo": "mecanismo",
+      "rotulo": "Acessibilidade digital",
+      "titulo": "WCAG, eMAG e o que isso cobra de quem desenvolve",
+      "itens": [
+        "As diretrizes internacionais, **WCAG**, organizam-se em quatro princípios: **perceptível, operável, compreensível e robusto**.",
+        "Os níveis de conformidade são **A, AA e AAA**, do mínimo ao mais exigente. **AA é o patamar usualmente exigido** em norma pública.",
+        "No Brasil, o **eMAG** é o modelo de acessibilidade em governo eletrônico.",
+        "Na prática do desenvolvimento: **texto alternativo em imagem, contraste suficiente, navegação por teclado, rótulo em campo de formulário e estrutura semântica de títulos**. São os cinco itens que resolvem a maior parte das falhas reais."
+      ]
+    },
+    {
+      "id": "c4",
+      "tipo": "numeros",
+      "rotulo": "Concurso e trabalho",
+      "titulo": "A reserva de vagas",
+      "itens": [
+        "A Constituição assegura reserva de percentual de cargos e empregos públicos para pessoas com deficiência, nos termos da lei.",
+        "Na administração pública federal, o **Decreto 9.508/2018** garante reserva de **no mínimo 5%** das vagas em concurso público.",
+        "A **Lei 8.112/1990** prevê que pessoas com deficiência podem concorrer a até **20%** das vagas do cargo.",
+        "A empresa privada com 100 ou mais empregados tem cota de **2% a 5%** para beneficiários reabilitados ou pessoas com deficiência, pela Lei 8.213/1991."
+      ]
+    }
+  ],
+  "gatilhos": [
+    { "enunciado": "\"status de emenda constitucional\"", "gatilho": "status", "abre": "**Convenção sobre os Direitos das Pessoas com Deficiência**, Decreto 6.949/2009." },
+    { "enunciado": "\"concebido para uso por todas as pessoas, sem necessidade de adaptação\"", "gatilho": "sem adaptação", "abre": "**Desenho universal.** Ajuste no caso concreto é **adaptação razoável**." },
+    { "enunciado": "\"ônus desproporcional\"", "gatilho": "desproporcional", "abre": "Limite da **adaptação razoável**." },
+    { "enunciado": "\"perceptível, operável, compreensível e robusto\"", "gatilho": "os quatro", "abre": "Princípios das **WCAG**. Níveis A, AA, AAA." },
+    { "enunciado": "\"avaliação por equipe multiprofissional e interdisciplinar\"", "gatilho": "multiprofissional", "abre": "Avaliação **biopsicossocial** da LBI." }
+  ],
+  "questoes": [
+    {
+      "id": "dir-q1",
+      "enunciado": "A Convenção sobre os Direitos das Pessoas com Deficiência, internalizada pelo Decreto 6.949/2009, possui no ordenamento jurídico brasileiro status",
+      "alternativas": [
+        "de lei ordinária.",
+        "de lei complementar.",
+        "supralegal, mas infraconstitucional.",
+        "de emenda constitucional.",
+        "de norma programática sem eficácia imediata."
+      ],
+      "correta": 3,
+      "explicacao": "**Emenda constitucional**, pelo rito do art. 5º, § 3º, e é o único tratado de direitos humanos aprovado assim até hoje. A alternativa C é o status dos demais tratados de direitos humanos.",
+      "card": "c1"
+    },
+    {
+      "id": "dir-q2",
+      "enunciado": "Segundo a Lei 13.146/2015, a concepção de produtos, ambientes e serviços para serem usados por todas as pessoas, sem necessidade de adaptação, denomina-se",
+      "alternativas": [
+        "adaptação razoável.",
+        "desenho universal.",
+        "tecnologia assistiva.",
+        "acessibilidade atitudinal.",
+        "acomodação funcional."
+      ],
+      "correta": 1,
+      "explicacao": "**Desenho universal é a regra; adaptação razoável é o remendo do caso concreto.** Trocar os dois é o erro mais frequente do tema.",
+      "card": "c2"
+    },
+    {
+      "id": "dir-q3",
+      "enunciado": "A adaptação razoável, nos termos da LBI, encontra como limite",
+      "alternativas": [
+        "a vontade do empregador.",
+        "a imposição de ônus desproporcional ou indevido.",
+        "a existência de norma técnica específica.",
+        "a disponibilidade orçamentária anual do órgão.",
+        "a autorização prévia do Ministério Público."
+      ],
+      "correta": 1,
+      "explicacao": "**Ônus desproporcional ou indevido**, apurado no caso concreto. Note que a alternativa D transformaria o direito em questão de orçamento, que é precisamente o que a lei não admite.",
+      "card": "c2"
+    },
+    {
+      "id": "dir-q4",
+      "enunciado": "De acordo com o modelo adotado pela Convenção e pela LBI, a deficiência deve ser compreendida como",
+      "alternativas": [
+        "atributo exclusivamente biológico da pessoa.",
+        "resultado da interação entre impedimentos de longo prazo e barreiras que obstruem a participação em igualdade de condições.",
+        "incapacidade civil para os atos da vida.",
+        "condição transitória decorrente de doença.",
+        "situação que depende de laudo médico para existir juridicamente."
+      ],
+      "correta": 1,
+      "explicacao": "**Modelo social.** E a LBI é explícita em outro ponto decorrente disso: a deficiência **não afeta a plena capacidade civil** da pessoa.",
+      "card": "c1"
+    },
+    {
+      "id": "dir-q5",
+      "enunciado": "Os princípios que estruturam as diretrizes internacionais de acessibilidade para conteúdo web são",
+      "alternativas": [
+        "perceptível, operável, compreensível e robusto.",
+        "disponível, íntegro, confidencial e auditável.",
+        "simples, rápido, barato e acessível.",
+        "visual, auditivo, motor e cognitivo.",
+        "universal, razoável, assistivo e inclusivo."
+      ],
+      "correta": 0,
+      "explicacao": "**POCR.** A alternativa B é a segurança da informação, que divide prova com acessibilidade em concurso de TI e por isso aparece aqui como distrator.",
+      "card": "c3"
+    },
+    {
+      "id": "dir-q6",
+      "enunciado": "O nível de conformidade de acessibilidade web usualmente exigido como patamar mínimo em normas do setor público é",
+      "alternativas": ["A.", "AA.", "AAA.", "AAAA.", "não há níveis definidos."],
+      "correta": 1,
+      "explicacao": "**AA.** O nível A cobre o essencial e o AAA é inviável para conteúdo genérico, o que faz do AA o ponto de equilíbrio adotado nas normas.",
+      "card": "c3"
+    },
+    {
+      "id": "dir-q7",
+      "enunciado": "A reserva mínima de vagas para pessoas com deficiência em concursos públicos no âmbito da administração pública federal, nos termos do Decreto 9.508/2018, é de",
+      "alternativas": ["2%.", "5%.", "10%.", "20%.", "não há percentual mínimo."],
+      "correta": 1,
+      "explicacao": "**Mínimo de 5%.** O percentual de até 20% vem da Lei 8.112 como teto da concorrência, e os dois números convivem sem se contradizer.",
+      "card": "c4"
+    },
+    {
+      "id": "dir-q8",
+      "enunciado": "A Declaração Universal dos Direitos Humanos, de 1948,",
+      "alternativas": [
+        "é tratado internacional com força vinculante, ratificado pelo Brasil.",
+        "é resolução da Assembleia Geral da ONU, sem natureza de tratado, com grande influência normativa.",
+        "foi incorporada ao direito brasileiro com status de emenda constitucional.",
+        "criou o Tribunal Penal Internacional.",
+        "aplica-se apenas aos Estados signatários do Pacto de São José da Costa Rica."
+      ],
+      "correta": 1,
+      "explicacao": "**Resolução, não tratado.** O conteúdo dela virou vinculante por outros caminhos, principalmente pelos pactos de 1966 e pelo costume internacional.",
+      "card": "c1"
+    },
+    {
+      "id": "dir-q9",
+      "enunciado": "Entre as barreiras definidas pela LBI inclui-se a barreira atitudinal, assim entendida como",
+      "alternativas": [
+        "a ausência de rampas e elevadores em edificações.",
+        "atitudes ou comportamentos que impeçam ou prejudiquem a participação social da pessoa com deficiência.",
+        "a falta de recursos de tecnologia assistiva.",
+        "a inexistência de transporte público adaptado.",
+        "a ausência de legenda em conteúdo audiovisual."
+      ],
+      "correta": 1,
+      "explicacao": "**Atitude também é barreira.** É a categoria mais fácil de ignorar porque não aparece em planta nem em orçamento, e a que mais limita na prática.",
+      "card": "c2"
+    },
+    {
+      "id": "dir-q10",
+      "enunciado": "A avaliação da deficiência, quando necessária, nos termos da LBI, será",
+      "alternativas": [
+        "exclusivamente médica, por perito oficial.",
+        "biopsicossocial, realizada por equipe multiprofissional e interdisciplinar.",
+        "feita por autodeclaração, sem conferência.",
+        "realizada pelo órgão de recursos humanos do empregador.",
+        "dispensada em qualquer hipótese."
+      ],
+      "correta": 1,
+      "explicacao": "**Biopsicossocial e multiprofissional**, porque o modelo social exige avaliar também o ambiente e as barreiras, e isso não cabe em um laudo clínico isolado.",
+      "card": "c2"
+    }
+  ]
+}

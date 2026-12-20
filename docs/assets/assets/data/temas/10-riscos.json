@@ -1,0 +1,234 @@
+{
+  "id": "riscos",
+  "numero": 10,
+  "titulo": "Gestão de riscos: ISO 31000, 27005 e NIST",
+  "bloco": "especificas",
+  "peso": 2,
+  "aula": "Aula 09",
+  "analogia": {
+    "titulo": "Risco é efeito, não dano.",
+    "texto": "A ISO 31000 define risco como **o efeito da incerteza sobre os objetivos**, e efeito é desvio em relação ao esperado, **positivo ou negativo**. Por isso a alternativa que diz que risco é a possibilidade de causar dano está errada na prova, mesmo soando certa na vida. Oportunidade também é risco, e tratá-la é parte da gestão."
+  },
+  "cards": [
+    {
+      "id": "c1",
+      "tipo": "mecanismo",
+      "rotulo": "ISO 31000",
+      "titulo": "Princípios, estrutura e processo",
+      "itens": [
+        "A norma tem três partes: **princípios** (a filosofia), **estrutura** (quem sustenta, com liderança e comprometimento no centro) e **processo** (o passo a passo).",
+        "O processo: estabelecer contexto, **identificar, analisar, avaliar**, tratar, e, permeando tudo, comunicar e consultar, além de monitorar e analisar criticamente.",
+        "**Análise dá o número. Avaliação dá a decisão.** Analisar é estimar probabilidade e consequência; avaliar é comparar com o critério e decidir se encara.",
+        "**A ISO 31000 não é certificável.** É diretriz. Quem certifica é a 27001."
+      ]
+    },
+    {
+      "id": "c2",
+      "tipo": "numeros",
+      "rotulo": "Os tratamentos",
+      "titulo": "Evitar, mitigar, transferir, aceitar",
+      "itens": [
+        "**Evitar**: não fazer a atividade que gera o risco.",
+        "**Mitigar ou reduzir**: agir sobre a probabilidade ou sobre a consequência.",
+        "**Transferir ou compartilhar**: seguro, contrato, terceirização. **Transferir não elimina**: o dano reputacional costuma ficar.",
+        "**Aceitar ou reter**: assumir, **por decisão informada**. Essa expressão é o ponto da prova.",
+        "Risco registrado como alto e deixado em aberto sem decisão é a pior configuração possível: é prova documental de que se sabia e não se fez nada."
+      ]
+    },
+    {
+      "id": "c3",
+      "tipo": "pegadinha",
+      "rotulo": "Os pares que caem",
+      "titulo": "Inerente e residual, apetite e tolerância",
+      "itens": [
+        "**Risco inerente**: antes dos controles. **Risco residual**: o que sobra depois deles.",
+        "**Apetite a risco** é da organização inteira: quanto ela está disposta a buscar. **Tolerância** é o desvio aceitável em um objetivo específico.",
+        "**Risco é o que pode acontecer. Problema é o que já aconteceu.** Registrar problema na matriz de risco é o erro mais comum em órgão público, e ele esconde o risco real atrás de uma lista de dores correntes."
+      ]
+    },
+    {
+      "id": "c4",
+      "tipo": "mecanismo",
+      "rotulo": "ISO 27005",
+      "titulo": "Ameaça, vulnerabilidade, ativo, impacto",
+      "texto": "A cadeia da norma de risco de segurança da informação: **a ameaça é o agente, a vulnerabilidade é a fraqueza que ele explora, o ativo é o que está exposto, e o impacto é o estrago**.",
+      "itens": [
+        "**Risco exige os dois**: ameaça sem vulnerabilidade não entra, vulnerabilidade sem ameaça não é explorada.",
+        "Na família 27000: **a 27001 certifica, a 27002 lista os controles, a 27005 trata do risco**. A 31000 é diretriz geral e não certifica."
+      ]
+    },
+    {
+      "id": "c5",
+      "tipo": "mecanismo",
+      "rotulo": "NIST",
+      "titulo": "O 800-30 e o CSF",
+      "itens": [
+        "**NIST SP 800-30**: preparar, conduzir, comunicar e manter a avaliação. A etapa que mais morre na prática é a de **comunicar**: o relatório fica pronto e ninguém lê.",
+        "**NIST CSF**: antes do incidente, **identificar e proteger**; durante, **detectar e responder**; depois, **recuperar**.",
+        "A **versão 2.0** acrescentou a função **governar**, no centro das demais. Questão que listar só cinco funções está na versão 1.1."
+      ]
+    }
+  ],
+  "gatilhos": [
+    { "enunciado": "\"efeito da incerteza sobre os objetivos\"", "gatilho": "efeito", "abre": "Definição de **risco** na ISO 31000. Pode ser positivo." },
+    { "enunciado": "\"risco é a possibilidade de causar dano\"", "gatilho": "dano", "abre": "**Errado** para a 31000: é efeito, não dano." },
+    { "enunciado": "\"comparar o resultado da análise com os critérios para decidir\"", "gatilho": "comparar com critérios", "abre": "**Avaliação.** Estimar probabilidade e consequência é **análise**." },
+    { "enunciado": "\"reter o risco por decisão informada\"", "gatilho": "decisão informada", "abre": "**Aceitar.** E tem que estar registrado, com quem decidiu." },
+    { "enunciado": "\"risco remanescente após a aplicação dos controles\"", "gatilho": "após", "abre": "**Residual.** Antes dos controles é **inerente**." },
+    { "enunciado": "\"quantidade de risco que a organização está disposta a buscar\"", "gatilho": "disposta a buscar", "abre": "**Apetite.** O desvio aceitável em uma meta é **tolerância**." },
+    { "enunciado": "\"a norma é certificável\"", "gatilho": "certificável", "abre": "**31000 não é.** Quem certifica é a **27001**." },
+    { "enunciado": "\"funções: identificar, proteger, detectar, responder, recuperar e governar\"", "gatilho": "governar", "abre": "**NIST CSF 2.0.** Sem governar, é a versão 1.1." }
+  ],
+  "questoes": [
+    {
+      "id": "rsc-q1",
+      "enunciado": "Segundo a ISO 31000, risco é definido como",
+      "alternativas": [
+        "a possibilidade de ocorrência de evento que cause dano.",
+        "o efeito da incerteza sobre os objetivos.",
+        "a probabilidade de materialização de uma ameaça.",
+        "a vulnerabilidade de um ativo diante de uma ameaça.",
+        "o produto entre impacto e probabilidade de um evento adverso."
+      ],
+      "correta": 1,
+      "explicacao": "**Efeito da incerteza sobre os objetivos**, e efeito é desvio, positivo ou negativo. A alternativa A soa certa na vida e é errada na norma, que é justamente por isso que ela está ali.",
+      "card": "c1"
+    },
+    {
+      "id": "rsc-q2",
+      "enunciado": "No processo de gestão de riscos, a etapa que compara os resultados obtidos com os critérios de risco, a fim de decidir sobre a necessidade de tratamento, é a de",
+      "alternativas": ["identificação.", "análise.", "avaliação.", "tratamento.", "monitoramento."],
+      "correta": 2,
+      "explicacao": "**Análise dá o número, avaliação dá a decisão.** Essa é a troca mais cobrada do processo inteiro.",
+      "card": "c1"
+    },
+    {
+      "id": "rsc-q3",
+      "enunciado": "A opção de tratamento que consiste em assumir o risco, mediante decisão informada e devidamente registrada, denomina-se",
+      "alternativas": ["evitar.", "mitigar.", "transferir.", "aceitar ou reter.", "escalar."],
+      "correta": 3,
+      "explicacao": "**Aceitar, por decisão informada.** Aceitar sem registro não é tratamento, é omissão com aparência de escolha.",
+      "card": "c2"
+    },
+    {
+      "id": "rsc-q4",
+      "enunciado": "Um órgão contrata seguro contra indisponibilidade de datacenter. Quanto ao tratamento do risco, essa medida caracteriza",
+      "alternativas": [
+        "evitar, pois elimina a exposição.",
+        "mitigar, pois reduz a probabilidade de ocorrência.",
+        "transferir ou compartilhar, pois desloca a consequência financeira a terceiro, sem eliminar o risco.",
+        "aceitar, pois o órgão assume o custo da apólice.",
+        "escalar, pois envolve terceiro."
+      ],
+      "correta": 2,
+      "explicacao": "**Transferir não elimina.** O seguro cobre o prejuízo financeiro; não cobre o serviço fora do ar nem o desgaste institucional, que continuam inteiros.",
+      "card": "c2"
+    },
+    {
+      "id": "rsc-q5",
+      "enunciado": "A diferença entre risco inerente e risco residual está em que o residual",
+      "alternativas": [
+        "é o risco antes da aplicação de qualquer controle.",
+        "é o risco remanescente após a implementação dos controles.",
+        "corresponde ao risco transferido a terceiros.",
+        "é o risco de natureza estratégica, diferentemente do operacional.",
+        "só existe em riscos de segurança da informação."
+      ],
+      "correta": 1,
+      "explicacao": "**Inerente antes, residual depois.** E o residual é o que de fato precisa ser comparado ao apetite da organização.",
+      "card": "c3"
+    },
+    {
+      "id": "rsc-q6",
+      "enunciado": "Sobre apetite e tolerância a risco, é correto afirmar que",
+      "alternativas": [
+        "apetite refere-se ao desvio aceitável em um objetivo específico e tolerância, à organização como um todo.",
+        "apetite é a quantidade de risco que a organização se dispõe a buscar, e tolerância é o desvio aceitável em relação a um objetivo específico.",
+        "são sinônimos na ISO 31000.",
+        "apetite aplica-se apenas a riscos positivos e tolerância, apenas a negativos.",
+        "ambos são definidos pela auditoria interna."
+      ],
+      "correta": 1,
+      "explicacao": "**Apetite é da casa, tolerância é daquela meta.** A alternativa A é a inversão exata, e é a que mais aparece.",
+      "card": "c3"
+    },
+    {
+      "id": "rsc-q7",
+      "enunciado": "Na ISO/IEC 27005, a fraqueza de um ativo ou controle que pode ser explorada por uma ou mais ameaças denomina-se",
+      "alternativas": ["impacto.", "vulnerabilidade.", "risco residual.", "evento.", "consequência."],
+      "correta": 1,
+      "explicacao": "**Vulnerabilidade é a porta.** A ameaça é quem passa por ela, e sem os dois não há risco de segurança a tratar.",
+      "card": "c4"
+    },
+    {
+      "id": "rsc-q8",
+      "enunciado": "Sobre a família ISO/IEC 27000 e a ISO 31000, é correto afirmar que",
+      "alternativas": [
+        "a ISO 31000 é certificável e a ISO/IEC 27001 é apenas diretriz.",
+        "a ISO/IEC 27001 é certificável e a ISO 31000 é um conjunto de diretrizes não certificável.",
+        "ambas são certificáveis.",
+        "nenhuma delas é certificável.",
+        "a certificação é conferida pela ISO/IEC 27005."
+      ],
+      "correta": 1,
+      "explicacao": "**27001 certifica, 27002 lista controles, 27005 trata do risco, 31000 orienta.** Essa divisão de papéis rende questão em quase toda prova de segurança.",
+      "card": "c4"
+    },
+    {
+      "id": "rsc-q9",
+      "enunciado": "As funções do NIST Cybersecurity Framework 2.0 são",
+      "alternativas": [
+        "identificar, proteger, detectar, responder e recuperar.",
+        "governar, identificar, proteger, detectar, responder e recuperar.",
+        "prevenir, detectar, corrigir e auditar.",
+        "planejar, fazer, verificar e agir.",
+        "avaliar, dirigir e monitorar."
+      ],
+      "correta": 1,
+      "explicacao": "**A 2.0 acrescentou governar**, no centro. A alternativa A é a versão 1.1 e continua aparecendo em prova feita com material antigo.",
+      "card": "c5"
+    },
+    {
+      "id": "rsc-q10",
+      "enunciado": "Um gestor inclui na matriz de riscos do setor o item \"indisponibilidade do sistema processual ocorrida na semana passada, ainda não resolvida\". Tecnicamente, esse item é",
+      "alternativas": [
+        "um risco de alta probabilidade.",
+        "um problema, e não um risco, por já ter se materializado.",
+        "um risco residual.",
+        "uma vulnerabilidade.",
+        "um risco inerente de nível crítico."
+      ],
+      "correta": 1,
+      "explicacao": "**Risco é o que pode acontecer; problema é o que já aconteceu.** Matriz cheia de problema esconde o risco real atrás da lista de dores do mês.",
+      "card": "c3"
+    },
+    {
+      "id": "rsc-q11",
+      "enunciado": "Segundo o NIST SP 800-30, as etapas do processo de avaliação de riscos são",
+      "alternativas": [
+        "preparar, conduzir, comunicar e manter.",
+        "identificar, analisar, avaliar e tratar.",
+        "planejar, executar, verificar e agir.",
+        "prevenir, detectar, responder e recuperar.",
+        "estabelecer, implementar, operar e melhorar."
+      ],
+      "correta": 0,
+      "explicacao": "**Preparar, conduzir, comunicar e manter.** A alternativa B é o núcleo do processo da ISO 31000, e trocá-las é o erro padrão de quem estudou as duas no mesmo dia.",
+      "card": "c5"
+    },
+    {
+      "id": "rsc-q12",
+      "enunciado": "A estrutura da gestão de riscos na ISO 31000 tem como elemento central",
+      "alternativas": [
+        "a auditoria interna.",
+        "a liderança e o comprometimento da alta direção.",
+        "o registro de riscos.",
+        "o apetite a risco.",
+        "o plano de continuidade de negócios."
+      ],
+      "correta": 1,
+      "explicacao": "**Liderança e comprometimento** ficam no centro da estrutura. Sem isso, a gestão de riscos vira planilha que a auditoria pede uma vez por ano.",
+      "card": "c1"
+    }
+  ]
+}

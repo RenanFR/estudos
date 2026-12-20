@@ -1,0 +1,239 @@
+{
+  "id": "dados",
+  "numero": 15,
+  "titulo": "Banco de dados e engenharia de dados",
+  "bloco": "especificas",
+  "peso": 2,
+  "aula": "Aula 14",
+  "analogia": {
+    "titulo": "Índice acelera leitura e encarece escrita.",
+    "texto": "Cada índice é uma cópia ordenada que o banco precisa atualizar a cada inserção, alteração e exclusão. Por isso a tabela coberta de índices resolve o relatório lento e entrega um cadastro lento no lugar. **Índice não é melhoria gratuita: é uma troca**, e a decisão depende de qual lado da balança dói mais naquela tabela."
+  },
+  "cards": [
+    {
+      "id": "c1",
+      "tipo": "mecanismo",
+      "rotulo": "Normalização",
+      "titulo": "Até a terceira forma, em uma frase",
+      "itens": [
+        "**1FN**: sem grupos repetitivos, valores atômicos.",
+        "**2FN**: estando na 1FN, nenhum atributo não chave depende de **parte** da chave composta.",
+        "**3FN**: estando na 2FN, nenhum atributo não chave depende de **outro atributo não chave**, ou seja, sem dependência transitiva.",
+        "**Boyce-Codd** é a 3FN reforçada: todo determinante é chave candidata.",
+        "**Desnormalizar é decisão consciente de desempenho**, com preço em redundância e risco de inconsistência. Não é erro automático, mas precisa de justificativa."
+      ]
+    },
+    {
+      "id": "c2",
+      "tipo": "numeros",
+      "rotulo": "Transações",
+      "titulo": "ACID e os níveis de isolamento",
+      "itens": [
+        "**Atomicidade, consistência, isolamento e durabilidade.**",
+        "Problemas: **leitura suja** (lê dado não confirmado), **leitura não repetível** (o mesmo registro muda entre duas leituras) e **leitura fantasma** (aparecem linhas novas no mesmo critério).",
+        "Níveis: **read uncommitted** permite tudo; **read committed** barra a suja; **repeatable read** barra também a não repetível; **serializable** barra as três.",
+        "Quanto maior o isolamento, maior a contenção. É outra troca, não um botão de qualidade."
+      ]
+    },
+    {
+      "id": "c3",
+      "tipo": "pegadinha",
+      "rotulo": "SQL",
+      "titulo": "Os detalhes que derrubam",
+      "itens": [
+        "**WHERE filtra linhas antes do agrupamento; HAVING filtra grupos depois.**",
+        "**COUNT(*) conta linhas; COUNT(coluna) ignora nulos.**",
+        "**NULL não é igual a nada, nem a outro NULL.** Comparação com nulo exige IS NULL.",
+        "**INNER JOIN** só traz correspondências; **LEFT JOIN** preserva a tabela da esquerda; **FULL** preserva as duas.",
+        "**DELETE** é DML, remove linha a linha e pode ter WHERE. **TRUNCATE** é DDL, esvazia a tabela e não aceita WHERE. **DROP** elimina a estrutura.",
+        "Ordem lógica de execução: FROM, WHERE, GROUP BY, HAVING, SELECT, ORDER BY. É por isso que o apelido criado no SELECT não funciona no WHERE."
+      ]
+    },
+    {
+      "id": "c4",
+      "tipo": "mecanismo",
+      "rotulo": "Analítico",
+      "titulo": "OLTP, OLAP, modelagem dimensional",
+      "itens": [
+        "**OLTP** é operação: muitas transações curtas, dado normalizado, foco em escrita consistente. **OLAP** é análise: consultas grandes, dado agregado, foco em leitura.",
+        "**Esquema estrela**: fato no centro, dimensões desnormalizadas em volta. **Floco de neve**: dimensões normalizadas, mais junções e menos redundância.",
+        "**Fato guarda métricas e chaves; dimensão guarda os atributos pelos quais se analisa.**",
+        "**ETL** transforma antes de carregar; **ELT** carrega bruto e transforma dentro do destino, que é o padrão com armazenamento barato e processamento elástico.",
+        "**Data warehouse** é dado tratado e modelado. **Data lake** é dado bruto. **Lakehouse** tenta as duas coisas no mesmo lugar."
+      ]
+    },
+    {
+      "id": "c5",
+      "tipo": "mecanismo",
+      "rotulo": "NoSQL",
+      "titulo": "Os quatro tipos e o teorema CAP",
+      "itens": [
+        "**Chave-valor**, **documento**, **colunar** e **grafo**.",
+        "**CAP**: diante de uma **partição** de rede, escolhe-se entre **consistência** e **disponibilidade**. O P não é opcional em sistema distribuído real: a rede falha.",
+        "**BASE** é a contraparte do ACID no mundo distribuído: basicamente disponível, estado leve, consistência eventual.",
+        "Banco de grafo brilha quando a consulta é sobre o relacionamento, não sobre o registro: caminhos, vizinhanças, graus de separação."
+      ]
+    }
+  ],
+  "gatilhos": [
+    { "enunciado": "\"dependência parcial da chave composta\"", "gatilho": "parcial", "abre": "Viola a **2FN**." },
+    { "enunciado": "\"dependência transitiva\"", "gatilho": "transitiva", "abre": "Viola a **3FN**." },
+    { "enunciado": "\"leitura de dados ainda não confirmados\"", "gatilho": "não confirmados", "abre": "**Leitura suja**, barrada a partir do read committed." },
+    { "enunciado": "\"filtra o resultado de funções de agregação\"", "gatilho": "agregação", "abre": "**HAVING.** O WHERE filtra antes de agrupar." },
+    { "enunciado": "\"remove todas as linhas sem permitir cláusula de condição\"", "gatilho": "sem condição", "abre": "**TRUNCATE**, que é DDL." },
+    { "enunciado": "\"dimensões normalizadas em múltiplas tabelas\"", "gatilho": "normalizadas", "abre": "**Floco de neve.** Estrela mantém a dimensão desnormalizada." },
+    { "enunciado": "\"consistência, disponibilidade e tolerância a partição\"", "gatilho": "as três", "abre": "**Teorema CAP.** Na partição, escolhe-se entre C e A." }
+  ],
+  "questoes": [
+    {
+      "id": "dad-q1",
+      "enunciado": "Uma relação que está na segunda forma normal e não possui dependência transitiva entre atributos não chave encontra-se",
+      "alternativas": [
+        "na primeira forma normal.",
+        "na terceira forma normal.",
+        "na forma normal de Boyce-Codd, necessariamente.",
+        "desnormalizada.",
+        "na quarta forma normal."
+      ],
+      "correta": 1,
+      "explicacao": "**3FN.** Estar na 3FN não garante Boyce-Codd, que é mais estrita e exige que todo determinante seja chave candidata.",
+      "card": "c1"
+    },
+    {
+      "id": "dad-q2",
+      "enunciado": "O nível de isolamento de transações que evita leitura suja, mas ainda permite leitura não repetível, é",
+      "alternativas": [
+        "read uncommitted.",
+        "read committed.",
+        "repeatable read.",
+        "serializable.",
+        "snapshot."
+      ],
+      "correta": 1,
+      "explicacao": "**Read committed** é o degrau exato da questão: já não lê dado não confirmado, mas o registro ainda pode mudar entre duas leituras da mesma transação.",
+      "card": "c2"
+    },
+    {
+      "id": "dad-q3",
+      "enunciado": "Em SQL, a cláusula adequada para filtrar grupos resultantes de uma agregação é",
+      "alternativas": ["WHERE.", "HAVING.", "GROUP BY.", "ORDER BY.", "DISTINCT."],
+      "correta": 1,
+      "explicacao": "**WHERE antes de agrupar, HAVING depois.** Tentar usar função de agregação no WHERE gera erro justamente porque, naquele momento, os grupos ainda não existem.",
+      "card": "c3"
+    },
+    {
+      "id": "dad-q4",
+      "enunciado": "Considerando uma coluna que contém valores nulos, é correto afirmar que",
+      "alternativas": [
+        "COUNT(*) e COUNT(coluna) retornam sempre o mesmo valor.",
+        "COUNT(coluna) desconsidera os valores nulos, enquanto COUNT(*) conta todas as linhas.",
+        "a comparação coluna = NULL retorna verdadeiro para as linhas nulas.",
+        "nulos são equivalentes a zero em colunas numéricas.",
+        "a cláusula ORDER BY não aceita colunas com nulos."
+      ],
+      "correta": 1,
+      "explicacao": "**Nulo não é valor, é ausência de valor.** Por isso ele não é contado, não se compara com igualdade e exige IS NULL.",
+      "card": "c3"
+    },
+    {
+      "id": "dad-q5",
+      "enunciado": "Sobre DELETE e TRUNCATE, é correto afirmar que",
+      "alternativas": [
+        "ambos aceitam cláusula WHERE.",
+        "TRUNCATE é comando DDL, remove todas as linhas e não aceita cláusula WHERE.",
+        "DELETE remove também a estrutura da tabela.",
+        "TRUNCATE é mais lento por registrar cada linha removida.",
+        "ambos são irreversíveis em qualquer SGBD."
+      ],
+      "correta": 1,
+      "explicacao": "**TRUNCATE é DDL e esvazia de uma vez**, por isso é mais rápido. Quem remove a estrutura é o DROP, e o DELETE é o único dos três que filtra.",
+      "card": "c3"
+    },
+    {
+      "id": "dad-q6",
+      "enunciado": "No modelo dimensional, o esquema em que as tabelas de dimensão são normalizadas em várias tabelas relacionadas denomina-se",
+      "alternativas": ["estrela.", "floco de neve.", "constelação de fatos.", "entidade-relacionamento.", "chave-valor."],
+      "correta": 1,
+      "explicacao": "**Floco de neve.** Ele economiza armazenamento e redundância ao custo de mais junções, o que normalmente piora o tempo de consulta analítica.",
+      "card": "c4"
+    },
+    {
+      "id": "dad-q7",
+      "enunciado": "A diferença entre ETL e ELT está em que, no ELT,",
+      "alternativas": [
+        "não há etapa de transformação.",
+        "os dados são carregados no destino e transformados nele, aproveitando sua capacidade de processamento.",
+        "a extração ocorre após a carga.",
+        "a transformação ocorre na origem dos dados.",
+        "os dados são mantidos apenas em memória."
+      ],
+      "correta": 1,
+      "explicacao": "**Carrega bruto, transforma lá dentro.** A abordagem ganhou espaço quando o armazenamento ficou barato e o processamento do destino virou elástico.",
+      "card": "c4"
+    },
+    {
+      "id": "dad-q8",
+      "enunciado": "Segundo o teorema CAP, em um sistema distribuído sujeito a particionamento de rede, deve-se escolher entre",
+      "alternativas": [
+        "consistência e disponibilidade.",
+        "consistência e tolerância a partições.",
+        "disponibilidade e tolerância a partições.",
+        "atomicidade e durabilidade.",
+        "desempenho e segurança."
+      ],
+      "correta": 0,
+      "explicacao": "**A partição não é escolha, é fato da vida em rede.** A decisão real é responder com dado possivelmente desatualizado ou não responder.",
+      "card": "c5"
+    },
+    {
+      "id": "dad-q9",
+      "enunciado": "A criação de índices adicionais em uma tabela com alto volume de inserções tende a",
+      "alternativas": [
+        "melhorar simultaneamente leitura e escrita.",
+        "melhorar as consultas e degradar as operações de escrita.",
+        "não produzir efeito mensurável.",
+        "reduzir o espaço ocupado em disco.",
+        "garantir a integridade referencial."
+      ],
+      "correta": 1,
+      "explicacao": "**Cada índice é mais uma estrutura a manter a cada escrita.** A decisão de indexar é sempre uma troca, e por isso precisa partir do plano de execução, não do palpite.",
+      "card": "c1"
+    },
+    {
+      "id": "dad-q10",
+      "enunciado": "Um banco de dados orientado a grafos é particularmente adequado quando",
+      "alternativas": [
+        "o volume de dados é pequeno.",
+        "as consultas exploram relacionamentos e caminhos entre entidades.",
+        "os dados são estritamente tabulares.",
+        "o requisito principal é transação ACID em larga escala.",
+        "não há relacionamento entre os registros."
+      ],
+      "correta": 1,
+      "explicacao": "**O relacionamento é o dado.** Em modelo relacional, perguntar quantos saltos separam duas entidades vira uma pilha de junções recursivas; no grafo é a operação natural.",
+      "card": "c5"
+    },
+    {
+      "id": "dad-q11",
+      "enunciado": "A anomalia em que uma transação executa a mesma consulta duas vezes e obtém um conjunto de linhas diferente, com registros novos inseridos por outra transação, denomina-se",
+      "alternativas": [
+        "leitura suja.",
+        "leitura não repetível.",
+        "leitura fantasma.",
+        "perda de atualização.",
+        "deadlock."
+      ],
+      "correta": 2,
+      "explicacao": "**Fantasma é sobre linhas novas no mesmo critério.** A não repetível é sobre a mesma linha que mudou de conteúdo, e só o serializable barra as duas.",
+      "card": "c2"
+    },
+    {
+      "id": "dad-q12",
+      "enunciado": "Em um ambiente analítico, a tabela que armazena as métricas quantitativas e as chaves estrangeiras para as demais tabelas denomina-se",
+      "alternativas": ["dimensão.", "fato.", "staging.", "view materializada.", "índice bitmap."],
+      "correta": 1,
+      "explicacao": "**Fato guarda a medida; dimensão guarda o contexto.** A pergunta analítica é sempre a mesma estrutura: uma métrica do fato, recortada por atributos das dimensões.",
+      "card": "c4"
+    }
+  ]
+}

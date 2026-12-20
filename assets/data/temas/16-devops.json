@@ -1,0 +1,243 @@
+{
+  "id": "devops",
+  "numero": 16,
+  "titulo": "DevOps, DevSecOps e testes",
+  "bloco": "especificas",
+  "peso": 2,
+  "aula": "Aula 15",
+  "analogia": {
+    "titulo": "Entrega contínua é poder entregar. Implantação contínua é entregar sozinho.",
+    "texto": "Na **entrega contínua**, cada alteração aprovada fica pronta para ir a produção, e alguém aperta o botão. Na **implantação contínua**, não há botão: passou nos testes, está no ar. Tribunal quase sempre para na entrega contínua, por decisão de governança, e isso é legítimo. O que não é legítimo é chamar de implantação contínua um processo que exige três assinaturas."
+  },
+  "cards": [
+    {
+      "id": "c1",
+      "tipo": "mecanismo",
+      "rotulo": "DevOps",
+      "titulo": "CALMS e o que o movimento ataca",
+      "itens": [
+        "**Cultura, Automação, Lean, Medição e Compartilhamento.** A cultura vem primeiro porque ferramenta não resolve conflito entre áreas.",
+        "DevOps nasce contra o **muro de confusão**: desenvolvimento é medido por mudança entregue e operação por estabilidade, então cada lado é premiado por atrapalhar o outro.",
+        "**Infraestrutura como código**: o ambiente é descrito em arquivo versionado, o que torna o servidor reproduzível e a mudança auditável.",
+        "**Idempotência** vale aqui também: aplicar a mesma receita duas vezes tem que levar ao mesmo estado."
+      ]
+    },
+    {
+      "id": "c2",
+      "tipo": "numeros",
+      "rotulo": "Métricas",
+      "titulo": "As quatro métricas DORA",
+      "itens": [
+        "**Frequência de implantação** e **tempo de espera para mudanças** medem velocidade.",
+        "**Taxa de falha de mudança** e **tempo para restaurar o serviço** medem estabilidade.",
+        "A descoberta que sustenta o movimento é que **velocidade e estabilidade andam juntas**: times que entregam mais vezes quebram menos, porque entregam pedaços menores.",
+        "Lote grande não é mais seguro: é mais raro e mais difícil de diagnosticar quando dá errado."
+      ]
+    },
+    {
+      "id": "c3",
+      "tipo": "mecanismo",
+      "rotulo": "Testes",
+      "titulo": "A pirâmide e os tipos",
+      "itens": [
+        "**Base de testes unitários**, meio de integração, topo estreito de ponta a ponta. Inverter isso dá o **cone de sorvete**: lento, caro e instável.",
+        "**Caixa branca** olha a estrutura interna; **caixa preta** olha o comportamento visível.",
+        "**Regressão** verifica se o que funcionava continua funcionando. **Fumaça** é a verificação rápida de que o build está minimamente utilizável.",
+        "**Teste de carga** mede o comportamento sob volume esperado; **estresse** leva até o ponto de ruptura.",
+        "**Teste não prova ausência de defeito**, apenas revela presença. É um dos princípios clássicos da disciplina."
+      ]
+    },
+    {
+      "id": "c4",
+      "tipo": "pegadinha",
+      "rotulo": "DevSecOps",
+      "titulo": "Shift left e os três tipos de análise",
+      "itens": [
+        "**Shift left**: antecipar a segurança para o início do ciclo, em vez de deixá-la para a auditoria véspera da entrada em produção.",
+        "**SAST**: análise estática do código, sem executar. **DAST**: análise dinâmica, da aplicação em execução. **IAST** combina as duas, instrumentando a aplicação.",
+        "**SCA** analisa as dependências de terceiros, que é por onde entra a maior parte das vulnerabilidades em aplicação moderna.",
+        "**Segredo não vai no repositório.** Chave versionada é chave pública, inclusive em repositório privado, porque basta um clone a mais."
+      ]
+    },
+    {
+      "id": "c5",
+      "tipo": "mecanismo",
+      "rotulo": "Implantação",
+      "titulo": "Estratégias com reversão rápida",
+      "itens": [
+        "**Blue-green**: dois ambientes idênticos, o tráfego muda de um para o outro de uma vez, e a reversão é voltar o roteamento.",
+        "**Canário**: a nova versão recebe uma fatia pequena do tráfego, que cresce conforme as métricas se comportam.",
+        "**Rolling**: as instâncias são substituídas aos poucos.",
+        "**Feature flag** separa implantar de liberar: o código vai a produção desligado e é ligado depois, inclusive para um grupo.",
+        "A métrica que importa não é evitar falha, é **o tempo para restaurar**. Quem só otimiza prevenção acaba sem plano para o dia em que falhar."
+      ]
+    }
+  ],
+  "gatilhos": [
+    { "enunciado": "\"toda alteração aprovada vai automaticamente para produção\"", "gatilho": "automaticamente", "abre": "**Implantação contínua.** Com aprovação manual é **entrega contínua**." },
+    { "enunciado": "\"tempo para restaurar o serviço\"", "gatilho": "restaurar", "abre": "Uma das **quatro métricas DORA**, de estabilidade." },
+    { "enunciado": "\"análise do código-fonte sem executá-lo\"", "gatilho": "sem executar", "abre": "**SAST.** Com a aplicação em execução é **DAST**." },
+    { "enunciado": "\"análise de componentes de terceiros\"", "gatilho": "terceiros", "abre": "**SCA**, análise de composição de software." },
+    { "enunciado": "\"parcela reduzida dos usuários recebe a nova versão\"", "gatilho": "parcela reduzida", "abre": "**Canário.**" },
+    { "enunciado": "\"dois ambientes idênticos com troca de tráfego\"", "gatilho": "dois ambientes", "abre": "**Blue-green.**" },
+    { "enunciado": "\"testes demonstram a ausência de defeitos\"", "gatilho": "ausência", "abre": "**Errado.** Teste revela presença, nunca prova ausência." }
+  ],
+  "questoes": [
+    {
+      "id": "dev-q1",
+      "enunciado": "A diferença entre entrega contínua e implantação contínua está em que, na implantação contínua,",
+      "alternativas": [
+        "não há execução de testes automatizados.",
+        "toda alteração aprovada nos testes é liberada automaticamente em produção, sem intervenção manual.",
+        "a liberação em produção depende de aprovação manual.",
+        "não há integração contínua.",
+        "o código é integrado apenas ao final de cada sprint."
+      ],
+      "correta": 1,
+      "explicacao": "**Implantação contínua não tem botão.** Na entrega contínua o artefato fica pronto e alguém decide o momento, que é o arranjo típico de órgão público.",
+      "card": "c1"
+    },
+    {
+      "id": "dev-q2",
+      "enunciado": "São métricas DORA de desempenho de entrega de software",
+      "alternativas": [
+        "cobertura de testes, dívida técnica, complexidade ciclomática e acoplamento.",
+        "frequência de implantação, tempo de espera para mudanças, taxa de falha de mudança e tempo para restaurar o serviço.",
+        "disponibilidade, capacidade, segurança e continuidade.",
+        "velocidade da equipe, burndown, lead time e throughput.",
+        "pontos de função, linhas de código, defeitos por mil linhas e esforço."
+      ],
+      "correta": 1,
+      "explicacao": "São essas quatro, duas de velocidade e duas de estabilidade. A alternativa C é a garantia do ITIL, mais uma vizinha de edital usada como distrator.",
+      "card": "c2"
+    },
+    {
+      "id": "dev-q3",
+      "enunciado": "Na pirâmide de testes, a base, que deve concentrar o maior número de casos, é composta por testes",
+      "alternativas": [
+        "de ponta a ponta.",
+        "de integração.",
+        "unitários.",
+        "de aceitação manual.",
+        "de carga."
+      ],
+      "correta": 2,
+      "explicacao": "**Unitários na base.** Inverter a pirâmide produz uma suíte lenta e instável, em que a falha não diz onde está o defeito.",
+      "card": "c3"
+    },
+    {
+      "id": "dev-q4",
+      "enunciado": "A técnica de análise de segurança que examina o código-fonte da aplicação sem executá-la é conhecida como",
+      "alternativas": ["DAST.", "SAST.", "IAST.", "SCA.", "pentest."],
+      "correta": 1,
+      "explicacao": "**SAST é estática.** O DAST ataca a aplicação rodando, o IAST instrumenta por dentro durante a execução e o SCA olha as dependências.",
+      "card": "c4"
+    },
+    {
+      "id": "dev-q5",
+      "enunciado": "A estratégia de implantação em que a nova versão recebe inicialmente uma pequena parcela do tráfego, ampliada conforme o monitoramento, denomina-se",
+      "alternativas": ["blue-green.", "canário.", "rolling update.", "big bang.", "recreate."],
+      "correta": 1,
+      "explicacao": "**Canário.** O nome vem do pássaro levado à mina: ele adoece primeiro, e por isso ninguém mais desce junto.",
+      "card": "c5"
+    },
+    {
+      "id": "dev-q6",
+      "enunciado": "Sobre o princípio de que o teste não prova a ausência de defeitos, é correto afirmar que",
+      "alternativas": [
+        "está superado por técnicas de cobertura total.",
+        "significa que a execução de testes pode revelar a presença de defeitos, mas não demonstrar que não existem outros.",
+        "aplica-se apenas a testes manuais.",
+        "implica a desnecessidade de testes de regressão.",
+        "vale somente para sistemas críticos."
+      ],
+      "correta": 1,
+      "explicacao": "**Revela presença, não prova ausência.** Cobertura de 100% diz que cada linha foi executada ao menos uma vez, não que todo comportamento foi verificado.",
+      "card": "c3"
+    },
+    {
+      "id": "dev-q7",
+      "enunciado": "A prática de descrever o provisionamento e a configuração de ambientes em arquivos versionados denomina-se",
+      "alternativas": [
+        "integração contínua.",
+        "infraestrutura como código.",
+        "orquestração de contêineres.",
+        "virtualização assistida.",
+        "observabilidade."
+      ],
+      "correta": 1,
+      "explicacao": "**Infraestrutura como código.** O ganho não é só automação: é poder revisar, auditar e reverter uma mudança de ambiente como se revisa código.",
+      "card": "c1"
+    },
+    {
+      "id": "dev-q8",
+      "enunciado": "O conceito de shift left em DevSecOps significa",
+      "alternativas": [
+        "concentrar os testes de segurança na fase final, antes da entrada em produção.",
+        "antecipar as atividades de segurança para as fases iniciais do ciclo de desenvolvimento.",
+        "transferir a responsabilidade de segurança para a equipe de infraestrutura.",
+        "priorizar desempenho em relação à segurança.",
+        "reduzir o número de ambientes de homologação."
+      ],
+      "correta": 1,
+      "explicacao": "**Antecipar.** Vulnerabilidade encontrada na véspera da produção não vira correção: vira exceção aprovada, porque a data já foi anunciada.",
+      "card": "c4"
+    },
+    {
+      "id": "dev-q9",
+      "enunciado": "O recurso que permite publicar código em produção com a funcionalidade desativada, liberando-a posteriormente para grupos específicos de usuários, é",
+      "alternativas": [
+        "feature flag.",
+        "branch de longa duração.",
+        "rollback automático.",
+        "circuit breaker.",
+        "versionamento semântico."
+      ],
+      "correta": 0,
+      "explicacao": "**Feature flag separa implantar de liberar.** É o que torna possível integrar código novo todo dia sem expor funcionalidade pela metade.",
+      "card": "c5"
+    },
+    {
+      "id": "dev-q10",
+      "enunciado": "A técnica de teste que se baseia no conhecimento da estrutura interna do código, incluindo caminhos e condições, é denominada",
+      "alternativas": [
+        "teste de caixa preta.",
+        "teste de caixa branca.",
+        "teste de aceitação.",
+        "teste exploratório.",
+        "teste de fumaça."
+      ],
+      "correta": 1,
+      "explicacao": "**Caixa branca olha por dentro.** O caixa preta trabalha só com entradas e saídas esperadas, sem conhecer a implementação.",
+      "card": "c3"
+    },
+    {
+      "id": "dev-q11",
+      "enunciado": "A análise de composição de software, ou SCA, destina-se a",
+      "alternativas": [
+        "medir a cobertura de testes unitários.",
+        "identificar vulnerabilidades e licenças em componentes e bibliotecas de terceiros.",
+        "avaliar a complexidade ciclomática do código.",
+        "executar ataques simulados à aplicação em produção.",
+        "verificar a conformidade com padrões de codificação."
+      ],
+      "correta": 1,
+      "explicacao": "**Dependência de terceiro é hoje a principal porta de entrada.** O SCA também cobre licenças, que é um risco jurídico frequentemente ignorado pelo time técnico.",
+      "card": "c4"
+    },
+    {
+      "id": "dev-q12",
+      "enunciado": "Sobre a relação entre velocidade e estabilidade na entrega de software, as pesquisas que fundamentam as métricas DORA indicam que",
+      "alternativas": [
+        "há um trade-off direto: quanto mais frequente a entrega, maior a taxa de falhas.",
+        "organizações de alto desempenho apresentam, simultaneamente, maior frequência de entrega e menor tempo de restauração.",
+        "a estabilidade só é alcançada com janelas de implantação trimestrais.",
+        "a frequência de entrega não guarda relação com a qualidade.",
+        "o aumento da estabilidade exige a redução do número de testes automatizados."
+      ],
+      "correta": 1,
+      "explicacao": "**Os dois juntos.** Entrega frequente significa lote pequeno, e lote pequeno é mais fácil de testar, de revisar e, quando falha, de reverter.",
+      "card": "c2"
+    }
+  ]
+}

@@ -1,0 +1,255 @@
+{
+  "id": "contratacoes",
+  "numero": 11,
+  "titulo": "Contratações de TI e a Lei 14.133",
+  "bloco": "especificas",
+  "peso": 2,
+  "aula": "Aula 10",
+  "analogia": {
+    "titulo": "Primeiro o preço, depois a certidão.",
+    "texto": "A **inversão de fases** é a questão mais frequente da lei inteira. Na ordem nova, julga-se a proposta e só então se habilita o vencedor. Antes, pedia-se documento dos vinte para ficar com um só, e o processo morria afogado em certidão de quem nunca ia ganhar. A sequência é: preparatória, divulgação do edital, apresentação de propostas e lances, **julgamento, habilitação**, recursal e homologação."
+  },
+  "cards": [
+    {
+      "id": "c1",
+      "tipo": "numeros",
+      "rotulo": "Modalidades",
+      "titulo": "5 modalidades, e 2 que morreram",
+      "itens": [
+        "São cinco: **pregão, concorrência, concurso, leilão e diálogo competitivo**.",
+        "Morreram **tomada de preços e convite**.",
+        "**É vedado criar modalidade nova ou combinar as existentes.**",
+        "**Pregão** é para bem e serviço **comum**; **concorrência**, para o que não é comum, inclusive obra e serviço especial.",
+        "**Diálogo competitivo** é para inovação técnica e soluções que a administração não consegue especificar sozinha. É o Estado admitindo que precisa perguntar antes de escrever o requisito, e quase ninguém usa, porque conversar com fornecedor antes do edital é a cena que o auditor foi treinado para desconfiar."
+      ]
+    },
+    {
+      "id": "c2",
+      "tipo": "numeros",
+      "rotulo": "ETP",
+      "titulo": "13 elementos, 5 obrigatórios",
+      "itens": [
+        "Os cinco que não podem faltar: **descrição da necessidade**, **estimativa das quantidades**, **estimativa do valor**, **justificativa para o parcelamento ou não**, e **posicionamento conclusivo sobre a adequação da contratação**.",
+        "**O ETP responde por que comprar. O termo de referência responde o que exatamente e como vou pagar.** ETP vem primeiro, sempre.",
+        "O ETP pode concluir que **não** se deve contratar. Essa possibilidade é o que faz dele estudo e não formalidade."
+      ]
+    },
+    {
+      "id": "c3",
+      "tipo": "mecanismo",
+      "rotulo": "Critérios e agentes",
+      "titulo": "Quem julga e por qual critério",
+      "itens": [
+        "Critérios de julgamento: **menor preço, maior desconto, melhor técnica ou conteúdo artístico, técnica e preço, maior lance** (leilão) e **maior retorno econômico**.",
+        "**Agente de contratação**: conduz a licitação. Em pregão, chama-se **pregoeiro**. Pode ser substituído por **comissão de contratação** em caso de bem ou serviço especial, e ela é obrigatória no **diálogo competitivo**.",
+        "**Gestor olha o contrato. Fiscal olha a entrega.** O servidor de TI do tribunal é, quase sempre, fiscal técnico.",
+        "A lei consagra a **segregação de funções**: quem planeja, quem julga e quem fiscaliza não devem ser a mesma pessoa."
+      ]
+    },
+    {
+      "id": "c4",
+      "tipo": "numeros",
+      "rotulo": "Prazos",
+      "titulo": "Contratos: 5 esticando até 10. Sanções: até 3 e de 3 a 6",
+      "itens": [
+        "Serviço e fornecimento **contínuos**: até **5 anos**, prorrogáveis até **10**.",
+        "Sanções: **advertência**, **multa**, **impedimento de licitar e contratar até 3 anos** e **declaração de inidoneidade de 3 a 6 anos**.",
+        "O impedimento alcança o ente federativo do órgão sancionador; a inidoneidade alcança toda a administração pública.",
+        "Antes de sancionar, há **processo de responsabilização com contraditório e ampla defesa**."
+      ]
+    },
+    {
+      "id": "c5",
+      "tipo": "mecanismo",
+      "rotulo": "No Judiciário",
+      "titulo": "Resolução CNJ 182/2013 e as três fases",
+      "itens": [
+        "Contratação de solução de TIC no Judiciário segue três fases: **planejamento da contratação, seleção do fornecedor e gestão do contrato**.",
+        "Começa com o **Documento de Oficialização da Demanda**, o DOD, assinado pela área demandante.",
+        "A **Equipe de Planejamento da Contratação** tem três integrantes: **demandante, técnico e administrativo**. Não é a TI sozinha que planeja a compra da TI.",
+        "Produtos do planejamento: **estudos preliminares, análise de riscos e termo de referência ou projeto básico**."
+      ]
+    },
+    {
+      "id": "c6",
+      "tipo": "pegadinha",
+      "rotulo": "A tese",
+      "titulo": "A licitação não escolhe a melhor solução",
+      "texto": "Ela escolhe a **menos questionável**, que em regra é a mais barata que atende ao requisito escrito. O resultado não costuma ser roubo, é mediocridade com documentação impecável: o fornecedor entrega exatamente o que o edital pede, nem um milímetro além, porque qualquer coisa além não é paga nem pontuada. Entender isso explica mais sobre software de órgão público do que qualquer artigo da lei."
+    }
+  ],
+  "gatilhos": [
+    { "enunciado": "\"julgamento antes da habilitação\"", "gatilho": "a ordem", "abre": "**Inversão de fases**, regra da 14.133." },
+    { "enunciado": "\"tomada de preços\" ou \"convite\"", "gatilho": "as extintas", "abre": "**Não existem mais.** São 5 modalidades." },
+    { "enunciado": "\"solução que a administração não consegue especificar previamente\"", "gatilho": "não consegue especificar", "abre": "**Diálogo competitivo.**" },
+    { "enunciado": "\"posicionamento conclusivo sobre a adequação da contratação\"", "gatilho": "conclusivo", "abre": "Elemento **obrigatório do ETP**." },
+    { "enunciado": "\"serviços contínuos por até 10 anos\"", "gatilho": "10 anos", "abre": "**Certo**: 5 anos prorrogáveis até 10." },
+    { "enunciado": "\"declaração de inidoneidade\"", "gatilho": "inidoneidade", "abre": "**3 a 6 anos**, e alcança toda a administração. Impedimento é **até 3**." },
+    { "enunciado": "\"documento de oficialização da demanda\"", "gatilho": "DOD", "abre": "Início da contratação de TIC no Judiciário, **Resolução CNJ 182/2013**." },
+    { "enunciado": "\"integrante demandante, técnico e administrativo\"", "gatilho": "os três", "abre": "**Equipe de Planejamento da Contratação.**" }
+  ],
+  "questoes": [
+    {
+      "id": "ctr-q1",
+      "enunciado": "Na sequência das fases do processo licitatório prevista na Lei 14.133/2021, a habilitação ocorre",
+      "alternativas": [
+        "antes da apresentação das propostas.",
+        "imediatamente após a divulgação do edital.",
+        "após o julgamento das propostas.",
+        "simultaneamente à fase preparatória.",
+        "após a homologação."
+      ],
+      "correta": 2,
+      "explicacao": "**Primeiro o preço, depois a certidão.** A inversão existe para não gastar análise documental com quem não vai ganhar, e é a questão mais frequente da lei.",
+      "card": "c1"
+    },
+    {
+      "id": "ctr-q2",
+      "enunciado": "São modalidades de licitação previstas na Lei 14.133/2021",
+      "alternativas": [
+        "pregão, concorrência, tomada de preços, convite e concurso.",
+        "pregão, concorrência, concurso, leilão e diálogo competitivo.",
+        "pregão, concorrência, leilão, convite e diálogo competitivo.",
+        "concorrência, concurso, leilão, tomada de preços e pregão.",
+        "pregão eletrônico, pregão presencial, concorrência, concurso e leilão."
+      ],
+      "correta": 1,
+      "explicacao": "Cinco, e **tomada de preços e convite acabaram**. Vale lembrar que a lei também veda criar modalidade nova ou misturar as existentes.",
+      "card": "c1"
+    },
+    {
+      "id": "ctr-q3",
+      "enunciado": "A modalidade adequada para contratação em que a administração dialoga com licitantes previamente selecionados para desenvolver alternativas capazes de atender a necessidade que não consegue especificar de antemão é",
+      "alternativas": ["pregão.", "concorrência.", "concurso.", "diálogo competitivo.", "leilão."],
+      "correta": 3,
+      "explicacao": "**Diálogo competitivo.** É a modalidade feita para inovação, e a mais subutilizada, porque conversar com fornecedor antes do edital assusta quem assina.",
+      "card": "c1"
+    },
+    {
+      "id": "ctr-q4",
+      "enunciado": "Entre os elementos do estudo técnico preliminar, são de presença obrigatória, segundo a Lei 14.133/2021,",
+      "alternativas": [
+        "a descrição da necessidade, a estimativa das quantidades, a estimativa do valor, a justificativa para o parcelamento e o posicionamento conclusivo.",
+        "a minuta de contrato e a matriz de riscos, apenas.",
+        "todos os treze elementos previstos.",
+        "o cronograma físico-financeiro e o projeto executivo.",
+        "a pesquisa de preços e a declaração de disponibilidade orçamentária, apenas."
+      ],
+      "correta": 0,
+      "explicacao": "São esses cinco, de treze possíveis. Os demais são dispensáveis mediante justificativa, mas **sem posicionamento conclusivo o ETP não existe**: é ele que diz se a contratação deve mesmo ocorrer.",
+      "card": "c2"
+    },
+    {
+      "id": "ctr-q5",
+      "enunciado": "Sobre a relação entre o estudo técnico preliminar e o termo de referência, é correto afirmar que",
+      "alternativas": [
+        "o termo de referência precede o estudo técnico preliminar.",
+        "o estudo técnico preliminar fundamenta a necessidade e a solução escolhida, e o termo de referência detalha o objeto e as condições de execução.",
+        "são documentos equivalentes, exigindo-se apenas um deles.",
+        "o estudo técnico preliminar é dispensável em contratações de TI.",
+        "ambos são elaborados após a divulgação do edital."
+      ],
+      "correta": 1,
+      "explicacao": "**ETP responde por que comprar; TR responde o que e como.** Órgão que escreve o TR primeiro e o ETP depois está justificando a solução que já escolheu.",
+      "card": "c2"
+    },
+    {
+      "id": "ctr-q6",
+      "enunciado": "Quanto à duração dos contratos de serviços e fornecimentos contínuos, a Lei 14.133/2021 admite prazo de até",
+      "alternativas": [
+        "12 meses, improrrogáveis.",
+        "24 meses, prorrogáveis até 48.",
+        "5 anos, prorrogáveis até 10 anos.",
+        "10 anos, improrrogáveis.",
+        "60 meses, vedada qualquer prorrogação."
+      ],
+      "correta": 2,
+      "explicacao": "**5 esticando até 10.** É uma das mudanças práticas mais relevantes para TI, porque sustentação de sistema não cabe em contrato anual.",
+      "card": "c4"
+    },
+    {
+      "id": "ctr-q7",
+      "enunciado": "A sanção de declaração de inidoneidade para licitar ou contratar, prevista na Lei 14.133/2021, tem prazo de",
+      "alternativas": [
+        "até 2 anos.",
+        "até 3 anos.",
+        "de 3 a 6 anos.",
+        "de 5 a 10 anos.",
+        "prazo indeterminado."
+      ],
+      "correta": 2,
+      "explicacao": "**De 3 a 6 anos**, e alcança toda a administração pública. O **impedimento** é a sanção de até 3 anos e tem alcance menor.",
+      "card": "c4"
+    },
+    {
+      "id": "ctr-q8",
+      "enunciado": "No âmbito do Poder Judiciário, o documento que formaliza o início do processo de contratação de solução de tecnologia da informação e comunicação, elaborado pela área demandante, é",
+      "alternativas": [
+        "o termo de referência.",
+        "o documento de oficialização da demanda.",
+        "o projeto básico.",
+        "o edital.",
+        "o plano de inserção."
+      ],
+      "correta": 1,
+      "explicacao": "**DOD**, da Resolução CNJ 182/2013. Ele existe para que a demanda nasça com dono fora da TI, e não como ideia do setor técnico.",
+      "card": "c5"
+    },
+    {
+      "id": "ctr-q9",
+      "enunciado": "A Equipe de Planejamento da Contratação de soluções de TIC no Judiciário é composta por",
+      "alternativas": [
+        "integrante demandante, integrante técnico e integrante administrativo.",
+        "pregoeiro, fiscal e gestor do contrato.",
+        "apenas servidores da área de tecnologia da informação.",
+        "membros do comitê de governança de TI.",
+        "representantes do CNJ e do tribunal contratante."
+      ],
+      "correta": 0,
+      "explicacao": "**Três integrantes, três olhares.** A TI sozinha planejando a própria compra é exatamente o arranjo que a resolução proíbe.",
+      "card": "c5"
+    },
+    {
+      "id": "ctr-q10",
+      "enunciado": "Sobre as atribuições de gestão e fiscalização contratual, é correto afirmar que",
+      "alternativas": [
+        "o gestor do contrato realiza o acompanhamento técnico das entregas e o fiscal cuida dos aspectos administrativos.",
+        "o gestor coordena os aspectos gerais do contrato e o fiscal acompanha a execução e as entregas.",
+        "gestor e fiscal são denominações da mesma função.",
+        "a fiscalização é exclusividade de servidor com formação jurídica.",
+        "a fiscalização pode ser integralmente terceirizada à contratada."
+      ],
+      "correta": 1,
+      "explicacao": "**Gestor olha o contrato, fiscal olha a entrega.** E a fiscalização é indelegável à própria contratada, o que a alternativa E tenta vender como solução de falta de pessoal.",
+      "card": "c3"
+    },
+    {
+      "id": "ctr-q11",
+      "enunciado": "São critérios de julgamento previstos na Lei 14.133/2021",
+      "alternativas": [
+        "menor preço, maior desconto, melhor técnica ou conteúdo artístico, técnica e preço, maior lance e maior retorno econômico.",
+        "menor preço e técnica e preço, apenas.",
+        "menor preço, melhor técnica e maior lance, apenas.",
+        "menor preço, maior desconto e menor prazo de entrega.",
+        "qualquer critério definido no edital, por discricionariedade da administração."
+      ],
+      "correta": 0,
+      "explicacao": "São esses seis, e a lista é **fechada**: a alternativa E, que abre o critério à discricionariedade, contraria o desenho inteiro da lei.",
+      "card": "c3"
+    },
+    {
+      "id": "ctr-q12",
+      "enunciado": "A condução da licitação, na Lei 14.133/2021, cabe, em regra, ao",
+      "alternativas": [
+        "ordenador de despesas.",
+        "agente de contratação, designado entre servidores efetivos ou empregados públicos.",
+        "procurador do órgão.",
+        "titular da unidade demandante.",
+        "presidente da comissão de licitação, necessariamente colegiada."
+      ],
+      "correta": 1,
+      "explicacao": "**Agente de contratação**, que no pregão se chama pregoeiro. A comissão volta a ser exigida em casos específicos, como o diálogo competitivo.",
+      "card": "c3"
+    }
+  ]
+}

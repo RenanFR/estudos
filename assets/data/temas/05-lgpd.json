@@ -1,0 +1,264 @@
+{
+  "id": "lgpd",
+  "numero": 5,
+  "titulo": "LGPD no setor público",
+  "bloco": "especificas",
+  "peso": 2,
+  "aula": "Aula 04",
+  "analogia": {
+    "titulo": "A LGPD é a recusa de crédito que ninguém explica.",
+    "texto": "Um casal tem a conta conjunta recusada no banco. Não por falta de dinheiro: por causa de um histórico que eles não forneceram, calculado por um sistema que ninguém dentro da agência sabe explicar, a partir de bases que eles nunca viram. **Elas não foram ouvidas, foram pontuadas.** Essa cena dá, de uma vez, quatro institutos da lei: dado pessoal, perfilamento, decisão automatizada e direito de revisão."
+  },
+  "cards": [
+    {
+      "id": "c1",
+      "tipo": "mecanismo",
+      "rotulo": "O fundamento e o alcance",
+      "titulo": "Autodeterminação informativa",
+      "texto": "A Lei 13.709/2018 protege os direitos fundamentais de liberdade e privacidade e o livre desenvolvimento da personalidade. O fundamento que mais cai é a **autodeterminação informativa**: a ideia de que o titular decide sobre o uso dos próprios dados.",
+      "itens": [
+        "**Dado pessoal** é o relativo a pessoa natural **identificada ou identificável**. A palavra identificável é o que amplia tudo: não precisa ter o nome.",
+        "Dado **anonimizado** sai da lei, enquanto não for possível reverter. Dado **pseudonimizado** continua dentro, porque a reversão existe com a chave.",
+        "A lei **não se aplica** ao tratamento feito por pessoa natural para fins exclusivamente particulares e não econômicos, nem a fins exclusivamente jornalísticos, artísticos ou acadêmicos, nem a segurança pública, defesa nacional, segurança do Estado e investigação e repressão penal, que pedem lei própria."
+      ]
+    },
+    {
+      "id": "c2",
+      "tipo": "numeros",
+      "rotulo": "Dado sensível",
+      "titulo": "A lista fechada que vale decorar",
+      "texto": "São sensíveis os dados sobre **origem racial ou étnica, convicção religiosa, opinião política, filiação a sindicato ou a organização de caráter religioso, filosófico ou político, dado referente à saúde ou à vida sexual, e dado genético ou biométrico**, quando vinculados a pessoa natural.",
+      "itens": [
+        "Dado financeiro **não é sensível** pela lei, por mais íntimo que pareça. Isso cai.",
+        "Biometria é sensível. Foto do rosto usada para identificação entra, e esse é o ponto que mais aparece em questão de tecnologia."
+      ]
+    },
+    {
+      "id": "c3",
+      "tipo": "mecanismo",
+      "rotulo": "Os três papéis",
+      "titulo": "Controlador decide, operador executa, encarregado atende",
+      "itens": [
+        "**Controlador**: a quem competem as decisões sobre o tratamento.",
+        "**Operador**: trata em nome do controlador. Fornecedor de nuvem é o exemplo clássico.",
+        "**Encarregado**, o DPO: canal de comunicação entre controlador, titulares e a ANPD. **No poder público, a indicação do encarregado é obrigatória e o ato deve ser publicado.**",
+        "Encarregado não é quem decide nem quem apanha sozinho: ele é canal, e a responsabilidade pelo tratamento continua do controlador."
+      ]
+    },
+    {
+      "id": "c4",
+      "tipo": "pegadinha",
+      "rotulo": "A base legal no setor público",
+      "titulo": "Consentimento é a exceção, não a regra",
+      "texto": "São **10 bases legais** no art. 7º, e consentimento é só uma delas. No poder público, a base típica é a **execução de políticas públicas** previstas em lei, regulamento ou contrato, e o tratamento se apoia no tripé do art. 23: **finalidade pública, persecução do interesse público e competência legal ou atribuição do serviço público**.",
+      "itens": [
+        "Pedir consentimento para algo que o órgão faria de qualquer jeito é pior que inútil: cria a expectativa de que dá para revogar, e não dá.",
+        "O art. 26 trata do **compartilhamento** de dados entre entes públicos, que é regra do setor e vive em prova."
+      ]
+    },
+    {
+      "id": "c5",
+      "tipo": "numeros",
+      "rotulo": "Princípios e direitos",
+      "titulo": "10 princípios e 9 direitos",
+      "itens": [
+        "Os **10 princípios** do art. 6º: finalidade, adequação, necessidade, livre acesso, qualidade dos dados, transparência, segurança, prevenção, não discriminação, e responsabilização e prestação de contas.",
+        "**Necessidade** é o que mais cai: tratar o mínimo para atingir a finalidade. É o princípio que condena o formulário que pede o que ninguém vai usar.",
+        "Os **9 direitos** do art. 18 incluem confirmação da existência, acesso, correção, anonimização ou eliminação do desnecessário, portabilidade, eliminação dos tratados com consentimento, informação sobre compartilhamento, informação sobre a possibilidade de não consentir, e revogação do consentimento."
+      ]
+    },
+    {
+      "id": "c6",
+      "tipo": "pegadinha",
+      "rotulo": "O artigo 20",
+      "titulo": "Direito à revisão, sem exigência de revisor humano",
+      "texto": "O titular tem direito a **solicitar a revisão de decisão tomada unicamente com base em tratamento automatizado** que afete seus interesses, inclusive as destinadas a definir perfil pessoal, profissional, de consumo e de crédito. **A lei garante a revisão, mas não exige que quem revisa seja humano**, porque o dispositivo que previa isso foi vetado. Esse detalhe é a questão."
+    },
+    {
+      "id": "c7",
+      "tipo": "numeros",
+      "rotulo": "Sanções",
+      "titulo": "2% por infração, teto de 50 milhões, e a multa que não alcança o órgão público",
+      "itens": [
+        "Multa simples de até **2% do faturamento** no Brasil, no último exercício, limitada a **50 milhões de reais por infração**.",
+        "O art. 52, §3º permite aplicar às entidades e órgãos públicos os incisos **I, IV, V, VI, X, XI e XII**, ou seja, advertência, publicização, bloqueio, eliminação e suspensões. **As multas, dos incisos II e III, ficam de fora.**",
+        "Isso não significa impunidade: a própria lei ressalva a aplicação da Lei 8.112/1990 e da Lei 8.429/1992, que alcançam o agente público."
+      ]
+    }
+  ],
+  "gatilhos": [
+    { "enunciado": "\"pessoa natural identificada **ou identificável**\"", "gatilho": "identificável", "abre": "Definição de **dado pessoal**. Não precisa ter nome para ser dado pessoal." },
+    { "enunciado": "\"dado relativo a origem racial, convicção religiosa, opinião política, saúde, genético ou biométrico\"", "gatilho": "a lista", "abre": "**Dado pessoal sensível.** Dado financeiro não entra." },
+    { "enunciado": "\"dado que perdeu a possibilidade de associação ao titular\"", "gatilho": "perdeu a possibilidade", "abre": "**Anonimizado**, e fora do alcance da lei enquanto for irreversível. Pseudonimizado continua dentro." },
+    { "enunciado": "\"a quem competem as decisões referentes ao tratamento\"", "gatilho": "decisões", "abre": "**Controlador.** Quem executa em nome dele é o **operador**." },
+    { "enunciado": "\"canal de comunicação entre o controlador, os titulares e a ANPD\"", "gatilho": "canal", "abre": "**Encarregado.** No poder público a indicação é obrigatória e publicada." },
+    { "enunciado": "\"finalidade pública, persecução do interesse público e competência legal\"", "gatilho": "os três juntos", "abre": "**Art. 23**, o tripé do tratamento pelo poder público." },
+    { "enunciado": "\"limitação do tratamento ao mínimo necessário para atingir a finalidade\"", "gatilho": "mínimo necessário", "abre": "Princípio da **necessidade**, art. 6º, III." },
+    { "enunciado": "\"revisão de decisões tomadas unicamente com base em tratamento automatizado\"", "gatilho": "unicamente", "abre": "Art. 20. E a lei **não exige revisor humano**." },
+    { "enunciado": "\"multa simples de até 2% do faturamento\"", "gatilho": "2%", "abre": "Teto de **50 milhões por infração**, e **não se aplica a órgão público**." }
+  ],
+  "questoes": [
+    {
+      "id": "lgpd-q1",
+      "enunciado": "Nos termos da LGPD, considera-se dado pessoal a informação relacionada a",
+      "alternativas": [
+        "pessoa natural identificada ou identificável.",
+        "pessoa natural ou jurídica identificada.",
+        "pessoa natural identificada, apenas.",
+        "qualquer titular de direitos, inclusive entes despersonalizados.",
+        "pessoa natural, desde que o tratamento tenha finalidade econômica."
+      ],
+      "correta": 0,
+      "explicacao": "**Identificada ou identificável.** O identificável é o que puxa para dentro da lei o dado que, sozinho, não diz quem é, mas combinado com outro diz.",
+      "card": "c1"
+    },
+    {
+      "id": "lgpd-q2",
+      "enunciado": "Assinale a alternativa que contém dado que a LGPD NÃO classifica como sensível.",
+      "alternativas": [
+        "Dado genético.",
+        "Dado biométrico vinculado a pessoa natural.",
+        "Dado sobre a situação financeira do titular.",
+        "Convicção religiosa.",
+        "Filiação a sindicato."
+      ],
+      "correta": 2,
+      "explicacao": "**Dado financeiro não é sensível pela lei.** Intuitivamente parece o mais íntimo de todos, e é exatamente por isso que a banca usa essa alternativa.",
+      "card": "c2"
+    },
+    {
+      "id": "lgpd-q3",
+      "enunciado": "Sobre dado anonimizado e dado pseudonimizado, é correto afirmar que",
+      "alternativas": [
+        "ambos estão fora do alcance da LGPD.",
+        "o anonimizado, em regra, está fora do alcance da lei; o pseudonimizado permanece sujeito a ela.",
+        "o pseudonimizado está fora do alcance da lei; o anonimizado permanece sujeito a ela.",
+        "ambos permanecem integralmente sujeitos à lei, sem distinção.",
+        "a distinção só existe para dados sensíveis."
+      ],
+      "correta": 1,
+      "explicacao": "Anonimizado sai enquanto a reversão não for possível por meios razoáveis. **Pseudonimizado fica dentro**, porque existe uma chave que desfaz, e quem tem a chave tem o dado.",
+      "card": "c1"
+    },
+    {
+      "id": "lgpd-q4",
+      "enunciado": "O tratamento de dados pessoais pelo poder público, nos termos do art. 23 da LGPD, deve observar",
+      "alternativas": [
+        "o consentimento prévio e expresso do titular, em qualquer hipótese.",
+        "o atendimento de sua finalidade pública, na persecução do interesse público, com o objetivo de executar competências legais ou cumprir atribuições do serviço público.",
+        "a autorização prévia da Autoridade Nacional de Proteção de Dados.",
+        "a celebração de contrato com o titular dos dados.",
+        "a anonimização prévia de todos os dados coletados."
+      ],
+      "correta": 1,
+      "explicacao": "É o **tripé do art. 23**. E ele mostra por que consentimento quase nunca é a base do setor público: o cidadão não consente em ser tributado nem em ser parte de um processo.",
+      "card": "c4"
+    },
+    {
+      "id": "lgpd-q5",
+      "enunciado": "A respeito do encarregado pelo tratamento de dados pessoais, é correto afirmar que",
+      "alternativas": [
+        "é o responsável final pelas decisões sobre o tratamento.",
+        "atua como canal de comunicação entre o controlador, os titulares e a autoridade nacional, e sua indicação é obrigatória no poder público.",
+        "sua indicação é facultativa para órgãos e entidades públicas.",
+        "deve ser necessariamente servidor efetivo com formação jurídica.",
+        "responde pessoalmente pelas sanções aplicadas ao controlador."
+      ],
+      "correta": 1,
+      "explicacao": "**Canal, não decisor.** Quem decide é o controlador, e no poder público a indicação do encarregado é obrigatória, com o ato publicado.",
+      "card": "c3"
+    },
+    {
+      "id": "lgpd-q6",
+      "enunciado": "O princípio da LGPD que determina a limitação do tratamento ao mínimo necessário para a realização de suas finalidades é o da",
+      "alternativas": ["finalidade.", "adequação.", "necessidade.", "prevenção.", "transparência."],
+      "correta": 2,
+      "explicacao": "**Necessidade.** Finalidade é ter propósito legítimo e informado; adequação é a compatibilidade entre o tratamento e esse propósito; necessidade é a tesoura: pedir só o que vai usar.",
+      "card": "c5"
+    },
+    {
+      "id": "lgpd-q7",
+      "enunciado": "Quanto ao direito previsto no art. 20 da LGPD, é correto afirmar que o titular",
+      "alternativas": [
+        "tem direito a que a revisão da decisão automatizada seja feita por pessoa natural.",
+        "tem direito a solicitar a revisão de decisões tomadas unicamente com base em tratamento automatizado, sem que a lei exija revisor humano.",
+        "não pode questionar decisões automatizadas de crédito.",
+        "pode exigir a eliminação do algoritmo utilizado.",
+        "tem direito ao código-fonte do sistema que tomou a decisão."
+      ],
+      "correta": 1,
+      "explicacao": "**A revisão é garantida; o revisor humano não.** O dispositivo que exigia a pessoa natural foi vetado, e esse buraco é precisamente o que a banca gosta de cobrar.",
+      "card": "c6"
+    },
+    {
+      "id": "lgpd-q8",
+      "enunciado": "Sobre as sanções administrativas da LGPD aplicáveis a órgãos e entidades públicas, é correto afirmar que",
+      "alternativas": [
+        "aplicam-se integralmente, inclusive a multa simples e a multa diária.",
+        "aplicam-se apenas as sanções não pecuniárias, como advertência, publicização da infração, bloqueio e eliminação dos dados.",
+        "nenhuma sanção administrativa lhes é aplicável.",
+        "aplicam-se somente mediante decisão judicial prévia.",
+        "aplicam-se apenas a empresas públicas e sociedades de economia mista."
+      ],
+      "correta": 1,
+      "explicacao": "O art. 52, §3º lista os incisos aplicáveis ao poder público e **deixa as multas de fora**, ressalvando a Lei 8.112 e a Lei 8.429. Ou seja: o órgão não paga multa, mas o agente pode responder por improbidade.",
+      "card": "c7"
+    },
+    {
+      "id": "lgpd-q9",
+      "enunciado": "A LGPD não se aplica ao tratamento de dados pessoais realizado",
+      "alternativas": [
+        "por pessoa jurídica de direito público, no exercício de competência legal.",
+        "por pessoa natural para fins exclusivamente particulares e não econômicos.",
+        "por empresa privada com finalidade econômica.",
+        "por operador contratado por órgão público.",
+        "para fins de marketing direto."
+      ],
+      "correta": 1,
+      "explicacao": "A exclusão do art. 4º exige as duas condições juntas: **particular e não econômico**. Agenda de contatos do celular está fora; a mesma agenda usada para vender está dentro.",
+      "card": "c1"
+    },
+    {
+      "id": "lgpd-q10",
+      "enunciado": "Um tribunal pretende usar reconhecimento facial para controle de acesso às suas dependências. À luz da LGPD, o dado biométrico coletado",
+      "alternativas": [
+        "é dado pessoal comum, pois não revela convicção ou origem do titular.",
+        "é dado pessoal sensível, submetido a regime jurídico mais restritivo.",
+        "está fora do alcance da lei, por se tratar de medida de segurança institucional.",
+        "só é protegido se armazenado em formato de imagem.",
+        "dispensa base legal, por decorrer do poder de polícia administrativo."
+      ],
+      "correta": 1,
+      "explicacao": "**Biométrico é sensível**, e sensível tem base legal própria, mais estreita. É a questão que mais aparece quando o edital mistura tecnologia e proteção de dados.",
+      "card": "c2"
+    },
+    {
+      "id": "lgpd-q11",
+      "enunciado": "Entre os direitos do titular previstos no art. 18 da LGPD NÃO se inclui",
+      "alternativas": [
+        "a confirmação da existência de tratamento.",
+        "a portabilidade a outro fornecedor de serviço ou produto.",
+        "a eliminação dos dados tratados com o consentimento do titular.",
+        "a indenização automática por qualquer tratamento irregular.",
+        "a informação sobre as entidades com as quais o controlador compartilhou dados."
+      ],
+      "correta": 3,
+      "explicacao": "Reparação de dano existe na lei, mas **não como direito automático do rol do art. 18**: depende de dano e de responsabilização. As outras quatro estão lá, na letra.",
+      "card": "c5"
+    },
+    {
+      "id": "lgpd-q12",
+      "enunciado": "Sobre o consentimento como base legal na LGPD, é correto afirmar que",
+      "alternativas": [
+        "é a única base legal admitida para o tratamento de dados pessoais.",
+        "é uma entre as dez hipóteses do art. 7º, e não é a base típica do poder público.",
+        "é dispensável apenas para dados anonimizados e sensíveis.",
+        "uma vez obtido, torna-se irrevogável.",
+        "deve ser obtido por escrito e com firma reconhecida."
+      ],
+      "correta": 1,
+      "explicacao": "**Uma entre dez.** E no setor público a base típica é a execução de políticas públicas, porque pedir consentimento para o que o órgão faria de qualquer forma cria uma promessa de revogação que não existe.",
+      "card": "c4"
+    }
+  ]
+}

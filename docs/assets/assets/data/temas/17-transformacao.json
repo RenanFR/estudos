@@ -1,0 +1,258 @@
+{
+  "id": "transformacao",
+  "numero": 17,
+  "titulo": "Transformação digital, IA e segurança aplicada",
+  "bloco": "especificas",
+  "peso": 2,
+  "aula": "Aula 16",
+  "analogia": {
+    "titulo": "Digitalizar é escanear o papel. Transformar é parar de precisar dele.",
+    "texto": "O tribunal que troca o processo físico por um PDF assinado digitalmente **digitalizou**. O que repensa o fluxo a ponto de a petição nascer estruturada, ser distribuída por critério automático e alimentar o painel de gestão sem ninguém redigitar nada **transformou**. A diferença não é tecnológica, é de escopo: a primeira preserva o processo antigo em meio novo, a segunda aceita mudar o processo."
+  },
+  "cards": [
+    {
+      "id": "c1",
+      "tipo": "mecanismo",
+      "rotulo": "IA no Judiciário",
+      "titulo": "A Resolução CNJ 615/2025 e o que ela exige",
+      "itens": [
+        "A regulamentação do uso de inteligência artificial no Poder Judiciário está na **Resolução CNJ 615/2025**, que substituiu a Resolução 332/2020.",
+        "Os eixos que atravessam as duas normas: **transparência, explicabilidade, supervisão humana, não discriminação, prestação de contas e segurança**.",
+        "**A decisão judicial não é delegável à máquina.** A IA apoia, sugere, classifica, minuta; quem decide é o magistrado, e isso é limite de desenho, não recomendação.",
+        "Modelos de alto risco exigem controle reforçado, registro e possibilidade de auditoria externa, com atenção especial ao viés em dados de treinamento."
+      ]
+    },
+    {
+      "id": "c2",
+      "tipo": "pegadinha",
+      "rotulo": "Conceitos de IA",
+      "titulo": "O vocabulário que a prova cobra",
+      "itens": [
+        "**Aprendizado supervisionado** usa dados rotulados; **não supervisionado** busca estrutura sem rótulo, como agrupamento; **por reforço** aprende por recompensa.",
+        "**Classificação** prevê categoria; **regressão** prevê valor contínuo.",
+        "**Sobreajuste** é decorar o treino e falhar no dado novo. Trata-se com validação cruzada, regularização e mais dados.",
+        "**Alucinação** em modelo de linguagem é produzir informação plausível e falsa. **RAG** reduz o problema ancorando a resposta em documentos recuperados, mas não o elimina.",
+        "**Viés entra pelos dados.** Modelo treinado em decisão histórica aprende também a desigualdade histórica, e a chama de padrão."
+      ]
+    },
+    {
+      "id": "c3",
+      "tipo": "mecanismo",
+      "rotulo": "Segurança aplicada",
+      "titulo": "Os ataques que caem e as defesas",
+      "itens": [
+        "**Injeção de SQL**: defesa é consulta parametrizada, não filtro de palavras.",
+        "**XSS**: escapar a saída conforme o contexto e aplicar política de segurança de conteúdo.",
+        "**CSRF**: token por requisição e cookies com SameSite.",
+        "**Phishing e engenharia social** continuam sendo o vetor inicial mais comum, o que explica por que múltiplo fator de autenticação vale mais que a maioria dos controles técnicos.",
+        "**Ransomware**: a defesa que funciona é backup testado e isolado, no modelo 3-2-1, porque prevenção total não existe.",
+        "**Princípio do menor privilégio** e **defesa em profundidade** são os dois princípios que aparecem em qualquer questão de boas práticas."
+      ]
+    },
+    {
+      "id": "c4",
+      "tipo": "mecanismo",
+      "rotulo": "Criptografia e identidade",
+      "titulo": "Simétrica, assimétrica, hash e assinatura",
+      "itens": [
+        "**Simétrica**: uma chave para cifrar e decifrar, rápida, problema é distribuir a chave. Exemplo: AES.",
+        "**Assimétrica**: par de chaves, pública e privada. Cifra-se com a pública e abre-se com a privada.",
+        "**Assinatura digital** é o inverso: usa-se a **chave privada** para assinar e a pública para verificar, o que garante **autenticidade, integridade e não repúdio**, e não confidencialidade.",
+        "**Hash** é de mão única, de tamanho fixo, e serve para integridade. Não é criptografia reversível.",
+        "**ICP-Brasil** sustenta a validade jurídica do documento eletrônico assinado, e é a base da presunção de autoria no processo eletrônico.",
+        "**TLS** combina as duas: assimétrica para estabelecer a sessão, simétrica para o tráfego."
+      ]
+    },
+    {
+      "id": "c5",
+      "tipo": "mecanismo",
+      "rotulo": "Zero trust e dados",
+      "titulo": "O que mudou nos últimos anos",
+      "itens": [
+        "**Zero trust**: não existe rede confiável. Verifica-se identidade e postura a cada acesso, independentemente de o usuário estar dentro do perímetro.",
+        "O modelo nasce do fato de que o perímetro acabou: trabalho remoto, nuvem e dispositivo pessoal apagaram a fronteira que o firewall defendia.",
+        "**Governança de dados** é quem responde por qual dado, com qualidade, catálogo e linhagem definidos.",
+        "**Dado como ativo** exige dono nomeado. Dado sem dono não é governado, apenas armazenado."
+      ]
+    }
+  ],
+  "gatilhos": [
+    { "enunciado": "\"a decisão judicial pode ser delegada a sistema de IA\"", "gatilho": "delegada", "abre": "**Errado.** Supervisão humana é limite inegociável." },
+    { "enunciado": "\"resolução sobre uso de inteligência artificial no Judiciário\"", "gatilho": "IA no Judiciário", "abre": "**Resolução CNJ 615/2025**, que substituiu a 332/2020." },
+    { "enunciado": "\"modelo decora o conjunto de treinamento e erra em dados novos\"", "gatilho": "decora", "abre": "**Sobreajuste.**" },
+    { "enunciado": "\"cifra-se com a chave privada e verifica-se com a pública\"", "gatilho": "privada para cifrar", "abre": "**Assinatura digital.** Garante autenticidade e não repúdio, não sigilo." },
+    { "enunciado": "\"função de mão única, saída de tamanho fixo\"", "gatilho": "mão única", "abre": "**Hash.**" },
+    { "enunciado": "\"nenhum usuário ou dispositivo é confiável por padrão\"", "gatilho": "por padrão", "abre": "**Zero trust.**" },
+    { "enunciado": "\"uso de consultas parametrizadas\"", "gatilho": "parametrizadas", "abre": "Defesa contra **injeção de SQL**." }
+  ],
+  "questoes": [
+    {
+      "id": "trf-q1",
+      "enunciado": "Sobre o uso de inteligência artificial no Poder Judiciário, é correto afirmar que",
+      "alternativas": [
+        "sistemas de IA podem proferir decisões judiciais em processos de baixa complexidade.",
+        "o uso de IA deve observar supervisão humana, transparência e explicabilidade, não se admitindo a substituição do juízo decisório.",
+        "a regulamentação do tema compete exclusivamente a cada tribunal.",
+        "modelos treinados com decisões anteriores estão isentos de avaliação de viés.",
+        "a IA pode ser utilizada sem registro ou possibilidade de auditoria, por razões de segurança."
+      ],
+      "correta": 1,
+      "explicacao": "**Supervisão humana é limite de desenho.** A IA pode classificar, triar e minutar; a decisão permanece humana, e a norma trata viés e auditabilidade como obrigações, não como boas intenções.",
+      "card": "c1"
+    },
+    {
+      "id": "trf-q2",
+      "enunciado": "A diferença entre digitalização e transformação digital está em que a transformação digital",
+      "alternativas": [
+        "substitui documentos físicos por arquivos eletrônicos equivalentes.",
+        "redesenha processos e modelos de atuação a partir das possibilidades da tecnologia, e não apenas converte o meio.",
+        "depende exclusivamente da adoção de computação em nuvem.",
+        "se restringe à automação de tarefas repetitivas.",
+        "exige a substituição integral dos sistemas legados."
+      ],
+      "correta": 1,
+      "explicacao": "**Converter o meio é digitalizar.** Transformar implica aceitar que o processo antigo pode não precisar existir, e essa é a parte que a tecnologia não resolve sozinha.",
+      "card": "c1"
+    },
+    {
+      "id": "trf-q3",
+      "enunciado": "Um modelo de aprendizado de máquina que apresenta excelente desempenho nos dados de treinamento e desempenho ruim em dados novos sofre de",
+      "alternativas": [
+        "subajuste.",
+        "sobreajuste.",
+        "viés de seleção.",
+        "alucinação.",
+        "deriva de conceito."
+      ],
+      "correta": 1,
+      "explicacao": "**Sobreajuste é decorar.** O subajuste é o oposto, quando o modelo é simples demais para capturar o padrão e vai mal nos dois conjuntos.",
+      "card": "c2"
+    },
+    {
+      "id": "trf-q4",
+      "enunciado": "A técnica que reduz alucinações em modelos de linguagem ao fundamentar as respostas em trechos recuperados de uma base documental é",
+      "alternativas": [
+        "ajuste fino supervisionado.",
+        "geração aumentada por recuperação.",
+        "aprendizado por reforço.",
+        "destilação de modelo.",
+        "quantização."
+      ],
+      "correta": 1,
+      "explicacao": "**RAG ancora a resposta em documento recuperado.** Ela reduz muito o problema, mas não o elimina: o modelo ainda pode interpretar mal o trecho que recebeu.",
+      "card": "c2"
+    },
+    {
+      "id": "trf-q5",
+      "enunciado": "A defesa adequada contra injeção de SQL é",
+      "alternativas": [
+        "a validação de entrada por lista de palavras proibidas.",
+        "o uso de consultas parametrizadas.",
+        "a criptografia do banco de dados em repouso.",
+        "a restrição de acesso por endereço IP.",
+        "o uso de firewall de rede."
+      ],
+      "correta": 1,
+      "explicacao": "**Parametrizar separa dado de comando**, que é a raiz do problema. Lista de palavras proibidas é jogo perdido: sempre existe uma codificação que passa pelo filtro.",
+      "card": "c3"
+    },
+    {
+      "id": "trf-q6",
+      "enunciado": "Na assinatura digital de um documento eletrônico, utiliza-se",
+      "alternativas": [
+        "a chave pública do signatário para assinar e a privada para verificar.",
+        "a chave privada do signatário para assinar e a pública para verificar.",
+        "a mesma chave simétrica para assinar e verificar.",
+        "apenas uma função de hash, sem uso de chaves.",
+        "a chave privada do destinatário para assinar."
+      ],
+      "correta": 1,
+      "explicacao": "**Privada assina, pública verifica.** O inverso é o que se faz para obter sigilo, e trocar os dois usos é a questão mais frequente de criptografia aplicada.",
+      "card": "c4"
+    },
+    {
+      "id": "trf-q7",
+      "enunciado": "A assinatura digital, por si só, assegura",
+      "alternativas": [
+        "confidencialidade do conteúdo.",
+        "autenticidade, integridade e não repúdio.",
+        "disponibilidade do documento.",
+        "anonimato do signatário.",
+        "irretratabilidade do negócio jurídico subjacente."
+      ],
+      "correta": 1,
+      "explicacao": "**Assinar não é cifrar.** O documento assinado continua legível por qualquer um; o que a assinatura garante é quem o produziu e que ele não mudou depois.",
+      "card": "c4"
+    },
+    {
+      "id": "trf-q8",
+      "enunciado": "O modelo de segurança que parte do princípio de que nenhum usuário, dispositivo ou rede é confiável por padrão, exigindo verificação contínua, é",
+      "alternativas": [
+        "defesa em profundidade.",
+        "zero trust.",
+        "segurança por obscuridade.",
+        "perímetro de rede segmentado.",
+        "separação de ambientes."
+      ],
+      "correta": 1,
+      "explicacao": "**Zero trust.** Ele é resposta a um fato, não a uma moda: com nuvem, trabalho remoto e dispositivo pessoal, não existe mais um dentro para defender.",
+      "card": "c5"
+    },
+    {
+      "id": "trf-q9",
+      "enunciado": "A principal medida de proteção efetiva contra ransomware é",
+      "alternativas": [
+        "antivírus com assinatura atualizada.",
+        "backup íntegro, testado e isolado da rede.",
+        "firewall de próxima geração.",
+        "criptografia de disco nas estações.",
+        "bloqueio de dispositivos removíveis."
+      ],
+      "correta": 1,
+      "explicacao": "**Backup testado e isolado.** As demais medidas reduzem a chance de infecção; apenas o backup resolve o que fazer quando ela acontece, e ela acontece.",
+      "card": "c3"
+    },
+    {
+      "id": "trf-q10",
+      "enunciado": "Em aprendizado de máquina, a tarefa de prever uma categoria discreta a partir de atributos de entrada denomina-se",
+      "alternativas": [
+        "regressão.",
+        "classificação.",
+        "agrupamento.",
+        "redução de dimensionalidade.",
+        "associação."
+      ],
+      "correta": 1,
+      "explicacao": "**Classificação prevê rótulo; regressão prevê número.** Agrupamento é não supervisionado e não prevê nada: descobre grupos.",
+      "card": "c2"
+    },
+    {
+      "id": "trf-q11",
+      "enunciado": "O uso de funções de hash criptográfico em documentos tem por finalidade principal",
+      "alternativas": [
+        "garantir a confidencialidade do conteúdo.",
+        "permitir a verificação da integridade do documento.",
+        "possibilitar a recuperação do conteúdo original a partir do resumo.",
+        "comprimir o documento para armazenamento.",
+        "autenticar o remetente sem necessidade de chaves."
+      ],
+      "correta": 1,
+      "explicacao": "**Integridade.** Hash é de mão única: não existe caminho de volta, e é por isso que ele serve de selo e não de cofre.",
+      "card": "c4"
+    },
+    {
+      "id": "trf-q12",
+      "enunciado": "Um tribunal pretende utilizar modelo de IA treinado com decisões históricas para sugerir triagem de processos. O principal risco a ser mitigado é",
+      "alternativas": [
+        "o custo computacional do treinamento.",
+        "a reprodução de vieses presentes nas decisões históricas utilizadas como dados de treinamento.",
+        "a indisponibilidade do modelo em horário de pico.",
+        "a incompatibilidade com o formato de arquivo do processo eletrônico.",
+        "a necessidade de atualização periódica da infraestrutura."
+      ],
+      "correta": 1,
+      "explicacao": "**O modelo aprende o passado inteiro, inclusive o que havia de errado nele.** Por isso a norma exige avaliação de viés e supervisão humana sobre o resultado da triagem.",
+      "card": "c2"
+    }
+  ]
+}

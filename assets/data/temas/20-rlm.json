@@ -1,0 +1,224 @@
+{
+  "id": "rlm",
+  "numero": 20,
+  "titulo": "Raciocínio lógico e matemático",
+  "bloco": "gerais",
+  "peso": 1,
+  "aula": "Bloco de conhecimentos gerais",
+  "analogia": {
+    "titulo": "A negação do \"se, então\" não é outro \"se, então\".",
+    "texto": "Negar **se p, então q** é afirmar **p e não q**. Nada de \"se não p, então não q\", que é a troca mais cara da prova inteira. A razão é simples: a condicional só mente num único caso, aquele em que a condição aconteceu e a promessa não foi cumprida. Negar a promessa é exibir exatamente esse caso."
+  },
+  "cards": [
+    {
+      "id": "c1",
+      "tipo": "mecanismo",
+      "rotulo": "Condicional",
+      "titulo": "As três formas que são a mesma coisa",
+      "itens": [
+        "**p → q** equivale a **~q → ~p**, a contrapositiva.",
+        "**p → q** equivale a **~p ∨ q**.",
+        "**A negação de p → q é p ∧ ~q.**",
+        "A recíproca, q → p, **não é equivalente**. Confundir recíproca com contrapositiva é o erro mais frequente do tema.",
+        "A condicional só é **falsa** quando p é verdadeiro e q é falso. Em todos os outros três casos ela é verdadeira."
+      ]
+    },
+    {
+      "id": "c2",
+      "tipo": "mecanismo",
+      "rotulo": "Negações",
+      "titulo": "De Morgan e os quantificadores",
+      "itens": [
+        "**~(p ∧ q) = ~p ∨ ~q.** **~(p ∨ q) = ~p ∧ ~q.** A negação troca o conectivo.",
+        "**A negação de \"todo A é B\" é \"algum A não é B\"**, e não \"nenhum A é B\".",
+        "**A negação de \"algum A é B\" é \"nenhum A é B\".**",
+        "Negar não é inverter tudo: é afirmar o mínimo necessário para que a frase original seja falsa."
+      ]
+    },
+    {
+      "id": "c3",
+      "tipo": "numeros",
+      "rotulo": "Contagem",
+      "titulo": "Arranjo, combinação e anagrama",
+      "itens": [
+        "**A ordem importa**: arranjo ou permutação. **A ordem não importa**: combinação.",
+        "**C(n, p) = n! / [p! (n − p)!]**",
+        "Comissão, grupo, equipe e seleção de pessoas **sem cargos definidos** são combinação. Com cargos definidos, arranjo.",
+        "**Anagramas com letras repetidas**: n! dividido pelo fatorial da quantidade de cada repetição.",
+        "Probabilidade clássica é **casos favoráveis sobre casos possíveis**, com todos os casos igualmente prováveis."
+      ]
+    },
+    {
+      "id": "c4",
+      "tipo": "pegadinha",
+      "rotulo": "Porcentagem",
+      "titulo": "Aumentar 20% e tirar 20% não volta ao começo",
+      "texto": "Aumentos e descontos **multiplicam, não somam**. Subir 20% e depois cair 20% dá 1,2 × 0,8 = **0,96**, ou seja, uma queda líquida de 4%. A banca usa isso em reajuste salarial, em desconto de loja e em variação de índice, sempre esperando que o candidato some os percentuais."
+    },
+    {
+      "id": "c5",
+      "tipo": "mecanismo",
+      "rotulo": "Sequências e argumentos",
+      "titulo": "Olhe a diferença, depois a razão",
+      "itens": [
+        "Em sequência numérica, calcule primeiro as **diferenças entre termos consecutivos**. Se elas forem constantes, é progressão aritmética; se formarem elas mesmas um padrão, siga derivando.",
+        "Se a razão entre os termos for constante, é progressão geométrica.",
+        "Em argumento, **validade não é verdade**: um argumento é válido quando a conclusão decorre necessariamente das premissas, ainda que as premissas sejam falsas."
+      ]
+    }
+  ],
+  "gatilhos": [
+    { "enunciado": "\"a negação de 'se ... então ...'\"", "gatilho": "negação da condicional", "abre": "**p e não q.** Nunca outra condicional." },
+    { "enunciado": "\"equivalente a 'se p então q'\"", "gatilho": "equivalente", "abre": "**~q → ~p** ou **~p ∨ q**. A recíproca não serve." },
+    { "enunciado": "\"a negação de 'todo'\"", "gatilho": "todo", "abre": "**Algum não é.** Nunca 'nenhum'." },
+    { "enunciado": "\"de quantos modos pode ser formada a comissão\"", "gatilho": "comissão", "abre": "**Combinação**, a ordem não importa." },
+    { "enunciado": "\"aumento de x% seguido de desconto de x%\"", "gatilho": "seguido de", "abre": "**Multiplica**, e o resultado é sempre menor que o original." },
+    { "enunciado": "\"argumento válido com premissa falsa\"", "gatilho": "válido", "abre": "**Possível.** Validade é sobre a forma, não sobre a verdade." }
+  ],
+  "questoes": [
+    {
+      "id": "rlm-q1",
+      "enunciado": "A negação da proposição \"Se o prazo vencer, então o recurso será indeferido\" é",
+      "alternativas": [
+        "Se o prazo não vencer, então o recurso não será indeferido.",
+        "O prazo vence e o recurso não será indeferido.",
+        "O prazo não vence ou o recurso será indeferido.",
+        "Se o recurso for indeferido, então o prazo venceu.",
+        "O prazo não vence e o recurso será indeferido."
+      ],
+      "correta": 1,
+      "explicacao": "**p e não q.** A alternativa C é a própria proposição em outra forma, e a D é a recíproca: ambas estão lá para quem confunde negar com reescrever.",
+      "card": "c1"
+    },
+    {
+      "id": "rlm-q2",
+      "enunciado": "A proposição logicamente equivalente a \"Se há quórum, então a sessão é aberta\" é",
+      "alternativas": [
+        "Se a sessão é aberta, então há quórum.",
+        "Se não há quórum, então a sessão não é aberta.",
+        "Se a sessão não é aberta, então não há quórum.",
+        "Há quórum e a sessão é aberta.",
+        "Não há quórum e a sessão não é aberta."
+      ],
+      "correta": 2,
+      "explicacao": "**Contrapositiva: nega os dois e inverte a ordem.** A alternativa A é a recíproca e a B é a inversa; nenhuma das duas é equivalente.",
+      "card": "c1"
+    },
+    {
+      "id": "rlm-q3",
+      "enunciado": "A negação de \"Todo servidor do tribunal é concursado\" é",
+      "alternativas": [
+        "Nenhum servidor do tribunal é concursado.",
+        "Algum servidor do tribunal não é concursado.",
+        "Todo servidor do tribunal não é concursado.",
+        "Algum servidor do tribunal é concursado.",
+        "Nem todo concursado é servidor do tribunal."
+      ],
+      "correta": 1,
+      "explicacao": "**Basta um contraexemplo.** Para derrubar um \"todo\", não é preciso provar que nenhum é: basta exibir um que não seja.",
+      "card": "c2"
+    },
+    {
+      "id": "rlm-q4",
+      "enunciado": "A negação de \"O processo é urgente e o prazo é exíguo\" é",
+      "alternativas": [
+        "O processo não é urgente e o prazo não é exíguo.",
+        "O processo não é urgente ou o prazo não é exíguo.",
+        "Se o processo é urgente, então o prazo é exíguo.",
+        "O processo é urgente ou o prazo é exíguo.",
+        "O processo não é urgente, portanto o prazo não é exíguo."
+      ],
+      "correta": 1,
+      "explicacao": "**De Morgan: nega as duas partes e troca o conectivo.** Para que um \"e\" seja falso, basta que uma das duas falhe.",
+      "card": "c2"
+    },
+    {
+      "id": "rlm-q5",
+      "enunciado": "De quantos modos distintos pode ser formada uma comissão de 3 servidores escolhidos entre 8 candidatos, sem distinção de função?",
+      "alternativas": ["24.", "56.", "112.", "336.", "512."],
+      "correta": 1,
+      "explicacao": "C(8,3) = 8×7×6 / 6 = **56**. O 336 é o arranjo, que valeria se os três tivessem cargos diferentes, e por isso ele está entre as alternativas.",
+      "card": "c3"
+    },
+    {
+      "id": "rlm-q6",
+      "enunciado": "Quantos anagramas distintos podem ser formados com as letras da palavra BANCA?",
+      "alternativas": ["24.", "60.", "120.", "240.", "720."],
+      "correta": 1,
+      "explicacao": "São 5 letras com o A repetido duas vezes: 5! / 2! = 120 / 2 = **60**. Esquecer de dividir pela repetição dá 120, que está ali esperando.",
+      "card": "c3"
+    },
+    {
+      "id": "rlm-q7",
+      "enunciado": "Lançando-se dois dados honestos de seis faces, a probabilidade de que a soma dos valores obtidos seja 7 é",
+      "alternativas": ["1/12.", "1/9.", "1/6.", "7/36.", "1/4."],
+      "correta": 2,
+      "explicacao": "São 6 casos favoráveis em 36 possíveis, logo **1/6**. O 7 é a soma mais provável de dois dados, justamente por ter o maior número de combinações.",
+      "card": "c3"
+    },
+    {
+      "id": "rlm-q8",
+      "enunciado": "Um valor sofre aumento de 20% e, em seguida, desconto de 20% sobre o novo valor. Em relação ao valor inicial, o resultado final representa",
+      "alternativas": [
+        "o mesmo valor.",
+        "aumento de 4%.",
+        "redução de 4%.",
+        "redução de 40%.",
+        "aumento de 2%."
+      ],
+      "correta": 2,
+      "explicacao": "1,2 × 0,8 = 0,96, ou seja, **redução de 4%**. Percentual sucessivo multiplica, e o desconto incide sobre uma base maior que a original.",
+      "card": "c4"
+    },
+    {
+      "id": "rlm-q9",
+      "enunciado": "Na sequência 2, 6, 12, 20, 30, ..., o próximo termo é",
+      "alternativas": ["36.", "40.", "42.", "44.", "46."],
+      "correta": 2,
+      "explicacao": "As diferenças são 4, 6, 8, 10, logo a próxima é 12 e o termo é 30 + 12 = **42**. Cada termo também é n(n+1), o que confirma o resultado.",
+      "card": "c5"
+    },
+    {
+      "id": "rlm-q10",
+      "enunciado": "Considere as premissas: \"Todo analista é servidor\" e \"Nenhum servidor é terceirizado\". Conclui-se necessariamente que",
+      "alternativas": [
+        "Todo terceirizado é analista.",
+        "Nenhum analista é terceirizado.",
+        "Algum analista é terceirizado.",
+        "Todo servidor é analista.",
+        "Nada se pode concluir."
+      ],
+      "correta": 1,
+      "explicacao": "Se analistas estão dentro de servidores e servidores não tocam terceirizados, **nenhum analista é terceirizado**. A alternativa D inverte a inclusão, que é o erro padrão de silogismo.",
+      "card": "c5"
+    },
+    {
+      "id": "rlm-q11",
+      "enunciado": "A proposição \"p ∨ ~p\" é",
+      "alternativas": [
+        "uma contradição.",
+        "uma tautologia.",
+        "uma contingência.",
+        "equivalente a p.",
+        "equivalente a ~p."
+      ],
+      "correta": 1,
+      "explicacao": "**Tautologia**: verdadeira em qualquer linha da tabela. A contradição seria p ∧ ~p, que é falsa sempre.",
+      "card": "c1"
+    },
+    {
+      "id": "rlm-q12",
+      "enunciado": "Sabendo que a proposição \"Se o sistema cair, então o prazo será prorrogado\" é verdadeira e que o prazo não foi prorrogado, conclui-se que",
+      "alternativas": [
+        "o sistema caiu.",
+        "o sistema não caiu.",
+        "nada se pode concluir sobre o sistema.",
+        "o prazo era improrrogável.",
+        "a proposição original é falsa."
+      ],
+      "correta": 1,
+      "explicacao": "É o **modus tollens**: negou a consequência, nega a condição. Concluir que o sistema caiu, ou que nada se conclui, são os dois desvios clássicos dessa estrutura.",
+      "card": "c1"
+    }
+  ]
+}

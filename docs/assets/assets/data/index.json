@@ -10,11 +10,35 @@
       "prova_formato": "60 questões, 4h30, 36 específicas peso 2 e 24 gerais peso 1",
       "temas": [
         "01-pdpj.json",
-        "02-seguranca.json"
+        "02-seguranca.json",
+        "03-custodia.json",
+        "04-moreq.json",
+        "05-lgpd.json",
+        "06-planejamento.json",
+        "07-cobit.json",
+        "08-itil.json",
+        "09-projetos.json",
+        "10-riscos.json",
+        "11-contratacoes.json",
+        "12-qualidade.json",
+        "13-requisitos.json",
+        "14-arquitetura.json",
+        "15-dados.json",
+        "16-devops.json",
+        "17-transformacao.json",
+        "18-etica.json",
+        "19-lai.json",
+        "20-rlm.json",
+        "21-portugues.json",
+        "22-sustentabilidade.json",
+        "23-direitos.json"
       ]
     }
   ],
   "entrevistas": [
-    { "id": "xteam-mfp", "arquivo": "xteam-mfp.json" }
+    {
+      "id": "xteam-mfp",
+      "arquivo": "xteam-mfp.json"
+    }
   ]
 }

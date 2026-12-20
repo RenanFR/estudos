@@ -1,0 +1,230 @@
+{
+  "id": "arquitetura",
+  "numero": 14,
+  "titulo": "Arquitetura, SOLID, REST e nuvem",
+  "bloco": "especificas",
+  "peso": 2,
+  "aula": "Aula 13",
+  "analogia": {
+    "titulo": "Microsserviço troca complexidade de código por complexidade de operação.",
+    "texto": "Ele não elimina dificuldade, muda o endereço dela. O que era uma chamada de método vira uma chamada de rede, que pode falhar, demorar, ou responder duas vezes. **Quem adota microsserviços sem observabilidade, automação de implantação e contrato versionado trocou um monólito difícil por um monólito distribuído**, que é a pior configuração conhecida: tem o acoplamento do primeiro e a latência do segundo."
+  },
+  "cards": [
+    {
+      "id": "c1",
+      "tipo": "mecanismo",
+      "rotulo": "SOLID",
+      "titulo": "Os cinco princípios, em uma linha cada",
+      "itens": [
+        "**S, responsabilidade única**: a classe tem uma razão para mudar.",
+        "**O, aberto e fechado**: aberta para extensão, fechada para modificação.",
+        "**L, substituição de Liskov**: o subtipo pode substituir o tipo base sem quebrar o comportamento esperado.",
+        "**I, segregação de interfaces**: melhor várias interfaces específicas do que uma genérica que obriga a implementar o que não se usa.",
+        "**D, inversão de dependência**: depender de abstração, não de implementação. É o princípio que sustenta a injeção de dependências."
+      ]
+    },
+    {
+      "id": "c2",
+      "tipo": "pegadinha",
+      "rotulo": "REST",
+      "titulo": "Os verbos, os códigos e a palavra idempotente",
+      "itens": [
+        "**GET, PUT e DELETE são idempotentes**: repetir a mesma chamada leva ao mesmo estado final. **POST não é.**",
+        "**Seguro** é diferente de idempotente: seguro é não alterar estado, e aí só entram GET e HEAD.",
+        "**PUT substitui o recurso inteiro. PATCH altera parcialmente.**",
+        "Códigos: **200** sucesso, **201** criado, **204** sem conteúdo, **400** requisição malformada, **401** não autenticado, **403** autenticado e sem permissão, **404** não encontrado, **409** conflito, **422** entidade não processável, **500** erro do servidor.",
+        "**401 é quem é você; 403 é você não pode.** Essa troca é a questão mais frequente de REST.",
+        "REST é **sem estado**: cada requisição carrega tudo que o servidor precisa para atendê-la."
+      ]
+    },
+    {
+      "id": "c3",
+      "tipo": "mecanismo",
+      "rotulo": "Padrões",
+      "titulo": "Os que aparecem em prova",
+      "itens": [
+        "**Criacionais**: singleton, factory method, abstract factory, builder, prototype.",
+        "**Estruturais**: adapter, facade, proxy, decorator, composite, bridge, flyweight.",
+        "**Comportamentais**: strategy, observer, command, template method, state, chain of responsibility, iterator.",
+        "**Strategy troca o algoritmo; state troca o comportamento conforme o estado interno.** A estrutura é parecida e a intenção é diferente.",
+        "**Adapter** compatibiliza interfaces incompatíveis. **Facade** simplifica o acesso a um subsistema complexo. **Proxy** controla o acesso ao objeto real."
+      ]
+    },
+    {
+      "id": "c4",
+      "tipo": "mecanismo",
+      "rotulo": "Estilos",
+      "titulo": "Camadas, hexagonal, microsserviços e eventos",
+      "itens": [
+        "**Em camadas**: simples e difundida, com acoplamento controlado pela direção das dependências.",
+        "**Hexagonal, ou ports and adapters**: o domínio no centro, sem conhecer banco, fila ou framework. É a Clean Architecture em outra roupa.",
+        "**Microsserviços**: serviços pequenos, implantáveis de forma independente, com **banco de dados por serviço**. Compartilhar banco entre serviços anula a independência.",
+        "**Orientada a eventos**: produtores e consumidores desacoplados por um barramento ou fila. Ganha resiliência e perde rastreabilidade imediata.",
+        "**Saga** coordena transações distribuídas por compensação, porque transação ACID entre serviços não existe."
+      ]
+    },
+    {
+      "id": "c5",
+      "tipo": "numeros",
+      "rotulo": "Nuvem",
+      "titulo": "Os três modelos e a responsabilidade compartilhada",
+      "itens": [
+        "**IaaS**: você administra sistema operacional para cima. **PaaS**: você cuida da aplicação e dos dados. **SaaS**: você cuida apenas da configuração e dos dados.",
+        "**Modelos de implantação**: pública, privada, comunitária e híbrida.",
+        "**Responsabilidade compartilhada**: o provedor responde pela segurança **da** nuvem; o cliente, pela segurança **na** nuvem. Dado exposto por bucket mal configurado é do cliente, sempre.",
+        "**Elasticidade** é ajustar a capacidade à demanda. **Escalabilidade** é a capacidade de crescer. Não são sinônimos.",
+        "**Vertical** é máquina maior; **horizontal** é mais máquinas."
+      ]
+    }
+  ],
+  "gatilhos": [
+    { "enunciado": "\"subtipos devem poder substituir seus tipos base\"", "gatilho": "substituir", "abre": "**Liskov**, o L do SOLID." },
+    { "enunciado": "\"depender de abstrações e não de implementações\"", "gatilho": "abstrações", "abre": "**Inversão de dependência**, o D." },
+    { "enunciado": "\"repetir a requisição não altera o resultado\"", "gatilho": "repetir", "abre": "**Idempotente**: GET, PUT, DELETE. POST não é." },
+    { "enunciado": "\"usuário autenticado, mas sem permissão\"", "gatilho": "sem permissão", "abre": "**403.** Sem autenticação é **401**." },
+    { "enunciado": "\"atualização parcial do recurso\"", "gatilho": "parcial", "abre": "**PATCH.** O PUT substitui inteiro." },
+    { "enunciado": "\"cada serviço com seu próprio banco de dados\"", "gatilho": "próprio banco", "abre": "Característica de **microsserviços**." },
+    { "enunciado": "\"segurança da nuvem e segurança na nuvem\"", "gatilho": "da e na", "abre": "**Responsabilidade compartilhada.**" },
+    { "enunciado": "\"transações distribuídas com compensação\"", "gatilho": "compensação", "abre": "Padrão **Saga**." }
+  ],
+  "questoes": [
+    {
+      "id": "arq-q1",
+      "enunciado": "O princípio SOLID segundo o qual uma entidade deve estar aberta para extensão e fechada para modificação é o",
+      "alternativas": [
+        "princípio da responsabilidade única.",
+        "princípio aberto e fechado.",
+        "princípio da substituição de Liskov.",
+        "princípio da segregação de interfaces.",
+        "princípio da inversão de dependência."
+      ],
+      "correta": 1,
+      "explicacao": "**Aberto e fechado.** Na prática, significa acrescentar comportamento criando algo novo em vez de reabrir e editar o que já funciona e já está testado.",
+      "card": "c1"
+    },
+    {
+      "id": "arq-q2",
+      "enunciado": "São métodos HTTP idempotentes",
+      "alternativas": [
+        "GET, POST e PUT.",
+        "GET, PUT e DELETE.",
+        "POST, PUT e PATCH.",
+        "apenas GET.",
+        "todos os métodos HTTP."
+      ],
+      "correta": 1,
+      "explicacao": "**POST não é idempotente**: duas chamadas criam dois recursos. E idempotente não é o mesmo que seguro, pois DELETE altera estado e ainda assim é idempotente.",
+      "card": "c2"
+    },
+    {
+      "id": "arq-q3",
+      "enunciado": "Uma requisição de usuário devidamente autenticado, porém sem autorização para acessar o recurso, deve receber como resposta o código",
+      "alternativas": ["400.", "401.", "403.", "404.", "422."],
+      "correta": 2,
+      "explicacao": "**403: eu sei quem você é e ainda assim não pode.** O 401 é para quem não se identificou, e trocá-los é a questão mais recorrente de REST.",
+      "card": "c2"
+    },
+    {
+      "id": "arq-q4",
+      "enunciado": "O método HTTP adequado para atualização parcial de um recurso é",
+      "alternativas": ["POST.", "PUT.", "PATCH.", "HEAD.", "OPTIONS."],
+      "correta": 2,
+      "explicacao": "**PATCH altera pedaço, PUT substitui inteiro.** Usar PUT com payload parcial costuma apagar os campos ausentes, que é o bug silencioso favorito de API mal especificada.",
+      "card": "c2"
+    },
+    {
+      "id": "arq-q5",
+      "enunciado": "O padrão de projeto que permite a troca de algoritmos em tempo de execução, encapsulando cada um em uma classe própria com interface comum, é",
+      "alternativas": ["observer.", "strategy.", "decorator.", "facade.", "singleton."],
+      "correta": 1,
+      "explicacao": "**Strategy.** Ele se parece com o state na estrutura, mas a intenção é outra: aqui quem escolhe o algoritmo é o cliente, e não o estado interno do objeto.",
+      "card": "c3"
+    },
+    {
+      "id": "arq-q6",
+      "enunciado": "O padrão que fornece uma interface simplificada para um conjunto de interfaces de um subsistema complexo é",
+      "alternativas": ["adapter.", "facade.", "proxy.", "bridge.", "composite."],
+      "correta": 1,
+      "explicacao": "**Facade simplifica; adapter compatibiliza.** O adapter existe quando a interface é incompatível, o facade quando ela é apenas complicada demais.",
+      "card": "c3"
+    },
+    {
+      "id": "arq-q7",
+      "enunciado": "Característica essencial da arquitetura de microsserviços é",
+      "alternativas": [
+        "o compartilhamento de um banco de dados único entre os serviços, para garantir consistência.",
+        "a independência de implantação, com cada serviço mantendo seu próprio armazenamento de dados.",
+        "a execução obrigatória em contêineres orquestrados.",
+        "a comunicação exclusivamente síncrona via REST.",
+        "a eliminação da necessidade de monitoramento centralizado."
+      ],
+      "correta": 1,
+      "explicacao": "**Banco por serviço e implantação independente.** A alternativa A descreve o monólito distribuído: serviços separados que não podem ser implantados separadamente, porque dependem da mesma tabela.",
+      "card": "c4"
+    },
+    {
+      "id": "arq-q8",
+      "enunciado": "No modelo de responsabilidade compartilhada em computação em nuvem, a configuração indevida de permissões de um bucket de armazenamento, que expõe dados do cliente, é responsabilidade",
+      "alternativas": [
+        "do provedor, que fornece o serviço.",
+        "do cliente, responsável pela segurança na nuvem.",
+        "compartilhada igualmente entre ambos.",
+        "do provedor, salvo previsão contratual em contrário.",
+        "de nenhuma das partes, por se tratar de falha do serviço."
+      ],
+      "correta": 1,
+      "explicacao": "**Segurança da nuvem é do provedor; segurança na nuvem é sua.** Configuração de acesso está do lado de cá da linha, e quase todo vazamento célebre em nuvem é desse tipo.",
+      "card": "c5"
+    },
+    {
+      "id": "arq-q9",
+      "enunciado": "No modelo PaaS, cabe ao cliente a responsabilidade por",
+      "alternativas": [
+        "sistema operacional, runtime e aplicação.",
+        "aplicação e dados.",
+        "apenas os dados.",
+        "virtualização e rede.",
+        "toda a pilha, do hardware à aplicação."
+      ],
+      "correta": 1,
+      "explicacao": "**Em PaaS, o cliente cuida de aplicação e dados.** Em IaaS a fronteira sobe para o sistema operacional; em SaaS desce para configuração e dados.",
+      "card": "c5"
+    },
+    {
+      "id": "arq-q10",
+      "enunciado": "A arquitetura em que o domínio da aplicação ocupa o centro, isolado de banco de dados, frameworks e interfaces por meio de portas e adaptadores, é conhecida como",
+      "alternativas": [
+        "arquitetura em camadas tradicional.",
+        "arquitetura hexagonal.",
+        "arquitetura orientada a eventos.",
+        "arquitetura cliente-servidor.",
+        "arquitetura de microkernel."
+      ],
+      "correta": 1,
+      "explicacao": "**Hexagonal, ou ports and adapters.** A regra que a define é uma só: a dependência aponta sempre para dentro, e o domínio não conhece a tecnologia que o cerca.",
+      "card": "c4"
+    },
+    {
+      "id": "arq-q11",
+      "enunciado": "Para manter a consistência de uma operação de negócio que envolve vários microsserviços, sem transação distribuída tradicional, utiliza-se o padrão",
+      "alternativas": ["two-phase commit.", "saga.", "singleton.", "circuit breaker.", "bulkhead."],
+      "correta": 1,
+      "explicacao": "**Saga**, com transações locais e compensações. O circuit breaker e o bulkhead também são padrões de sistemas distribuídos, mas tratam de resiliência, não de consistência.",
+      "card": "c4"
+    },
+    {
+      "id": "arq-q12",
+      "enunciado": "Sobre a característica stateless do estilo REST, é correto afirmar que",
+      "alternativas": [
+        "o servidor deve manter em sessão o contexto do cliente entre requisições.",
+        "cada requisição deve conter todas as informações necessárias ao seu processamento, não dependendo de contexto armazenado no servidor.",
+        "o cliente não pode manter estado algum.",
+        "a característica impede o uso de autenticação.",
+        "aplica-se apenas a operações de leitura."
+      ],
+      "correta": 1,
+      "explicacao": "**O estado vai na requisição.** É isso que permite colocar várias instâncias atrás de um balanceador sem precisar grudar o usuário em um servidor específico.",
+      "card": "c2"
+    }
+  ]
+}

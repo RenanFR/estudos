@@ -1,0 +1,250 @@
+{
+  "id": "itil",
+  "numero": 8,
+  "titulo": "ITIL 4 e o Sistema de Valor de Serviço",
+  "bloco": "especificas",
+  "peso": 2,
+  "aula": "Aula 07",
+  "analogia": {
+    "titulo": "Utilidade é se levanta. Garantia é se aguenta.",
+    "texto": "O par mais cobrado do ITIL inteiro. **Utilidade** é o serviço fazer o que promete, ou seja, servir ao propósito. **Garantia** é ele continuar fazendo sob condições reais, e tem quatro componentes: **disponibilidade, capacidade, segurança e continuidade**. Sistema que funciona na demonstração e cai no primeiro dia útil tem utilidade e não tem garantia, e é por isso que os dois precisam de nomes separados."
+  },
+  "cards": [
+    {
+      "id": "c1",
+      "tipo": "mecanismo",
+      "rotulo": "O SVS",
+      "titulo": "Entram oportunidade e demanda, sai valor",
+      "itens": [
+        "O **Sistema de Valor de Serviço** tem **5 componentes**: princípios orientadores, governança, cadeia de valor de serviço, práticas e melhoria contínua.",
+        "A entrada é **oportunidade e demanda**. A saída é **valor**.",
+        "As **4 dimensões** cercam tudo isso: organizações e pessoas; informação e tecnologia; parceiros e fornecedores; fluxos de valor e processos. Ignorar uma delas desequilibra o serviço inteiro."
+      ]
+    },
+    {
+      "id": "c2",
+      "tipo": "numeros",
+      "rotulo": "A cadeia de valor",
+      "titulo": "6 atividades, e engajar é a porta",
+      "itens": [
+        "**Planejar, melhorar, engajar, desenhar e fazer a transição, obter e construir, entregar e suportar.**",
+        "**Engajar é a porta**: tudo que entra e tudo que sai passa por ali. É a atividade que fala com o cliente.",
+        "**Planejar e melhorar não são etapas em sequência**: são transversais, acontecem o tempo todo. Quem desenha a cadeia como fluxo linear errou o conceito.",
+        "As atividades se combinam em **fluxos de valor** diferentes conforme a demanda. Não existe uma ordem única."
+      ]
+    },
+    {
+      "id": "c3",
+      "tipo": "mecanismo",
+      "rotulo": "Princípios orientadores",
+      "titulo": "7 princípios, e dois que cobram caro",
+      "itens": [
+        "São sete: **foco no valor; comece onde você está; progrida iterativamente com feedback; colabore e promova visibilidade; pense e trabalhe holisticamente; mantenha simples e prático; otimize e automatize**.",
+        "**Otimize e automatize, nessa ordem.** Automatizar antes de arrumar é fazer o processo ruim andar mais rápido, e agora com contrato de manutenção.",
+        "**Comece onde você está** é o princípio que todo gestor novo viola, e que o tribunal viola por desenho, porque a presidência troca a cada dois anos e ninguém ganha crédito terminando obra alheia."
+      ]
+    },
+    {
+      "id": "c4",
+      "tipo": "pegadinha",
+      "rotulo": "Incidente e problema",
+      "titulo": "Um corre contra o relógio, o outro contra a repetição",
+      "itens": [
+        "**Incidente**: interrupção não planejada ou redução de qualidade. O objetivo é **restaurar o serviço o mais rápido possível**.",
+        "**Problema**: a causa, ou causa potencial, de um ou mais incidentes. O objetivo é **eliminar a repetição**.",
+        "**Solução de contorno**: reduz o impacto sem eliminar a causa.",
+        "**Erro conhecido**: problema já analisado, com causa identificada, que ainda não foi resolvido.",
+        "Órgão que fecha o incidente e não abre o problema vai reabrir o mesmo chamado para sempre, com SLA impecável."
+      ]
+    },
+    {
+      "id": "c5",
+      "tipo": "mecanismo",
+      "rotulo": "Mudanças e acordos",
+      "titulo": "Padrão, normal, emergencial; SLA, OLA, UC",
+      "itens": [
+        "**Mudança padrão**: pré-autorizada, de baixo risco, segue procedimento conhecido.",
+        "**Mudança normal**: precisa de avaliação e autorização.",
+        "**Mudança emergencial**: precisa ser feita já, com procedimento próprio e autorização posterior ou acelerada.",
+        "O órgão que classifica todo deploy como mudança normal decidiu, sem escrever em lugar nenhum, que não vai fazer entrega contínua.",
+        "**SLA** é com o cliente. **OLA** é com outra área interna. **UC**, contrato de apoio, é com o fornecedor externo.",
+        "**Não se promete no SLA mais do que o OLA e o UC sustentam.** Prometer 99,9% apoiado em fornecedor que garante 99% é assinar o descumprimento antecipadamente."
+      ]
+    },
+    {
+      "id": "c6",
+      "tipo": "numeros",
+      "rotulo": "As práticas",
+      "titulo": "34 práticas, em 14, 17 e 3",
+      "itens": [
+        "**14 práticas de gerenciamento geral**: as que qualquer organização tem, como fornecedor, projeto, risco, finanças e pessoas.",
+        "**17 práticas de gerenciamento de serviço**: as que só existem porque há alguém sendo atendido, como central de serviços, incidente, problema, mudança, nível de serviço.",
+        "**3 práticas de gerenciamento técnico**: implantação, infraestrutura e plataforma, desenvolvimento e gerenciamento de software.",
+        "**Ativo responde quanto custou. Item de configuração responde o que cai junto.** São registros diferentes, com finalidades diferentes."
+      ]
+    }
+  ],
+  "gatilhos": [
+    { "enunciado": "\"adequação ao propósito\" e \"adequação ao uso\"", "gatilho": "o par", "abre": "**Utilidade** e **garantia**. Garantia tem 4: disponibilidade, capacidade, segurança, continuidade." },
+    { "enunciado": "\"oportunidade e demanda\"", "gatilho": "a entrada", "abre": "Entrada do **SVS**. A saída é **valor**." },
+    { "enunciado": "\"atividade por onde passam todas as interações com as partes interessadas\"", "gatilho": "todas as interações", "abre": "**Engajar**, a porta da cadeia de valor." },
+    { "enunciado": "\"otimizar e automatizar\"", "gatilho": "a ordem", "abre": "Princípio 7, e a ordem importa: **arruma antes de acelerar**." },
+    { "enunciado": "\"causa, conhecida ou não, de um ou mais incidentes\"", "gatilho": "causa", "abre": "**Problema.** O incidente é a interrupção em si." },
+    { "enunciado": "\"problema com causa identificada e ainda não resolvido\"", "gatilho": "identificada e não resolvido", "abre": "**Erro conhecido.** Solução de contorno é o paliativo." },
+    { "enunciado": "\"acordo entre o provedor e outra unidade da mesma organização\"", "gatilho": "mesma organização", "abre": "**OLA.** Com o cliente é SLA, com fornecedor é UC." },
+    { "enunciado": "\"mudança pré-autorizada, de baixo risco\"", "gatilho": "pré-autorizada", "abre": "**Mudança padrão.**" },
+    { "enunciado": "\"quantas práticas\"", "gatilho": "quantas", "abre": "**34**: 14 gerais, 17 de serviço, 3 técnicas." }
+  ],
+  "questoes": [
+    {
+      "id": "itl-q1",
+      "enunciado": "No ITIL 4, os componentes da garantia de um serviço são",
+      "alternativas": [
+        "disponibilidade, capacidade, segurança e continuidade.",
+        "utilidade, valor, custo e risco.",
+        "eficiência, eficácia, efetividade e economicidade.",
+        "confidencialidade, integridade e disponibilidade.",
+        "planejamento, execução, controle e encerramento."
+      ],
+      "correta": 0,
+      "explicacao": "São esses quatro. A alternativa D é a tríade de segurança da informação, que aparece dentro da garantia, mas não a esgota.",
+      "card": "c1"
+    },
+    {
+      "id": "itl-q2",
+      "enunciado": "As atividades da cadeia de valor de serviço do ITIL 4 são",
+      "alternativas": [
+        "planejar, melhorar, engajar, desenhar e fazer a transição, obter e construir, entregar e suportar.",
+        "estratégia, desenho, transição, operação e melhoria contínua.",
+        "iniciar, planejar, executar, monitorar e encerrar.",
+        "avaliar, dirigir e monitorar.",
+        "identificar, proteger, detectar, responder e recuperar."
+      ],
+      "correta": 0,
+      "explicacao": "A alternativa B é o **ciclo de vida do ITIL v3**, que a versão 4 substituiu, e é a isca mais usada em quem estudou pela edição antiga. A C é PMBOK e a E é o NIST CSF.",
+      "card": "c2"
+    },
+    {
+      "id": "itl-q3",
+      "enunciado": "Sobre as atividades planejar e melhorar na cadeia de valor, é correto afirmar que",
+      "alternativas": [
+        "ocorrem apenas no início e no fim de cada fluxo de valor.",
+        "são transversais, aplicando-se a todas as demais atividades.",
+        "foram substituídas, na versão 4, pela melhoria contínua.",
+        "pertencem exclusivamente ao componente de governança.",
+        "são opcionais em organizações públicas."
+      ],
+      "correta": 1,
+      "explicacao": "**Transversais.** Quem desenha a cadeia como esteira linear está reproduzindo o ciclo de vida da v3 com nomes novos.",
+      "card": "c2"
+    },
+    {
+      "id": "itl-q4",
+      "enunciado": "O princípio orientador que recomenda avaliar a situação atual antes de descartar o que já existe é",
+      "alternativas": [
+        "foco no valor.",
+        "comece onde você está.",
+        "mantenha simples e prático.",
+        "progrida iterativamente com feedback.",
+        "otimize e automatize."
+      ],
+      "correta": 1,
+      "explicacao": "**Comece onde você está.** É o princípio que a troca de gestão viola por incentivo: ninguém ganha crédito por terminar o projeto do antecessor.",
+      "card": "c3"
+    },
+    {
+      "id": "itl-q5",
+      "enunciado": "Um órgão decide automatizar integralmente um processo de aprovação reconhecidamente burocrático e redundante, sem revisá-lo antes. Essa decisão contraria diretamente o princípio",
+      "alternativas": [
+        "colabore e promova visibilidade.",
+        "pense e trabalhe holisticamente.",
+        "otimize e automatize.",
+        "foco no valor.",
+        "mantenha simples e prático."
+      ],
+      "correta": 2,
+      "explicacao": "**A ordem do princípio é otimizar primeiro.** Automatizar o processo ruim entrega o mesmo resultado mais rápido, e agora com custo de manutenção.",
+      "card": "c3"
+    },
+    {
+      "id": "itl-q6",
+      "enunciado": "A diferença entre incidente e problema, no ITIL 4, está em que",
+      "alternativas": [
+        "o incidente é a causa e o problema é a interrupção percebida pelo usuário.",
+        "o incidente é a interrupção não planejada do serviço e o problema é a causa, conhecida ou potencial, de um ou mais incidentes.",
+        "o problema é sempre de maior prioridade que o incidente.",
+        "incidente é termo da v3 e problema é termo da v4.",
+        "não há distinção prática entre eles."
+      ],
+      "correta": 1,
+      "explicacao": "**Incidente corre contra o relógio, problema corre contra a repetição.** São objetivos diferentes e, por isso, práticas separadas.",
+      "card": "c4"
+    },
+    {
+      "id": "itl-q7",
+      "enunciado": "Um problema já analisado, cuja causa raiz foi identificada, mas que ainda não foi eliminado, é denominado",
+      "alternativas": [
+        "incidente grave.",
+        "solução de contorno.",
+        "erro conhecido.",
+        "requisição de serviço.",
+        "mudança emergencial."
+      ],
+      "correta": 2,
+      "explicacao": "**Erro conhecido.** A solução de contorno é o paliativo que reduz o impacto; o erro conhecido é o estado do registro, com causa mapeada e correção pendente.",
+      "card": "c4"
+    },
+    {
+      "id": "itl-q8",
+      "enunciado": "O acordo firmado entre o provedor de serviço e outra unidade interna da mesma organização denomina-se",
+      "alternativas": ["SLA.", "OLA.", "UC.", "RFC.", "KPI."],
+      "correta": 1,
+      "explicacao": "**OLA.** SLA é com quem recebe o serviço, UC é com fornecedor externo, e a regra que amarra os três é não prometer no SLA mais do que OLA e UC sustentam.",
+      "card": "c5"
+    },
+    {
+      "id": "itl-q9",
+      "enunciado": "Uma alteração de baixo risco, previamente autorizada e executada conforme procedimento documentado, classifica-se como mudança",
+      "alternativas": ["normal.", "padrão.", "emergencial.", "estrutural.", "corretiva."],
+      "correta": 1,
+      "explicacao": "**Padrão.** A diferença prática é grande: a padrão já tem autorização, a normal precisa passar por avaliação caso a caso.",
+      "card": "c5"
+    },
+    {
+      "id": "itl-q10",
+      "enunciado": "O número de práticas previstas no ITIL 4 e sua divisão são",
+      "alternativas": [
+        "26 práticas: 10 gerais, 13 de serviço e 3 técnicas.",
+        "34 práticas: 14 gerais, 17 de serviço e 3 técnicas.",
+        "40 práticas: 14 gerais, 20 de serviço e 6 técnicas.",
+        "34 processos, divididos em 5 fases do ciclo de vida.",
+        "49 práticas, agrupadas em 10 áreas."
+      ],
+      "correta": 1,
+      "explicacao": "**14, 17 e 3, somando 34.** A alternativa D tenta ressuscitar o ciclo de vida da v3 e a E é o PMBOK 6.",
+      "card": "c6"
+    },
+    {
+      "id": "itl-q11",
+      "enunciado": "As quatro dimensões do gerenciamento de serviços no ITIL 4 são",
+      "alternativas": [
+        "organizações e pessoas; informação e tecnologia; parceiros e fornecedores; fluxos de valor e processos.",
+        "pessoas, processos, produtos e parceiros.",
+        "estratégia, desenho, transição e operação.",
+        "utilidade, garantia, valor e custo.",
+        "governança, gestão, operação e melhoria."
+      ],
+      "correta": 0,
+      "explicacao": "São essas quatro, e elas se aplicam a tudo no SVS. A alternativa B é a versão mnemônica dos 4 Ps da v3, parecida o bastante para enganar.",
+      "card": "c1"
+    },
+    {
+      "id": "itl-q12",
+      "enunciado": "Na cadeia de valor de serviço, a atividade por onde passam todas as interações com as partes interessadas é",
+      "alternativas": ["planejar.", "melhorar.", "engajar.", "entregar e suportar.", "obter e construir."],
+      "correta": 2,
+      "explicacao": "**Engajar é a porta.** Toda demanda entra e todo resultado sai por ali, o que faz dessa atividade o ponto onde a TI percebe, ou deixa de perceber, o que o usuário realmente precisa.",
+      "card": "c2"
+    }
+  ]
+}

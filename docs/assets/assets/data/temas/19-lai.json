@@ -1,0 +1,241 @@
+{
+  "id": "lai",
+  "numero": 19,
+  "titulo": "LAI, conduta e assédio",
+  "bloco": "gerais",
+  "peso": 1,
+  "aula": "Aula 18",
+  "analogia": {
+    "titulo": "Não se pergunta por que você quer saber.",
+    "texto": "A Lei de Acesso à Informação **proíbe exigir os motivos do pedido**. A regra parece detalhe e é o coração da lei: no instante em que o órgão pode perguntar para que serve, ele passa a decidir quem merece a informação. Publicidade é a regra, sigilo é a exceção, e exceção precisa de fundamento escrito e prazo."
+  },
+  "cards": [
+    {
+      "id": "c1",
+      "tipo": "numeros",
+      "rotulo": "Prazos da LAI",
+      "titulo": "20 mais 10, recurso em 10, decisão em 5",
+      "itens": [
+        "Resposta: **imediata, se disponível**. Senão, **20 dias**, prorrogáveis por mais **10**, com justificativa expressa.",
+        "**Recurso: 10 dias** da ciência da negativa, dirigido à autoridade **hierarquicamente superior** à que proferiu a decisão, que decide em **5 dias**.",
+        "**É vedado exigir os motivos do pedido.**",
+        "O serviço de busca e fornecimento é **gratuito**, salvo o custo de reprodução, que pode ser cobrado, e é isento para quem declara hipossuficiência."
+      ]
+    },
+    {
+      "id": "c2",
+      "tipo": "numeros",
+      "rotulo": "Classificação",
+      "titulo": "Reservada 5, secreta 15, ultrassecreta 25",
+      "itens": [
+        "**Ultrassecreta: 25 anos**, renovável uma única vez. **Secreta: 15 anos. Reservada: 5 anos.**",
+        "Quem classifica como ultrassecreto é o topo: Presidente, Vice, Ministros de Estado, Comandantes das Forças e Chefes de Missão Diplomática permanente.",
+        "**Informação pessoal** relativa à intimidade, vida privada, honra e imagem tem acesso restrito por **100 anos**, independentemente de classificação.",
+        "**Não se classifica informação para esconder ilegalidade** nem para proteger interesse pessoal da autoridade. Isso está escrito na lei."
+      ]
+    },
+    {
+      "id": "c3",
+      "tipo": "mecanismo",
+      "rotulo": "Transparência",
+      "titulo": "Ativa e passiva",
+      "itens": [
+        "**Ativa**: o órgão publica por iniciativa própria, independentemente de pedido. É o portal da transparência.",
+        "**Passiva**: o órgão responde a pedido. É o e-SIC.",
+        "A LAI manda publicar em sítio oficial dados como competências, estrutura, endereços, repasses, licitações e contratos, e respostas a pedidos mais frequentes.",
+        "**Dado aberto** é mais que publicado: precisa ser legível por máquina, estruturado e sem exigir cadastro para baixar."
+      ]
+    },
+    {
+      "id": "c4",
+      "tipo": "pegadinha",
+      "rotulo": "Assédio",
+      "titulo": "Moral, sexual e discriminação",
+      "itens": [
+        "**Assédio moral**: conduta abusiva **reiterada** que degrada o ambiente e atinge a dignidade. Um episódio isolado grave pode ser outra coisa, mas a repetição é o traço do assédio moral.",
+        "**Assédio sexual** do art. 216-A do Código Penal é crime **próprio**: exige que o agente se prevaleça da condição de **superior hierárquico ou ascendência inerente ao cargo**. Pena de **1 a 2 anos**.",
+        "Entre colegas de mesmo nível não se configura o tipo penal do 216-A, o que não significa que a conduta seja lícita: pode configurar importunação sexual, infração disciplinar e ilícito civil.",
+        "A **Resolução CNJ 351/2020** institui a política de prevenção e enfrentamento do assédio moral, do assédio sexual e da discriminação no Judiciário, com canal de denúncia e proteção ao denunciante."
+      ]
+    },
+    {
+      "id": "c5",
+      "tipo": "mecanismo",
+      "rotulo": "Conduta",
+      "titulo": "Código de Ética e a comissão",
+      "itens": [
+        "O **Decreto 1.171/1994** aprova o Código de Ética Profissional do Servidor Público Civil do Executivo Federal.",
+        "A pena aplicável pela Comissão de Ética é a **censura**, e sua fundamentação consta do respectivo parecer.",
+        "O código trabalha com deveres de conduta e com a ideia de que a ética alcança também a vida privada quando ela repercute no serviço.",
+        "No Judiciário, a conduta dos servidores também é guiada por códigos próprios de cada tribunal e pelas resoluções do CNJ."
+      ]
+    }
+  ],
+  "gatilhos": [
+    { "enunciado": "\"exigir a indicação dos motivos do pedido\"", "gatilho": "motivos", "abre": "**Vedado** pela LAI." },
+    { "enunciado": "\"prazo de vinte dias, prorrogável por dez\"", "gatilho": "20 e 10", "abre": "Prazo de resposta da **LAI**." },
+    { "enunciado": "\"informação ultrassecreta\"", "gatilho": "ultrassecreta", "abre": "**25 anos**, renovável uma vez. Secreta 15, reservada 5." },
+    { "enunciado": "\"restrição de cem anos\"", "gatilho": "cem anos", "abre": "**Informação pessoal** ligada à intimidade, vida privada, honra e imagem." },
+    { "enunciado": "\"publicação independentemente de requerimento\"", "gatilho": "independentemente", "abre": "**Transparência ativa.**" },
+    { "enunciado": "\"prevalecendo-se de superioridade hierárquica\"", "gatilho": "prevalecendo-se", "abre": "**Assédio sexual**, art. 216-A, crime próprio." },
+    { "enunciado": "\"conduta abusiva reiterada que degrada o ambiente de trabalho\"", "gatilho": "reiterada", "abre": "**Assédio moral.**" }
+  ],
+  "questoes": [
+    {
+      "id": "lai-q1",
+      "enunciado": "Nos termos da Lei 12.527/2011, o órgão que não dispuser da informação de imediato deve respondê-la em prazo de",
+      "alternativas": [
+        "10 dias, prorrogáveis por mais 10.",
+        "20 dias, prorrogáveis por mais 10, mediante justificativa expressa.",
+        "30 dias, improrrogáveis.",
+        "15 dias úteis, prorrogáveis por igual período.",
+        "60 dias, conforme a complexidade."
+      ],
+      "correta": 1,
+      "explicacao": "**20 mais 10, com justificativa.** A prorrogação não é automática: ela precisa ser comunicada e fundamentada.",
+      "card": "c1"
+    },
+    {
+      "id": "lai-q2",
+      "enunciado": "Em relação ao pedido de acesso à informação, a Lei 12.527/2011 estabelece que",
+      "alternativas": [
+        "o requerente deve justificar o interesse na informação solicitada.",
+        "são vedadas quaisquer exigências relativas aos motivos determinantes do pedido.",
+        "o órgão pode negar o pedido quando considerar o motivo irrelevante.",
+        "apenas cidadãos com título de eleitor podem formular pedidos.",
+        "o pedido deve ser instruído com procuração, se formulado por terceiro."
+      ],
+      "correta": 1,
+      "explicacao": "**Vedado exigir motivo.** No momento em que o órgão pode perguntar para que serve, ele volta a escolher quem merece saber.",
+      "card": "c1"
+    },
+    {
+      "id": "lai-q3",
+      "enunciado": "Os prazos máximos de restrição de acesso para informações classificadas como ultrassecreta, secreta e reservada são, respectivamente,",
+      "alternativas": [
+        "25, 15 e 5 anos.",
+        "30, 20 e 10 anos.",
+        "20, 10 e 5 anos.",
+        "50, 25 e 10 anos.",
+        "25, 10 e 5 anos."
+      ],
+      "correta": 0,
+      "explicacao": "**25, 15 e 5.** O prazo da ultrassecreta pode ser renovado uma única vez, e a contagem corre da data de produção da informação.",
+      "card": "c2"
+    },
+    {
+      "id": "lai-q4",
+      "enunciado": "O acesso a informação pessoal relativa à intimidade, à vida privada, à honra e à imagem é restrito, independentemente de classificação, pelo prazo máximo de",
+      "alternativas": ["25 anos.", "50 anos.", "75 anos.", "100 anos.", "prazo indeterminado."],
+      "correta": 3,
+      "explicacao": "**100 anos**, a contar da data de produção. É o único prazo de três dígitos da lei, o que facilita lembrar e facilita a banca cobrar.",
+      "card": "c2"
+    },
+    {
+      "id": "lai-q5",
+      "enunciado": "Negado o acesso, o recurso previsto na LAI deve ser dirigido",
+      "alternativas": [
+        "ao Ministério Público, no prazo de 5 dias.",
+        "à autoridade hierarquicamente superior à que proferiu a decisão, no prazo de 10 dias.",
+        "ao Poder Judiciário, esgotada a via administrativa.",
+        "ao Tribunal de Contas, no prazo de 30 dias.",
+        "à própria autoridade que negou, em pedido de reconsideração obrigatório."
+      ],
+      "correta": 1,
+      "explicacao": "**Autoridade superior, 10 dias**, e a decisão sai em 5. Observe que a lei não cria exigência de reconsideração prévia.",
+      "card": "c1"
+    },
+    {
+      "id": "lai-q6",
+      "enunciado": "A divulgação de informações de interesse coletivo ou geral em sítio oficial, independentemente de requerimento, caracteriza",
+      "alternativas": [
+        "transparência passiva.",
+        "transparência ativa.",
+        "dado aberto, por definição.",
+        "publicidade restrita.",
+        "classificação por grau de sigilo."
+      ],
+      "correta": 1,
+      "explicacao": "**Ativa é por iniciativa do órgão.** E publicar não é o mesmo que abrir: dado aberto exige formato legível por máquina e acesso sem cadastro.",
+      "card": "c3"
+    },
+    {
+      "id": "lai-q7",
+      "enunciado": "O crime de assédio sexual previsto no art. 216-A do Código Penal exige, para sua configuração,",
+      "alternativas": [
+        "a prática reiterada de condutas constrangedoras.",
+        "que o agente se prevaleça de sua condição de superior hierárquico ou de ascendência inerente ao exercício de emprego, cargo ou função.",
+        "contato físico entre agente e vítima.",
+        "a ocorrência exclusivamente em ambiente privado.",
+        "a existência de relação conjugal ou de parentesco."
+      ],
+      "correta": 1,
+      "explicacao": "**É crime próprio**, com a hierarquia como elemento do tipo. Entre colegas de mesmo nível o 216-A não se configura, o que não torna a conduta lícita nem impede punição disciplinar.",
+      "card": "c4"
+    },
+    {
+      "id": "lai-q8",
+      "enunciado": "O traço que caracteriza o assédio moral no ambiente de trabalho é",
+      "alternativas": [
+        "a gravidade de um único episódio.",
+        "a reiteração de condutas abusivas que degradam o ambiente e atingem a dignidade do trabalhador.",
+        "a existência de dano patrimonial comprovado.",
+        "a ocorrência exclusivamente entre pessoas de mesmo nível hierárquico.",
+        "a presença de testemunhas em todos os episódios."
+      ],
+      "correta": 1,
+      "explicacao": "**Reiteração.** É o que separa o assédio moral do ato isolado de grosseria, que pode ser ilícito por outro fundamento, mas não por esse.",
+      "card": "c4"
+    },
+    {
+      "id": "lai-q9",
+      "enunciado": "Segundo a LAI, não pode ser classificada como sigilosa a informação",
+      "alternativas": [
+        "que coloque em risco a defesa nacional.",
+        "cuja divulgação comprometa atividade de inteligência.",
+        "cuja restrição vise a resguardar ilegalidade praticada por agente público.",
+        "que ponha em risco a vida de terceiros.",
+        "que prejudique negociações internacionais."
+      ],
+      "correta": 2,
+      "explicacao": "A lei é explícita: **não se classifica para esconder ilegalidade ou proteger interesse pessoal da autoridade.** As demais alternativas são hipóteses legítimas de restrição.",
+      "card": "c2"
+    },
+    {
+      "id": "lai-q10",
+      "enunciado": "A penalidade aplicável pela Comissão de Ética, nos termos do Decreto 1.171/1994, é",
+      "alternativas": ["advertência.", "suspensão.", "censura.", "multa.", "demissão."],
+      "correta": 2,
+      "explicacao": "**Censura**, e só. Advertência, suspensão e demissão são penalidades disciplinares da Lei 8.112, aplicadas em outro rito.",
+      "card": "c5"
+    },
+    {
+      "id": "lai-q11",
+      "enunciado": "Quanto aos custos do acesso à informação, a LAI estabelece que",
+      "alternativas": [
+        "o serviço é integralmente gratuito, vedada qualquer cobrança.",
+        "o serviço de busca e fornecimento é gratuito, podendo ser cobrado o custo dos serviços e materiais de reprodução, com isenção a quem declarar hipossuficiência.",
+        "a cobrança é sempre devida, calculada por hora de trabalho do servidor.",
+        "a gratuidade depende de autorização judicial.",
+        "o órgão pode arbitrar livremente o valor devido."
+      ],
+      "correta": 1,
+      "explicacao": "**Busca gratuita, reprodução cobrável pelo custo.** Cobrar pela busca seria uma forma elegante de desestimular o pedido.",
+      "card": "c1"
+    },
+    {
+      "id": "lai-q12",
+      "enunciado": "A política de prevenção e enfrentamento do assédio moral, do assédio sexual e da discriminação no âmbito do Poder Judiciário foi instituída por",
+      "alternativas": [
+        "Resolução CNJ 351/2020.",
+        "Lei 12.527/2011.",
+        "Decreto 1.171/1994.",
+        "Resolução CNJ 396/2021.",
+        "Lei 8.112/1990."
+      ],
+      "correta": 0,
+      "explicacao": "**Resolução CNJ 351/2020.** A 396/2021 é de segurança cibernética e cai no bloco de específicas, então convém não trocar os números.",
+      "card": "c4"
+    }
+  ]
+}

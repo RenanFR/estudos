@@ -1,0 +1,257 @@
+{
+  "id": "moreq",
+  "numero": 4,
+  "titulo": "MoReq-Jus e a Resolução 522",
+  "bloco": "especificas",
+  "peso": 2,
+  "aula": "Aula 03",
+  "analogia": {
+    "titulo": "O MoReq-Jus é a etiqueta da mala.",
+    "texto": "A etiqueta não descreve a mala, ela **determina** para onde a mala vai. Trocou a etiqueta, a mala vai para a cidade errada mesmo estando intacta por dentro. Metadado de documento digital é a mesma coisa: ele não é enfeite do arquivo, é o que decide prazo de guarda, destinação, acesso e valor probatório. Documento sem metadado íntegro é mala sem etiqueta na esteira: existe, está ali, e ninguém consegue provar de quem é nem para onde vai."
+  },
+  "cards": [
+    {
+      "id": "c1",
+      "tipo": "mecanismo",
+      "rotulo": "O que a 522 é",
+      "titulo": "Resolução CNJ 522, de 2023, que revogou a 91 de 2009",
+      "texto": "Ela institui o **Modelo de Requisitos para Sistemas Informatizados de Gestão de Processos e Documentos do Poder Judiciário**, o MoReq-Jus, dentro do Programa Nacional de Gestão Documental, o **Proname**, e no contexto do Justiça 4.0.",
+      "itens": [
+        "Se a alternativa disser que a 522 **alterou** a Resolução 91/2009, está errada: ela **revogou**.",
+        "O MoReq-Jus vale tanto para sistema de processo judicial quanto para sistema administrativo que produza documento."
+      ]
+    },
+    {
+      "id": "c2",
+      "tipo": "pegadinha",
+      "rotulo": "O artigo mais cobrado",
+      "titulo": "Ainda que segmentados em microsserviços",
+      "texto": "O art. 2º diz que os sistemas devem observar os requisitos **ainda que segmentados em microsserviços**. Ou seja, quebrar o sistema em pedaços não dispensa ninguém de nada. É a norma antecipando a desculpa mais comum do time técnico: que aquele serviço é pequeno demais para ter gestão documental.",
+      "itens": [
+        "Esse artigo traz as propriedades que o documento tem que sustentar: **autenticidade, integridade, confiabilidade, disponibilidade, acessibilidade, interoperabilidade e preservação**.",
+        "Integridade é não ter sido alterado. Autenticidade é ser de quem diz ser. A banca troca as duas o tempo todo."
+      ]
+    },
+    {
+      "id": "c3",
+      "tipo": "mecanismo",
+      "rotulo": "As três regras do artigo 3º",
+      "titulo": "Rastreabilidade, segurança e a porta da PDPJ",
+      "itens": [
+        "**Rastreabilidade** de ponta a ponta: toda ação sobre o documento tem que deixar rastro recuperável.",
+        "Em caso de **conflito entre requisitos, prevalece a segurança da informação**. Guarde isso, porque é a regra de desempate escrita.",
+        "A aderência ao MoReq-Jus é **condição para o sistema entrar no catálogo da PDPJ**. É assim que a norma de documento vira porta de entrada da norma de plataforma, e por isso esses dois temas caem juntos."
+      ]
+    },
+    {
+      "id": "c4",
+      "tipo": "mecanismo",
+      "rotulo": "Quem faz o quê",
+      "titulo": "Gestão Documental coordena, TI apoia",
+      "texto": "O art. 4º é a inversão que todo mundo erra: **a unidade de Gestão Documental coordena** a aplicação do modelo, e a de **tecnologia apoia**. Não é o time de TI que decide requisito de documento.",
+      "itens": [
+        "A avaliação de aderência usa o **MoReq Aval**, o instrumento de verificação.",
+        "O art. 5º admite a **autodeclaração** de conformidade pelo órgão. Não é certificação externa."
+      ]
+    },
+    {
+      "id": "c5",
+      "tipo": "numeros",
+      "rotulo": "Os prazos",
+      "titulo": "12 meses para começar, e depois 1, 2 e 3 anos",
+      "itens": [
+        "O art. 8º dá **12 meses** para o início da vigência dos efeitos, e **os demais prazos só correm a partir daí**. É a pegadinha de contagem: prazo que parece de três anos a contar da publicação é, na verdade, três anos contados depois dos doze meses.",
+        "Os prazos de adequação escalonados são de **1, 2 e 3 anos**, conforme o grau de criticidade do requisito.",
+        "O art. 7º veda **substituir sistema aderente por outro menos aderente** ao modelo. Em bom português: não se anda para trás.",
+        "A preservação de longo prazo se apoia no **RDC Arq**, o repositório arquivístico digital confiável."
+      ]
+    },
+    {
+      "id": "c6",
+      "tipo": "numeros",
+      "rotulo": "O manual, em números",
+      "titulo": "14 capítulos e 5 entidades de metadados",
+      "itens": [
+        "O manual se organiza em **14 capítulos**, sendo **6** de requisitos de gestão documental, o GestãoDoc, e **8** de requisitos não funcionais.",
+        "Os requisitos não funcionais vêm classificados por natureza: **P de processo, O de organização e E de entidade**.",
+        "Há dois níveis de exigência: **O, obrigatório, e D, desejável**. Questão que trocar desejável por obrigatório está errada.",
+        "São **5 entidades de metadados**: órgão, documento, processo, pessoa e evento. O metadado de evento é o que sustenta a rastreabilidade do art. 3º."
+      ]
+    }
+  ],
+  "gatilhos": [
+    { "enunciado": "\"ainda que segmentados em microsserviços\"", "gatilho": "microsserviços", "abre": "Art. 2º da Resolução 522. Arquitetura não dispensa requisito." },
+    { "enunciado": "\"em caso de conflito entre requisitos, prevalecerá ...\"", "gatilho": "conflito", "abre": "A **segurança da informação**. É a regra de desempate do art. 3º." },
+    { "enunciado": "\"a Resolução 522/2023 **alterou** a Resolução 91/2009\"", "gatilho": "alterou", "abre": "**Errado.** Ela **revogou**." },
+    { "enunciado": "\"caberá à área de tecnologia da informação coordenar a aplicação do modelo\"", "gatilho": "TI coordena", "abre": "**Errado.** Quem coordena é a **Gestão Documental**; a TI apoia." },
+    { "enunciado": "\"é vedada a substituição de sistema por outro **menos aderente**\"", "gatilho": "menos aderente", "abre": "Art. 7º. Não se anda para trás em conformidade." },
+    { "enunciado": "\"conformidade atestada pelo próprio órgão\"", "gatilho": "pelo próprio órgão", "abre": "**Autodeclaração**, art. 5º. Não existe certificadora externa aqui." },
+    { "enunciado": "\"repositório arquivístico digital confiável\"", "gatilho": "confiável", "abre": "**RDC Arq**, a base da preservação de longo prazo." },
+    { "enunciado": "\"requisito classificado como **desejável**\"", "gatilho": "desejável", "abre": "Nível **D**. O obrigatório é o **O**." },
+    { "enunciado": "\"a aderência ao modelo é condição para disponibilização no catálogo\"", "gatilho": "condição", "abre": "É a ponte com a **PDPJ**: sem MoReq-Jus, o módulo não entra na plataforma." }
+  ],
+  "questoes": [
+    {
+      "id": "mrq-q1",
+      "enunciado": "A Resolução CNJ 522/2023, que institui o MoReq-Jus, em relação à Resolução CNJ 91/2009,",
+      "alternativas": [
+        "alterou parcialmente seus dispositivos, mantendo a vigência do modelo anterior.",
+        "revogou-a.",
+        "suspendeu seus efeitos por 12 meses.",
+        "manteve-a aplicável apenas aos tribunais estaduais.",
+        "não guarda relação, por tratarem de objetos distintos."
+      ],
+      "correta": 1,
+      "explicacao": "**Revogou.** Alterar e revogar é a troca mais barata que a banca faz, e a única defesa é lembrar que a 522 substituiu o modelo inteiro, não remendou o antigo.",
+      "card": "c1"
+    },
+    {
+      "id": "mrq-q2",
+      "enunciado": "Segundo a Resolução CNJ 522/2023, os sistemas informatizados devem observar os requisitos do MoReq-Jus",
+      "alternativas": [
+        "exceto quando arquitetados em microsserviços, hipótese em que se aplicam apenas os requisitos de segurança.",
+        "ainda que segmentados em microsserviços.",
+        "somente quando se tratar de sistema de processo judicial eletrônico.",
+        "apenas nos módulos disponibilizados no catálogo da PDPJ.",
+        "a critério do comitê gestor de cada órgão."
+      ],
+      "correta": 1,
+      "explicacao": "**Ainda que segmentados em microsserviços.** A norma fecha a porta para a desculpa de que aquele pedaço é pequeno demais para ter gestão documental.",
+      "card": "c2"
+    },
+    {
+      "id": "mrq-q3",
+      "enunciado": "Havendo conflito entre requisitos previstos no modelo, a Resolução CNJ 522/2023 determina que prevaleça",
+      "alternativas": [
+        "o requisito de interoperabilidade.",
+        "o requisito de segurança da informação.",
+        "o requisito de menor custo de implementação.",
+        "a decisão da unidade de tecnologia da informação.",
+        "o requisito de acessibilidade."
+      ],
+      "correta": 1,
+      "explicacao": "**Segurança da informação.** É uma regra de desempate escrita, e por isso vira questão fácil para quem leu o art. 3º e armadilha para quem supôs que fosse interoperabilidade.",
+      "card": "c3"
+    },
+    {
+      "id": "mrq-q4",
+      "enunciado": "A coordenação da aplicação do MoReq-Jus no âmbito de cada órgão cabe",
+      "alternativas": [
+        "à unidade de tecnologia da informação, com apoio da gestão documental.",
+        "à unidade de gestão documental, com apoio da tecnologia da informação.",
+        "ao comitê gestor de segurança da informação.",
+        "à presidência do tribunal, indelegável.",
+        "ao CNJ, por meio do Proname."
+      ],
+      "correta": 1,
+      "explicacao": "**Gestão documental coordena, TI apoia.** A inversão é a alternativa A e ela atrai quase todo candidato de TI, que lê o enunciado pela própria rotina.",
+      "card": "c4"
+    },
+    {
+      "id": "mrq-q5",
+      "enunciado": "São propriedades que os documentos devem sustentar, nos termos do modelo,",
+      "alternativas": [
+        "autenticidade, integridade, confiabilidade, disponibilidade, acessibilidade, interoperabilidade e preservação.",
+        "confidencialidade, integridade e disponibilidade, apenas.",
+        "economicidade, eficiência e publicidade.",
+        "originalidade, exclusividade e tempestividade.",
+        "legalidade, impessoalidade, moralidade e eficiência."
+      ],
+      "correta": 0,
+      "explicacao": "São essas sete. A alternativa B é a tríade clássica de segurança da informação, que existe mas é de outro bloco, e a E são princípios constitucionais da administração.",
+      "card": "c2"
+    },
+    {
+      "id": "mrq-q6",
+      "enunciado": "Sobre a comprovação de conformidade do sistema com o MoReq-Jus, a resolução prevê",
+      "alternativas": [
+        "certificação obrigatória por entidade acreditada pelo Inmetro.",
+        "autodeclaração do órgão, apoiada em instrumento de avaliação de aderência.",
+        "auditoria prévia do Tribunal de Contas da União.",
+        "homologação pelo Comitê Gestor da PDPJ, caso a caso.",
+        "dispensa de comprovação para sistemas desenvolvidos internamente."
+      ],
+      "correta": 1,
+      "explicacao": "**Autodeclaração**, com o MoReq Aval como instrumento de verificação. Não há certificadora externa, o que desloca a responsabilidade para dentro do órgão.",
+      "card": "c4"
+    },
+    {
+      "id": "mrq-q7",
+      "enunciado": "Quanto à substituição de sistemas, a Resolução CNJ 522/2023 estabelece que",
+      "alternativas": [
+        "é livre, desde que o novo sistema seja da PDPJ.",
+        "é vedada a substituição por sistema menos aderente ao modelo.",
+        "depende de autorização do Conselho Nacional de Justiça em todos os casos.",
+        "é permitida apenas após o decurso de cinco anos de uso do sistema anterior.",
+        "exige parecer prévio do Ministério Público."
+      ],
+      "correta": 1,
+      "explicacao": "**Vedada a troca por um menos aderente.** A norma admite que o órgão troque de sistema, mas não que use a troca para regredir em conformidade.",
+      "card": "c5"
+    },
+    {
+      "id": "mrq-q8",
+      "enunciado": "Sobre a contagem dos prazos de adequação ao MoReq-Jus, é correto afirmar que",
+      "alternativas": [
+        "todos correm da data da publicação da resolução.",
+        "correm a partir do início da vigência dos efeitos, fixado em 12 meses.",
+        "são contados a partir da autodeclaração de cada órgão.",
+        "não há prazos, por se tratar de recomendação.",
+        "são definidos individualmente por cada tribunal."
+      ],
+      "correta": 1,
+      "explicacao": "Os 12 meses do art. 8º empurram o relógio inteiro: **os prazos de 1, 2 e 3 anos só começam a correr depois deles**. Quem conta da publicação erra o ano todo.",
+      "card": "c5"
+    },
+    {
+      "id": "mrq-q9",
+      "enunciado": "No manual do MoReq-Jus, os requisitos são classificados quanto à obrigatoriedade em",
+      "alternativas": [
+        "essenciais e acessórios.",
+        "obrigatórios e desejáveis.",
+        "mandatórios, recomendados e opcionais.",
+        "críticos, altos, médios e baixos.",
+        "permanentes e transitórios."
+      ],
+      "correta": 1,
+      "explicacao": "**O de obrigatório, D de desejável.** Dois níveis, não três. A alternativa com três graus é a que mais engana porque parece mais sofisticada.",
+      "card": "c6"
+    },
+    {
+      "id": "mrq-q10",
+      "enunciado": "A preservação de longo prazo dos documentos digitais no Poder Judiciário apoia-se em",
+      "alternativas": [
+        "repositório arquivístico digital confiável, o RDC Arq.",
+        "blockchain pública, com registro de hash a cada versão.",
+        "cópia em microfilme, nos termos da Lei 5.433/1968.",
+        "armazenamento em nuvem pública contratada por pregão.",
+        "guarda descentralizada por cada unidade judiciária."
+      ],
+      "correta": 0,
+      "explicacao": "**RDC Arq.** A blockchain resolve prova de não alteração, mas não resolve preservação, que é o problema de continuar conseguindo abrir e interpretar o arquivo daqui a trinta anos.",
+      "card": "c5"
+    },
+    {
+      "id": "mrq-q11",
+      "enunciado": "A aderência de um sistema ao MoReq-Jus guarda relação com a Plataforma Digital do Poder Judiciário porque",
+      "alternativas": [
+        "a PDPJ substitui o MoReq-Jus nos órgãos que a adotarem.",
+        "é condição para a disponibilização do sistema no catálogo da plataforma.",
+        "os módulos da PDPJ estão dispensados do modelo, por já serem homologados pelo CNJ.",
+        "o MoReq-Jus se aplica somente a sistemas fora da plataforma.",
+        "ambos são instrumentos da Política de Segurança Cibernética."
+      ],
+      "correta": 1,
+      "explicacao": "**Sem MoReq-Jus, o módulo não entra na prateleira.** É aqui que as duas normas se encaixam, e é por isso que elas costumam aparecer na mesma prova.",
+      "card": "c3"
+    },
+    {
+      "id": "mrq-q12",
+      "enunciado": "Sobre as entidades de metadados previstas no modelo, é correto afirmar que a rastreabilidade das ações praticadas sobre o documento é sustentada principalmente pela entidade",
+      "alternativas": ["órgão.", "documento.", "processo.", "pessoa.", "evento."],
+      "correta": 4,
+      "explicacao": "**Evento.** É ele que registra o que foi feito, quando e por quem. As outras quatro descrevem o objeto e os envolvidos; só o evento conta a história.",
+      "card": "c6"
+    }
+  ]
+}

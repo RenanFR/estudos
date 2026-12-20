@@ -1,0 +1,232 @@
+{
+  "id": "qualidade",
+  "numero": 12,
+  "titulo": "CMMI, MPS.BR e pontos de função",
+  "bloco": "especificas",
+  "peso": 2,
+  "aula": "Aula 11",
+  "analogia": {
+    "titulo": "A métrica define o produto.",
+    "texto": "Ponto de função paga por função nova. Refatorar vale zero. Deixar rápido vale zero. Corrigir vulnerabilidade vale zero. Escrever teste vale zero. Tela a mais que ninguém pediu: **isso sim vale dinheiro**. É por isso que o software contratado por ponto de função costuma ser lento, inseguro e cheio de coisa sem uso. O fornecedor não está sabotando nada: está entregando exatamente o que o contrato premia."
+  },
+  "cards": [
+    {
+      "id": "c1",
+      "tipo": "numeros",
+      "rotulo": "CMMI",
+      "titulo": "Níveis de 0 a 5 na versão 2.0",
+      "itens": [
+        "**0 incompleto, 1 inicial, 2 gerenciado, 3 definido, 4 gerenciado quantitativamente, 5 em otimização.**",
+        "**O nível 0 é novidade da versão 2.0.** Questão que falar em cinco níveis, de 1 a 5, está na versão antiga.",
+        "A fronteira que cai é a mesma do COBIT: no **2** o processo funciona do jeito de quem faz, no **3** ele é padrão da organização.",
+        "As **4 categorias da versão 2.0**: **Fazer, Gerenciar, Habilitar e Melhorar**. Dentro de Melhorar está a área mais honesta do modelo, a de sustentar o hábito e a persistência, que existe porque o inimigo da melhoria não é dificuldade técnica, é desistência."
+      ]
+    },
+    {
+      "id": "c2",
+      "tipo": "numeros",
+      "rotulo": "MPS.BR",
+      "titulo": "7 níveis, de G até A",
+      "itens": [
+        "A escala sobe andando para trás no alfabeto: **G, F, E, D, C, B, A**. G é o chão, A é o topo.",
+        "**G e F gerenciam. E, D e C definem. B mede quantitativamente. A otimiza.**",
+        "É o CMMI com o nível 2 partido em dois e o nível 3 partido em três: **sete degraus em vez de cinco**, cada um com avaliação própria.",
+        "O modelo foi desenhado para a realidade da pequena e média empresa brasileira, e tem um componente oficial chamado **Modelo de Negócio**."
+      ]
+    },
+    {
+      "id": "c3",
+      "tipo": "mecanismo",
+      "rotulo": "APF",
+      "titulo": "As 5 funções: 2 de dados, 3 de transação",
+      "itens": [
+        "**ALI**, arquivo lógico interno: dado mantido **dentro** da fronteira da aplicação.",
+        "**AIE**, arquivo de interface externa: dado **só referenciado**, mantido por outra aplicação.",
+        "**EE**, entrada externa: processa dado que **entra** e altera o comportamento ou os dados.",
+        "**SE**, saída externa: apresenta informação **com processamento**, cálculo ou dado derivado.",
+        "**CE**, consulta externa: apresenta informação **sem** cálculo, apenas recuperando e exibindo."
+      ]
+    },
+    {
+      "id": "c4",
+      "tipo": "pegadinha",
+      "rotulo": "A distinção que mais cai",
+      "titulo": "Teve cálculo é Saída. Só buscou e mostrou é Consulta",
+      "texto": "**S de Soma, Saída Externa. C de Copia e mostra, Consulta Externa.** Relatório com total, média, percentual ou qualquer dado derivado é saída. Listagem que apenas busca e exibe o que já está armazenado é consulta. Oito em cada dez questões de APF giram nessa única diferença."
+    },
+    {
+      "id": "c5",
+      "tipo": "numeros",
+      "rotulo": "Complexidade e ajuste",
+      "titulo": "Os pares e os 14 fatores",
+      "itens": [
+        "Nas **funções de dados** (ALI e AIE), a complexidade sai de **TD, tipos de dados**, com **TR, tipos de registro**.",
+        "Nas **funções de transação** (EE, SE, CE), sai de **TD** com **AR, arquivos referenciados**.",
+        "**Registro anda com Dados. Arquivo Referenciado anda com Transação.**",
+        "O fator de ajuste usa **14 características gerais do sistema** e produz multiplicador entre **0,65 e 1,35**. Confere pela simetria: 0,65 mais 1,35 dá 2, logo é simétrico em torno de 1.",
+        "A contagem ajustada caiu em desuso em boa parte das métricas atuais, mas continua sendo cobrada."
+      ]
+    }
+  ],
+  "gatilhos": [
+    { "enunciado": "\"nível 0, incompleto\"", "gatilho": "nível 0", "abre": "**CMMI 2.0.** A versão antiga ia de 1 a 5." },
+    { "enunciado": "\"Fazer, Gerenciar, Habilitar e Melhorar\"", "gatilho": "as quatro", "abre": "**Categorias do CMMI 2.0.**" },
+    { "enunciado": "\"sete níveis de maturidade\"", "gatilho": "sete", "abre": "**MPS.BR**, de G até A. CMMI tem 5, ou 6 contando o 0." },
+    { "enunciado": "\"dado mantido por outra aplicação e apenas referenciado\"", "gatilho": "apenas referenciado", "abre": "**AIE.** Mantido dentro é **ALI**." },
+    { "enunciado": "\"apresenta informação sem processamento ou dado derivado\"", "gatilho": "sem processamento", "abre": "**Consulta externa.** Com cálculo é **saída**." },
+    { "enunciado": "\"tipos de registro e tipos de dados\"", "gatilho": "tipos de registro", "abre": "Complexidade de **função de dados** (ALI, AIE)." },
+    { "enunciado": "\"fator de ajuste entre 0,65 e 1,35\"", "gatilho": "0,65", "abre": "**14 características gerais do sistema.**" }
+  ],
+  "questoes": [
+    {
+      "id": "qld-q1",
+      "enunciado": "Na representação por estágios do CMMI versão 2.0, os níveis de maturidade vão de",
+      "alternativas": ["1 a 5.", "0 a 5.", "1 a 6.", "0 a 4.", "A a G."],
+      "correta": 1,
+      "explicacao": "**0 a 5**, sendo o nível 0, incompleto, novidade da versão 2.0. Alternativa com 1 a 5 é a versão anterior, e a E é o MPS.BR.",
+      "card": "c1"
+    },
+    {
+      "id": "qld-q2",
+      "enunciado": "As categorias de áreas de prática do CMMI 2.0 são",
+      "alternativas": [
+        "Fazer, Gerenciar, Habilitar e Melhorar.",
+        "Planejar, Executar, Verificar e Agir.",
+        "Iniciar, Desenvolver, Entregar e Sustentar.",
+        "Definir, Medir, Analisar e Controlar.",
+        "Governar, Construir, Operar e Monitorar."
+      ],
+      "correta": 0,
+      "explicacao": "São essas quatro. A alternativa B é o ciclo PDCA e a D é o DMAIC do Seis Sigma, duas iscas de modelos vizinhos.",
+      "card": "c1"
+    },
+    {
+      "id": "qld-q3",
+      "enunciado": "No MPS.BR, os níveis de maturidade são identificados",
+      "alternativas": [
+        "por números de 1 a 5, sendo 5 o mais maduro.",
+        "por letras de G a A, sendo A o mais maduro.",
+        "por letras de A a G, sendo G o mais maduro.",
+        "por números de 0 a 5, iguais aos do CMMI.",
+        "por estrelas, de uma a cinco."
+      ],
+      "correta": 1,
+      "explicacao": "**G é o chão, A é o topo.** São sete degraus, porque o modelo partiu os níveis 2 e 3 do CMMI em pedaços menores, mais acessíveis à empresa pequena.",
+      "card": "c2"
+    },
+    {
+      "id": "qld-q4",
+      "enunciado": "Um grupo de dados logicamente relacionado, mantido por outra aplicação e apenas referenciado pela aplicação em contagem, classifica-se como",
+      "alternativas": [
+        "arquivo lógico interno.",
+        "arquivo de interface externa.",
+        "entrada externa.",
+        "saída externa.",
+        "consulta externa."
+      ],
+      "correta": 1,
+      "explicacao": "**AIE é do vizinho: você só olha.** O que a própria aplicação mantém é **ALI**, e a diferença entre os dois é quem é dono do dado, não onde ele está fisicamente.",
+      "card": "c3"
+    },
+    {
+      "id": "qld-q5",
+      "enunciado": "Um relatório que lista os processos de uma vara e apresenta, ao final, o total e o tempo médio de tramitação, classifica-se, na análise de pontos de função, como",
+      "alternativas": [
+        "consulta externa, pois apenas recupera dados armazenados.",
+        "saída externa, pois apresenta dados derivados de processamento.",
+        "entrada externa, pois o usuário informa o filtro da vara.",
+        "arquivo lógico interno, por envolver dados mantidos pela aplicação.",
+        "arquivo de interface externa, por consultar base de outro sistema."
+      ],
+      "correta": 1,
+      "explicacao": "**Teve cálculo, é Saída.** Total e média são dados derivados. Se o relatório apenas listasse os processos como estão armazenados, aí sim seria consulta.",
+      "card": "c4"
+    },
+    {
+      "id": "qld-q6",
+      "enunciado": "A complexidade funcional de uma entrada externa é determinada a partir de",
+      "alternativas": [
+        "tipos de dados e tipos de registro.",
+        "tipos de dados e arquivos referenciados.",
+        "arquivos referenciados e tipos de registro.",
+        "pontos de função não ajustados e fator de ajuste.",
+        "número de linhas de código e complexidade ciclomática."
+      ],
+      "correta": 1,
+      "explicacao": "**Transação anda com arquivo referenciado.** Tipos de registro são das funções de dados, ALI e AIE, e trocar os pares é o erro mais comum da contagem.",
+      "card": "c5"
+    },
+    {
+      "id": "qld-q7",
+      "enunciado": "O fator de ajuste da análise de pontos de função resulta da avaliação de",
+      "alternativas": [
+        "5 funções, variando de 0,5 a 1,5.",
+        "14 características gerais do sistema, variando de 0,65 a 1,35.",
+        "10 características, variando de 0,8 a 1,2.",
+        "7 práticas, variando de 0,7 a 1,3.",
+        "21 requisitos não funcionais, sem limite definido."
+      ],
+      "correta": 1,
+      "explicacao": "**14 características, multiplicador de 0,65 a 1,35.** A simetria em torno de 1 serve de conferência: os dois extremos somam exatamente 2.",
+      "card": "c5"
+    },
+    {
+      "id": "qld-q8",
+      "enunciado": "Sobre a relação entre CMMI e MPS.BR, é correto afirmar que",
+      "alternativas": [
+        "o MPS.BR substitui o CMMI no Brasil por força de lei.",
+        "o MPS.BR apresenta escala com mais níveis, desdobrando faixas do CMMI em degraus menores.",
+        "o MPS.BR possui menos níveis, por ser modelo simplificado.",
+        "os dois modelos usam escalas idênticas, variando apenas o idioma.",
+        "o CMMI aplica-se a software e o MPS.BR, exclusivamente a hardware."
+      ],
+      "correta": 1,
+      "explicacao": "**Sete contra cinco.** Degrau menor significa avaliação mais frequente e custo distribuído, o que era justamente a proposta: viabilizar a adesão de empresa pequena.",
+      "card": "c2"
+    },
+    {
+      "id": "qld-q9",
+      "enunciado": "Processo executado e que atinge seus objetivos, mas cuja realização não está padronizada na organização, corresponde, no CMMI, ao nível",
+      "alternativas": ["0.", "1.", "2.", "3.", "4."],
+      "correta": 2,
+      "explicacao": "**Nível 2, gerenciado.** No nível 3 o processo passa a ser o da organização, derivado de um padrão, e não o jeito de cada equipe.",
+      "card": "c1"
+    },
+    {
+      "id": "qld-q10",
+      "enunciado": "Uma tela em que o usuário cadastra uma nova petição, alterando os dados mantidos pela aplicação, caracteriza",
+      "alternativas": [
+        "entrada externa.",
+        "saída externa.",
+        "consulta externa.",
+        "arquivo lógico interno.",
+        "arquivo de interface externa."
+      ],
+      "correta": 0,
+      "explicacao": "**Entrada externa**: dado que entra e altera o conteúdo mantido pela aplicação. O arquivo lógico interno é o grupo de dados em si, não a transação que o altera.",
+      "card": "c3"
+    },
+    {
+      "id": "qld-q11",
+      "enunciado": "Em um contrato de desenvolvimento remunerado exclusivamente por pontos de função entregues, a atividade que NÃO gera remuneração direta ao fornecedor é",
+      "alternativas": [
+        "a criação de novo relatório gerencial.",
+        "a inclusão de nova tela de cadastro.",
+        "a refatoração de código existente sem alteração funcional.",
+        "a criação de nova consulta externa.",
+        "a inclusão de novo arquivo lógico interno."
+      ],
+      "correta": 2,
+      "explicacao": "**Refatoração não conta ponto nenhum.** Daí a tese do tema: a métrica define o produto, e um contrato que só paga função nova compra exatamente isso, inclusive a função que ninguém pediu.",
+      "card": "c4"
+    },
+    {
+      "id": "qld-q12",
+      "enunciado": "A categoria do CMMI 2.0 que abriga a área de prática voltada a sustentar o hábito e a persistência das melhorias implantadas é",
+      "alternativas": ["Fazer.", "Gerenciar.", "Habilitar.", "Melhorar.", "Governar."],
+      "correta": 3,
+      "explicacao": "**Melhorar.** O modelo tem uma área de prática dedicada a não desistir, o que diz mais sobre a história real dos programas de melhoria do que qualquer manual.",
+      "card": "c1"
+    }
+  ]
+}

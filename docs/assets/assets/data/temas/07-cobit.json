@@ -1,0 +1,234 @@
+{
+  "id": "cobit",
+  "numero": 7,
+  "titulo": "COBIT 2019",
+  "bloco": "especificas",
+  "peso": 2,
+  "aula": "Aula 06",
+  "analogia": {
+    "titulo": "Ele avisou, botou, deu e mediu.",
+    "texto": "Os cinco domínios na ordem: **EDM** avisou, ou seja, governa. **APO** botou no papel, planeja. **BAI** botou para fazer, constrói. **DSS** deu, opera. **MEA** mediu. E os números vêm pela camisa do time: **EDM 5** o volante que manda, **APO 14** o Cruyff que planejava o jogo antes de a bola rolar, **BAI 11** o time inteiro em campo construindo, **DSS 6** o lateral que corre os noventa minutos, **MEA 4** o zagueiro que só confere e corta. Somando: **40 objetivos**. Se esquecer um número, recupera pela soma."
+  },
+  "cards": [
+    {
+      "id": "c1",
+      "tipo": "numeros",
+      "rotulo": "Os domínios",
+      "titulo": "5, 14, 11, 6, 4 e o total 40",
+      "itens": [
+        "**EDM**, Evaluate, Direct and Monitor: **5 objetivos**. É o único domínio de **governança**.",
+        "**APO**, Align, Plan and Organise: **14**.",
+        "**BAI**, Build, Acquire and Implement: **11**.",
+        "**DSS**, Deliver, Service and Support: **6**.",
+        "**MEA**, Monitor, Evaluate and Assess: **4**.",
+        "Os quatro últimos formam a **gestão**. A separação governança e gestão é o coração do modelo."
+      ]
+    },
+    {
+      "id": "c2",
+      "tipo": "numeros",
+      "rotulo": "Princípios",
+      "titulo": "6 sobre a sua casa, 3 sobre o próprio COBIT",
+      "texto": "São **6 princípios do sistema de governança** e **3 princípios da estrutura de governança**. Seis para fora, três para dentro.",
+      "itens": [
+        "Os 6: **prover valor às partes interessadas**; **abordagem holística**; **sistema de governança dinâmico**; **governança distinta da gestão**; **adaptado às necessidades da empresa**; **sistema de governança de ponta a ponta**.",
+        "O quarto é o que mais cai: **governança é distinta da gestão**. São funções diferentes, com atividades e estruturas diferentes.",
+        "Os 3 da estrutura: baseada em **modelo conceitual**, **aberta e flexível**, e **alinhada a padrões relevantes**. Esses três falam do COBIT sobre si mesmo."
+      ]
+    },
+    {
+      "id": "c3",
+      "tipo": "numeros",
+      "rotulo": "Componentes",
+      "titulo": "7 componentes: 1 que faz, 3 de gente, 3 de recurso",
+      "itens": [
+        "O que faz: **processos**.",
+        "De gente: **estruturas organizacionais**, **pessoas, habilidades e competências**, e **cultura, ética e comportamento**.",
+        "De recurso: **políticas e procedimentos**, **informação**, e **serviços, infraestrutura e aplicativos**.",
+        "A questão clássica pergunta se processo é o único componente. **Não é**: implantar COBIT mexendo só em processo e ignorando cultura é o modo mais comum de fracassar com a documentação em dia."
+      ]
+    },
+    {
+      "id": "c4",
+      "tipo": "numeros",
+      "rotulo": "Fatores de design",
+      "titulo": "11 fatores, em 2 + 4 + 4 + 1",
+      "itens": [
+        "**2** do que a casa quer: estratégia da empresa e metas corporativas.",
+        "**4** do que pode machucá-la: perfil de risco, questões relacionadas à TI, cenário de ameaças e requisitos de conformidade.",
+        "**4** de como ela usa tecnologia: papel da TI, modelo de fornecimento, estratégia de fornecimento e métodos de implementação de TI.",
+        "**1** de tamanho: o porte da empresa.",
+        "Os fatores existem para **customizar** o sistema de governança. COBIT não é lista pronta de controle para aplicar igual em todo lugar."
+      ]
+    },
+    {
+      "id": "c5",
+      "tipo": "pegadinha",
+      "rotulo": "Capacidade e maturidade",
+      "titulo": "Capacidade é por processo, maturidade é da área inteira",
+      "itens": [
+        "A escala de capacidade vai de **0 a 5**: 0 incompleto, 1 inicial, 2 gerenciado, 3 definido, 4 quantitativo, 5 otimizante.",
+        "A fronteira cobrada é **2 para 3**: no nível 2 o processo funciona, mas do jeito de quem faz; no 3 ele é padronizado, do jeito da organização.",
+        "**Capacidade mede um processo. Maturidade mede uma área de foco inteira**, e só se atinge quando todos os processos daquela área alcançam o nível."
+      ]
+    },
+    {
+      "id": "c6",
+      "tipo": "mecanismo",
+      "rotulo": "Papel da TI",
+      "titulo": "Os quatro arquétipos",
+      "texto": "O fator de design do papel da TI prevê quatro posições: **suporte**, **fábrica**, **reviravolta** e **estratégico**.",
+      "itens": [
+        "**Suporte**: TI não é crítica para a operação nem para a inovação.",
+        "**Fábrica**: a operação para se a TI parar, mas a TI não muda o negócio.",
+        "**Reviravolta**: a TI ainda não é crítica para operar, mas é a aposta de transformação.",
+        "**Estratégico**: crítica nas duas dimensões.",
+        "No tribunal, o discurso é estratégico e o orçamento é fábrica. Saber nomear esse descompasso é o que o fator de design serve para fazer."
+      ]
+    }
+  ],
+  "gatilhos": [
+    { "enunciado": "\"avaliar, dirigir e monitorar\"", "gatilho": "os três verbos", "abre": "Domínio **EDM**, o único de governança, com **5 objetivos**." },
+    { "enunciado": "\"quantos objetivos de governança e gestão\"", "gatilho": "quantos", "abre": "**40.** 5 + 14 + 11 + 6 + 4." },
+    { "enunciado": "\"governança e gestão são atividades distintas\"", "gatilho": "distintas", "abre": "**Princípio 4** do sistema de governança." },
+    { "enunciado": "\"aberta e flexível\"", "gatilho": "aberta", "abre": "É princípio **da estrutura**, não do sistema. São os 3 que falam do próprio COBIT." },
+    { "enunciado": "\"cultura, ética e comportamento\"", "gatilho": "cultura", "abre": "É **componente** do sistema de governança, um dos 7." },
+    { "enunciado": "\"perfil de risco, cenário de ameaças, porte da empresa\"", "gatilho": "a mistura", "abre": "**Fatores de design**, 11 no total." },
+    { "enunciado": "\"processo padronizado em toda a organização\"", "gatilho": "padronizado", "abre": "Capacidade **nível 3**. No 2 ele funciona, mas do jeito de cada um." },
+    { "enunciado": "\"a área de foco atingiu o nível\"", "gatilho": "área de foco", "abre": "**Maturidade.** Processo isolado é **capacidade**." }
+  ],
+  "questoes": [
+    {
+      "id": "cob-q1",
+      "enunciado": "No COBIT 2019, o domínio responsável pelos objetivos de governança é",
+      "alternativas": ["APO.", "BAI.", "DSS.", "EDM.", "MEA."],
+      "correta": 3,
+      "explicacao": "**EDM**, de avaliar, dirigir e monitorar. Os outros quatro são de gestão, e essa separação é o eixo do modelo inteiro.",
+      "card": "c1"
+    },
+    {
+      "id": "cob-q2",
+      "enunciado": "O número total de objetivos de governança e gestão previstos no COBIT 2019 é",
+      "alternativas": ["34.", "37.", "40.", "45.", "49."],
+      "correta": 2,
+      "explicacao": "**40.** O 34 é das práticas do ITIL 4 e o 49 é dos processos do PMBOK 6, então as três bancas adoram misturar esses números na mesma prova.",
+      "card": "c1"
+    },
+    {
+      "id": "cob-q3",
+      "enunciado": "Assinale a alternativa que apresenta corretamente a quantidade de objetivos do domínio APO.",
+      "alternativas": ["5.", "6.", "11.", "14.", "4."],
+      "correta": 3,
+      "explicacao": "**APO tem 14.** EDM 5, BAI 11, DSS 6, MEA 4. Perdeu um número, recupera pela soma 40.",
+      "card": "c1"
+    },
+    {
+      "id": "cob-q4",
+      "enunciado": "\"Governança é distinta da gestão\" constitui, no COBIT 2019,",
+      "alternativas": [
+        "um princípio do sistema de governança.",
+        "um princípio da estrutura de governança.",
+        "um componente do sistema de governança.",
+        "um fator de design.",
+        "um nível de capacidade."
+      ],
+      "correta": 0,
+      "explicacao": "**Princípio do sistema**, um dos seis. Os três princípios *da estrutura* são os que descrevem o próprio COBIT: modelo conceitual, aberto e flexível, alinhado a padrões.",
+      "card": "c2"
+    },
+    {
+      "id": "cob-q5",
+      "enunciado": "São componentes do sistema de governança do COBIT 2019, EXCETO",
+      "alternativas": [
+        "processos.",
+        "estruturas organizacionais.",
+        "cultura, ética e comportamento.",
+        "serviços, infraestrutura e aplicativos.",
+        "metas corporativas."
+      ],
+      "correta": 4,
+      "explicacao": "**Metas corporativas é fator de design**, não componente. São sete componentes: processos, estruturas, pessoas, cultura, políticas, informação e serviços/infraestrutura/aplicativos.",
+      "card": "c3"
+    },
+    {
+      "id": "cob-q6",
+      "enunciado": "Os fatores de design do COBIT 2019 têm por finalidade",
+      "alternativas": [
+        "estabelecer a ordem obrigatória de implantação dos processos.",
+        "customizar o sistema de governança às características da organização.",
+        "definir os níveis de capacidade de cada processo.",
+        "substituir os componentes nos órgãos públicos.",
+        "certificar a organização em um nível de maturidade."
+      ],
+      "correta": 1,
+      "explicacao": "**Customizar.** É o que diferencia o COBIT 2019 de uma lista de controles: o modelo assume que organizações diferentes precisam de sistemas de governança diferentes.",
+      "card": "c4"
+    },
+    {
+      "id": "cob-q7",
+      "enunciado": "Um processo que é executado e atinge seus objetivos, mas cuja forma de execução varia conforme a pessoa responsável e não está padronizada na organização, situa-se, na escala de capacidade, no nível",
+      "alternativas": ["0.", "1.", "2.", "3.", "4."],
+      "correta": 2,
+      "explicacao": "**Nível 2, gerenciado.** A fronteira do 2 para o 3 é exatamente essa: no 2 funciona do jeito de quem faz, no 3 funciona do jeito da casa.",
+      "card": "c5"
+    },
+    {
+      "id": "cob-q8",
+      "enunciado": "Sobre capacidade e maturidade no COBIT 2019, é correto afirmar que",
+      "alternativas": [
+        "capacidade e maturidade são sinônimos na versão 2019.",
+        "a capacidade é atribuída a processos e a maturidade, a áreas de foco.",
+        "a maturidade é atribuída a processos e a capacidade, à organização inteira.",
+        "a maturidade varia de 0 a 3 e a capacidade, de 1 a 5.",
+        "ambas são certificáveis por entidade acreditada."
+      ],
+      "correta": 1,
+      "explicacao": "**Capacidade é do processo, maturidade é da área de foco.** E a maturidade só sobe quando todos os processos daquela área chegam ao nível, o que torna o indicador muito mais duro do que parece.",
+      "card": "c5"
+    },
+    {
+      "id": "cob-q9",
+      "enunciado": "No fator de design relativo ao papel da TI, a situação em que a operação da organização é interrompida caso a TI pare, embora a TI não seja indutora de inovação, corresponde ao arquétipo",
+      "alternativas": ["suporte.", "fábrica.", "reviravolta.", "estratégico.", "transformacional."],
+      "correta": 1,
+      "explicacao": "**Fábrica.** Crítica para operar, irrelevante para inovar. É a posição real da TI na maioria dos tribunais, mesmo quando o discurso diz estratégico.",
+      "card": "c6"
+    },
+    {
+      "id": "cob-q10",
+      "enunciado": "O domínio do COBIT 2019 voltado à construção, aquisição e implementação de soluções é",
+      "alternativas": ["APO.", "BAI.", "DSS.", "MEA.", "EDM."],
+      "correta": 1,
+      "explicacao": "**BAI**, Build, Acquire and Implement. APO planeja e organiza, DSS entrega e suporta, MEA monitora e avalia.",
+      "card": "c1"
+    },
+    {
+      "id": "cob-q11",
+      "enunciado": "A abordagem holística, prevista entre os princípios do COBIT 2019, significa que",
+      "alternativas": [
+        "o sistema de governança deve ser construído a partir de componentes de vários tipos, que trabalham de forma integrada.",
+        "todos os processos devem atingir o nível 5 de capacidade.",
+        "a governança deve abranger apenas a área de tecnologia da informação.",
+        "o modelo deve ser adotado integralmente, sem customização.",
+        "as decisões devem ser tomadas exclusivamente pela alta administração."
+      ],
+      "correta": 0,
+      "explicacao": "**Vários componentes trabalhando juntos.** A alternativa D contradiz outro princípio, o de adaptação às necessidades da empresa, e por isso não poderia estar certa de qualquer forma.",
+      "card": "c2"
+    },
+    {
+      "id": "cob-q12",
+      "enunciado": "Dentre os objetivos do domínio DSS, encontra-se tipicamente",
+      "alternativas": [
+        "gerenciar a estratégia.",
+        "gerenciar incidentes e requisições de serviço.",
+        "garantir a definição e a manutenção do modelo de governança.",
+        "monitorar o desempenho e a conformidade.",
+        "gerenciar programas e projetos."
+      ],
+      "correta": 1,
+      "explicacao": "**DSS é a operação do dia a dia**, onde moram incidentes, requisições, problemas e continuidade. Estratégia é APO, governança é EDM, monitoramento é MEA, projetos é BAI.",
+      "card": "c1"
+    }
+  ]
+}

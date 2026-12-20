@@ -1,0 +1,219 @@
+{
+  "id": "planejamento",
+  "numero": 6,
+  "titulo": "PEI, PETI, PDTI, BSC e indicadores",
+  "bloco": "especificas",
+  "peso": 2,
+  "aula": "Aula 05",
+  "analogia": {
+    "titulo": "PETI promete, PDTI paga.",
+    "texto": "O **PDTI dura o mesmo que o presidente do tribunal: dois anos**. O **PETI dura quatro ou cinco**, ou seja, sobrevive a duas presidências que não o escreveram e não o querem. É daí que vem toda a disfunção do planejamento no Judiciário: o documento que define o rumo tem mandato maior que o de quem executa, e o documento que executa morre antes de o rumo chegar."
+  },
+  "cards": [
+    {
+      "id": "c1",
+      "tipo": "mecanismo",
+      "rotulo": "A pilha de planos",
+      "titulo": "PEI em cima, PETI no meio, PDTI embaixo",
+      "itens": [
+        "**PEI**, o plano estratégico institucional: o que o órgão quer ser. Não é de TI.",
+        "**PETI**, o plano estratégico de TI: o rumo da tecnologia, derivado do PEI, horizonte de 4 a 5 anos.",
+        "**PDTI**, o plano diretor: o cronograma, as ações, os projetos e o orçamento, em geral 2 anos.",
+        "A ordem de derivação é sempre de cima para baixo. **PDTI que não deriva de PETI, e PETI que não deriva de PEI, é lista de desejos da TI.**"
+      ]
+    },
+    {
+      "id": "c2",
+      "tipo": "mecanismo",
+      "rotulo": "BSC",
+      "titulo": "Aprende, processa, atende, fatura",
+      "texto": "As quatro perspectivas do Balanced Scorecard, lidas de baixo para cima, que é a ordem da causa: **aprendizado e crescimento → processos internos → cliente → financeiro**. Quem aprende melhora o processo, quem melhora o processo atende melhor, quem atende melhor fatura.",
+      "itens": [
+        "**No setor público a pirâmide inverte: o cidadão sobe para o topo e o financeiro desce.** O motivo é lógico: se o dinheiro ficar no topo, o tribunal perfeito é o tribunal fechado, porque processo não julgado não custa nada."
+      ]
+    },
+    {
+      "id": "c3",
+      "tipo": "pegadinha",
+      "rotulo": "Indicadores",
+      "titulo": "Lagging confirma, leading antecipa",
+      "itens": [
+        "**Indicador de resultado, lagging**: mede o que já aconteceu. Taxa de congestionamento do acervo, por exemplo. Confiável e tarde demais.",
+        "**Indicador de tendência, leading**: mede o que ainda pode mudar o resultado. Horas de treinamento, backlog de chamados, cobertura de testes.",
+        "**KGI** é de objetivo e vem depois. **KPI** é de desempenho e corre durante. O KPI é o único em que ainda dá para interferir.",
+        "Um bom painel tem os dois. Painel só de lagging é necrotério: diz com precisão de quê o paciente morreu."
+      ]
+    },
+    {
+      "id": "c4",
+      "tipo": "numeros",
+      "rotulo": "OKR",
+      "titulo": "O alvo é 60 a 70%, e não pode valer dinheiro",
+      "itens": [
+        "**Objective** é qualitativo e inspirador. **Key Results** são quantitativos e verificáveis, em geral de 3 a 5 por objetivo.",
+        "O acerto esperado é de **60 a 70%**. Bater 100% com frequência significa que a meta estava fácil, não que o time foi bom.",
+        "**OKR não deve estar vinculado a bônus ou avaliação de desempenho.** Se bater OKR virar dinheiro, todo mundo passa a propor meta fácil, e o instrumento morre no primeiro ciclo.",
+        "Ciclo curto, em regra trimestral, com revisão. Meta anual imutável não é OKR."
+      ]
+    },
+    {
+      "id": "c5",
+      "tipo": "mecanismo",
+      "rotulo": "Governança e gestão",
+      "titulo": "Avaliar, dirigir e monitorar é governança",
+      "texto": "**Governança avalia, dirige e monitora. Gestão planeja, constrói, executa e monitora.** Quem define o rumo não é quem executa, e essa separação é o que a norma chama de governança. No tribunal, ela costuma dormir junta: o mesmo juiz auxiliar dirige e executa, o que é exatamente o que a separação existe para impedir."
+    }
+  ],
+  "gatilhos": [
+    { "enunciado": "\"plano com horizonte de dois anos, com ações, projetos e orçamento\"", "gatilho": "ações e orçamento", "abre": "**PDTI.** Estratégico e longo é **PETI**." },
+    { "enunciado": "\"perspectiva de aprendizado e crescimento na base\"", "gatilho": "na base", "abre": "**BSC**. E no setor público o **cidadão sobe ao topo**." },
+    { "enunciado": "\"indicador que permite agir antes do resultado\"", "gatilho": "antes", "abre": "**Leading**, de tendência. O que confirma depois é **lagging**." },
+    { "enunciado": "\"resultados-chave vinculados à remuneração variável\"", "gatilho": "vinculados", "abre": "**Contraria o método do OKR.** Meta com bônus vira meta fácil." },
+    { "enunciado": "\"avaliar, dirigir e monitorar\"", "gatilho": "os três verbos", "abre": "**Governança**, e no COBIT é o domínio **EDM**." },
+    { "enunciado": "\"atingimento integral de todos os resultados-chave\"", "gatilho": "integral", "abre": "No OKR, sinal de meta fácil. O esperado é **60 a 70%**." }
+  ],
+  "questoes": [
+    {
+      "id": "pln-q1",
+      "enunciado": "Em relação aos instrumentos de planejamento de tecnologia da informação, é correto afirmar que",
+      "alternativas": [
+        "o PDTI define o rumo estratégico e o PETI detalha o cronograma de execução.",
+        "o PETI estabelece a estratégia de TI alinhada ao plano institucional, e o PDTI detalha ações, projetos e orçamento em horizonte mais curto.",
+        "ambos possuem o mesmo horizonte temporal e conteúdo, variando apenas a nomenclatura entre órgãos.",
+        "o PDTI é elaborado antes do PEI, por ser o documento mais operacional.",
+        "o PETI é dispensável quando existe PDTI aprovado."
+      ],
+      "correta": 1,
+      "explicacao": "**PETI é o rumo, PDTI é o cronograma.** A inversão da alternativa A é a pegadinha padrão, e ela funciona porque as siglas são parecidas demais.",
+      "card": "c1"
+    },
+    {
+      "id": "pln-q2",
+      "enunciado": "No Balanced Scorecard clássico, a perspectiva que se situa na base da relação de causa e efeito é a de",
+      "alternativas": ["financeiro.", "cliente.", "processos internos.", "aprendizado e crescimento.", "governança."],
+      "correta": 3,
+      "explicacao": "**Aprendizado e crescimento.** É a base porque é a causa: sem gente capacitada e sistema, não há processo bom; sem processo bom, não há cliente satisfeito.",
+      "card": "c2"
+    },
+    {
+      "id": "pln-q3",
+      "enunciado": "Ao aplicar o BSC em órgão público, a adaptação usualmente proposta consiste em",
+      "alternativas": [
+        "eliminar a perspectiva de processos internos.",
+        "posicionar a perspectiva do cidadão ou da sociedade no topo, deslocando a financeira para baixo.",
+        "manter a perspectiva financeira no topo, por força da Lei de Responsabilidade Fiscal.",
+        "substituir todas as perspectivas por indicadores do CNJ.",
+        "adotar apenas duas perspectivas, financeira e de processos."
+      ],
+      "correta": 1,
+      "explicacao": "**O cidadão sobe.** Se o financeiro fica no topo, o órgão ótimo é o que não presta serviço nenhum, que é a conclusão absurda que denuncia o erro do modelo.",
+      "card": "c2"
+    },
+    {
+      "id": "pln-q4",
+      "enunciado": "Um gestor acompanha, além da taxa de resolução de chamados no prazo, o número de horas de treinamento da equipe e o tamanho da fila de chamados em aberto. Esses dois últimos são exemplos de indicadores",
+      "alternativas": [
+        "de resultado, por medirem efeitos já consumados.",
+        "de tendência, por anteciparem o desempenho futuro.",
+        "de conformidade, por verificarem aderência normativa.",
+        "de eficiência econômica, por relacionarem custo e produto.",
+        "de maturidade, por posicionarem o processo em uma escala."
+      ],
+      "correta": 1,
+      "explicacao": "**Leading, de tendência.** Eles medem o que ainda está em curso, e por isso ainda dá para agir. O indicador de resultado só confirma.",
+      "card": "c3"
+    },
+    {
+      "id": "pln-q5",
+      "enunciado": "Sobre a distinção entre KGI e KPI, é correto afirmar que",
+      "alternativas": [
+        "o KGI mede o alcance do objetivo, aferido ao final, e o KPI mede o desempenho ao longo do processo.",
+        "o KPI mede o alcance do objetivo e o KGI mede o desempenho do processo.",
+        "são sinônimos adotados por metodologias distintas.",
+        "o KGI é exclusivo do setor privado.",
+        "o KPI só pode ser financeiro."
+      ],
+      "correta": 0,
+      "explicacao": "**KGI é de objetivo e vem depois. KPI é de desempenho e corre durante.** Confundir os dois é confundir o diagnóstico com o monitor ligado durante a cirurgia.",
+      "card": "c3"
+    },
+    {
+      "id": "pln-q6",
+      "enunciado": "No método OKR, o percentual de atingimento considerado saudável para resultados-chave ambiciosos situa-se em torno de",
+      "alternativas": ["30%.", "50%.", "60% a 70%.", "85%.", "100%."],
+      "correta": 2,
+      "explicacao": "**60 a 70%.** O método parte da premissa de que meta sempre batida é meta mal calibrada, o que só faz sentido porque o OKR não está vinculado a bônus.",
+      "card": "c4"
+    },
+    {
+      "id": "pln-q7",
+      "enunciado": "Sobre a relação entre OKR e remuneração, a prática recomendada pelo método é",
+      "alternativas": [
+        "vincular diretamente o atingimento dos resultados-chave à remuneração variável, para aumentar o engajamento.",
+        "não vincular o atingimento à remuneração variável, para evitar a definição de metas conservadoras.",
+        "vincular apenas os objetivos, nunca os resultados-chave.",
+        "vincular somente em ciclos anuais.",
+        "vincular à avaliação de desempenho individual, mas não ao bônus."
+      ],
+      "correta": 1,
+      "explicacao": "**Não vincular.** O momento em que a meta vira dinheiro é o momento em que todo time passa a propor a meta que sabe bater, e o instrumento inteiro perde a função.",
+      "card": "c4"
+    },
+    {
+      "id": "pln-q8",
+      "enunciado": "Os verbos que caracterizam a função de governança, em contraposição à de gestão, são",
+      "alternativas": [
+        "planejar, construir e executar.",
+        "avaliar, dirigir e monitorar.",
+        "identificar, analisar e tratar.",
+        "controlar, corrigir e sancionar.",
+        "orçar, licitar e contratar."
+      ],
+      "correta": 1,
+      "explicacao": "**Avaliar, dirigir e monitorar.** É a tríade que dá nome ao domínio EDM do COBIT, e a alternativa A é justamente a gestão.",
+      "card": "c5"
+    },
+    {
+      "id": "pln-q9",
+      "enunciado": "A relação hierárquica correta entre os instrumentos de planejamento é",
+      "alternativas": [
+        "PDTI → PETI → PEI.",
+        "PEI → PETI → PDTI.",
+        "PETI → PEI → PDTI.",
+        "PEI → PDTI → PETI.",
+        "não há relação hierárquica entre eles."
+      ],
+      "correta": 1,
+      "explicacao": "Do institucional para o operacional. **PDTI que não deriva de PETI é lista de compras da TI** com aparência de planejamento.",
+      "card": "c1"
+    },
+    {
+      "id": "pln-q10",
+      "enunciado": "Um tribunal define como objetivo \"tornar o atendimento ao jurisdicionado referência nacional\" e, para ele, três resultados mensuráveis com prazo trimestral. Essa estrutura corresponde a",
+      "alternativas": [
+        "um Balanced Scorecard de uma só perspectiva.",
+        "um conjunto de objetivo e resultados-chave, no formato OKR.",
+        "um plano diretor de TI.",
+        "um acordo de nível de serviço.",
+        "uma matriz de riscos."
+      ],
+      "correta": 1,
+      "explicacao": "**Objetivo qualitativo mais resultados mensuráveis em ciclo curto é OKR.** O que separa OKR de meta comum é o ciclo de revisão e a ambição calibrada.",
+      "card": "c4"
+    },
+    {
+      "id": "pln-q11",
+      "enunciado": "Considerando os horizontes temporais usuais, a vinculação do PDTI ao período de gestão da presidência do tribunal produz como principal efeito",
+      "alternativas": [
+        "o alinhamento automático com o plano estratégico institucional.",
+        "a descontinuidade de iniciativas de longo prazo, já que o plano operacional se encerra antes da estratégia que o originou.",
+        "a dispensa de revisão periódica do plano.",
+        "a vedação de contratos plurianuais de TI.",
+        "a obrigatoriedade de aprovação do plano pelo CNJ."
+      ],
+      "correta": 1,
+      "explicacao": "**Descontinuidade.** O plano que executa vale dois anos; o que define o rumo vale quatro ou cinco. A iniciativa que atravessa uma troca de presidência depende de alguém querer terminar obra alheia.",
+      "card": "c1"
+    }
+  ]
+}

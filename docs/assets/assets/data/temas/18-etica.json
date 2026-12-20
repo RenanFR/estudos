@@ -1,0 +1,234 @@
+{
+  "id": "etica",
+  "numero": 18,
+  "titulo": "Ética e as leis 8.112, 8.429, 12.846 e 9.784",
+  "bloco": "gerais",
+  "peso": 1,
+  "aula": "Aula 17",
+  "analogia": {
+    "titulo": "A 8.429 virou lei de dolo em 2021.",
+    "texto": "A alteração de 2021 exigiu **dolo específico** para a improbidade. Na prática, o gestor que errou por incompetência deixou de responder por improbidade, e isso inverteu a resposta de dezenas de questões antigas. **Material velho sobre improbidade culposa está errado hoje.** O art. 10, que antes admitia modalidade culposa, passou a exigir dolo como os demais."
+  },
+  "cards": [
+    {
+      "id": "c1",
+      "tipo": "numeros",
+      "rotulo": "Lei 8.112",
+      "titulo": "Os deveres, as proibições e as penalidades",
+      "itens": [
+        "**Penalidades**: advertência, suspensão (até 90 dias), demissão, cassação de aposentadoria ou disponibilidade, destituição de cargo em comissão e destituição de função comissionada.",
+        "Advertência prescreve em **180 dias**, suspensão em **2 anos**, demissão e cassação em **5 anos**.",
+        "A **advertência** é por escrito, para violação de dever e proibições mais leves. A reincidência de falta punida com advertência leva à **suspensão**.",
+        "**Proibições que mais caem**: valer-se do cargo para proveito pessoal; **participar de gerência ou administração de sociedade privada**, salvo como acionista, cotista ou comanditário; receber propina, comissão ou vantagem; e **atuar como procurador junto a repartições públicas**.",
+        "Quem é sócio sem administrar não viola o inciso X; quem administra, viola."
+      ]
+    },
+    {
+      "id": "c2",
+      "tipo": "numeros",
+      "rotulo": "Lei 8.429",
+      "titulo": "Três espécies, e agora só com dolo",
+      "itens": [
+        "**Art. 9º**: enriquecimento ilícito. **Art. 10**: dano ao erário. **Art. 11**: violação de princípios, hoje com rol taxativo.",
+        "**Desde a Lei 14.230/2021, todas exigem dolo.** A culpa grave não basta mais.",
+        "A ação é de natureza **civil**, não penal, e não exclui as sanções penais e administrativas pelo mesmo fato.",
+        "Sanções típicas: perda dos bens acrescidos ilicitamente, ressarcimento integral, perda da função, **suspensão dos direitos políticos**, multa e proibição de contratar com o poder público.",
+        "**Particular pode responder** quando induz, concorre ou se beneficia, mas não existe improbidade praticada só por particular: precisa do agente público."
+      ]
+    },
+    {
+      "id": "c3",
+      "tipo": "mecanismo",
+      "rotulo": "Lei 12.846",
+      "titulo": "A anticorrupção é da empresa, e é objetiva",
+      "itens": [
+        "Responsabiliza a **pessoa jurídica**, de forma **objetiva**, nas esferas administrativa e civil. Não se discute culpa da empresa.",
+        "A responsabilidade da pessoa jurídica **não exclui** a responsabilidade individual de dirigentes e administradores, essa sim dependente de culpabilidade.",
+        "**Acordo de leniência** reduz a multa e pode isentar de algumas sanções, mas **não afasta o dever de reparar integralmente o dano**.",
+        "O **programa de integridade**, o compliance, é atenuante na dosimetria. Ter programa de papel, que ninguém aplica, não conta."
+      ]
+    },
+    {
+      "id": "c4",
+      "tipo": "numeros",
+      "rotulo": "Lei 9.784",
+      "titulo": "Os prazos que caem",
+      "itens": [
+        "Decisão: a administração tem **30 dias** para decidir, prorrogáveis por igual período mediante justificativa, uma vez concluída a instrução.",
+        "**Recurso administrativo: 10 dias** para interpor, salvo disposição legal específica, e tramita por até **três instâncias**.",
+        "**Não se exige caução** como condição de admissibilidade do recurso.",
+        "**Anulação de ato do qual decorram efeitos favoráveis: 5 anos**, contados da prática do ato, salvo má-fé.",
+        "Anular é por ilegalidade e tem efeito retroativo. **Revogar** é por conveniência e oportunidade, só atinge ato válido e opera do momento em diante.",
+        "Intimação com antecedência mínima de **3 dias úteis**."
+      ]
+    },
+    {
+      "id": "c5",
+      "tipo": "pegadinha",
+      "rotulo": "O que confunde",
+      "titulo": "Esferas independentes",
+      "texto": "O mesmo fato pode gerar processo **penal, civil e administrativo ao mesmo tempo**, e as instâncias são independentes. A exceção é a absolvição penal por **negativa de autoria ou inexistência do fato**, que repercute nas demais. Absolvição por falta de provas não impede a punição administrativa."
+    }
+  ],
+  "gatilhos": [
+    { "enunciado": "\"ato de improbidade na modalidade culposa\"", "gatilho": "culposa", "abre": "**Não existe mais** desde 2021. Toda improbidade exige **dolo**." },
+    { "enunciado": "\"participar da gerência ou administração de sociedade privada\"", "gatilho": "gerência", "abre": "Proibição da **8.112, art. 117, X**. Ser só cotista é permitido." },
+    { "enunciado": "\"responsabilidade objetiva da pessoa jurídica\"", "gatilho": "objetiva", "abre": "**Lei 12.846.** Dirigente responde subjetivamente." },
+    { "enunciado": "\"o acordo de leniência isenta a empresa de reparar o dano\"", "gatilho": "isenta de reparar", "abre": "**Errado.** A reparação integral permanece." },
+    { "enunciado": "\"prazo de dez dias para recurso administrativo\"", "gatilho": "dez dias", "abre": "**Lei 9.784**, salvo disposição legal específica." },
+    { "enunciado": "\"anular atos de que decorram efeitos favoráveis\"", "gatilho": "efeitos favoráveis", "abre": "**5 anos**, salvo comprovada má-fé." },
+    { "enunciado": "\"absolvido no juízo criminal por falta de provas\"", "gatilho": "falta de provas", "abre": "**Não repercute** no administrativo. Só negativa de autoria ou inexistência do fato." }
+  ],
+  "questoes": [
+    {
+      "id": "eti-q1",
+      "enunciado": "Após a Lei 14.230/2021, o elemento subjetivo exigido para a configuração de ato de improbidade administrativa é",
+      "alternativas": [
+        "a culpa, em qualquer modalidade.",
+        "o dolo, em todas as espécies de ato de improbidade.",
+        "o dolo, salvo nos atos que causam dano ao erário, que admitem culpa.",
+        "a culpa grave, nos atos que violam princípios.",
+        "a responsabilidade objetiva do agente público."
+      ],
+      "correta": 1,
+      "explicacao": "**Dolo em todas.** A modalidade culposa do art. 10 foi eliminada, e isso derrubou a resposta de muita questão antiga sobre o gestor desastrado.",
+      "card": "c2"
+    },
+    {
+      "id": "eti-q2",
+      "enunciado": "Nos termos da Lei 8.112/1990, é vedado ao servidor",
+      "alternativas": [
+        "adquirir cotas de sociedade empresária, na condição de cotista.",
+        "participar da gerência ou administração de sociedade privada, ressalvadas as hipóteses legais.",
+        "exercer atividade remunerada fora do horário de expediente, em qualquer caso.",
+        "manter conta em instituição financeira privada.",
+        "participar de associação de classe."
+      ],
+      "correta": 1,
+      "explicacao": "A proibição alcança **gerir ou administrar**, não ser sócio. A distinção é prática: dono sem poder de administração está do lado permitido da linha.",
+      "card": "c1"
+    },
+    {
+      "id": "eti-q3",
+      "enunciado": "A responsabilidade da pessoa jurídica prevista na Lei 12.846/2013 é",
+      "alternativas": [
+        "subjetiva, dependendo da demonstração de culpa dos dirigentes.",
+        "objetiva, nas esferas administrativa e civil.",
+        "objetiva, inclusive na esfera penal.",
+        "solidária com os servidores públicos envolvidos.",
+        "subsidiária em relação à responsabilidade dos administradores."
+      ],
+      "correta": 1,
+      "explicacao": "**Objetiva, mas não penal**: a lei não criou responsabilidade penal da pessoa jurídica. Dirigentes respondem na medida da culpabilidade de cada um.",
+      "card": "c3"
+    },
+    {
+      "id": "eti-q4",
+      "enunciado": "Sobre o acordo de leniência da Lei 12.846/2013, é correto afirmar que",
+      "alternativas": [
+        "isenta a pessoa jurídica da obrigação de reparar integralmente o dano causado.",
+        "reduz sanções e pode isentar de algumas delas, mas não afasta a obrigação de reparar integralmente o dano.",
+        "só pode ser celebrado após o trânsito em julgado da ação penal.",
+        "exige a confissão dos dirigentes em juízo criminal.",
+        "impede a aplicação de qualquer sanção administrativa."
+      ],
+      "correta": 1,
+      "explicacao": "**Reparar o dano é inegociável.** O acordo compra redução de sanção e publicidade, não quitação do prejuízo.",
+      "card": "c3"
+    },
+    {
+      "id": "eti-q5",
+      "enunciado": "Segundo a Lei 9.784/1999, o prazo para interposição de recurso administrativo, salvo disposição legal específica, é de",
+      "alternativas": ["5 dias.", "10 dias.", "15 dias.", "30 dias.", "60 dias."],
+      "correta": 1,
+      "explicacao": "**10 dias.** E o recurso tramita por até três instâncias, sem exigência de caução, o que a banca às vezes tenta inverter.",
+      "card": "c4"
+    },
+    {
+      "id": "eti-q6",
+      "enunciado": "O prazo decadencial para a administração anular atos administrativos de que decorram efeitos favoráveis para os destinatários, salvo comprovada má-fé, é de",
+      "alternativas": ["2 anos.", "3 anos.", "5 anos.", "10 anos.", "não há prazo, por tratar-se de ato nulo."],
+      "correta": 2,
+      "explicacao": "**5 anos**, contados da prática do ato. A alternativa E repete a velha tese de que ato nulo nunca convalesce, superada pelo próprio art. 54.",
+      "card": "c4"
+    },
+    {
+      "id": "eti-q7",
+      "enunciado": "Sobre anulação e revogação de atos administrativos, é correto afirmar que",
+      "alternativas": [
+        "a anulação decorre de juízo de conveniência e a revogação, de ilegalidade.",
+        "a anulação decorre de ilegalidade e produz efeitos retroativos; a revogação decorre de conveniência e oportunidade e produz efeitos a partir dela.",
+        "ambas produzem efeitos retroativos.",
+        "a revogação pode atingir ato ilegal, desde que favorável ao administrado.",
+        "somente o Poder Judiciário pode anular ato administrativo."
+      ],
+      "correta": 1,
+      "explicacao": "**Anula-se o ilegal, revoga-se o inconveniente.** E a administração pode anular seus próprios atos, o que a alternativa E nega.",
+      "card": "c4"
+    },
+    {
+      "id": "eti-q8",
+      "enunciado": "Servidor absolvido na esfera penal por insuficiência de provas",
+      "alternativas": [
+        "deve necessariamente ser absolvido também no processo administrativo disciplinar.",
+        "pode ser punido administrativamente, dada a independência entre as instâncias.",
+        "tem direito à reintegração automática, se demitido.",
+        "só poderá ser punido se houver nova prova superveniente.",
+        "fica isento de responsabilidade civil."
+      ],
+      "correta": 1,
+      "explicacao": "**Só negativa de autoria ou inexistência do fato repercute.** Falta de provas no crime não diz nada sobre a infração funcional, cujo padrão de prova é outro.",
+      "card": "c5"
+    },
+    {
+      "id": "eti-q9",
+      "enunciado": "São penalidades disciplinares previstas na Lei 8.112/1990",
+      "alternativas": [
+        "advertência, suspensão, demissão, cassação de aposentadoria, destituição de cargo em comissão e destituição de função comissionada.",
+        "advertência, multa, suspensão e demissão.",
+        "suspensão dos direitos políticos, multa civil e proibição de contratar.",
+        "advertência, repreensão, suspensão e exoneração.",
+        "advertência, suspensão e exoneração de ofício."
+      ],
+      "correta": 0,
+      "explicacao": "A alternativa C é da **Lei 8.429**, não da 8.112. E exoneração não é penalidade: é forma de desligamento sem caráter punitivo.",
+      "card": "c1"
+    },
+    {
+      "id": "eti-q10",
+      "enunciado": "Quanto ao particular que não é agente público, a Lei 8.429/1992 estabelece que",
+      "alternativas": [
+        "nunca responde por ato de improbidade.",
+        "responde quando induz ou concorre dolosamente para o ato, ou dele se beneficia, sendo necessária a participação de agente público.",
+        "responde isoladamente, independentemente da participação de agente público.",
+        "responde apenas na esfera penal.",
+        "responde objetivamente, por se tratar de interesse público."
+      ],
+      "correta": 1,
+      "explicacao": "**Não existe improbidade só de particular.** A lei pune a conduta ao redor do agente público, e por isso a participação dele é pressuposto.",
+      "card": "c2"
+    },
+    {
+      "id": "eti-q11",
+      "enunciado": "O prazo prescricional para a aplicação da penalidade de demissão, na Lei 8.112/1990, é de",
+      "alternativas": ["180 dias.", "1 ano.", "2 anos.", "5 anos.", "10 anos."],
+      "correta": 3,
+      "explicacao": "**5 anos** para demissão e cassação, **2 anos** para suspensão e **180 dias** para advertência. Os três prazos caem juntos com frequência.",
+      "card": "c1"
+    },
+    {
+      "id": "eti-q12",
+      "enunciado": "A existência de programa de integridade efetivo, na Lei 12.846/2013,",
+      "alternativas": [
+        "exclui a responsabilidade da pessoa jurídica.",
+        "é considerada na dosimetria das sanções, como fator atenuante.",
+        "é requisito de admissibilidade do acordo de leniência.",
+        "é obrigatória para toda pessoa jurídica brasileira.",
+        "transfere a responsabilidade ao dirigente que descumpriu o programa."
+      ],
+      "correta": 1,
+      "explicacao": "**Atenua, não isenta.** E a avaliação é de efetividade: programa que existe no papel e não é aplicado não serve de atenuante.",
+      "card": "c3"
+    }
+  ]
+}

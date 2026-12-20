@@ -1,0 +1,219 @@
+{
+  "id": "requisitos",
+  "numero": 13,
+  "titulo": "Requisitos, BPMN e UML",
+  "bloco": "especificas",
+  "peso": 2,
+  "aula": "Aula 12",
+  "analogia": {
+    "titulo": "Requisito funcional é o que o sistema faz. Não funcional é como ele se comporta fazendo.",
+    "texto": "Emitir certidão é funcional. Emitir em menos de dois segundos, para mil usuários simultâneos, com registro de auditoria, é não funcional. **O não funcional é o que derruba sistema em produção**, e é também o que ninguém escreve no documento de requisitos, porque parece óbvio até o dia em que não é."
+  },
+  "cards": [
+    {
+      "id": "c1",
+      "tipo": "mecanismo",
+      "rotulo": "Engenharia de requisitos",
+      "titulo": "As etapas e o erro que custa mais caro",
+      "itens": [
+        "**Elicitação**, análise, especificação, **validação** e gerência de requisitos.",
+        "**Elicitar não é coletar**: o usuário raramente sabe formular o que precisa, e a entrevista literal produz o sistema que ele pediu em vez do que resolve o problema dele.",
+        "**Verificação** pergunta se o sistema foi construído certo. **Validação** pergunta se foi construído o sistema certo. A troca entre as duas é questão garantida.",
+        "Erro de requisito descoberto em produção custa ordens de grandeza mais do que o mesmo erro descoberto na especificação. Esse é o argumento inteiro da disciplina."
+      ]
+    },
+    {
+      "id": "c2",
+      "tipo": "pegadinha",
+      "rotulo": "Classificação",
+      "titulo": "Funcional, não funcional e de domínio",
+      "itens": [
+        "**Funcional**: serviço que o sistema deve prestar.",
+        "**Não funcional**: restrição ou qualidade, como desempenho, segurança, disponibilidade, usabilidade, portabilidade e conformidade legal.",
+        "**De domínio ou de negócio**: decorre da área de aplicação, como uma regra de prazo processual.",
+        "Atenção: **requisito legal costuma ser classificado como não funcional**, por ser restrição. É o item que mais confunde em prova."
+      ]
+    },
+    {
+      "id": "c3",
+      "tipo": "mecanismo",
+      "rotulo": "BPMN",
+      "titulo": "Os elementos que caem",
+      "itens": [
+        "**Piscina** representa um participante do processo. **Raia** é a subdivisão dentro da piscina, para papéis ou setores.",
+        "**Mensagem cruza piscina; fluxo de sequência não.** Entre piscinas diferentes só passa fluxo de mensagem, e esse é o detalhe mais cobrado do BPMN.",
+        "**Gateway exclusivo**: um caminho só. **Paralelo**: todos ao mesmo tempo. **Inclusivo**: um ou mais, conforme as condições.",
+        "**Evento** é o que acontece: início, intermediário ou fim. **Atividade** é o que se faz: tarefa ou subprocesso."
+      ]
+    },
+    {
+      "id": "c4",
+      "tipo": "mecanismo",
+      "rotulo": "UML",
+      "titulo": "Estrutura e comportamento",
+      "itens": [
+        "**Estruturais**: classes, objetos, componentes, implantação, pacotes, estrutura composta, perfil.",
+        "**Comportamentais**: casos de uso, atividades, máquina de estados, e os de **interação**: sequência, comunicação, tempo, visão geral de interação.",
+        "**Diagrama de sequência** mostra a ordem temporal das mensagens entre objetos. **Comunicação** mostra as mesmas interações com foco nos relacionamentos.",
+        "**Include** é obrigatório e sempre ocorre. **Extend** é opcional, ocorre sob condição, em um ponto de extensão.",
+        "**Agregação** é o losango vazio, a parte sobrevive ao todo. **Composição** é o losango cheio, a parte morre com o todo."
+      ]
+    },
+    {
+      "id": "c5",
+      "tipo": "pegadinha",
+      "rotulo": "Histórias de usuário",
+      "titulo": "A história não substitui o critério de aceite",
+      "texto": "O formato **como papel, quero ação, para benefício** serve para iniciar a conversa, não para encerrá-la. O que torna a história executável é o **critério de aceite**, e é nele que entram os requisitos não funcionais que o formato narrativo esconde. A sigla **INVEST** resume as qualidades esperadas: independente, negociável, valiosa, estimável, pequena e testável."
+    }
+  ],
+  "gatilhos": [
+    { "enunciado": "\"construímos o produto certo\"", "gatilho": "produto certo", "abre": "**Validação.** Construir certo é **verificação**." },
+    { "enunciado": "\"o sistema deve responder em até 2 segundos\"", "gatilho": "em até", "abre": "**Requisito não funcional**, de desempenho." },
+    { "enunciado": "\"fluxo entre duas piscinas distintas\"", "gatilho": "entre piscinas", "abre": "Só **fluxo de mensagem**, nunca de sequência." },
+    { "enunciado": "\"apenas um dos caminhos será seguido\"", "gatilho": "apenas um", "abre": "**Gateway exclusivo.**" },
+    { "enunciado": "\"comportamento opcional, executado sob condição\"", "gatilho": "opcional", "abre": "**Extend.** Obrigatório é **include**." },
+    { "enunciado": "\"a parte não existe sem o todo\"", "gatilho": "não existe sem", "abre": "**Composição**, losango preenchido." },
+    { "enunciado": "\"ordem temporal das mensagens trocadas\"", "gatilho": "ordem temporal", "abre": "Diagrama de **sequência**." }
+  ],
+  "questoes": [
+    {
+      "id": "req-q1",
+      "enunciado": "A exigência de que o sistema processual suporte 5.000 acessos simultâneos sem degradação superior a 10% no tempo de resposta constitui requisito",
+      "alternativas": [
+        "funcional, pois descreve o comportamento do sistema.",
+        "não funcional, de desempenho.",
+        "de domínio, por decorrer da atividade judicial.",
+        "de interface, por envolver usuários.",
+        "de negócio, por impactar o atendimento."
+      ],
+      "correta": 1,
+      "explicacao": "**Não funcional.** O sistema continua fazendo a mesma coisa; o requisito fala de como ele se comporta sob carga, que é a definição.",
+      "card": "c2"
+    },
+    {
+      "id": "req-q2",
+      "enunciado": "A distinção entre verificação e validação de requisitos está em que",
+      "alternativas": [
+        "a verificação avalia se o produto certo foi construído e a validação, se foi construído corretamente.",
+        "a verificação avalia se o sistema foi construído corretamente e a validação, se foi construído o sistema certo.",
+        "ambas se referem a testes automatizados.",
+        "a verificação é feita pelo cliente e a validação, pelo desenvolvedor.",
+        "a validação ocorre antes da especificação."
+      ],
+      "correta": 1,
+      "explicacao": "**Verificar é contra a especificação; validar é contra a necessidade.** Sistema pode passar na verificação e falhar na validação: está certo conforme o documento, e o documento estava errado.",
+      "card": "c1"
+    },
+    {
+      "id": "req-q3",
+      "enunciado": "Em BPMN, a conexão entre atividades situadas em piscinas distintas é representada por",
+      "alternativas": [
+        "fluxo de sequência.",
+        "fluxo de mensagem.",
+        "associação.",
+        "fluxo condicional.",
+        "fluxo padrão."
+      ],
+      "correta": 1,
+      "explicacao": "**Fluxo de sequência não atravessa piscina.** Cada piscina tem seu próprio fluxo interno, e a comunicação entre participantes é sempre por mensagem.",
+      "card": "c3"
+    },
+    {
+      "id": "req-q4",
+      "enunciado": "O gateway BPMN que permite a ativação simultânea de todos os caminhos de saída é o",
+      "alternativas": ["exclusivo.", "inclusivo.", "paralelo.", "baseado em eventos.", "complexo."],
+      "correta": 2,
+      "explicacao": "**Paralelo ativa todos.** O inclusivo ativa um ou mais conforme as condições, e o exclusivo escolhe exatamente um.",
+      "card": "c3"
+    },
+    {
+      "id": "req-q5",
+      "enunciado": "Em UML, o relacionamento entre casos de uso que representa comportamento opcional, executado apenas sob determinada condição, é",
+      "alternativas": ["include.", "extend.", "generalização.", "associação.", "dependência."],
+      "correta": 1,
+      "explicacao": "**Extend é o opcional.** O include é obrigatório e sempre executa, e a seta aponta em sentidos diferentes nos dois casos, o que também costuma ser cobrado.",
+      "card": "c4"
+    },
+    {
+      "id": "req-q6",
+      "enunciado": "O relacionamento UML representado por losango preenchido, no qual as partes não existem independentemente do todo, denomina-se",
+      "alternativas": ["agregação.", "composição.", "generalização.", "realização.", "dependência."],
+      "correta": 1,
+      "explicacao": "**Composição: o todo morre, a parte morre junto.** A agregação é o losango vazio, em que a parte continua existindo sozinha.",
+      "card": "c4"
+    },
+    {
+      "id": "req-q7",
+      "enunciado": "O diagrama UML adequado para representar a ordem temporal das mensagens trocadas entre objetos durante a execução de um cenário é o de",
+      "alternativas": ["classes.", "componentes.", "sequência.", "implantação.", "pacotes."],
+      "correta": 2,
+      "explicacao": "**Sequência**, com as linhas de vida e a ordem de cima para baixo. O de comunicação mostra as mesmas trocas, mas com ênfase nos vínculos entre os objetos.",
+      "card": "c4"
+    },
+    {
+      "id": "req-q8",
+      "enunciado": "São diagramas estruturais da UML",
+      "alternativas": [
+        "classes, componentes e implantação.",
+        "casos de uso, atividades e sequência.",
+        "máquina de estados, comunicação e tempo.",
+        "atividades, pacotes e comunicação.",
+        "sequência, visão geral de interação e objetos."
+      ],
+      "correta": 0,
+      "explicacao": "Estrutural mostra **o que o sistema é**; comportamental mostra **o que ele faz**. Casos de uso, atividades e sequência pertencem ao segundo grupo.",
+      "card": "c4"
+    },
+    {
+      "id": "req-q9",
+      "enunciado": "A técnica de elicitação de requisitos que consiste em observar o usuário executando seu trabalho no ambiente real, para captar o que ele não verbaliza, é",
+      "alternativas": [
+        "entrevista estruturada.",
+        "questionário.",
+        "observação ou etnografia.",
+        "prototipação descartável.",
+        "análise de documentos."
+      ],
+      "correta": 2,
+      "explicacao": "**Observação.** Ela existe porque o usuário descreve o processo oficial e executa o processo real, e a diferença entre os dois é onde moram os requisitos que faltavam.",
+      "card": "c1"
+    },
+    {
+      "id": "req-q10",
+      "enunciado": "No critério INVEST, aplicado a histórias de usuário, a letra T refere-se a",
+      "alternativas": [
+        "temporária.",
+        "testável.",
+        "técnica.",
+        "transparente.",
+        "transferível."
+      ],
+      "correta": 1,
+      "explicacao": "**Testável.** História sem critério de aceite verificável não é história pronta: é intenção, e vai gerar discussão na revisão da sprint.",
+      "card": "c5"
+    },
+    {
+      "id": "req-q11",
+      "enunciado": "Em BPMN, a subdivisão interna de uma piscina, utilizada para distinguir papéis ou setores responsáveis pelas atividades, é",
+      "alternativas": ["o pool secundário.", "a raia.", "o grupo.", "a anotação de texto.", "o artefato de dados."],
+      "correta": 1,
+      "explicacao": "**Raia.** Piscina é o participante; raia é quem, dentro dele, executa cada atividade.",
+      "card": "c3"
+    },
+    {
+      "id": "req-q12",
+      "enunciado": "A exigência de que o sistema registre e preserve trilhas de auditoria conforme norma do CNJ constitui requisito",
+      "alternativas": [
+        "funcional, por descrever uma funcionalidade do sistema.",
+        "não funcional, por decorrer de restrição externa de conformidade.",
+        "de interface externa.",
+        "de usabilidade.",
+        "opcional, por depender de regulamentação futura."
+      ],
+      "correta": 1,
+      "explicacao": "**Conformidade legal entra como não funcional**, por ser restrição imposta de fora. Essa é a classificação que mais pega quem raciocina só pelo verbo da frase.",
+      "card": "c2"
+    }
+  ]
+}

@@ -1,0 +1,245 @@
+{
+  "id": "projetos",
+  "numero": 9,
+  "titulo": "PMBOK 7 e métodos ágeis",
+  "bloco": "especificas",
+  "peso": 2,
+  "aula": "Aula 08",
+  "analogia": {
+    "titulo": "Projeto é temporário. Operação é contínua.",
+    "texto": "Projeto tem começo e fim definidos e entrega um resultado único. Operação é repetitiva e não termina. A banca gosta de descrever uma rotina de sustentação chamando de projeto, e o teste é sempre o mesmo: **isso acaba? e o que sai dali é único?** Se as duas respostas não forem sim, não é projeto."
+  },
+  "cards": [
+    {
+      "id": "c1",
+      "tipo": "numeros",
+      "rotulo": "A virada de edição",
+      "titulo": "Sexta: 5, 10, 49. Sétima: 12 e 8",
+      "itens": [
+        "**6ª edição**: 5 grupos de processos, 10 áreas de conhecimento, 49 processos. Era prescritiva, dava a receita.",
+        "**7ª edição**: 12 princípios e 8 domínios de desempenho. Passou a dar princípio em vez de receita, e colocou a entrega de valor no centro.",
+        "A 7ª **não revogou** a 6ª na prática das bancas: questão sobre os 49 processos continua aparecendo. Saiba os dois conjuntos de números.",
+        "Os **12 princípios** se agrupam bem em três blocos de quatro: quatro sobre gente e postura, quatro sobre a entrega, quatro sobre lidar com incerteza e complexidade."
+      ]
+    },
+    {
+      "id": "c2",
+      "tipo": "numeros",
+      "rotulo": "Os 8 domínios",
+      "titulo": "Onde o trabalho acontece",
+      "texto": "**Partes interessadas; equipe; abordagem de desenvolvimento e ciclo de vida; planejamento; trabalho do projeto; entrega; medição; incerteza.** Domínio de desempenho não é fase: eles interagem o tempo todo durante o projeto."
+    },
+    {
+      "id": "c3",
+      "tipo": "pegadinha",
+      "rotulo": "Valor agregado",
+      "titulo": "O valor agregado fica sempre por cima",
+      "itens": [
+        "**CPI = VA / CR**, valor agregado sobre custo real. Mede **custo**.",
+        "**SPI = VA / VP**, valor agregado sobre valor planejado. Mede **prazo**.",
+        "**Maior que 1 é bom. Menor que 1 é ruim.** Em ambos.",
+        "Variações: **VC = VA − CR** e **VP(variação de prazo) = VA − VPlanejado**. Positivo é bom.",
+        "O erro clássico é inverter numerador e denominador, e o truque é lembrar que o valor agregado está sempre por cima."
+      ]
+    },
+    {
+      "id": "c4",
+      "tipo": "mecanismo",
+      "rotulo": "Ciclos de vida",
+      "titulo": "Iterativo refina, incremental acrescenta",
+      "itens": [
+        "**Preditivo**: escopo definido no início, mudança controlada. É cascata.",
+        "**Iterativo**: repete ciclos sobre o mesmo produto, refinando. Entrega no fim.",
+        "**Incremental**: entrega pedaços utilizáveis, somando.",
+        "**Ágil**: iterativo e incremental ao mesmo tempo, com entrega frequente.",
+        "**Híbrido**: combina. É o que de fato acontece em tribunal, onde o contrato é preditivo e o time trabalha em sprint."
+      ]
+    },
+    {
+      "id": "c5",
+      "tipo": "numeros",
+      "rotulo": "Scrum",
+      "titulo": "3, 5, 3 — e mais 3 e 5",
+      "itens": [
+        "**3 responsabilidades**: Product Owner, Scrum Master, Developers. O Guia 2020 trocou papéis por responsabilidades e diz que o time é **um só**, sem subtime.",
+        "**5 eventos**: a Sprint (que contém os demais), Sprint Planning, Daily Scrum, Sprint Review, Sprint Retrospective.",
+        "**3 artefatos**, cada um com seu compromisso: Product Backlog com a **Meta do Produto**, Sprint Backlog com a **Meta da Sprint**, Incremento com a **Definição de Pronto**.",
+        "**3 pilares**: transparência, inspeção, adaptação. **5 valores**: compromisso, foco, abertura, respeito, coragem.",
+        "Desde 2020 **não existem mais as três perguntas obrigatórias da daily**. Questão que as cobrar como obrigatórias está desatualizada."
+      ]
+    },
+    {
+      "id": "c6",
+      "tipo": "pegadinha",
+      "rotulo": "Escala",
+      "titulo": "SAFe põe camada, LeSS tira camada",
+      "itens": [
+        "**SAFe**: acrescenta níveis e papéis de coordenação. Agrada a organizações grandes porque preserva a hierarquia.",
+        "**LeSS**: parte do Scrum e remove camadas, mantendo um único Product Owner e um único backlog.",
+        "**Scrum@Scale**: Scrum de Scrums, escalando o próprio mecanismo.",
+        "**O modelo Spotify nunca foi framework.** Era a descrição de um organograma num momento específico, e a própria empresa já tinha mudado quando o mundo começou a copiar."
+      ]
+    }
+  ],
+  "gatilhos": [
+    { "enunciado": "\"5 grupos de processos, 10 áreas de conhecimento\"", "gatilho": "grupos e áreas", "abre": "**PMBOK 6ª edição**, com 49 processos. A 7ª é 12 princípios e 8 domínios." },
+    { "enunciado": "\"esforço temporário para criar produto, serviço ou resultado único\"", "gatilho": "temporário e único", "abre": "Definição de **projeto**. Contínuo e repetitivo é **operação**." },
+    { "enunciado": "\"índice de desempenho de prazos\"", "gatilho": "prazos", "abre": "**SPI = VA / VP.** Custo é CPI = VA / CR." },
+    { "enunciado": "\"entregas parciais utilizáveis ao longo do projeto\"", "gatilho": "utilizáveis", "abre": "**Incremental.** Refinar o mesmo produto é **iterativo**." },
+    { "enunciado": "\"as três perguntas da reunião diária\"", "gatilho": "três perguntas", "abre": "**Não são obrigatórias desde o Guia 2020.**" },
+    { "enunciado": "\"compromisso associado ao Incremento\"", "gatilho": "compromisso", "abre": "**Definição de Pronto.** Backlog do produto tem a Meta do Produto; o da sprint, a Meta da Sprint." },
+    { "enunciado": "\"framework que adiciona níveis de planejamento e papéis de coordenação\"", "gatilho": "adiciona", "abre": "**SAFe.** O que remove camadas é o **LeSS**." }
+  ],
+  "questoes": [
+    {
+      "id": "prj-q1",
+      "enunciado": "A sétima edição do Guia PMBOK estrutura-se em",
+      "alternativas": [
+        "5 grupos de processos e 10 áreas de conhecimento.",
+        "12 princípios de gerenciamento e 8 domínios de desempenho.",
+        "49 processos distribuídos em 5 fases.",
+        "4 dimensões e 34 práticas.",
+        "6 princípios e 7 componentes."
+      ],
+      "correta": 1,
+      "explicacao": "**12 princípios e 8 domínios.** A alternativa A é a 6ª edição, a D é ITIL 4 e a E é COBIT 2019: três iscas de outras disciplinas na mesma questão.",
+      "card": "c1"
+    },
+    {
+      "id": "prj-q2",
+      "enunciado": "Em um projeto, o valor agregado é 80.000, o valor planejado é 100.000 e o custo real é 90.000. É correto afirmar que o projeto está",
+      "alternativas": [
+        "adiantado e abaixo do orçamento.",
+        "atrasado e acima do orçamento.",
+        "adiantado e acima do orçamento.",
+        "atrasado e abaixo do orçamento.",
+        "dentro do prazo e do orçamento."
+      ],
+      "correta": 1,
+      "explicacao": "SPI = 80/100 = 0,8 e CPI = 80/90 = 0,89. **Os dois abaixo de 1**: entregou menos do que planejou e gastou mais do que entregou.",
+      "card": "c3"
+    },
+    {
+      "id": "prj-q3",
+      "enunciado": "A abordagem de ciclo de vida em que o produto é refinado sucessivamente por meio de repetições, com a entrega ocorrendo ao final, denomina-se",
+      "alternativas": ["preditiva.", "iterativa.", "incremental.", "híbrida.", "preditiva adaptada."],
+      "correta": 1,
+      "explicacao": "**Iterativo refina, incremental acrescenta.** O ágil junta os dois: refina e entrega pedaço utilizável a cada ciclo.",
+      "card": "c4"
+    },
+    {
+      "id": "prj-q4",
+      "enunciado": "De acordo com o Guia do Scrum vigente, são responsabilidades do Scrum Team",
+      "alternativas": [
+        "Product Owner, Scrum Master e Developers.",
+        "Gerente de Projeto, Product Owner e Equipe.",
+        "Patrocinador, Scrum Master e Analistas.",
+        "Product Owner, Arquiteto e Testadores.",
+        "Scrum Master, Agile Coach e Developers."
+      ],
+      "correta": 0,
+      "explicacao": "Três responsabilidades, e **um time só**. O Guia 2020 eliminou a ideia de subtime de desenvolvimento dentro do Scrum Team.",
+      "card": "c5"
+    },
+    {
+      "id": "prj-q5",
+      "enunciado": "Sobre a Daily Scrum, segundo o Guia do Scrum vigente, é correto afirmar que",
+      "alternativas": [
+        "os Developers devem responder obrigatoriamente às três perguntas clássicas.",
+        "é um evento de no máximo 15 minutos, cuja estrutura cabe aos Developers definirem.",
+        "deve ser conduzida pelo Scrum Master, que reporta o andamento ao Product Owner.",
+        "ocorre apenas quando há impedimentos a tratar.",
+        "substitui a Sprint Review nas sprints curtas."
+      ],
+      "correta": 1,
+      "explicacao": "**As três perguntas deixaram de ser obrigatórias em 2020.** O que permanece é a caixa de tempo de 15 minutos e o propósito de inspecionar o progresso rumo à Meta da Sprint.",
+      "card": "c5"
+    },
+    {
+      "id": "prj-q6",
+      "enunciado": "O compromisso associado ao artefato Incremento é",
+      "alternativas": [
+        "a Meta do Produto.",
+        "a Meta da Sprint.",
+        "a Definição de Pronto.",
+        "o Backlog da Sprint.",
+        "o critério de aceite do Product Owner."
+      ],
+      "correta": 2,
+      "explicacao": "Cada artefato tem seu compromisso: **Product Backlog e Meta do Produto; Sprint Backlog e Meta da Sprint; Incremento e Definição de Pronto.**",
+      "card": "c5"
+    },
+    {
+      "id": "prj-q7",
+      "enunciado": "Entre os frameworks de escala ágil, aquele que se caracteriza por partir do Scrum e reduzir camadas organizacionais, mantendo um único Product Owner e um único backlog de produto, é",
+      "alternativas": ["SAFe.", "LeSS.", "Nexus.", "Disciplined Agile.", "Modelo Spotify."],
+      "correta": 1,
+      "explicacao": "**LeSS tira camada, SAFe põe camada.** E o modelo Spotify nunca foi framework, era a foto de um organograma que a própria empresa abandonou.",
+      "card": "c6"
+    },
+    {
+      "id": "prj-q8",
+      "enunciado": "A distinção entre projeto e operação está em que o projeto é",
+      "alternativas": [
+        "sempre mais complexo que a operação.",
+        "temporário e produz resultado único, enquanto a operação é contínua e repetitiva.",
+        "executado por equipe externa, e a operação por equipe própria.",
+        "financiado por investimento, e a operação por custeio, em qualquer caso.",
+        "obrigatoriamente gerenciado por metodologia ágil."
+      ],
+      "correta": 1,
+      "explicacao": "**Temporário e único.** O teste é prático: a sustentação de um sistema não acaba e entrega sempre a mesma coisa, então não vira projeto por chamarem de projeto.",
+      "card": "c1"
+    },
+    {
+      "id": "prj-q9",
+      "enunciado": "São domínios de desempenho do PMBOK 7, EXCETO",
+      "alternativas": [
+        "partes interessadas.",
+        "incerteza.",
+        "medição.",
+        "aquisições.",
+        "entrega."
+      ],
+      "correta": 3,
+      "explicacao": "**Aquisições era área de conhecimento da 6ª edição.** A 7ª não a trata como domínio: o assunto aparece diluído no trabalho do projeto.",
+      "card": "c2"
+    },
+    {
+      "id": "prj-q10",
+      "enunciado": "Um CPI de 1,2 em determinado projeto indica que",
+      "alternativas": [
+        "o projeto está atrasado em 20%.",
+        "para cada unidade monetária gasta, agregou-se 1,2 de valor, ou seja, há desempenho de custo favorável.",
+        "o custo real superou o valor planejado em 20%.",
+        "o projeto está 20% concluído.",
+        "a variação de prazo é positiva em 20%."
+      ],
+      "correta": 1,
+      "explicacao": "CPI é valor agregado sobre custo real, e **acima de 1 é favorável**. Prazo é o SPI, que essa alternativa troca de propósito.",
+      "card": "c3"
+    },
+    {
+      "id": "prj-q11",
+      "enunciado": "Os pilares empíricos do Scrum são",
+      "alternativas": [
+        "transparência, inspeção e adaptação.",
+        "compromisso, foco e coragem.",
+        "planejamento, execução e revisão.",
+        "colaboração, entrega e melhoria.",
+        "iteração, incremento e feedback."
+      ],
+      "correta": 0,
+      "explicacao": "**Três pilares.** A alternativa B mistura três dos cinco **valores**, que é a confusão mais frequente nesse ponto.",
+      "card": "c5"
+    },
+    {
+      "id": "prj-q12",
+      "enunciado": "Um tribunal mantém contrato com escopo e cronograma fixos, mas sua equipe interna organiza a execução em sprints de duas semanas com entregas parciais. Essa configuração caracteriza abordagem",
+      "alternativas": ["preditiva pura.", "ágil pura.", "híbrida.", "incremental pura.", "iterativa pura."],
+      "correta": 2,
+      "explicacao": "**Híbrida**, e é o retrato do setor público: o instrumento contratual é preditivo porque o controle externo exige, e a execução é ágil porque o trabalho exige.",
+      "card": "c4"
+    }
+  ]
+}

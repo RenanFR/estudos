@@ -1,0 +1,237 @@
+{
+  "id": "custodia",
+  "numero": 3,
+  "titulo": "Investigação, cadeia de custódia e o relógio",
+  "bloco": "especificas",
+  "peso": 2,
+  "aula": "Aula 02 B, protocolo PIILC",
+  "analogia": {
+    "titulo": "A etiqueta da bagagem é a cadeia de custódia.",
+    "texto": "Em 2023 duas brasileiras foram presas na Alemanha porque a etiqueta da mala delas havia sido trocada em Guarulhos. Elas só foram soltas depois que as imagens das câmeras reconstruíram quem tocou em quê e quando. **O registro existia o tempo todo.** O que custou mais de um mês de liberdade foi o tempo até alguém conseguir montar a cronologia. É por isso que, no protocolo de investigação, o relógio é o item número um, antes de qualquer ferramenta forense."
+  },
+  "cards": [
+    {
+      "id": "c1",
+      "tipo": "mecanismo",
+      "rotulo": "O item 1 do protocolo",
+      "titulo": "Hora Legal Brasileira, do Observatório Nacional",
+      "texto": "O PIILC-PJ começa mandando sincronizar o relógio de todos os ativos com a **Hora Legal Brasileira**, garantida pelo **Observatório Nacional**. Parece burocracia e é o contrário: sem relógio comum, dois registros de máquinas diferentes não formam uma linha do tempo, e sem linha do tempo não existe prova.",
+      "itens": [
+        "Data, hora e **fuso horário** sincronizados, não só a hora.",
+        "O registro de cada evento tem que trazer o fuso observado, junto da identificação inequívoca de quem acessou."
+      ]
+    },
+    {
+      "id": "c2",
+      "tipo": "numeros",
+      "rotulo": "O número que cai",
+      "titulo": "6 meses de guarda, no mínimo",
+      "texto": "Os registros devem ser armazenados pelo **período mínimo de seis meses**, sem prejuízo de prazos maiores previstos em normas específicas. Guarde o seis.",
+      "itens": [
+        "Recomenda-se guardar o log **também remotamente**, não só na própria máquina. O motivo é óbvio quando se pensa como atacante: a primeira coisa que ele apaga é o registro de que esteve ali.",
+        "Entre os eventos de registro obrigatório está o **acesso e a alteração nos próprios registros de auditoria**, ou seja, o log registra quem mexeu no log."
+      ]
+    },
+    {
+      "id": "c3",
+      "tipo": "mecanismo",
+      "rotulo": "O que se coleta, e em que ordem",
+      "titulo": "Primeiro o que evapora",
+      "itens": [
+        "**As mídias dos dispositivos afetados, ou as imagens forenses** delas.",
+        "**Os dados voláteis**, com destaque para a memória RAM. Desligar a máquina para preservar prova destrói a parte da prova que só existe ligada.",
+        "**Todos os registros de eventos** citados no protocolo.",
+        "Se não der para preservar a mídia porque o serviço precisa voltar no ar, copia-se o que foi afetado **mantendo a estrutura de diretórios e os metadados**, data, hora de criação e permissões, e a impossibilidade vai registrada em relatório."
+      ]
+    },
+    {
+      "id": "c4",
+      "tipo": "pegadinha",
+      "rotulo": "A regra que concilia os dois deveres",
+      "titulo": "Restabelecer não pode destruir",
+      "texto": "O protocolo diz, com todas as letras, que **as ações de restabelecimento do serviço não devem comprometer a coleta e a preservação da integridade das evidências**. É a resposta para o dilema real do plantão: subir o serviço agora ou preservar a prova. A norma não escolhe um dos dois, ela ordena fazer o primeiro sem inviabilizar o segundo."
+    },
+    {
+      "id": "c5",
+      "tipo": "mecanismo",
+      "rotulo": "Como se prova que nada foi trocado",
+      "titulo": "Resumo criptográfico, lacre e Termo de Custódia",
+      "itens": [
+        "Gera-se um arquivo com a **lista dos resumos criptográficos** de tudo que foi coletado, grava-se o material junto dessa lista, e gera-se o resumo criptográfico **do próprio arquivo de lista**.",
+        "Todo material coletado é **lacrado e custodiado pelo agente responsável pela ETIR**, que preenche o **Termo de Custódia dos Ativos de Informação**.",
+        "O material fica à disposição da autoridade responsável pelo órgão."
+      ]
+    },
+    {
+      "id": "c6",
+      "tipo": "mecanismo",
+      "rotulo": "Para quem se comunica",
+      "titulo": "De imediato, à polícia judiciária e ao Ministério Público",
+      "texto": "Incidente **penalmente relevante** é comunicado de imediato ao órgão de polícia judiciária com atribuição para apurar e ao **Ministério Público**. Se o incidente for considerado crise cibernética, aciona-se também o Comitê de Crise, pelo protocolo de crises.",
+      "itens": [
+        "Concluída a coleta, a ETIR elabora o **Relatório de Comunicação de Incidente de Segurança Cibernética**.",
+        "Esse relatório leva, entre outros: número de controle da ocorrência, o relato do que houve e como foi detectado, a metodologia e as ferramentas usadas, o local de armazenamento, o **resumo criptográfico** dos arquivos, o **Termo de Custódia** e o número do lacre.",
+        "Ele vai em **envelope lacrado e rubricado** pelo responsável da ETIR, protocolado e encaminhado formalmente."
+      ]
+    }
+  ],
+  "gatilhos": [
+    { "enunciado": "\"sincronização com a Hora Legal Brasileira\"", "gatilho": "Hora Legal", "abre": "PIILC-PJ, item 2.1, e o serviço é do **Observatório Nacional**." },
+    { "enunciado": "\"registros armazenados pelo período mínimo de ...\"", "gatilho": "período mínimo", "abre": "**6 meses**, sem prejuízo de prazo maior em norma específica." },
+    { "enunciado": "\"dados voláteis armazenados nos dispositivos, como a memória principal\"", "gatilho": "voláteis", "abre": "Coleta obrigatória da **RAM**. É o item que se perde ao desligar." },
+    { "enunciado": "\"as ações de restabelecimento **não devem comprometer** a coleta\"", "gatilho": "não devem comprometer", "abre": "Item 3.4. Subir o serviço sim, às custas da prova não." },
+    { "enunciado": "\"lacrado e custodiado pelo agente responsável, com preenchimento de termo\"", "gatilho": "termo", "abre": "**Termo de Custódia dos Ativos de Informação**, preenchido pelo responsável da **ETIR**." },
+    { "enunciado": "\"comunicação imediata ao órgão de polícia judiciária e ao Ministério Público\"", "gatilho": "de imediato", "abre": "Incidente **penalmente relevante**, item 4.1 do PIILC-PJ." },
+    { "enunciado": "\"geração de resumos criptográficos dos arquivos coletados\"", "gatilho": "resumo criptográfico", "abre": "É como se prova que o material não foi alterado depois da coleta." }
+  ],
+  "questoes": [
+    {
+      "id": "cus-q1",
+      "enunciado": "O Protocolo de Investigação para Ilícitos Cibernéticos no âmbito do Poder Judiciário estabelece, como requisito de adequação dos ativos de tecnologia da informação, que seus relógios internos estejam sincronizados com",
+      "alternativas": [
+        "o horário oficial de Brasília fornecido pelo próprio tribunal.",
+        "a Hora Legal Brasileira, conforme serviço do Observatório Nacional.",
+        "o horário do provedor de nuvem contratado, desde que em território nacional.",
+        "o relógio do servidor de diretório do órgão.",
+        "o Tempo Universal Coordenado, vedado o uso de fuso local."
+      ],
+      "correta": 1,
+      "explicacao": "**Hora Legal Brasileira, assegurada pelo Observatório Nacional.** Sem relógio comum, registros de máquinas diferentes não formam uma cronologia, e sem cronologia não há prova.",
+      "card": "c1"
+    },
+    {
+      "id": "cus-q2",
+      "enunciado": "Segundo o mesmo protocolo, os registros históricos de eventos devem ser armazenados pelo período mínimo de",
+      "alternativas": ["30 dias.", "90 dias.", "6 meses.", "1 ano.", "5 anos."],
+      "correta": 2,
+      "explicacao": "**Seis meses**, sem prejuízo de outros prazos previstos em normativos específicos. É um dos poucos números cravados do protocolo, então ele cai.",
+      "card": "c2"
+    },
+    {
+      "id": "cus-q3",
+      "enunciado": "Entre os eventos cujo registro é exigido pelo protocolo, encontra-se expressamente",
+      "alternativas": [
+        "o acesso e a alteração nos registros de auditoria.",
+        "o consumo de banda por usuário.",
+        "a quantidade de processos julgados por magistrado.",
+        "o tempo de resposta médio das aplicações.",
+        "o número de chamados abertos na central de serviços."
+      ],
+      "correta": 0,
+      "explicacao": "O log tem que registrar **quem mexeu no log**. Sem isso, basta apagar o rastro para que o rastro nunca tenha existido, que é a primeira coisa que um invasor faz.",
+      "card": "c2"
+    },
+    {
+      "id": "cus-q4",
+      "enunciado": "No procedimento de coleta e preservação de evidências, a ETIR deve coletar, entre outros elementos,",
+      "alternativas": [
+        "apenas as mídias de armazenamento, por serem as únicas com valor probatório.",
+        "os dados voláteis armazenados nos dispositivos, como a memória RAM.",
+        "somente os relatórios gerados pelas ferramentas de segurança.",
+        "exclusivamente cópias lógicas dos bancos de dados afetados.",
+        "as credenciais dos usuários envolvidos, para fins de responsabilização."
+      ],
+      "correta": 1,
+      "explicacao": "**Dado volátil entra na lista**, com a RAM citada como exemplo. É a parte da prova que só existe com a máquina ligada, e por isso desligar para preservar costuma destruir exatamente o que importava.",
+      "card": "c3"
+    },
+    {
+      "id": "cus-q5",
+      "enunciado": "Quando não for viável preservar as mídias dos dispositivos afetados porque o serviço precisa ser restabelecido com urgência, o protocolo determina que a ETIR",
+      "alternativas": [
+        "formate os equipamentos e registre o fato em ata.",
+        "colete cópia dos arquivos afetados, mantendo a estrutura de diretórios original e os metadados.",
+        "aguarde autorização judicial antes de qualquer restabelecimento.",
+        "transfira a responsabilidade pela coleta à polícia judiciária.",
+        "suspenda a coleta, por perda do valor probatório."
+      ],
+      "correta": 1,
+      "explicacao": "Copia-se o afetado **preservando estrutura de diretórios e metadados**, como data, hora de criação e permissões, e a impossibilidade de preservar a mídia vai no relatório. Metadado apagado é prova apagada.",
+      "card": "c3"
+    },
+    {
+      "id": "cus-q6",
+      "enunciado": "Sobre a relação entre restabelecer o serviço e preservar as evidências, o protocolo estabelece que",
+      "alternativas": [
+        "o restabelecimento do serviço tem precedência absoluta sobre a preservação.",
+        "a preservação tem precedência absoluta, ficando o serviço indisponível até a liberação pela autoridade policial.",
+        "as ações de restabelecimento não devem comprometer a coleta e a preservação da integridade das evidências.",
+        "a escolha entre os dois cabe ao gestor de segurança, sem parâmetro normativo.",
+        "o tema não é tratado pelo protocolo."
+      ],
+      "correta": 2,
+      "explicacao": "A norma não escolhe entre os dois: manda **restabelecer sem inviabilizar a prova**. É a regra que resolve o dilema do plantão.",
+      "card": "c4"
+    },
+    {
+      "id": "cus-q7",
+      "enunciado": "O documento que o agente responsável pela ETIR preenche ao lacrar e custodiar o material coletado denomina-se",
+      "alternativas": [
+        "Termo de Custódia dos Ativos de Informação.",
+        "Auto de Apreensão Cibernética.",
+        "Relatório de Conformidade da ENSEC-PJ.",
+        "Termo de Ajustamento de Conduta Digital.",
+        "Boletim de Ocorrência Eletrônico."
+      ],
+      "correta": 0,
+      "explicacao": "**Termo de Custódia dos Ativos de Informação.** Sem ele não existe cadeia de custódia: existe um arquivo que alguém diz ter copiado de algum lugar.",
+      "card": "c5"
+    },
+    {
+      "id": "cus-q8",
+      "enunciado": "Tomando conhecimento de incidente de segurança cibernética penalmente relevante, o responsável pelo órgão do Poder Judiciário afetado deve comunicá-lo de imediato",
+      "alternativas": [
+        "ao CNJ e ao tribunal superior respectivo.",
+        "ao órgão de polícia judiciária com atribuição para apurar e ao Ministério Público.",
+        "apenas ao CPTRIC-PJ, que fará a comunicação externa.",
+        "à Autoridade Nacional de Proteção de Dados, no prazo de 72 horas.",
+        "ao presidente do tribunal, que decidirá sobre a conveniência de comunicar."
+      ],
+      "correta": 1,
+      "explicacao": "**Polícia judiciária e Ministério Público**, de imediato. A comunicação ao CPTRIC-PJ existe e é obrigatória, mas pertence à resolução, não substitui a comunicação penal.",
+      "card": "c6"
+    },
+    {
+      "id": "cus-q9",
+      "enunciado": "Para a preservação dos arquivos coletados, o protocolo exige a geração de arquivo com a lista dos resumos criptográficos de todos os arquivos e, além disso,",
+      "alternativas": [
+        "a geração de resumo criptográfico do próprio arquivo de lista.",
+        "o envio imediato dos arquivos ao CNJ.",
+        "a criptografia integral dos arquivos com chave do presidente do tribunal.",
+        "a publicação dos resumos no Diário da Justiça eletrônico.",
+        "a destruição dos originais após a cópia."
+      ],
+      "correta": 0,
+      "explicacao": "Faz-se o resumo da lista também. Sem isso, basta trocar um arquivo **e** a sua linha na lista: o controle é a lista, e a lista precisa do próprio selo.",
+      "card": "c5"
+    },
+    {
+      "id": "cus-q10",
+      "enunciado": "O Relatório de Comunicação de Incidente de Segurança Cibernética, elaborado após a coleta, deve ser",
+      "alternativas": [
+        "publicado no portal da transparência do órgão.",
+        "encaminhado por correio eletrônico institucional à autoridade policial.",
+        "acondicionado em envelope lacrado e rubricado pelo agente responsável pela ETIR, protocolado e encaminhado formalmente.",
+        "arquivado internamente, sem encaminhamento, até requisição judicial.",
+        "anexado aos autos do processo administrativo disciplinar correspondente."
+      ],
+      "correta": 2,
+      "explicacao": "**Envelope lacrado e rubricado, protocolado e encaminhado formalmente.** Toda essa cerimônia existe por um motivo: documento que circula sem lacre e sem protocolo não sustenta o que afirma.",
+      "card": "c6"
+    },
+    {
+      "id": "cus-q11",
+      "enunciado": "Quanto ao armazenamento dos registros de auditoria, o protocolo recomenda que os ativos sejam configurados para armazená-los",
+      "alternativas": [
+        "apenas localmente, para evitar exposição em rede.",
+        "não apenas localmente, mas também remotamente.",
+        "exclusivamente em nuvem pública, com retenção perpétua.",
+        "em mídia removível, guardada em cofre físico.",
+        "em banco de dados do sistema processual."
+      ],
+      "correta": 1,
+      "explicacao": "**Local e remoto.** Log que mora só na máquina invadida é log que o invasor apaga, e esse é o cenário que a recomendação tenta evitar.",
+      "card": "c2"
+    }
+  ]
+}

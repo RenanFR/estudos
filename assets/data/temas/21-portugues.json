@@ -1,0 +1,242 @@
+{
+  "id": "portugues",
+  "numero": 21,
+  "titulo": "Língua portuguesa",
+  "bloco": "gerais",
+  "peso": 1,
+  "aula": "Bloco de conhecimentos gerais",
+  "analogia": {
+    "titulo": "Crase é a soma de duas coisas, não um acento decorativo.",
+    "texto": "Crase é a fusão da **preposição a** com o **artigo a**. Por isso ela só existe quando os dois cabem ali: alguém que exige a preposição e uma palavra feminina que aceita o artigo. **Antes de palavra masculina, de verbo e de pronome que recusa artigo, não há o que fundir.** Quem decora lista de exceções erra; quem testa os dois elementos acerta."
+  },
+  "cards": [
+    {
+      "id": "c1",
+      "tipo": "mecanismo",
+      "rotulo": "Crase",
+      "titulo": "O teste de substituição",
+      "itens": [
+        "Troque a palavra feminina por uma masculina equivalente. Se aparecer **ao**, há crase: *fui à reunião* / *fui ao encontro*.",
+        "**Nunca** antes de verbo, de palavra masculina (salvo em \"à moda de\"), de pronome pessoal, de artigo indefinido, ou entre palavras repetidas (*de ponta a ponta*).",
+        "**Facultativa** antes de nome próprio feminino de pessoa, de pronome possessivo feminino e depois de **até**.",
+        "Horas definidas pedem crase: *às 14 horas*. Mas *de 8 a 10 horas* não leva, porque \"de\" pede \"a\" sem artigo."
+      ]
+    },
+    {
+      "id": "c2",
+      "tipo": "pegadinha",
+      "rotulo": "Concordância",
+      "titulo": "Os casos que a banca repete",
+      "itens": [
+        "**Verbo haver no sentido de existir é impessoal**: fica na terceira pessoa do singular. *Havia muitos processos*, nunca *haviam muitos processos*.",
+        "O mesmo vale para **fazer** indicando tempo decorrido: *faz dez anos*.",
+        "Com **mais de um**, o verbo vai para o singular: *mais de um servidor compareceu*.",
+        "Partícula **se** apassivadora manda o verbo concordar com o sujeito: *vendem-se casas*. Com **índice de indeterminação**, o verbo fica no singular: *precisa-se de servidores*.",
+        "Sujeito composto posposto ao verbo admite concordância com o mais próximo ou com o conjunto."
+      ]
+    },
+    {
+      "id": "c3",
+      "tipo": "mecanismo",
+      "rotulo": "Regência",
+      "titulo": "Os verbos que mudam de sentido com a preposição",
+      "itens": [
+        "**Assistir**: ver é transitivo indireto, *assistir ao julgamento*; ajudar é direto, *assistir o doente*; morar é intransitivo com em, *assistir em Brasília*.",
+        "**Aspirar**: cheirar é direto; almejar é indireto, *aspirar ao cargo*.",
+        "**Visar**: mirar e dar visto são diretos; almejar é indireto, *visar ao cargo*.",
+        "**Implicar** no sentido de acarretar é **transitivo direto**: *a medida implicou aumento de custos*, sem o \"em\".",
+        "**Obedecer, desobedecer e pagar a alguém** são indiretos."
+      ]
+    },
+    {
+      "id": "c4",
+      "tipo": "mecanismo",
+      "rotulo": "Pontuação",
+      "titulo": "A vírgula tem regra, não tem fôlego",
+      "itens": [
+        "**Não se separa sujeito de verbo, nem verbo de complemento, por uma só vírgula.** Esse é o erro mais comum de redação oficial.",
+        "Oração adjetiva **explicativa** vai entre vírgulas; a **restritiva** não leva vírgula, e a diferença muda o sentido da frase.",
+        "Adjunto adverbial deslocado para o início costuma pedir vírgula, sobretudo se for longo.",
+        "Aposto explicativo, vocativo e termos intercalados ficam isolados por vírgulas."
+      ]
+    },
+    {
+      "id": "c5",
+      "tipo": "mecanismo",
+      "rotulo": "Coesão e sentido",
+      "titulo": "O que a prova chama de interpretação",
+      "itens": [
+        "Reescrita só é válida se mantiver **sentido e correção**. Em geral uma das duas é sabotada de propósito na alternativa.",
+        "Conectivos mudam a relação lógica: **portanto** conclui, **porém** opõe, **porquanto** explica, **conquanto** concede.",
+        "**Conquanto** significa embora, não \"quanto mais\". É a armadilha lexical mais usada.",
+        "Pronome relativo tem que concordar com o antecedente e manter a regência do verbo da oração que ele inicia: *o cargo **a que** aspiro*."
+      ]
+    }
+  ],
+  "gatilhos": [
+    { "enunciado": "\"haviam muitas pessoas\"", "gatilho": "haviam", "abre": "**Errado.** Haver de existir é impessoal: *havia*." },
+    { "enunciado": "\"implicar em\"", "gatilho": "em", "abre": "No sentido de acarretar, **sem preposição**." },
+    { "enunciado": "\"assistir o jogo\"", "gatilho": "o jogo", "abre": "No sentido de ver, pede **ao**." },
+    { "enunciado": "\"conquanto\"", "gatilho": "conquanto", "abre": "Significa **embora**, relação de concessão." },
+    { "enunciado": "crase antes de verbo", "gatilho": "antes de verbo", "abre": "**Nunca.** Verbo não aceita artigo." },
+    { "enunciado": "\"mais de um servidor compareceram\"", "gatilho": "mais de um", "abre": "**Singular**: compareceu." }
+  ],
+  "questoes": [
+    {
+      "id": "por-q1",
+      "enunciado": "Assinale a alternativa em que o emprego do sinal indicativo de crase está correto.",
+      "alternativas": [
+        "O documento foi entregue à todos os interessados.",
+        "Compareceu à sessão de julgamento marcada para as 14 horas.",
+        "Começou à trabalhar no tribunal em janeiro.",
+        "Refiro-me à questões de ordem processual.",
+        "O processo foi remetido à Vossa Excelência."
+      ],
+      "correta": 1,
+      "explicacao": "*Comparecer a* mais *a sessão* dá **à sessão**. Em A o \"todos\" é masculino, em C há verbo, em D o plural pediria \"às\" e em E pronome de tratamento com Vossa não admite artigo.",
+      "card": "c1"
+    },
+    {
+      "id": "por-q2",
+      "enunciado": "Assinale a alternativa gramaticalmente correta.",
+      "alternativas": [
+        "Haviam muitos processos pendentes de julgamento.",
+        "Houveram falhas no sistema durante a semana.",
+        "Havia muitos processos pendentes de julgamento.",
+        "Fazem dez anos que o sistema foi implantado.",
+        "Devem haver razões para o atraso."
+      ],
+      "correta": 2,
+      "explicacao": "**Haver de existir é impessoal**, e o mesmo vale para *fazer* de tempo. Em E, o impessoal contamina o auxiliar: o correto seria *deve haver*.",
+      "card": "c2"
+    },
+    {
+      "id": "por-q3",
+      "enunciado": "Assinale a alternativa em que a regência verbal está de acordo com a norma-padrão.",
+      "alternativas": [
+        "Os servidores assistiram o julgamento pela televisão.",
+        "O candidato aspira o cargo de analista judiciário.",
+        "A medida implicou em aumento das despesas.",
+        "O servidor obedeceu às determinações da chefia.",
+        "Prefiro mais trabalhar do que discutir."
+      ],
+      "correta": 3,
+      "explicacao": "**Obedecer é transitivo indireto.** Em A e B falta a preposição, em C ela sobra, e em E o *mais* é redundante com *preferir*.",
+      "card": "c3"
+    },
+    {
+      "id": "por-q4",
+      "enunciado": "Assinale a alternativa em que a vírgula foi empregada corretamente.",
+      "alternativas": [
+        "O servidor responsável pelo setor, apresentou o relatório.",
+        "Os tribunais que aderiram à plataforma, reduziram custos.",
+        "Em janeiro de 2027, será aplicada a prova objetiva.",
+        "A comissão decidiu, que o prazo seria prorrogado.",
+        "O analista entregou, o documento ao gestor."
+      ],
+      "correta": 2,
+      "explicacao": "Adjunto adverbial deslocado para o início aceita a vírgula. As demais cometem o erro capital: **separar sujeito do verbo, ou verbo do complemento, com uma vírgula só**.",
+      "card": "c4"
+    },
+    {
+      "id": "por-q5",
+      "enunciado": "Em \"Os tribunais, que aderiram à plataforma, reduziram seus custos\", o emprego das vírgulas indica que",
+      "alternativas": [
+        "apenas os tribunais que aderiram reduziram custos.",
+        "todos os tribunais aderiram e todos reduziram custos.",
+        "nenhum tribunal reduziu custos.",
+        "a oração entre vírgulas é restritiva.",
+        "houve erro de pontuação, pois a oração é restritiva."
+      ],
+      "correta": 1,
+      "explicacao": "Entre vírgulas, a adjetiva é **explicativa** e vale para todo o conjunto. Sem as vírgulas, ela restringiria o grupo, e o sentido da frase mudaria por completo.",
+      "card": "c4"
+    },
+    {
+      "id": "por-q6",
+      "enunciado": "Assinale a alternativa em que a concordância verbal está correta.",
+      "alternativas": [
+        "Mais de um servidor compareceram à reunião.",
+        "Vende-se apartamentos no centro.",
+        "Precisam-se de analistas experientes.",
+        "Aluga-se salas comerciais.",
+        "Discutiram-se as propostas apresentadas."
+      ],
+      "correta": 4,
+      "explicacao": "*Propostas* é sujeito da passiva sintética, então o verbo vai ao plural. Em C o *se* é índice de indeterminação e exige singular; em B e D falta a concordância; em A, *mais de um* pede singular.",
+      "card": "c2"
+    },
+    {
+      "id": "por-q7",
+      "enunciado": "No período \"Conquanto o prazo fosse exíguo, a equipe concluiu o trabalho\", o termo destacado estabelece relação de",
+      "alternativas": ["causa.", "conclusão.", "concessão.", "condição.", "proporção."],
+      "correta": 2,
+      "explicacao": "**Conquanto equivale a embora.** Soa a \"quanto\" e por isso é lida como proporção, que é exatamente a confusão que a banca explora.",
+      "card": "c5"
+    },
+    {
+      "id": "por-q8",
+      "enunciado": "Assinale a alternativa em que o pronome relativo está empregado corretamente.",
+      "alternativas": [
+        "Este é o cargo que aspiro.",
+        "Este é o cargo a que aspiro.",
+        "Este é o cargo cujo aspiro.",
+        "Este é o cargo onde aspiro.",
+        "Este é o cargo em que aspiro."
+      ],
+      "correta": 1,
+      "explicacao": "*Aspirar* no sentido de almejar é **indireto**, e a preposição acompanha o relativo. A alternativa D usa *onde*, que só cabe para lugar.",
+      "card": "c5"
+    },
+    {
+      "id": "por-q9",
+      "enunciado": "Assinale a alternativa em que a reescrita mantém o sentido e a correção do período \"O servidor, que atuava no setor de informática, foi designado para a comissão\".",
+      "alternativas": [
+        "O servidor foi designado para a comissão porque atuava no setor de informática.",
+        "O servidor, o qual atuava no setor de informática, foi designado para a comissão.",
+        "O servidor que atua no setor de informática foi designado para a comissão.",
+        "Designou-se o servidor para a comissão, embora atuasse no setor de informática.",
+        "O servidor atuava no setor de informática e, por isso, foi designado."
+      ],
+      "correta": 1,
+      "explicacao": "*O qual* substitui *que* mantendo a explicativa. As demais **acrescentam causa, concessão ou mudam a oração para restritiva**, o que altera o sentido original.",
+      "card": "c5"
+    },
+    {
+      "id": "por-q10",
+      "enunciado": "Assinale a alternativa em que NÃO ocorre crase.",
+      "alternativas": [
+        "Entregou o processo à servidora responsável.",
+        "Voltou à sala após o intervalo.",
+        "Dirigiu-se a esta seção para protocolar o pedido.",
+        "Submeteu o caso à apreciação do colegiado.",
+        "Respondeu à solicitação no prazo legal."
+      ],
+      "correta": 2,
+      "explicacao": "Pronome demonstrativo *esta* já traz a ideia do artigo, então não há o que fundir. Nos demais casos, a preposição encontra um artigo feminino.",
+      "card": "c1"
+    },
+    {
+      "id": "por-q11",
+      "enunciado": "Assinale a alternativa em que a colocação pronominal está de acordo com a norma-padrão.",
+      "alternativas": [
+        "Não entregou-me o documento no prazo.",
+        "Me parece que o prazo venceu.",
+        "Nunca se viu tamanho atraso.",
+        "Que Deus ajude-nos nesta tarefa.",
+        "Em se tratando de prazo, ninguém se descuida mais que ele."
+      ],
+      "correta": 2,
+      "explicacao": "A palavra negativa **atrai o pronome** para antes do verbo. Em A e D há atração não respeitada, e em B a próclise inicia o período, o que a norma-padrão não admite.",
+      "card": "c2"
+    },
+    {
+      "id": "por-q12",
+      "enunciado": "No período \"A sessão foi adiada, porquanto não houve quórum\", o conectivo destacado exprime",
+      "alternativas": ["conclusão.", "explicação ou causa.", "oposição.", "concessão.", "finalidade."],
+      "correta": 1,
+      "explicacao": "**Porquanto equivale a porque.** Troque pela palavra simples e a relação fica evidente: é a razão do adiamento, não o resultado dele.",
+      "card": "c5"
+    }
+  ]
+}
