@@ -1,0 +1,251 @@
+{
+  "id": "pdpj",
+  "numero": 1,
+  "titulo": "PDPJ, Resolução 335 e as portarias",
+  "bloco": "especificas",
+  "peso": 2,
+  "aula": "Aula 01 v2",
+  "analogia": {
+    "titulo": "A PDPJ é o Pix.",
+    "texto": "O Banco Central não comprou banco nenhum nem escreveu o app de ninguém. Ele construiu o trilho, publicou o padrão e obrigou todo mundo a passar por ali. Foi isso que a Resolução 335 fez com os sistemas do Judiciário: não mandou ninguém jogar o PJe fora, mandou todo mundo plugar no mesmo trilho. Quem entende isso acerta metade das questões sem decorar artigo, porque a norma inteira é uma consequência dessa escolha."
+  },
+  "cards": [
+    {
+      "id": "c1",
+      "tipo": "mecanismo",
+      "rotulo": "O problema que ela resolve",
+      "titulo": "Noventa e um tribunais, noventa e um sistemas",
+      "texto": "Antes da PDPJ cada tribunal comprava ou escrevia o seu sistema de processo eletrônico. O resultado não era diversidade, era incompatibilidade: advogado tinha que aprender dez interfaces, e dado de um tribunal não conversava com o do vizinho. A Resolução 335 de 29 de setembro de 2020 cria a Plataforma Digital do Poder Judiciário como **o** ambiente de convergência, com base na Lei 11.419 de 2006, que é a lei do processo eletrônico.",
+      "itens": [
+        "**O adjetivo que cai**: a plataforma é de uso **prioritário**, não obrigatório. Quem escreve obrigatório na alternativa está errado.",
+        "O modelo é de **marketplace**: cada tribunal escolhe os módulos que vai usar, e os módulos vêm de quem já os desenvolveu.",
+        "O nome técnico disso na norma é **modelo de convergência**, art. 3º."
+      ]
+    },
+    {
+      "id": "c2",
+      "tipo": "numeros",
+      "rotulo": "Os números dela",
+      "titulo": "Quatro, dezenove, um",
+      "itens": [
+        "**Quatro objetivos** no art. 2º. Convergência, interoperabilidade, racionalização de recursos e inovação com participação colaborativa.",
+        "**Dezenove conceitos** no art. 4º. É o artigo de definições, o favorito de banca, e nele código aberto aparece como **preferencial**, nunca como regra absoluta.",
+        "**Um território**: art. 14, o datacenter fica em **território nacional**. É o item mais cobrado dos artigos finais."
+      ]
+    },
+    {
+      "id": "c3",
+      "tipo": "pegadinha",
+      "rotulo": "A pegadinha do artigo 5º",
+      "titulo": "Mesmo de forma não onerosa",
+      "texto": "O art. 5º proíbe contratação que gere dependência tecnológica, e completa com a expressão de ouro: **mesmo de forma não onerosa**. Ou seja, de graça também não pode. E o parágrafo que ninguém espera manda responsabilizar o **ordenador de despesas** por **improbidade administrativa**. É uma norma de tecnologia apontando para a Lei 8.429, e as duas caem na mesma prova.",
+      "itens": [
+        "A cena para lembrar: o avaliador que faz a avaliação de graça e, por causa dela, vira o único que sabe mexer no sistema. O preço não era zero, era o tornozelo.",
+        "Se a alternativa disser que a vedação alcança só contrato oneroso, está errada."
+      ]
+    },
+    {
+      "id": "c4",
+      "tipo": "mecanismo",
+      "rotulo": "Quem manda em quem",
+      "titulo": "O PJe capitaneia, o rateio é por volumetria",
+      "texto": "Art. 15: o PJe não foi aposentado, ele **capitaneia** a transição para a plataforma. E o custeio entre tribunais é rateado por **volumetria**, ou seja, quem usa mais paga mais. Quem respondeu que o PJe foi extinto pela 335 caiu na mais simples das pegadinhas.",
+      "itens": [
+        "Os arts. 22 a 24 tratam de gestão, comitês e da transição, e são os que menos caem.",
+        "Governança da plataforma é do CNJ, execução é dos tribunais."
+      ]
+    },
+    {
+      "id": "c5",
+      "tipo": "numeros",
+      "rotulo": "As três portarias",
+      "titulo": "252, 253 e 131",
+      "itens": [
+        "**Portaria 252 de 2020**: institui o Comitê Gestor da PDPJ e a estrutura de governança. É a que diz quem decide.",
+        "**Portaria 253 de 2020**: trata dos procedimentos de desenvolvimento, do repositório e da forma de contribuir com módulo. É a que diz como se entrega código.",
+        "**Portaria 131**: trata do licenciamento e da disponibilização dos módulos no catálogo. É a que diz como o módulo vira item de prateleira.",
+        "Truque de memória: **252 manda, 253 produz, 131 publica.**"
+      ]
+    }
+  ],
+  "gatilhos": [
+    { "enunciado": "\"ambiente de **convergência** dos sistemas de processo eletrônico\"", "gatilho": "convergência", "abre": "PDPJ, art. 3º. Modelo de marketplace, não substituição de sistema." },
+    { "enunciado": "\"a plataforma é de uso **obrigatório** por todos os tribunais\"", "gatilho": "obrigatório", "abre": "**Errado.** A norma diz uso **prioritário**." },
+    { "enunciado": "\"vedada a contratação que gere dependência tecnológica, **ainda que sem ônus**\"", "gatilho": "ainda que sem ônus", "abre": "Art. 5º. E o descumprimento responsabiliza o **ordenador de despesas** por improbidade." },
+    { "enunciado": "\"os serviços poderão ser hospedados em qualquer jurisdição, desde que com cláusula de confidencialidade\"", "gatilho": "qualquer jurisdição", "abre": "**Errado.** Art. 14 exige datacenter em **território nacional**." },
+    { "enunciado": "\"o desenvolvimento adotará **obrigatoriamente** software livre\"", "gatilho": "obrigatoriamente livre", "abre": "**Errado.** Código aberto é **preferencial** no art. 4º, não imposição." },
+    { "enunciado": "\"o PJe foi **descontinuado** com a criação da plataforma\"", "gatilho": "descontinuado", "abre": "**Errado.** Art. 15: o PJe **capitaneia** a transição." },
+    { "enunciado": "\"rateio das despesas conforme a **volumetria** de uso\"", "gatilho": "volumetria", "abre": "Art. 15. Quem usa mais paga mais." },
+    { "enunciado": "\"institui o **Comitê Gestor** da plataforma\"", "gatilho": "comitê gestor", "abre": "**Portaria CNJ 252/2020**, a que manda." }
+  ],
+  "questoes": [
+    {
+      "id": "pdpj-q1",
+      "enunciado": "A Resolução CNJ 335/2020 institui a Plataforma Digital do Poder Judiciário e define o regime de adoção pelos tribunais. Sobre esse regime, é correto afirmar que a plataforma é de uso",
+      "alternativas": [
+        "obrigatório para todos os órgãos do Poder Judiciário, inclusive o Supremo Tribunal Federal.",
+        "prioritário, no contexto de um modelo de convergência dos sistemas de processo eletrônico.",
+        "facultativo, cabendo a cada tribunal decidir sobre aderir ou manter sistema próprio sem qualquer vinculação.",
+        "obrigatório apenas para a Justiça Federal, por força da Lei 11.419/2006.",
+        "experimental, com prazo de vigência limitado a cinco anos contados da publicação."
+      ],
+      "correta": 1,
+      "explicacao": "A norma trabalha com uso **prioritário** dentro de um modelo de convergência, não com imposição. Obrigatório é a palavra que a banca troca para derrubar quem decorou pela metade.",
+      "card": "c1"
+    },
+    {
+      "id": "pdpj-q2",
+      "enunciado": "O artigo 5º da Resolução CNJ 335/2020 veda a contratação de solução que implique dependência tecnológica. A expressão que a norma acrescenta a essa vedação é",
+      "alternativas": [
+        "desde que o valor supere o limite da dispensa de licitação.",
+        "quando houver transferência de dados pessoais sensíveis.",
+        "mesmo de forma não onerosa.",
+        "salvo se houver anuência do Comitê Gestor da plataforma.",
+        "exceto nos casos de software desenvolvido por universidade pública."
+      ],
+      "correta": 2,
+      "explicacao": "**Mesmo de forma não onerosa**. Doado também gera dependência, e é exatamente aí que a maioria dos casos reais acontece: a ferramenta entra de graça e depois ninguém mais sabe operar outra coisa.",
+      "card": "c3"
+    },
+    {
+      "id": "pdpj-q3",
+      "enunciado": "Ainda sobre a vedação à dependência tecnológica na Resolução CNJ 335/2020, o descumprimento sujeita a responsabilização",
+      "alternativas": [
+        "do ordenador de despesas, por ato de improbidade administrativa.",
+        "do presidente do tribunal, por crime de responsabilidade.",
+        "da empresa contratada, com multa de até 20% do valor do contrato.",
+        "do comitê gestor da plataforma, solidariamente com o fornecedor.",
+        "do servidor que elaborou o termo de referência, exclusivamente na esfera disciplinar."
+      ],
+      "correta": 0,
+      "explicacao": "A norma de tecnologia manda aplicar o estatuto da improbidade ao **ordenador de despesas**. É a ponte entre a Resolução 335 e a Lei 8.429, e as duas caem na mesma prova.",
+      "card": "c3"
+    },
+    {
+      "id": "pdpj-q4",
+      "enunciado": "Sobre a hospedagem dos serviços da Plataforma Digital do Poder Judiciário, a Resolução CNJ 335/2020 estabelece que os datacenters devem estar localizados",
+      "alternativas": [
+        "preferencialmente em território nacional, admitida exceção fundamentada.",
+        "em território nacional.",
+        "em qualquer país que adote legislação de proteção de dados equivalente à brasileira.",
+        "em território nacional apenas no caso de dados processuais sigilosos.",
+        "a critério de cada tribunal, observada a política de segurança local."
+      ],
+      "correta": 1,
+      "explicacao": "Art. 14, sem adjetivo e sem exceção: **território nacional**. A alternativa com preferencialmente existe justamente porque preferencial é o adjetivo que a norma usa em outro ponto, o do código aberto.",
+      "card": "c2"
+    },
+    {
+      "id": "pdpj-q5",
+      "enunciado": "No artigo 4º da Resolução CNJ 335/2020, que reúne as definições aplicáveis à plataforma, a adoção de código aberto é tratada como",
+      "alternativas": [
+        "obrigação, vedado o uso de solução proprietária.",
+        "preferência, sem excluir outras soluções.",
+        "vedação, por risco de segurança cibernética.",
+        "faculdade restrita aos módulos de interface com o usuário.",
+        "exigência aplicável apenas aos módulos desenvolvidos pelo CNJ."
+      ],
+      "correta": 1,
+      "explicacao": "**Preferencial.** A norma empurra para o aberto sem proibir o proprietário. Trocar preferência por obrigação é o erro clássico nesse artigo.",
+      "card": "c2"
+    },
+    {
+      "id": "pdpj-q6",
+      "enunciado": "A respeito do PJe após a edição da Resolução CNJ 335/2020, é correto afirmar que ele",
+      "alternativas": [
+        "foi descontinuado, devendo os tribunais migrar integralmente em até dois anos.",
+        "passou a ser um módulo opcional do catálogo, sem qualquer papel institucional.",
+        "capitaneia o processo de transição para a plataforma.",
+        "foi mantido exclusivamente para os processos já em curso, vedado novo ajuizamento.",
+        "teve seu código fechado para preservar a segurança da plataforma."
+      ],
+      "correta": 2,
+      "explicacao": "Art. 15: o PJe **capitaneia** a transição. A plataforma não nasceu para matar o PJe, nasceu usando o PJe como ponta de lança.",
+      "card": "c4"
+    },
+    {
+      "id": "pdpj-q7",
+      "enunciado": "O custeio compartilhado dos serviços da plataforma entre os tribunais, conforme a Resolução CNJ 335/2020, observa como critério",
+      "alternativas": [
+        "a volumetria de uso.",
+        "o número de magistrados de cada tribunal.",
+        "a receita orçamentária anual de cada órgão.",
+        "a quantidade de módulos desenvolvidos e doados ao catálogo.",
+        "rateio igualitário entre todos os tribunais aderentes."
+      ],
+      "correta": 0,
+      "explicacao": "**Volumetria.** Quem usa mais paga mais, que é a mesma lógica de qualquer serviço em nuvem.",
+      "card": "c4"
+    },
+    {
+      "id": "pdpj-q8",
+      "enunciado": "Relacione a portaria do CNJ ao seu objeto: a portaria que institui o Comitê Gestor da PDPJ e a estrutura de governança da plataforma é a de número",
+      "alternativas": [
+        "131.",
+        "162.",
+        "252.",
+        "253.",
+        "335."
+      ],
+      "correta": 2,
+      "explicacao": "**252 manda, 253 produz, 131 publica.** A 252 é a da governança e do comitê gestor. Cuidado com a 162, que é de segurança cibernética e pertence a outro bloco, e com a 335, que é resolução e não portaria.",
+      "card": "c5"
+    },
+    {
+      "id": "pdpj-q9",
+      "enunciado": "A Plataforma Digital do Poder Judiciário adota um modelo em que cada tribunal seleciona os módulos que pretende utilizar, a partir de um catálogo alimentado pelos próprios órgãos. Esse arranjo é descrito na Resolução CNJ 335/2020 como",
+      "alternativas": [
+        "sistema único nacional de processo eletrônico.",
+        "modelo de convergência, estruturado como marketplace de módulos.",
+        "centralização operacional sob responsabilidade exclusiva do CNJ.",
+        "federação de sistemas, com barramento proprietário de integração.",
+        "terceirização integral do desenvolvimento a entidades privadas."
+      ],
+      "correta": 1,
+      "explicacao": "**Modelo de convergência**, art. 3º, operando como prateleira de módulos. Sistema único é exatamente o que a norma não fez, e é a alternativa que mais atrai quem nunca leu o artigo.",
+      "card": "c1"
+    },
+    {
+      "id": "pdpj-q10",
+      "enunciado": "O fundamento legal invocado pela Resolução CNJ 335/2020 para a informatização do processo judicial é",
+      "alternativas": [
+        "a Lei 11.419/2006.",
+        "a Lei 12.965/2014, o Marco Civil da Internet.",
+        "a Lei 13.709/2018, a LGPD.",
+        "a Lei 14.133/2021.",
+        "a Lei 9.800/1999, do fax."
+      ],
+      "correta": 0,
+      "explicacao": "**Lei 11.419/2006**, a lei do processo eletrônico. As outras aparecem no edital, mas em outro bloco: LGPD é proteção de dados, 14.133 é contratação e o Marco Civil é internet.",
+      "card": "c1"
+    },
+    {
+      "id": "pdpj-q11",
+      "enunciado": "São objetivos da Plataforma Digital do Poder Judiciário, nos termos do art. 2º da Resolução CNJ 335/2020, entre outros,",
+      "alternativas": [
+        "a unificação dos quadros de pessoal de tecnologia da informação dos tribunais.",
+        "a interoperabilidade entre os sistemas e a racionalização de recursos.",
+        "a padronização das decisões judiciais por meio de inteligência artificial.",
+        "a substituição dos sistemas satélites por solução contratada no mercado.",
+        "a criação de fundo próprio para financiamento de projetos de inovação."
+      ],
+      "correta": 1,
+      "explicacao": "O art. 2º fala em convergência, **interoperabilidade**, **racionalização de recursos** e inovação com participação colaborativa. Padronizar decisão por IA não é objetivo de norma de plataforma, é pesadelo de prova.",
+      "card": "c2"
+    },
+    {
+      "id": "pdpj-q12",
+      "enunciado": "Um tribunal pretende receber, sem custo, uma ferramenta proprietária de análise de acervo, cujo fornecedor é o único capaz de operá-la e evoluí-la. À luz da Resolução CNJ 335/2020, essa contratação é",
+      "alternativas": [
+        "regular, porque a gratuidade afasta a necessidade de licitação e, com ela, o risco de dependência.",
+        "regular, desde que o fornecedor assine termo de confidencialidade.",
+        "irregular, porque a vedação à dependência tecnológica alcança também o ajuste não oneroso.",
+        "irregular apenas se houver tratamento de dados pessoais sensíveis.",
+        "regular, se homologada pelo Comitê Gestor da plataforma."
+      ],
+      "correta": 2,
+      "explicacao": "É a aplicação direta do **mesmo de forma não onerosa**. A gratuidade não é salvo-conduto, ela é justamente a porta de entrada mais comum da dependência.",
+      "card": "c3"
+    }
+  ]
+}

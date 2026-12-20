@@ -1,0 +1,513 @@
+{
+  "id": "xteam-mfp",
+  "empresa": "MyFitnessPal via X-Team",
+  "vaga": "Senior Backend AI Engineer, vaga 3240",
+  "etapa": "Etapa 1 de 3, entrevista inicial não técnica",
+  "data": "2026-12-23",
+  "quando": "quarta, 23/12, 9h de Brasília",
+  "situacao": "Etapa 1",
+  "objetivo": "Sair dessa call com a data da segunda etapa marcada e o formato dela escrito. Nada mais.",
+  "abertura": {
+    "nota": "35 segundos. Pare aí e deixe ela perguntar.",
+    "texto": "I have eight years on Java and Spring Boot, most of it on the layer where services meet other people's systems: APIs, integrations, messaging, and the migrations that move all of that. For the last two years I have been building the other half in parallel, on my own product: an LLM assistant running in production where the model picks the tools, calls them, and composes a single answer back to the user. I designed that orchestration, filed it as a patent, and it was published by the Brazilian patent office in October. Day to day I write production code with coding agents, and I maintain my own harness around them, around thirty reusable skills, hooks and subagents that I wrote and use daily. So when I read this role, the agentic part is not something I am learning, it is what I already do."
+  },
+  "contexto": [
+    {
+      "titulo": "Quem é a MyFitnessPal, e por que isso muda a conversa",
+      "texto": "App de registro de alimentação com mais de 280 milhões de membros desde o começo. A Under Armour comprou em 2015 por 475 milhões de dólares e vendeu em 2020 para a Francisco Partners por 345 milhões, ou seja, saiu por menos do que entrou. Em abril deste ano a Reuters noticiou que a Francisco Partners explora a venda, com o JPMorgan tocando o processo, buscando avaliação acima de 1 bilhão.",
+      "itens": [
+        "**Essa última frase explica a vaga.** Empresa de portfólio de private equity em janela de venda precisa mostrar crescimento e produto novo defensável.",
+        "Março de 2026: compraram a **Cal AI**, contagem de calorias por foto, mais de 30 milhões de dólares por ano de faturamento.",
+        "Lançamento de verão: **AI Coach**, aba Plan, suporte a GLP-1 e aba Progress. Em outubro, upload de várias imagens e sugestão de refeição a partir da foto da geladeira.",
+        "**A frase para a call**: eles estão na travessia de um app de registro manual para um assistente que decide o que sugerir. Backend de IA ali não é laboratório, é o produto.",
+        "É por isso que contratam contractor sênior por plataforma em vez de abrir vaga interna: precisam de velocidade agora."
+      ]
+    },
+    {
+      "titulo": "A vaga, traduzida do anúncio",
+      "itens": [
+        "Backend sênior, serviços e APIs de produção para mobile e web. **Esse é o seu chão.**",
+        "IA agêntica em produção, onde o modelo seleciona ferramentas, chama vários serviços e combina as saídas numa resposta única. **Essa frase descreve o OND Vai.** Não é adaptação de currículo, é o mesmo desenho.",
+        "Desenvolvimento assistido por IA com Claude Code, Codex ou Cursor, **com prática sólida de teste e verificação**. Repare na segunda metade: eles não querem quem aceita o que o agente escreve, querem quem verifica.",
+        "Prompt engineering, memória do agente entre sessões e construção de avaliações.",
+        "Infra: PostgreSQL, MySQL ou Redis, e AWS ou nuvem comparável.",
+        "Colaboração com produto, design e mobile, e no mínimo **4 horas de sobreposição** com fusos dos Estados Unidos.",
+        "Diferenciais: LangGraph, LangSmith, servidores MCP, AWS Bedrock, APIs da OpenAI, Datadog, e ambiente poliglota com Ruby, Python, Kotlin, Scala, Java ou Node."
+      ]
+    },
+    {
+      "titulo": "O processo da X-Team, e onde você está nele",
+      "itens": [
+        "São 3 etapas, cerca de uma semana cada: entrevista inicial não técnica, skills assessment que monta o X-Profile, e entrevista com o cliente.",
+        "A call de quarta é de **45 minutos e é de encaixe, não de código**. O que se decide ali é se você vira candidato apresentável ao cliente.",
+        "Temas: trajetória, por que contractor, disponibilidade e fuso, inglês, taxa e interesse específico nessa vaga.",
+        "Você já se candidatou à própria 3240 pelo site em 15/12, e isso já está dito no e-mail que foi para ela.",
+        "**Entrar na X-Team não é o mesmo que ser alocado.** Por isso a pergunta sobre o que acontece entre contratos é legítima, e você vai fazer, com calma, no fim."
+      ]
+    },
+    {
+      "tipo": "pegadinha",
+      "titulo": "O cuidado que atravessa tudo",
+      "texto": "O produto lida com dado de saúde: peso, alimentação, medida corporal e agora uso de GLP-1, que é informação médica. Qualquer resposta sua sobre dado precisa ter privacidade dentro, **não como discurso, como engenharia**: o que você manda para o modelo, o que você guarda do que ele devolveu, e o que você registra em log."
+    }
+  ],
+  "historias": [
+    {
+      "id": "h1",
+      "titulo": "O agente em produção",
+      "responde": "Fale de um sistema agêntico que você construiu",
+      "tese": "O modelo é dono da linguagem e da intenção. O código é dono do estado, da validação e de toda escrita.",
+      "blocos": [
+        {
+          "rotulo": "O mecanismo",
+          "itens": [
+            "A cada turno o modelo recebe instrução em camadas: arquivo base, mais persona, mais modo, mais o contexto do que já foi capturado.",
+            "Ele é obrigado a responder num **schema fixo com 4 campos**: o que falar, os dados estruturados, qual o próximo campo esperado tipado por enum, e se a coleta terminou.",
+            "O backend trata isso como **proposta**, nunca como verdade. Todo turno passa por um pipeline determinístico que sanitiza o contato, trava o grupo de viajantes, resolve a cidade contra o catálogo próprio, descarta cidade que não existe, prende a hospedagem na passagem a que pertence e normaliza código de país."
+          ]
+        },
+        {
+          "rotulo": "Os três portões do encerramento",
+          "itens": [
+            "O backend re-pergunta quando o modelo quer encerrar sem telefone ou sem interesse, e se ele insiste o código sobrepõe.",
+            "O aplicativo checa o próprio rascunho e pergunta o que faltar.",
+            "A revalidação final confere cidade, datas e consentimento.",
+            "Só quando os três concordam a conversa colapsa numa requisição coesa. **20 turnos difusos entram, 1 objeto validado sai.**"
+          ]
+        },
+        {
+          "rotulo": "O resultado",
+          "texto": "Em produção, em 10 idiomas, e a orquestração foi publicada como patente pelo INPI em 13 de outubro de 2026. Ensaie até caber em 90 segundos e tenha o PDF da arquitetura aberto ao lado."
+        }
+      ],
+      "fecho": "Não é um chat em cima de um modelo. É um coletor de requisito com um modelo na camada de linguagem."
+    },
+    {
+      "id": "h2",
+      "titulo": "Como eu avalio o agente",
+      "responde": "Como você mede se o agente está bom",
+      "tese": "Juiz sem evidência é oráculo. O classificador é obrigado a mostrar o trecho que sustenta a leitura.",
+      "blocos": [
+        {
+          "rotulo": "O que é",
+          "texto": "Um LLM como juiz rodando num job do Spring Batch sobre conversas reais de produção."
+        },
+        {
+          "rotulo": "As cinco coisas a dizer",
+          "itens": [
+            "A **taxonomia é fechada**, 10 categorias em enum, de concluída a abandonou no paywall, abandonou no pedido de e-mail, entrou em loop e erro técnico. Resultado vira contagem e tendência, não prosa.",
+            "O juiz devolve **o motivo e os sinais** que sustentam a classificação.",
+            "Ele declara a **própria confiança**: baixa, média ou alta.",
+            "**Diagnóstico e ação são campos separados**, e a recomendação é correção de código, decisão de produto ou nada. Isso roteia bug para engenharia e atrito de funil para produto.",
+            "O job é disciplinado: janela, teto por execução, resultado gravado junto da conversa e métrica."
+          ]
+        },
+        {
+          "tipo": "pegadinha",
+          "rotulo": "O limite, diga antes que perguntem",
+          "texto": "Isso é metade de medição. **A metade de regressão ainda não existe**: não há conjunto dourado congelado que rode contra um prompt novo e diga se melhorou. A boa notícia é que o primeiro é a semente do segundo, porque as conversas classificadas são o corpus e as categorias são os rótulos."
+        }
+      ],
+      "fecho": "Duas das dez categorias, erro técnico e loop, significam que o agente falhou. É assim que se enxerga a falha que ninguém reporta, porque usuário travado não abre chamado, ele some."
+    },
+    {
+      "id": "h3",
+      "titulo": "Memória e continuidade entre sessões",
+      "responde": "Como você gerencia memória do agente entre sessões",
+      "tese": "A continuidade é presa à identidade, nunca ao aparelho.",
+      "blocos": [
+        {
+          "rotulo": "O mecanismo",
+          "itens": [
+            "Enquanto a conversa é anônima ela mora numa **chave de dispositivo**, porque não existe identidade para ancorar.",
+            "No instante em que o usuário se identifica, o backend **move o documento inteiro** para a chave da conta e apaga o antigo, no meio da conversa, sem perder um turno.",
+            "Quando o roteiro é gerado, ela migra de novo, agora para dentro da viagem, e é dali que o concierge lê depois.",
+            "A leitura é **tolerante de propósito**: o cliente manda só o dispositivo e quem decide a identidade é o servidor pelo usuário autenticado. Se a chave da conta está vazia, cai para a do dispositivo; se a chave não resolve porque o documento migrou, existe uma busca por campo que acha onde ele foi parar."
+          ]
+        },
+        {
+          "rotulo": "O que volta não é transcrição",
+          "texto": "Volta o **estado estruturado já capturado** e o último turno, ou seja, em que pergunta parou e qual campo esperava. O usuário não retoma um log, ele retoma a conversa."
+        }
+      ],
+      "fecho": "Quem registra alimentação alterna entre celular e navegador o dia inteiro. O Coach tem exatamente esse problema."
+    },
+    {
+      "id": "h4",
+      "titulo": "Quando o agente errou",
+      "responde": "Conte uma vez em que o modelo errou em produção",
+      "tese": "A checagem não decide o que o modelo pode dizer. Decide o que vira fato.",
+      "blocos": [
+        {
+          "rotulo": "O sintoma",
+          "texto": "O modelo escrevia o roteiro e inventava atração que não existe. Nome plausível, categoria certa, cidade certa, e o lugar simplesmente não existe, ou existe com outro nome, ou fica em outra cidade. **É a pior classe de erro que um modelo comete**, porque no JSON a atração inventada é idêntica à verdadeira. Ninguém percebe numa demonstração. Quem percebe é o viajante, parado na rua, procurando um endereço que não existe."
+        },
+        {
+          "rotulo": "Primeira onda, fevereiro de 2025",
+          "itens": [
+            "Parar de deixar o modelo afirmar. Ele passou a ter que entregar, junto de cada atração, uma **consulta de busca**.",
+            "O backend resolve essa consulta contra a **Places API** do Google, e o que volta de lá é o que vale: identificador do provedor, coordenada, foto, horário, faixa de preço.",
+            "O commit que fecha isso é de 22 de fevereiro e veio com migração de banco adicionando a coluna de sincronizado na tabela de atração. **Passou a existir no modelo de dados a diferença entre atração conferida e atração não conferida.**"
+          ]
+        },
+        {
+          "rotulo": "Segunda onda, 6 de março",
+          "itens": [
+            "Um commit muda a abordagem: o backend não sai procurando atração por conta própria, ele resolve a consulta que o modelo mandou.",
+            "O outro valida que a atração tem identificador antes de entrar no cache do roteiro.",
+            "E no caminho de persistência existe o descarte: atividade cuja atração não traz consulta **tem a atração descartada**, e a atividade sobrevive sem o lugar vinculado."
+          ]
+        },
+        {
+          "tipo": "pegadinha",
+          "rotulo": "O epílogo, que melhora a resposta",
+          "texto": "Em agosto de 2026 descobriu-se que o pacote montado por agência parceira nunca passava por essa resolução, porque as atividades vinham prontas do parceiro e não da geração por IA. Resultado: template de agência sem nenhuma imagem na galeria. **Não adianta ter o portão num caminho se existe um segundo caminho que entra sem passar por ele.**"
+        }
+      ],
+      "fecho": "O modelo é ótimo propondo um nome e não é fonte de verdade sobre o mundo. Tudo que ele afirma que existe lá fora precisa ser resolvido contra um sistema que é dono daquele fato. Vale igual para eles: se o Coach sugerir um alimento, uma porção ou uma marca, quem confirma que aquilo existe é a base de alimentos, não o modelo."
+    },
+    {
+      "id": "h5",
+      "titulo": "Custo e latência",
+      "responde": "Quanto custa por chamada, e como você reduziria",
+      "tese": "Numa empresa com 280 milhões de membros, a primeira pergunta de engenharia sobre IA é quanto custa por chamada.",
+      "blocos": [
+        {
+          "rotulo": "O que você tem de material próprio",
+          "texto": "No OND, 3 jobs diários pagam modelo, text-to-speech e armazenamento **antes de entregar valor**, e você mapeou isso item por item, com a linha de código de cada chamada."
+        },
+        {
+          "rotulo": "Como reduzir sem derrubar qualidade",
+          "itens": [
+            "Cache de resposta para o que se repete.",
+            "Modelo menor para a tarefa fácil, grande só onde a diferença aparece.",
+            "Batelada em vez de chamada por item.",
+            "E o corte mais honesto: **parar de gerar o que ninguém lê**, que foi exatamente o caso dos jobs sem interruptor."
+          ]
+        }
+      ],
+      "fecho": "Custo de IA raramente é problema de preço por token. É problema de trabalho que foi feito sem ninguém pedir."
+    },
+    {
+      "id": "h6",
+      "titulo": "Do regex para o modelo",
+      "responde": "Como você chegou nesse desenho de orquestração",
+      "tese": "Eu já tinha feito isso com regex, e sabia exatamente o que não podia entregar para o modelo.",
+      "blocos": [
+        {
+          "rotulo": "O que veio antes",
+          "itens": [
+            "Projetos próprios com **Amazon Alexa e Dialogflow CX**: design de diálogo, captura de parâmetros por slots e entidades, webhooks em Java e Spring para fulfillment, SSML, confirmação, reprompt e privacidade.",
+            "Na Claro, o backend era um monolito exposto na Take Blip que orquestrava o fluxo **por regex e JSON** e chamava APIs internas de catálogo, agendamento de instalação e fechamento de pedido."
+          ]
+        },
+        {
+          "rotulo": "A ponte",
+          "texto": "Slot, confirmação e reprompt são exatamente os **três portões** do OND Vai. O que mudou não foi a arquitetura, foi quem ocupa o lugar da linguagem: saiu o regex, entrou o modelo, e o esqueleto determinístico continuou."
+        }
+      ],
+      "fecho": "Orquestração de conversa determinística eu construí antes de existir LLM. O modelo não trouxe a arquitetura, trouxe a tolerância a frase torta."
+    },
+    {
+      "id": "h7",
+      "titulo": "Idempotência, cinco anos separando dois casos",
+      "responde": "Como você garante que uma operação não acontece duas vezes",
+      "tese": "Entrada que você não controla, efeito que não pode duplicar. Retry que cobra duas vezes não é bug, é estorno e telefonema.",
+      "blocos": [
+        {
+          "rotulo": "A definição, com a sua implementação",
+          "itens": [
+            "Mesma requisição executada várias vezes, mesmo resultado final. GET, PUT e DELETE tipicamente idempotentes; POST não, a menos que você projete assim.",
+            "**Chave de idempotência no header** para POST: o cliente reenvia a mesma chave no retry e o servidor devolve o resultado guardado em vez de executar de novo.",
+            "Guardando por chave e por cliente a impressão da requisição, status, resposta e prazo de validade.",
+            "O detalhe que mostra experiência: **a chave é escopada por cliente**, para dois clientes não colidirem."
+          ]
+        },
+        {
+          "rotulo": "Os dois casos",
+          "itens": [
+            "**Fácil Pay**: gateway com Lambda, fila e worker idempotente, aplicado a webhook de adquirente.",
+            "**OND**: a operação proposta pelo modelo só sai de pendente para confirmada por **compare-and-set**, então confirmar duas vezes não aplica duas vezes."
+          ]
+        }
+      ],
+      "fecho": "Cinco anos separando as duas e o mesmo critério. Mudou quem manda a entrada: antes o adquirente, agora o modelo."
+    },
+    {
+      "id": "h8",
+      "titulo": "O incidente do cache",
+      "responde": "Conte um incidente de produção",
+      "tese": "O conserto de um incidente quase nunca é a coisa que quebrou. É a suposição que deixou quebrar.",
+      "blocos": [
+        {
+          "rotulo": "O que aconteceu",
+          "itens": [
+            "Migração de cache com Valkey. Um segundo grupo de consumidores continuava apontando para o cache aposentado.",
+            "Restauração por snapshot para estancar.",
+            "E o conserto real foi uma **camada tolerante a falha**: o serviço passou a funcionar com o cache fora do ar, mais lento, em vez de cair."
+          ]
+        }
+      ],
+      "fecho": "A pergunta que eu faço hoje em qualquer desenho com cache é o que acontece quando ele some. Se a resposta for cai, não é cache, é dependência."
+    }
+  ],
+  "perguntas": [
+    {
+      "id": "mfp-p1",
+      "tipo": "A mais importante",
+      "pergunta": "Why do you want this role?",
+      "pontos": [
+        "Não é uma frase, é o pitch inteiro. Você não construiu um chat em cima de um modelo.",
+        "Você construiu um assistente que senta em cima de um registro que o próprio usuário já tem, lê o que ele subiu, transforma conversa em registro estruturado e **propõe mudança em vez de fazer a mudança**.",
+        "É a mesma classe de sistema que o Coach deles, em outro domínio.",
+        "E porque está em produção e não é demonstração, você já bateu nos problemas em que eles estão batendo agora: impedir o modelo de encerrar antes do dado estar válido, garantir que uma chamada de ferramenta não age sobre o registro de outra pessoa, o que acontece quando o usuário troca o celular pelo navegador no meio, e como descobrir que uma conversa falhou quando o usuário nunca abre chamado.",
+        "Se o entrevistador for de produto, troque o fecho: paramos de medir taxa de abandono e passamos a medir **causa**, por conversa, com o trecho que sustenta a leitura."
+      ],
+      "armadilha": "Nunca diga que você já construiu o Coach deles. São 280 milhões de membros e dado de saúde. A comparação é de natureza, nunca de tamanho.",
+      "historia": "h1"
+    },
+    {
+      "id": "mfp-p2",
+      "tipo": "Abertura",
+      "pergunta": "Tell me about yourself.",
+      "pontos": [
+        "Comece pelo arco, não pela primeira empresa. A abertura pronta está na tela anterior.",
+        "Formação, certificações, as indústrias, a jornada de fundador e a patente no INPI."
+      ],
+      "armadilha": "Dois cortes obrigatórios: não diga que o OND está finalizado e gerando renda passiva, porque não é mais verdade; e não diga que está aberto a entrar numa empresa com estrutura e escala, porque essa frase briga com o pitch de contractor."
+    },
+    {
+      "id": "mfp-p3",
+      "tipo": "Encaixe",
+      "pergunta": "Why contractor and not a full-time position?",
+      "pontos": [
+        "Você opera por CNPJ, nunca teve dois CLT simultâneos, sempre respeitou cláusula de conflito de interesse e já trabalha em horário americano hoje.",
+        "Não é tentativa, é regime."
+      ],
+      "fonte": "Resposta pronta no Storytelling da carreira, parte de over-employment. Releia, não reescreva."
+    },
+    {
+      "id": "mfp-p4",
+      "tipo": "Encaixe",
+      "pergunta": "I see overlapping dates on your resume. Can you explain?",
+      "pontos": [
+        "O termo over-employment nem existia. Foram poucas ocasiões, sempre com três condições: uma vaga part-time e outra full time, fusos com várias horas de diferença, e encerramento de projeto passando conhecimento.",
+        "Nunca dois CLT simultâneos, só PJ.",
+        "Não pretende repetir: foi produtivo por uma temporada e desgastante no longo prazo.",
+        "**O fecho que ninguém espera**: é por isso que mantém o histórico transparente no currículo mesmo podendo ter omitido."
+      ],
+      "fonte": "Está escrita por você, em inglês, no Storytelling da carreira. O trabalho de terça é reler, não decidir."
+    },
+    {
+      "id": "mfp-p5",
+      "tipo": "Comportamental",
+      "pergunta": "Tell me about a technical disagreement with a lead or a peer.",
+      "pontos": [
+        "O tech lead quis mudar processo de desenvolvimento e deploy no meio de uma entrega grande.",
+        "Você foi contra, ele insistiu, você seguiu por hierarquia, deu problema no curto prazo.",
+        "Você trabalhou com o DevOps para estabilizar e entregou, e a abordagem nova acabou beneficiando o time.",
+        "O fecho é sobre reciprocidade."
+      ],
+      "fonte": "Arquivo de conflito, pasta Entrevista no Rocketbook."
+    },
+    {
+      "id": "mfp-p6",
+      "tipo": "Comportamental",
+      "pergunta": "Tell me about a time you mentored someone.",
+      "pontos": [
+        "Mentoria começa antes do momento formal, na documentação e no plano de onboarding.",
+        "Você não se vê como professor, e sim como alguém que **puxa a pessoa até o nível em que o time opera**, e muitas vezes é puxado de volta.",
+        "O exemplo concreto é o Alex em 2018, que te ensinou a depurar e a acessar servidor quando você já tinha certificação e não tinha prática."
+      ]
+    },
+    {
+      "id": "mfp-p7",
+      "tipo": "Comportamental",
+      "pergunta": "How do you work with product, design and mobile engineers?",
+      "pontos": [
+        "Requisito explícito dessa vaga, e você já tem os sete pontos escritos.",
+        "O melhor deles: **QA é parceiro estratégico e não guardião**, porque achado recorrente de QA costuma revelar fraqueza de arquitetura."
+      ],
+      "fonte": "Arquivo de cross functional."
+    },
+    {
+      "id": "mfp-p8",
+      "tipo": "Comportamental",
+      "pergunta": "What is your biggest weakness?",
+      "pontos": [
+        "Perfeccionismo com dificuldade de delegar.",
+        "Mais a tendência de se aprofundar demais em detalhe técnico quando hoje, com IA e informação acessível, muitas vezes é mais eficiente pensar largo e escolher a ferramenta certa.",
+        "É fraqueza real e com correção em andamento, que é exatamente o que se pede."
+      ]
+    },
+    {
+      "id": "mfp-p9",
+      "tipo": "Comportamental",
+      "pergunta": "Tell me about a technical decision with a business outcome.",
+      "pontos": [
+        "Accountfy, SaaS B2B fintech, com o programa Google Launchpad e a mentoria de machine learning do Seffi Cohen.",
+        "Resultado contado em aquisição de cliente novo mais satisfação do cliente atual.",
+        "**Diga o nome do programa e o nome do mentor**, porque nome é o que separa história verdadeira de história genérica."
+      ]
+    },
+    {
+      "id": "mfp-p10",
+      "tipo": "Comportamental",
+      "pergunta": "How do you handle a tight deadline?",
+      "pontos": [
+        "O método: saber e transmitir o porquê do prazo, mapear complexidade, ser transparente sobre risco e cuidar do emocional do time.",
+        "O exemplo é a regulamentação da Anatel e o cancelamento de planos na Claro."
+      ]
+    },
+    {
+      "id": "mfp-p11",
+      "tipo": "Comportamental",
+      "pergunta": "How do you deal with legacy code?",
+      "pontos": [
+        "A Claro, com a validação de JSON por regex e a mescla com classes.",
+        "A frase que vale ouro: **legado paga as contas e ego não entra nessa conta**."
+      ]
+    },
+    {
+      "id": "mfp-p12",
+      "tipo": "Técnica, IA",
+      "pergunta": "Where do you draw the line between what the model decides and what the code decides?",
+      "pontos": [
+        "É a pergunta que resume a vaga inteira.",
+        "Modelo: linguagem e intenção. Código: estado, validação e toda escrita.",
+        "O modelo propõe, o backend valida contra sistema que é dono do fato, e o encerramento passa por três portões independentes."
+      ],
+      "historia": "h1"
+    },
+    {
+      "id": "mfp-p13",
+      "tipo": "Técnica, IA",
+      "pergunta": "How do you guarantee structured output from the model?",
+      "pontos": [
+        "Schema nomeado por turno, com o próximo campo esperado tipado por **enum**.",
+        "Saída fora do schema é rejeitada, e o backend trata o conteúdo como proposta, não como verdade.",
+        "Enum é o detalhe que importa: ele impede que o modelo invente um nome de campo novo."
+      ],
+      "historia": "h1"
+    },
+    {
+      "id": "mfp-p14",
+      "tipo": "Técnica, IA",
+      "pergunta": "What do you do when the model hallucinates?",
+      "pontos": [
+        "Cidade inexistente é descartada contra o catálogo, em silêncio: **degradação, não queda**.",
+        "Atração inventada é resolvida contra a Places API, e o que não resolve não vira fato.",
+        "A distinção: a checagem não decide o que o modelo pode dizer, decide o que vira fato."
+      ],
+      "historia": "h4"
+    },
+    {
+      "id": "mfp-p15",
+      "tipo": "Técnica, IA",
+      "pergunta": "How do you know a prompt change made things better?",
+      "pontos": [
+        "O classificador de conversas, LLM como juiz, com taxonomia fechada e evidência obrigatória.",
+        "E a confissão honesta: **a metade de regressão ainda não existe**, não há conjunto dourado congelado.",
+        "Dizer isso melhora a resposta. Quem afirma ter avaliação completa costuma não ter nenhuma."
+      ],
+      "historia": "h2"
+    },
+    {
+      "id": "mfp-p16",
+      "tipo": "Técnica, IA",
+      "pergunta": "How do you test something non-deterministic?",
+      "pontos": [
+        "Separe o que é determinístico do que não é: o pipeline de validação, os portões e o schema são testáveis como código normal.",
+        "Do lado não determinístico, o que se testa é propriedade, não string: o campo obrigatório veio, o enum é válido, a cidade resolve no catálogo.",
+        "E o resto vira avaliação sobre tráfego real, com rótulo e tendência."
+      ]
+    },
+    {
+      "id": "mfp-p17",
+      "tipo": "Técnica, backend",
+      "pergunta": "Design the service behind the Coach for millions of users.",
+      "pontos": [
+        "Comece pelo que não pode duplicar e pelo que não pode bloquear a requisição do usuário.",
+        "Chamada externa lenta sai do caminho síncrono: fila, worker e resposta otimista com estado.",
+        "Cache com camada tolerante a falha, porque a pergunta certa é o que acontece quando ele some.",
+        "Rate limit do provedor de modelo tratado como dependência de primeira classe, com fila e degradação.",
+        "Instrumentação: Datadog é diferencial no anúncio e você tem Datadog na Globant."
+      ],
+      "historia": "h8"
+    },
+    {
+      "id": "mfp-p18",
+      "tipo": "Técnica, backend",
+      "pergunta": "Explain Saga and the Outbox pattern.",
+      "pontos": [
+        "**Saga**: consistência entre serviços sem uma transação grande única, quebrando em passos pequenos, e se um falha, ações compensatórias desfazem os anteriores. Exemplo da compra de ação: checar saldo, reservar dinheiro, comprar, atualizar carteira, confirmar.",
+        "Duas formas: orquestração com controlador central, melhor para fluxo complexo, e coreografia por evento, sem gerente.",
+        "**Quando não usar**, que é o que quase ninguém diz: se é exigida consistência forte, use transação ACID; para interação muito simples não vale a pena.",
+        "**Outbox**: salvar o dado e o evento numa tabela de saída na mesma transação, e um processo separado publica dali.",
+        "Relação entre os dois: resolvem problemas diferentes e costumam ser usados juntos. Outbox garante publicação confiável, Saga gerencia a transação distribuída."
+      ],
+      "fonte": "Suas anotações da Acorns, fevereiro."
+    },
+    {
+      "id": "mfp-p19",
+      "tipo": "Técnica, backend",
+      "pergunta": "Why is Node good at I/O and bad at CPU work?",
+      "pontos": [
+        "Java é thread por requisição: cada cliente ganha um garçom dedicado que fica parado ao lado da mesa enquanto a cozinha trabalha. Com 200 clientes, 200 garçons quase todos esperando.",
+        "Node é um garçom muito eficiente que anota o pedido, entrega na cozinha e já vai para a próxima mesa, e quando a cozinha toca o sino ele serve.",
+        "**O complemento certo**: se esse garçom parar para resolver um problema de matemática na mesa quatro, que é tarefa intensiva de CPU, todas as outras mesas travam.",
+        "E a ponte: NestJS é arquiteturalmente idêntico ao Spring Boot."
+      ]
+    },
+    {
+      "id": "mfp-p20",
+      "tipo": "Técnica, agentes de código",
+      "pergunta": "How do you use coding agents day to day, and what do you never let them do alone?",
+      "pontos": [
+        "Você mantém o próprio ambiente em volta deles: cerca de 30 skills reutilizáveis, hooks e subagentes escritos por você.",
+        "Verificação é a metade que importa: o agente propõe, você lê o diff, roda o teste e sobe.",
+        "**O que nunca deixa sozinho** já está escrito como regra no seu próprio ambiente: nunca editar código sem aprovação explícita e nunca rodar comando destrutivo.",
+        "Esse é o item que o anúncio pede na segunda metade da frase, a de teste e verificação."
+      ]
+    },
+    {
+      "id": "mfp-p21",
+      "tipo": "Técnica, dado legado",
+      "pergunta": "Tell me about integrating with a legacy data source.",
+      "pontos": [
+        "SulAmérica: Spring Boot com Spring Batch materializando em memória uma visão de pacotes e medicamentos que vivia numa base legada em SQL Server.",
+        "Exposta por REST e consumida por aplicativo terceiro e pelo Salesforce.",
+        "Seu papel era ser a ponte entre os times de negócio e os sistemas legados."
+      ]
+    },
+    {
+      "id": "mfp-p22",
+      "tipo": "Encaixe",
+      "pergunta": "How do you keep yourself up to date?",
+      "pontos": [
+        "Certificação da Anthropic, as três nuvens, Salesforce AgentForce e o MBA em arquitetura.",
+        "E o argumento mais forte: o seu ambiente de desenvolvimento é construído por você, não consumido pronto."
+      ]
+    }
+  ],
+  "minhasPerguntas": [
+    "**Para a Richelle, na quarta**: quantas pessoas a X-Team vai apresentar para essa posição?",
+    "Qual o prazo do cliente para fechar?",
+    "O contrato é feito contra o meu CNPJ ou contra mim como pessoa física? Isso muda muito o meu líquido.",
+    "Como é o pagamento, Deel, Wise ou transferência, e quem paga a taxa?",
+    "Quando o contrato com o cliente termina, como funciona a realocação, e quanto tempo em média alguém fica entre projetos?",
+    "**Para o cliente, na terceira etapa**: quantas pessoas já trabalham no Coach e como o time está dividido?",
+    "O que hoje é protótipo e o que já está em produção?",
+    "Vocês medem qualidade de resposta como?",
+    "O que acontece quando o Coach dá uma recomendação de nutrição errada, e quem é o dono desse risco?",
+    "Qual a stack de verdade do backend, já que o anúncio cita Ruby, Scala e Kotlin?",
+    "Qual o maior gargalo hoje: custo, latência ou qualidade?"
+  ],
+  "armadilhas": [
+    "**Golang**: você não tem Go. Se aparecer, diga isso em uma frase e siga. Não construa ponte.",
+    "**A taxa**: ela já está declarada no seu perfil da X-Team. Confirme o número que está lá e deixe a reação ser deles. Não negocie contra você mesmo antes de existir oferta.",
+    "**Outros processos**: não cite nenhum outro processo seletivo em andamento nessa call. Estar em vários é bom e não é assunto da primeira conversa.",
+    "**O seu produto próprio**: fale do OND como engenharia, não como empresa. Eles estão contratando engenheiro, e empreendedor com empresa em paralelo às vezes assusta contratante. A patente e o sistema em produção são o que interessa.",
+    "**Depois da call, no mesmo dia**: anote toda pergunta que te pegou sem resposta pronta, o nome e o cargo de quem apareceu, qual exemplo você usou e se funcionou, o que disseram sobre o cliente que não estava no anúncio, e o formato prometido da próxima etapa."
+  ]
+}

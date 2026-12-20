@@ -1,0 +1,70 @@
+import 'dart:convert';
+
+import 'package:flutter/services.dart';
+
+import '../models/conteudo.dart';
+import '../models/entrevista.dart';
+
+class ConteudoService {
+  List<Concurso> concursos = <Concurso>[];
+  List<Entrevista> entrevistas = <Entrevista>[];
+
+  Future<void> carregar() async {
+    final Map<String, dynamic> indice =
+        jsonDecode(await rootBundle.loadString('assets/data/index.json'))
+            as Map<String, dynamic>;
+
+    final List<Concurso> concursosCarregados = <Concurso>[];
+    for (final dynamic bruto
+        in indice['concursos'] as List<dynamic>? ?? <dynamic>[]) {
+      final Map<String, dynamic> json = bruto as Map<String, dynamic>;
+      final Concurso concurso = Concurso.deJson(json);
+      final List<Tema> temas = <Tema>[];
+      for (final dynamic arquivo in json['temas'] as List<dynamic>) {
+        final Map<String, dynamic> temaJson =
+            jsonDecode(
+                  await rootBundle.loadString('assets/data/temas/$arquivo'),
+                )
+                as Map<String, dynamic>;
+        temas.add(Tema.deJson(temaJson));
+      }
+      temas.sort((Tema um, Tema outro) => um.numero.compareTo(outro.numero));
+      concursosCarregados.add(concurso.comTemas(temas));
+    }
+
+    final List<Entrevista> entrevistasCarregadas = <Entrevista>[];
+    for (final dynamic bruto
+        in indice['entrevistas'] as List<dynamic>? ?? <dynamic>[]) {
+      final String arquivo =
+          (bruto as Map<String, dynamic>)['arquivo'] as String;
+      final Map<String, dynamic> json =
+          jsonDecode(
+                await rootBundle.loadString('assets/data/entrevistas/$arquivo'),
+              )
+              as Map<String, dynamic>;
+      entrevistasCarregadas.add(Entrevista.deJson(json));
+    }
+
+    concursos = concursosCarregados;
+    entrevistas = entrevistasCarregadas;
+  }
+
+  Tema? temaPorId(String id) {
+    for (final Concurso concurso in concursos) {
+      for (final Tema tema in concurso.temas) {
+        if (tema.id == id) return tema;
+      }
+    }
+    return null;
+  }
+
+  Concurso? concursoDoTema(String temaId) {
+    for (final Concurso concurso in concursos) {
+      if (concurso.temas.any((Tema tema) => tema.id == temaId)) return concurso;
+    }
+    return null;
+  }
+
+  List<Tema> get todosOsTemas =>
+      concursos.expand((Concurso concurso) => concurso.temas).toList();
+}

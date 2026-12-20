@@ -1,0 +1,20 @@
+{
+  "versao": 1,
+  "concursos": [
+    {
+      "id": "trf3",
+      "titulo": "TRF3, Edital 01/2026",
+      "cargo": "Analista Judiciário, Análise de Sistemas de Informação",
+      "prova": "2027-01-31",
+      "situacao": "Inscrito, protocolo TRFT2601",
+      "prova_formato": "60 questões, 4h30, 36 específicas peso 2 e 24 gerais peso 1",
+      "temas": [
+        "01-pdpj.json",
+        "02-seguranca.json"
+      ]
+    }
+  ],
+  "entrevistas": [
+    { "id": "xteam-mfp", "arquivo": "xteam-mfp.json" }
+  ]
+}

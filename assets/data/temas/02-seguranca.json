@@ -1,0 +1,270 @@
+{
+  "id": "seguranca",
+  "numero": 2,
+  "titulo": "Segurança cibernética, ENSEC-PJ e Portaria 162",
+  "bloco": "especificas",
+  "peso": 2,
+  "aula": "Aula 02 A e B",
+  "analogia": {
+    "titulo": "A norma de segurança é um assalto a banco contado do lado de dentro.",
+    "texto": "Ladrão de banco não começa pelo cofre, começa pela agência pequena para ver como o segurança reage. Depois derruba a comunicação, porque alarme que não chega a lugar nenhum não é alarme. E entra pelo funcionário, não pela parede. A Resolução 396 e a Portaria 162 são a leitura disso pelo lado de quem defende, e por isso elas falam tanto de treino, de comunicação e de gente, e tão pouco de firewall."
+  },
+  "cards": [
+    {
+      "id": "c1",
+      "tipo": "mecanismo",
+      "rotulo": "De onde essas normas nasceram",
+      "titulo": "3 de novembro de 2020",
+      "texto": "O STJ foi parado por ransomware em plena sessão de julgamento. Mais de mil servidores criptografados, e o que transformou o incidente em desastre foi o **backup comprometido junto**: a cópia estava alcançável a partir da mesma rede. Guarde a palavra **segregadas**, porque é ela que explica metade do que a norma passou a exigir.",
+      "itens": [
+        "É o único bloco do seu edital cujas normas nasceram de um desastre real e datado. Isso ajuda: quando esquecer o dispositivo, pergunte o que faltou naquele dia.",
+        "Resolução CNJ 396/2021 veio em 7 de junho de 2021, menos de oito meses depois."
+      ]
+    },
+    {
+      "id": "c2",
+      "tipo": "mecanismo",
+      "rotulo": "A hierarquia que a prova cobra",
+      "titulo": "A política está acima da estratégia",
+      "texto": "Quem decora no automático inverte isso. A **PSEC-PJ** é a Política de Segurança Cibernética do Poder Judiciário e é o guarda-chuva. A **ENSEC-PJ** é a Estratégia, e é apenas **um dos instrumentos** da política, listado no art. 25.",
+      "itens": [
+        "**Os 4 instrumentos da PSEC-PJ**: a ENSEC-PJ, mais 3 protocolos.",
+        "**PPINC-PJ**, prevenção de incidentes.",
+        "**PGCC-PJ**, gerenciamento de crises cibernéticas.",
+        "**PIILC-PJ**, investigação de ilícitos cibernéticos.",
+        "Truque: **1 estratégia e 3 protocolos**. Prevenir, aguentar a crise, investigar depois."
+      ]
+    },
+    {
+      "id": "c3",
+      "tipo": "numeros",
+      "rotulo": "O comitê nacional",
+      "titulo": "CGSI-PJ: 12 cadeiras, e o STF tem 2",
+      "texto": "O detalhe mais saboroso da norma: o STF está **excluído** de praticamente todas as obrigações (não precisa constituir CGSI local, nem estrutura de segurança, nem seguir os manuais), e ao mesmo tempo ocupa **duas** das doze cadeiras do comitê nacional, o mesmo número do CNJ.",
+      "itens": [
+        "2 CNJ, 2 STF, 1 STJ, 1 TSE, 1 TST, 1 CSJT, 1 CJF, 1 STM e 2 dos Tribunais de Justiça estaduais.",
+        "Coordenação é de um representante do **CNJ**, designado pela Presidência.",
+        "Reunião ordinária **semestral**, extraordinária por convocação do coordenador.",
+        "Todo integrante tem que ter conhecimento técnico na área. É exigência escrita, não cortesia."
+      ]
+    },
+    {
+      "id": "c4",
+      "tipo": "pegadinha",
+      "rotulo": "O artigo 21, o mais provável da prova",
+      "titulo": "Desvinculada da área de TIC",
+      "texto": "Cada órgão, menos o STF, tem que constituir estrutura de segurança da informação **subordinada diretamente à alta administração** e **desvinculada da área de TIC**. Entenda o mecanismo em vez de decorar: quem constrói o sistema não pode ser o único a dizer se ele está seguro. É segregação de funções, a mesma engenharia dos quatro olhos do banco.",
+      "itens": [
+        "O titular dessa estrutura é o **gestor de segurança da informação** do órgão.",
+        "A alternativa errada de sempre: dizer que a estrutura fica **subordinada à diretoria de tecnologia**.",
+        "Não confunda com o art. 20, que manda constituir o **CGSI local**. São duas coisas: um comitê que assessora e uma estrutura que executa."
+      ]
+    },
+    {
+      "id": "c5",
+      "tipo": "numeros",
+      "rotulo": "O que a Portaria 162 trouxe",
+      "titulo": "8 anexos: 3 protocolos, 4 manuais e 1 glossário",
+      "texto": "A Portaria CNJ 162/2021 é o volume: ela aprova os protocolos e os manuais de referência previstos na Resolução 396. São mais de quinhentas páginas, e quase nada disso cai em detalhe. O que cai é a **estrutura**.",
+      "itens": [
+        "Os manuais tratam de gestão de ativos, controles, continuidade e resposta a incidentes.",
+        "O **incidente tem 4 fases**: preparação, detecção e análise, contenção com erradicação e recuperação, e atividade pós-incidente.",
+        "A **crise tem 3 fases** e dispara por 4 gatilhos, entre eles o incidente que extrapola a capacidade de resposta do órgão.",
+        "A referência estrangeira por trás disso tudo é o **NIST**, com as cinco funções: identificar, proteger, detectar, responder e recuperar."
+      ]
+    },
+    {
+      "id": "c6",
+      "tipo": "mecanismo",
+      "rotulo": "Quem responde ao ataque",
+      "titulo": "CPTRIC-PJ no centro, ETIR na ponta",
+      "texto": "O **CPTRIC-PJ** é o Centro de Prevenção, Tratamento e Resposta a Incidentes Cibernéticos do Poder Judiciário, e é o **canal oficial**. Cada órgão institui a sua **ETIR**, Equipe de Tratamento e Resposta a Incidentes, que compõe a rede vinculada ao centro.",
+      "itens": [
+        "Reportar incidente ao CPTRIC-PJ é **obrigação**, não cortesia. Foi preciso escrever isso porque a reação natural de quem é invadido é esconder.",
+        "Avaliação e testes de segurança: ao menos **semestralmente**, art. 9º, X.",
+        "A ETIR opera com autonomia compartilhada: técnica da equipe, decisão da alta administração."
+      ]
+    }
+  ],
+  "gatilhos": [
+    { "enunciado": "\"estrutura de segurança da informação subordinada diretamente à **alta administração**\"", "gatilho": "alta administração", "abre": "Art. 21, e ela é **desvinculada da área de TIC**." },
+    { "enunciado": "\"a estrutura de segurança será vinculada à área de tecnologia da informação\"", "gatilho": "vinculada à TIC", "abre": "**Errado.** É exatamente o contrário: desvinculada." },
+    { "enunciado": "\"são instrumentos da política: a estratégia e os protocolos de prevenção, crise e investigação\"", "gatilho": "instrumentos", "abre": "Art. 25. **4 instrumentos**: ENSEC-PJ, PPINC-PJ, PGCC-PJ e PIILC-PJ." },
+    { "enunciado": "\"a ENSEC-PJ é a norma máxima de segurança cibernética do Judiciário\"", "gatilho": "norma máxima", "abre": "**Errado.** Acima dela está a **PSEC-PJ**; a estratégia é instrumento da política." },
+    { "enunciado": "\"o comitê se reunirá ordinariamente a cada **seis meses**\"", "gatilho": "seis meses", "abre": "CGSI-PJ, art. 16. **Semestral**, igual à periodicidade mínima dos testes de segurança." },
+    { "enunciado": "\"todos os órgãos do Poder Judiciário, **à exceção do STF**\"", "gatilho": "à exceção do STF", "abre": "Marca registrada da Resolução 396. O STF é dispensado das obrigações e mesmo assim tem **2 cadeiras** no CGSI-PJ." },
+    { "enunciado": "\"canal oficial de ações preventivas e corretivas em caso de ameaça ou ataque\"", "gatilho": "canal oficial", "abre": "**CPTRIC-PJ**. A equipe local é a **ETIR**." },
+    { "enunciado": "\"preparação; detecção e análise; contenção, erradicação e recuperação; atividade pós-incidente\"", "gatilho": "pós-incidente", "abre": "As **4 fases do tratamento de incidente**, dos manuais da Portaria 162." },
+    { "enunciado": "\"identificar, proteger, detectar, responder e recuperar\"", "gatilho": "os cinco verbos", "abre": "Funções do **NIST CSF**, pano de fundo dos manuais. Na versão 2.0 entrou **governar**." }
+  ],
+  "questoes": [
+    {
+      "id": "seg-q1",
+      "enunciado": "Nos termos da Resolução CNJ 396/2021, cada órgão do Poder Judiciário, com exceção do STF, deverá constituir estrutura de segurança da informação",
+      "alternativas": [
+        "vinculada à unidade de tecnologia da informação e comunicação, para garantir integração técnica.",
+        "subordinada diretamente à alta administração e desvinculada da área de TIC.",
+        "subordinada ao Comitê Gestor de Segurança da Informação do Poder Judiciário.",
+        "vinculada à corregedoria do órgão, por se tratar de atividade de controle.",
+        "em caráter facultativo, conforme a dimensão do acervo processual."
+      ],
+      "correta": 1,
+      "explicacao": "Art. 21. **Desvinculada da TIC e ligada direto na alta administração**: quem constrói não pode ser quem atesta que está seguro. É segregação de funções com outro nome.",
+      "card": "c4"
+    },
+    {
+      "id": "seg-q2",
+      "enunciado": "São instrumentos da Política de Segurança Cibernética do Poder Judiciário (PSEC-PJ), nos termos da Resolução CNJ 396/2021:",
+      "alternativas": [
+        "a ENSEC-PJ, o PPINC-PJ, o PGCC-PJ e o PIILC-PJ.",
+        "a PSEC-PJ, a ENSEC-PJ e o CPTRIC-PJ.",
+        "os manuais de referência e o glossário aprovados pela Portaria CNJ 162/2021, exclusivamente.",
+        "a Resolução CNJ 335/2020 e a Portaria CNJ 252/2020.",
+        "o plano de continuidade de negócios e a política de backup de cada órgão."
+      ],
+      "correta": 0,
+      "explicacao": "**Uma estratégia e três protocolos**: ENSEC-PJ, prevenção (PPINC), crise (PGCC) e investigação (PIILC). O CPTRIC-PJ é centro de resposta, não instrumento da política.",
+      "card": "c2"
+    },
+    {
+      "id": "seg-q3",
+      "enunciado": "Sobre a relação entre a PSEC-PJ e a ENSEC-PJ, é correto afirmar que",
+      "alternativas": [
+        "a ENSEC-PJ é a política e a PSEC-PJ é um de seus programas de ação.",
+        "ambas têm a mesma hierarquia normativa, pois constam da mesma resolução.",
+        "a ENSEC-PJ é instrumento da PSEC-PJ.",
+        "a PSEC-PJ só se aplica aos tribunais superiores, e a ENSEC-PJ aos demais órgãos.",
+        "a ENSEC-PJ revogou a PSEC-PJ ao ser editada."
+      ],
+      "correta": 2,
+      "explicacao": "A **política vem antes**. A estratégia é instrumento dela, art. 25. Inverter os dois é o erro mais comum do bloco.",
+      "card": "c2"
+    },
+    {
+      "id": "seg-q4",
+      "enunciado": "A respeito da composição do Comitê Gestor de Segurança da Informação do Poder Judiciário (CGSI-PJ), é correto afirmar que",
+      "alternativas": [
+        "o Supremo Tribunal Federal não o integra, por estar excluído do alcance da resolução.",
+        "o Supremo Tribunal Federal é representado por dois especialistas.",
+        "é coordenado por um representante do Superior Tribunal de Justiça.",
+        "cada tribunal de justiça estadual indica um representante.",
+        "seus integrantes são escolhidos entre magistrados, vedada a participação de servidores."
+      ],
+      "correta": 1,
+      "explicacao": "**2 cadeiras do STF**, o mesmo que o CNJ, apesar de o STF estar excluído das obrigações da norma. A coordenação é do **CNJ**, e os estaduais têm 2 representantes no total, não um por tribunal.",
+      "card": "c3"
+    },
+    {
+      "id": "seg-q5",
+      "enunciado": "O CGSI-PJ reunir-se-á em caráter ordinário",
+      "alternativas": [
+        "mensalmente.",
+        "trimestralmente.",
+        "semestralmente.",
+        "anualmente.",
+        "a cada dois anos, acompanhando a gestão da presidência do CNJ."
+      ],
+      "correta": 2,
+      "explicacao": "**Semestral**, art. 16. Mesma palavra da periodicidade mínima de avaliação e testes de segurança no art. 9º, o que facilita: no Judiciário, segurança tem ritmo semestral.",
+      "card": "c3"
+    },
+    {
+      "id": "seg-q6",
+      "enunciado": "O canal oficial para ações preventivas e corretivas em caso de ameaças ou ataques cibernéticos no Poder Judiciário é o",
+      "alternativas": [
+        "CGSI-PJ.",
+        "CPTRIC-PJ.",
+        "ETIR de cada órgão.",
+        "Comitê Gestor da PDPJ.",
+        "Departamento de Segurança da Presidência do CNJ."
+      ],
+      "correta": 1,
+      "explicacao": "**CPTRIC-PJ** é o centro e o canal oficial. A **ETIR** é a equipe local, que compõe a rede vinculada a ele. O CGSI-PJ assessora, não responde a incidente.",
+      "card": "c6"
+    },
+    {
+      "id": "seg-q7",
+      "enunciado": "Identificado um incidente cibernético relevante, o órgão do Poder Judiciário deve",
+      "alternativas": [
+        "reportá-lo ao CPTRIC-PJ.",
+        "comunicá-lo exclusivamente à autoridade policial, preservando o sigilo institucional.",
+        "tratá-lo internamente e informar o CNJ apenas no relatório anual de gestão.",
+        "acionar o Comitê Gestor da PDPJ para suspender a plataforma.",
+        "divulgá-lo imediatamente à imprensa, por força do princípio da publicidade."
+      ],
+      "correta": 0,
+      "explicacao": "Reportar é **obrigação**. Precisou estar escrito porque o instinto de quem é invadido é esconder, e cofre cujo dono não pode chamar a polícia é cofre que o atacante usa de novo.",
+      "card": "c6"
+    },
+    {
+      "id": "seg-q8",
+      "enunciado": "As fases do tratamento de incidente de segurança previstas nos manuais de referência aprovados pela Portaria CNJ 162/2021 são",
+      "alternativas": [
+        "identificação, proteção, detecção, resposta e recuperação.",
+        "preparação; detecção e análise; contenção, erradicação e recuperação; e atividade pós-incidente.",
+        "prevenção, crise, investigação e sanção.",
+        "planejamento, execução, verificação e ação corretiva.",
+        "triagem, escalonamento, correção e encerramento."
+      ],
+      "correta": 1,
+      "explicacao": "São as **4 fases** do tratamento de incidente. A primeira alternativa são as cinco funções do **NIST CSF**, que inspiram os manuais mas não são as fases do incidente, e é por isso que ela está ali.",
+      "card": "c5"
+    },
+    {
+      "id": "seg-q9",
+      "enunciado": "A Resolução CNJ 396/2021 determina que os órgãos realizem avaliação e testes de segurança em seus ativos de informação",
+      "alternativas": [
+        "ao menos semestralmente.",
+        "ao menos anualmente.",
+        "a cada dois anos, acompanhando o PDTI.",
+        "sempre que houver incidente, sem periodicidade mínima.",
+        "mensalmente, nos sistemas que tratem dados pessoais sensíveis."
+      ],
+      "correta": 0,
+      "explicacao": "**Semestralmente**, no mínimo, art. 9º, X. Teste anual em ambiente que muda toda semana é teatro de conformidade, e a norma escolheu o ritmo mais curto.",
+      "card": "c6"
+    },
+    {
+      "id": "seg-q10",
+      "enunciado": "Sobre o Comitê Gestor de Segurança da Informação a ser constituído no âmbito de cada órgão (art. 20) e a estrutura de segurança da informação (art. 21), é correto afirmar que",
+      "alternativas": [
+        "são a mesma unidade, com denominações alternativas.",
+        "o comitê assessora a alta administração, enquanto a estrutura executa a segurança da informação e tem titular próprio.",
+        "a estrutura substitui o comitê nos órgãos de pequeno porte.",
+        "o comitê é coordenado pelo diretor de tecnologia da informação do órgão.",
+        "ambos são facultativos para os tribunais regionais federais."
+      ],
+      "correta": 1,
+      "explicacao": "Duas coisas diferentes: **comitê assessora e delibera, estrutura executa**, e o titular dela é o gestor de segurança da informação. O comitê local é coordenado pela autoridade responsável pela segurança, não pelo diretor de TI.",
+      "card": "c4"
+    },
+    {
+      "id": "seg-q11",
+      "enunciado": "O ataque de ransomware que atingiu o Superior Tribunal de Justiça em novembro de 2020 teve sua gravidade ampliada principalmente porque",
+      "alternativas": [
+        "o tribunal não possuía antivírus corporativo instalado nas estações.",
+        "as cópias de segurança estavam alcançáveis a partir da mesma rede comprometida.",
+        "o sistema processual era proprietário e não permitia auditoria de código.",
+        "o incidente ocorreu durante o recesso forense, sem equipe técnica disponível.",
+        "não havia contrato de suporte vigente com o fabricante do banco de dados."
+      ],
+      "correta": 1,
+      "explicacao": "**Backup comprometido junto.** É daí que vem a exigência de cópias **segregadas**, e é a cicatriz que explica metade do que a Resolução 396 passou a pedir.",
+      "card": "c1"
+    },
+    {
+      "id": "seg-q12",
+      "enunciado": "Assinale a alternativa que corresponde ao objeto da Portaria CNJ 162/2021.",
+      "alternativas": [
+        "Institui a Plataforma Digital do Poder Judiciário.",
+        "Aprova os protocolos e os manuais de referência de segurança cibernética do Poder Judiciário.",
+        "Dispõe sobre a gestão de memória e o MoReq-Jus.",
+        "Institui o Comitê Gestor da PDPJ.",
+        "Regulamenta a proteção de dados pessoais no âmbito do Poder Judiciário."
+      ],
+      "correta": 1,
+      "explicacao": "A 162 é o **volume**: protocolos e manuais de referência, com glossário. Plataforma é a Resolução 335, comitê gestor da PDPJ é a Portaria 252, e MoReq-Jus é a Resolução 522.",
+      "card": "c5"
+    }
+  ]
+}
