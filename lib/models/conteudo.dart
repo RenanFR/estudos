@@ -131,6 +131,7 @@ class Tema {
     required this.gatilhos,
     required this.questoes,
     this.analogia,
+    this.diagrama,
     this.video,
   });
 
@@ -141,6 +142,7 @@ class Tema {
   final int peso;
   final String aula;
   final CardResumo? analogia;
+  final String? diagrama;
   final List<CardResumo> cards;
   final List<Gatilho> gatilhos;
   final List<Questao> questoes;
@@ -178,6 +180,7 @@ class Tema {
       questoes: (json['questoes'] as List<dynamic>? ?? <dynamic>[])
           .map((dynamic item) => Questao.deJson(item as Map<String, dynamic>))
           .toList(),
+      diagrama: json['diagrama'] as String?,
       video: json['video'] == null
           ? null
           : AulaEmVideo.deJson(json['video'] as Map<String, dynamic>),

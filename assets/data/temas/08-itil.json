@@ -85,15 +85,51 @@
     }
   ],
   "gatilhos": [
-    { "enunciado": "\"adequação ao propósito\" e \"adequação ao uso\"", "gatilho": "o par", "abre": "**Utilidade** e **garantia**. Garantia tem 4: disponibilidade, capacidade, segurança, continuidade." },
-    { "enunciado": "\"oportunidade e demanda\"", "gatilho": "a entrada", "abre": "Entrada do **SVS**. A saída é **valor**." },
-    { "enunciado": "\"atividade por onde passam todas as interações com as partes interessadas\"", "gatilho": "todas as interações", "abre": "**Engajar**, a porta da cadeia de valor." },
-    { "enunciado": "\"otimizar e automatizar\"", "gatilho": "a ordem", "abre": "Princípio 7, e a ordem importa: **arruma antes de acelerar**." },
-    { "enunciado": "\"causa, conhecida ou não, de um ou mais incidentes\"", "gatilho": "causa", "abre": "**Problema.** O incidente é a interrupção em si." },
-    { "enunciado": "\"problema com causa identificada e ainda não resolvido\"", "gatilho": "identificada e não resolvido", "abre": "**Erro conhecido.** Solução de contorno é o paliativo." },
-    { "enunciado": "\"acordo entre o provedor e outra unidade da mesma organização\"", "gatilho": "mesma organização", "abre": "**OLA.** Com o cliente é SLA, com fornecedor é UC." },
-    { "enunciado": "\"mudança pré-autorizada, de baixo risco\"", "gatilho": "pré-autorizada", "abre": "**Mudança padrão.**" },
-    { "enunciado": "\"quantas práticas\"", "gatilho": "quantas", "abre": "**34**: 14 gerais, 17 de serviço, 3 técnicas." }
+    {
+      "enunciado": "\"adequação ao propósito\" e \"adequação ao uso\"",
+      "gatilho": "o par",
+      "abre": "**Utilidade** e **garantia**. Garantia tem 4: disponibilidade, capacidade, segurança, continuidade."
+    },
+    {
+      "enunciado": "\"oportunidade e demanda\"",
+      "gatilho": "a entrada",
+      "abre": "Entrada do **SVS**. A saída é **valor**."
+    },
+    {
+      "enunciado": "\"atividade por onde passam todas as interações com as partes interessadas\"",
+      "gatilho": "todas as interações",
+      "abre": "**Engajar**, a porta da cadeia de valor."
+    },
+    {
+      "enunciado": "\"otimizar e automatizar\"",
+      "gatilho": "a ordem",
+      "abre": "Princípio 7, e a ordem importa: **arruma antes de acelerar**."
+    },
+    {
+      "enunciado": "\"causa, conhecida ou não, de um ou mais incidentes\"",
+      "gatilho": "causa",
+      "abre": "**Problema.** O incidente é a interrupção em si."
+    },
+    {
+      "enunciado": "\"problema com causa identificada e ainda não resolvido\"",
+      "gatilho": "identificada e não resolvido",
+      "abre": "**Erro conhecido.** Solução de contorno é o paliativo."
+    },
+    {
+      "enunciado": "\"acordo entre o provedor e outra unidade da mesma organização\"",
+      "gatilho": "mesma organização",
+      "abre": "**OLA.** Com o cliente é SLA, com fornecedor é UC."
+    },
+    {
+      "enunciado": "\"mudança pré-autorizada, de baixo risco\"",
+      "gatilho": "pré-autorizada",
+      "abre": "**Mudança padrão.**"
+    },
+    {
+      "enunciado": "\"quantas práticas\"",
+      "gatilho": "quantas",
+      "abre": "**34**: 14 gerais, 17 de serviço, 3 técnicas."
+    }
   ],
   "questoes": [
     {
@@ -197,7 +233,13 @@
     {
       "id": "itl-q8",
       "enunciado": "O acordo firmado entre o provedor de serviço e outra unidade interna da mesma organização denomina-se",
-      "alternativas": ["SLA.", "OLA.", "UC.", "RFC.", "KPI."],
+      "alternativas": [
+        "SLA.",
+        "OLA.",
+        "UC.",
+        "RFC.",
+        "KPI."
+      ],
       "correta": 1,
       "explicacao": "**OLA.** SLA é com quem recebe o serviço, UC é com fornecedor externo, e a regra que amarra os três é não prometer no SLA mais do que OLA e UC sustentam.",
       "card": "c5"
@@ -205,7 +247,13 @@
     {
       "id": "itl-q9",
       "enunciado": "Uma alteração de baixo risco, previamente autorizada e executada conforme procedimento documentado, classifica-se como mudança",
-      "alternativas": ["normal.", "padrão.", "emergencial.", "estrutural.", "corretiva."],
+      "alternativas": [
+        "normal.",
+        "padrão.",
+        "emergencial.",
+        "estrutural.",
+        "corretiva."
+      ],
       "correta": 1,
       "explicacao": "**Padrão.** A diferença prática é grande: a padrão já tem autorização, a normal precisa passar por avaliação caso a caso.",
       "card": "c5"
@@ -241,10 +289,17 @@
     {
       "id": "itl-q12",
       "enunciado": "Na cadeia de valor de serviço, a atividade por onde passam todas as interações com as partes interessadas é",
-      "alternativas": ["planejar.", "melhorar.", "engajar.", "entregar e suportar.", "obter e construir."],
+      "alternativas": [
+        "planejar.",
+        "melhorar.",
+        "engajar.",
+        "entregar e suportar.",
+        "obter e construir."
+      ],
       "correta": 2,
       "explicacao": "**Engajar é a porta.** Toda demanda entra e todo resultado sai por ali, o que faz dessa atividade o ponto onde a TI percebe, ou deixa de perceber, o que o usuário realmente precisa.",
       "card": "c2"
     }
-  ]
+  ],
+  "diagrama": "itil.svg"
 }

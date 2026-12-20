@@ -79,14 +79,46 @@
     }
   ],
   "gatilhos": [
-    { "enunciado": "\"julgamento antes da habilitação\"", "gatilho": "a ordem", "abre": "**Inversão de fases**, regra da 14.133." },
-    { "enunciado": "\"tomada de preços\" ou \"convite\"", "gatilho": "as extintas", "abre": "**Não existem mais.** São 5 modalidades." },
-    { "enunciado": "\"solução que a administração não consegue especificar previamente\"", "gatilho": "não consegue especificar", "abre": "**Diálogo competitivo.**" },
-    { "enunciado": "\"posicionamento conclusivo sobre a adequação da contratação\"", "gatilho": "conclusivo", "abre": "Elemento **obrigatório do ETP**." },
-    { "enunciado": "\"serviços contínuos por até 10 anos\"", "gatilho": "10 anos", "abre": "**Certo**: 5 anos prorrogáveis até 10." },
-    { "enunciado": "\"declaração de inidoneidade\"", "gatilho": "inidoneidade", "abre": "**3 a 6 anos**, e alcança toda a administração. Impedimento é **até 3**." },
-    { "enunciado": "\"documento de oficialização da demanda\"", "gatilho": "DOD", "abre": "Início da contratação de TIC no Judiciário, **Resolução CNJ 182/2013**." },
-    { "enunciado": "\"integrante demandante, técnico e administrativo\"", "gatilho": "os três", "abre": "**Equipe de Planejamento da Contratação.**" }
+    {
+      "enunciado": "\"julgamento antes da habilitação\"",
+      "gatilho": "a ordem",
+      "abre": "**Inversão de fases**, regra da 14.133."
+    },
+    {
+      "enunciado": "\"tomada de preços\" ou \"convite\"",
+      "gatilho": "as extintas",
+      "abre": "**Não existem mais.** São 5 modalidades."
+    },
+    {
+      "enunciado": "\"solução que a administração não consegue especificar previamente\"",
+      "gatilho": "não consegue especificar",
+      "abre": "**Diálogo competitivo.**"
+    },
+    {
+      "enunciado": "\"posicionamento conclusivo sobre a adequação da contratação\"",
+      "gatilho": "conclusivo",
+      "abre": "Elemento **obrigatório do ETP**."
+    },
+    {
+      "enunciado": "\"serviços contínuos por até 10 anos\"",
+      "gatilho": "10 anos",
+      "abre": "**Certo**: 5 anos prorrogáveis até 10."
+    },
+    {
+      "enunciado": "\"declaração de inidoneidade\"",
+      "gatilho": "inidoneidade",
+      "abre": "**3 a 6 anos**, e alcança toda a administração. Impedimento é **até 3**."
+    },
+    {
+      "enunciado": "\"documento de oficialização da demanda\"",
+      "gatilho": "DOD",
+      "abre": "Início da contratação de TIC no Judiciário, **Resolução CNJ 182/2013**."
+    },
+    {
+      "enunciado": "\"integrante demandante, técnico e administrativo\"",
+      "gatilho": "os três",
+      "abre": "**Equipe de Planejamento da Contratação.**"
+    }
   ],
   "questoes": [
     {
@@ -120,7 +152,13 @@
     {
       "id": "ctr-q3",
       "enunciado": "A modalidade adequada para contratação em que a administração dialoga com licitantes previamente selecionados para desenvolver alternativas capazes de atender a necessidade que não consegue especificar de antemão é",
-      "alternativas": ["pregão.", "concorrência.", "concurso.", "diálogo competitivo.", "leilão."],
+      "alternativas": [
+        "pregão.",
+        "concorrência.",
+        "concurso.",
+        "diálogo competitivo.",
+        "leilão."
+      ],
       "correta": 3,
       "explicacao": "**Diálogo competitivo.** É a modalidade feita para inovação, e a mais subutilizada, porque conversar com fornecedor antes do edital assusta quem assina.",
       "card": "c1"
@@ -251,5 +289,6 @@
       "explicacao": "**Agente de contratação**, que no pregão se chama pregoeiro. A comissão volta a ser exigida em casos específicos, como o diálogo competitivo.",
       "card": "c3"
     }
-  ]
+  ],
+  "diagrama": "contratacoes.svg"
 }

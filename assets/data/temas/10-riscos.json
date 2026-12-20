@@ -70,14 +70,46 @@
     }
   ],
   "gatilhos": [
-    { "enunciado": "\"efeito da incerteza sobre os objetivos\"", "gatilho": "efeito", "abre": "Definição de **risco** na ISO 31000. Pode ser positivo." },
-    { "enunciado": "\"risco é a possibilidade de causar dano\"", "gatilho": "dano", "abre": "**Errado** para a 31000: é efeito, não dano." },
-    { "enunciado": "\"comparar o resultado da análise com os critérios para decidir\"", "gatilho": "comparar com critérios", "abre": "**Avaliação.** Estimar probabilidade e consequência é **análise**." },
-    { "enunciado": "\"reter o risco por decisão informada\"", "gatilho": "decisão informada", "abre": "**Aceitar.** E tem que estar registrado, com quem decidiu." },
-    { "enunciado": "\"risco remanescente após a aplicação dos controles\"", "gatilho": "após", "abre": "**Residual.** Antes dos controles é **inerente**." },
-    { "enunciado": "\"quantidade de risco que a organização está disposta a buscar\"", "gatilho": "disposta a buscar", "abre": "**Apetite.** O desvio aceitável em uma meta é **tolerância**." },
-    { "enunciado": "\"a norma é certificável\"", "gatilho": "certificável", "abre": "**31000 não é.** Quem certifica é a **27001**." },
-    { "enunciado": "\"funções: identificar, proteger, detectar, responder, recuperar e governar\"", "gatilho": "governar", "abre": "**NIST CSF 2.0.** Sem governar, é a versão 1.1." }
+    {
+      "enunciado": "\"efeito da incerteza sobre os objetivos\"",
+      "gatilho": "efeito",
+      "abre": "Definição de **risco** na ISO 31000. Pode ser positivo."
+    },
+    {
+      "enunciado": "\"risco é a possibilidade de causar dano\"",
+      "gatilho": "dano",
+      "abre": "**Errado** para a 31000: é efeito, não dano."
+    },
+    {
+      "enunciado": "\"comparar o resultado da análise com os critérios para decidir\"",
+      "gatilho": "comparar com critérios",
+      "abre": "**Avaliação.** Estimar probabilidade e consequência é **análise**."
+    },
+    {
+      "enunciado": "\"reter o risco por decisão informada\"",
+      "gatilho": "decisão informada",
+      "abre": "**Aceitar.** E tem que estar registrado, com quem decidiu."
+    },
+    {
+      "enunciado": "\"risco remanescente após a aplicação dos controles\"",
+      "gatilho": "após",
+      "abre": "**Residual.** Antes dos controles é **inerente**."
+    },
+    {
+      "enunciado": "\"quantidade de risco que a organização está disposta a buscar\"",
+      "gatilho": "disposta a buscar",
+      "abre": "**Apetite.** O desvio aceitável em uma meta é **tolerância**."
+    },
+    {
+      "enunciado": "\"a norma é certificável\"",
+      "gatilho": "certificável",
+      "abre": "**31000 não é.** Quem certifica é a **27001**."
+    },
+    {
+      "enunciado": "\"funções: identificar, proteger, detectar, responder, recuperar e governar\"",
+      "gatilho": "governar",
+      "abre": "**NIST CSF 2.0.** Sem governar, é a versão 1.1."
+    }
   ],
   "questoes": [
     {
@@ -97,7 +129,13 @@
     {
       "id": "rsc-q2",
       "enunciado": "No processo de gestão de riscos, a etapa que compara os resultados obtidos com os critérios de risco, a fim de decidir sobre a necessidade de tratamento, é a de",
-      "alternativas": ["identificação.", "análise.", "avaliação.", "tratamento.", "monitoramento."],
+      "alternativas": [
+        "identificação.",
+        "análise.",
+        "avaliação.",
+        "tratamento.",
+        "monitoramento."
+      ],
       "correta": 2,
       "explicacao": "**Análise dá o número, avaliação dá a decisão.** Essa é a troca mais cobrada do processo inteiro.",
       "card": "c1"
@@ -105,7 +143,13 @@
     {
       "id": "rsc-q3",
       "enunciado": "A opção de tratamento que consiste em assumir o risco, mediante decisão informada e devidamente registrada, denomina-se",
-      "alternativas": ["evitar.", "mitigar.", "transferir.", "aceitar ou reter.", "escalar."],
+      "alternativas": [
+        "evitar.",
+        "mitigar.",
+        "transferir.",
+        "aceitar ou reter.",
+        "escalar."
+      ],
       "correta": 3,
       "explicacao": "**Aceitar, por decisão informada.** Aceitar sem registro não é tratamento, é omissão com aparência de escolha.",
       "card": "c2"
@@ -155,7 +199,13 @@
     {
       "id": "rsc-q7",
       "enunciado": "Na ISO/IEC 27005, a fraqueza de um ativo ou controle que pode ser explorada por uma ou mais ameaças denomina-se",
-      "alternativas": ["impacto.", "vulnerabilidade.", "risco residual.", "evento.", "consequência."],
+      "alternativas": [
+        "impacto.",
+        "vulnerabilidade.",
+        "risco residual.",
+        "evento.",
+        "consequência."
+      ],
       "correta": 1,
       "explicacao": "**Vulnerabilidade é a porta.** A ameaça é quem passa por ela, e sem os dois não há risco de segurança a tratar.",
       "card": "c4"
@@ -230,5 +280,6 @@
       "explicacao": "**Liderança e comprometimento** ficam no centro da estrutura. Sem isso, a gestão de riscos vira planilha que a auditoria pede uma vez por ano.",
       "card": "c1"
     }
-  ]
+  ],
+  "diagrama": "riscos.svg"
 }

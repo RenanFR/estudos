@@ -88,20 +88,58 @@
     }
   ],
   "gatilhos": [
-    { "enunciado": "\"avaliar, dirigir e monitorar\"", "gatilho": "os três verbos", "abre": "Domínio **EDM**, o único de governança, com **5 objetivos**." },
-    { "enunciado": "\"quantos objetivos de governança e gestão\"", "gatilho": "quantos", "abre": "**40.** 5 + 14 + 11 + 6 + 4." },
-    { "enunciado": "\"governança e gestão são atividades distintas\"", "gatilho": "distintas", "abre": "**Princípio 4** do sistema de governança." },
-    { "enunciado": "\"aberta e flexível\"", "gatilho": "aberta", "abre": "É princípio **da estrutura**, não do sistema. São os 3 que falam do próprio COBIT." },
-    { "enunciado": "\"cultura, ética e comportamento\"", "gatilho": "cultura", "abre": "É **componente** do sistema de governança, um dos 7." },
-    { "enunciado": "\"perfil de risco, cenário de ameaças, porte da empresa\"", "gatilho": "a mistura", "abre": "**Fatores de design**, 11 no total." },
-    { "enunciado": "\"processo padronizado em toda a organização\"", "gatilho": "padronizado", "abre": "Capacidade **nível 3**. No 2 ele funciona, mas do jeito de cada um." },
-    { "enunciado": "\"a área de foco atingiu o nível\"", "gatilho": "área de foco", "abre": "**Maturidade.** Processo isolado é **capacidade**." }
+    {
+      "enunciado": "\"avaliar, dirigir e monitorar\"",
+      "gatilho": "os três verbos",
+      "abre": "Domínio **EDM**, o único de governança, com **5 objetivos**."
+    },
+    {
+      "enunciado": "\"quantos objetivos de governança e gestão\"",
+      "gatilho": "quantos",
+      "abre": "**40.** 5 + 14 + 11 + 6 + 4."
+    },
+    {
+      "enunciado": "\"governança e gestão são atividades distintas\"",
+      "gatilho": "distintas",
+      "abre": "**Princípio 4** do sistema de governança."
+    },
+    {
+      "enunciado": "\"aberta e flexível\"",
+      "gatilho": "aberta",
+      "abre": "É princípio **da estrutura**, não do sistema. São os 3 que falam do próprio COBIT."
+    },
+    {
+      "enunciado": "\"cultura, ética e comportamento\"",
+      "gatilho": "cultura",
+      "abre": "É **componente** do sistema de governança, um dos 7."
+    },
+    {
+      "enunciado": "\"perfil de risco, cenário de ameaças, porte da empresa\"",
+      "gatilho": "a mistura",
+      "abre": "**Fatores de design**, 11 no total."
+    },
+    {
+      "enunciado": "\"processo padronizado em toda a organização\"",
+      "gatilho": "padronizado",
+      "abre": "Capacidade **nível 3**. No 2 ele funciona, mas do jeito de cada um."
+    },
+    {
+      "enunciado": "\"a área de foco atingiu o nível\"",
+      "gatilho": "área de foco",
+      "abre": "**Maturidade.** Processo isolado é **capacidade**."
+    }
   ],
   "questoes": [
     {
       "id": "cob-q1",
       "enunciado": "No COBIT 2019, o domínio responsável pelos objetivos de governança é",
-      "alternativas": ["APO.", "BAI.", "DSS.", "EDM.", "MEA."],
+      "alternativas": [
+        "APO.",
+        "BAI.",
+        "DSS.",
+        "EDM.",
+        "MEA."
+      ],
       "correta": 3,
       "explicacao": "**EDM**, de avaliar, dirigir e monitorar. Os outros quatro são de gestão, e essa separação é o eixo do modelo inteiro.",
       "card": "c1"
@@ -109,7 +147,13 @@
     {
       "id": "cob-q2",
       "enunciado": "O número total de objetivos de governança e gestão previstos no COBIT 2019 é",
-      "alternativas": ["34.", "37.", "40.", "45.", "49."],
+      "alternativas": [
+        "34.",
+        "37.",
+        "40.",
+        "45.",
+        "49."
+      ],
       "correta": 2,
       "explicacao": "**40.** O 34 é das práticas do ITIL 4 e o 49 é dos processos do PMBOK 6, então as três bancas adoram misturar esses números na mesma prova.",
       "card": "c1"
@@ -117,7 +161,13 @@
     {
       "id": "cob-q3",
       "enunciado": "Assinale a alternativa que apresenta corretamente a quantidade de objetivos do domínio APO.",
-      "alternativas": ["5.", "6.", "11.", "14.", "4."],
+      "alternativas": [
+        "5.",
+        "6.",
+        "11.",
+        "14.",
+        "4."
+      ],
       "correta": 3,
       "explicacao": "**APO tem 14.** EDM 5, BAI 11, DSS 6, MEA 4. Perdeu um número, recupera pela soma 40.",
       "card": "c1"
@@ -167,7 +217,13 @@
     {
       "id": "cob-q7",
       "enunciado": "Um processo que é executado e atinge seus objetivos, mas cuja forma de execução varia conforme a pessoa responsável e não está padronizada na organização, situa-se, na escala de capacidade, no nível",
-      "alternativas": ["0.", "1.", "2.", "3.", "4."],
+      "alternativas": [
+        "0.",
+        "1.",
+        "2.",
+        "3.",
+        "4."
+      ],
       "correta": 2,
       "explicacao": "**Nível 2, gerenciado.** A fronteira do 2 para o 3 é exatamente essa: no 2 funciona do jeito de quem faz, no 3 funciona do jeito da casa.",
       "card": "c5"
@@ -189,7 +245,13 @@
     {
       "id": "cob-q9",
       "enunciado": "No fator de design relativo ao papel da TI, a situação em que a operação da organização é interrompida caso a TI pare, embora a TI não seja indutora de inovação, corresponde ao arquétipo",
-      "alternativas": ["suporte.", "fábrica.", "reviravolta.", "estratégico.", "transformacional."],
+      "alternativas": [
+        "suporte.",
+        "fábrica.",
+        "reviravolta.",
+        "estratégico.",
+        "transformacional."
+      ],
       "correta": 1,
       "explicacao": "**Fábrica.** Crítica para operar, irrelevante para inovar. É a posição real da TI na maioria dos tribunais, mesmo quando o discurso diz estratégico.",
       "card": "c6"
@@ -197,7 +259,13 @@
     {
       "id": "cob-q10",
       "enunciado": "O domínio do COBIT 2019 voltado à construção, aquisição e implementação de soluções é",
-      "alternativas": ["APO.", "BAI.", "DSS.", "MEA.", "EDM."],
+      "alternativas": [
+        "APO.",
+        "BAI.",
+        "DSS.",
+        "MEA.",
+        "EDM."
+      ],
       "correta": 1,
       "explicacao": "**BAI**, Build, Acquire and Implement. APO planeja e organiza, DSS entrega e suporta, MEA monitora e avalia.",
       "card": "c1"
@@ -230,5 +298,53 @@
       "explicacao": "**DSS é a operação do dia a dia**, onde moram incidentes, requisições, problemas e continuidade. Estratégia é APO, governança é EDM, monitoramento é MEA, projetos é BAI.",
       "card": "c1"
     }
-  ]
+  ],
+  "diagrama": "cobit.svg",
+  "video": {
+    "url": "https://firebasestorage.googleapis.com/v0/b/agama-tec.appspot.com/o/estudos%2Ftrf3%2Faulas%2Faula06-cobit.mp4?alt=media&token=b5064777-d112-4c9c-9fe6-30336850f1ca",
+    "poster": "https://firebasestorage.googleapis.com/v0/b/agama-tec.appspot.com/o/estudos%2Ftrf3%2Faulas%2Faula06-cobit.jpg?alt=media&token=b5064777-d112-4c9c-9fe6-30336850f1ca",
+    "duracao": "32 min",
+    "capitulos": [
+      {
+        "titulo": "COBIT 2019",
+        "t": 0
+      },
+      {
+        "titulo": "De onde vem",
+        "t": 71
+      },
+      {
+        "titulo": "Governança não é gestão",
+        "t": 245
+      },
+      {
+        "titulo": "Princípios, 6 e 3",
+        "t": 463
+      },
+      {
+        "titulo": "Os cinco domínios",
+        "t": 620
+      },
+      {
+        "titulo": "Sete componentes",
+        "t": 1039
+      },
+      {
+        "titulo": "Onze fatores de design",
+        "t": 1140
+      },
+      {
+        "titulo": "Cascata de objetivos",
+        "t": 1373
+      },
+      {
+        "titulo": "Capacidade e maturidade",
+        "t": 1525
+      },
+      {
+        "titulo": "O que levar",
+        "t": 1709
+      }
+    ]
+  }
 }

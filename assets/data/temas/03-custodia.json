@@ -35,8 +35,8 @@
     {
       "id": "c3",
       "tipo": "mecanismo",
-      "rotulo": "O que se coleta, e em que ordem",
-      "titulo": "Primeiro o que evapora",
+      "rotulo": "O que se coleta",
+      "titulo": "Mídias, dados voláteis e registros",
       "itens": [
         "**As mídias dos dispositivos afetados, ou as imagens forenses** delas.",
         "**Os dados voláteis**, com destaque para a memória RAM. Desligar a máquina para preservar prova destrói a parte da prova que só existe ligada.",
@@ -76,13 +76,41 @@
     }
   ],
   "gatilhos": [
-    { "enunciado": "\"sincronização com a Hora Legal Brasileira\"", "gatilho": "Hora Legal", "abre": "PIILC-PJ, item 2.1, e o serviço é do **Observatório Nacional**." },
-    { "enunciado": "\"registros armazenados pelo período mínimo de ...\"", "gatilho": "período mínimo", "abre": "**6 meses**, sem prejuízo de prazo maior em norma específica." },
-    { "enunciado": "\"dados voláteis armazenados nos dispositivos, como a memória principal\"", "gatilho": "voláteis", "abre": "Coleta obrigatória da **RAM**. É o item que se perde ao desligar." },
-    { "enunciado": "\"as ações de restabelecimento **não devem comprometer** a coleta\"", "gatilho": "não devem comprometer", "abre": "Item 3.4. Subir o serviço sim, às custas da prova não." },
-    { "enunciado": "\"lacrado e custodiado pelo agente responsável, com preenchimento de termo\"", "gatilho": "termo", "abre": "**Termo de Custódia dos Ativos de Informação**, preenchido pelo responsável da **ETIR**." },
-    { "enunciado": "\"comunicação imediata ao órgão de polícia judiciária e ao Ministério Público\"", "gatilho": "de imediato", "abre": "Incidente **penalmente relevante**, item 4.1 do PIILC-PJ." },
-    { "enunciado": "\"geração de resumos criptográficos dos arquivos coletados\"", "gatilho": "resumo criptográfico", "abre": "É como se prova que o material não foi alterado depois da coleta." }
+    {
+      "enunciado": "\"sincronização com a Hora Legal Brasileira\"",
+      "gatilho": "Hora Legal",
+      "abre": "PIILC-PJ, item 2.1, e o serviço é do **Observatório Nacional**."
+    },
+    {
+      "enunciado": "\"registros armazenados pelo período mínimo de ...\"",
+      "gatilho": "período mínimo",
+      "abre": "**6 meses**, sem prejuízo de prazo maior em norma específica."
+    },
+    {
+      "enunciado": "\"dados voláteis armazenados nos dispositivos, como a memória principal\"",
+      "gatilho": "voláteis",
+      "abre": "Coleta obrigatória da **RAM**. É o item que se perde ao desligar."
+    },
+    {
+      "enunciado": "\"as ações de restabelecimento **não devem comprometer** a coleta\"",
+      "gatilho": "não devem comprometer",
+      "abre": "Item 3.4. Subir o serviço sim, às custas da prova não."
+    },
+    {
+      "enunciado": "\"lacrado e custodiado pelo agente responsável, com preenchimento de termo\"",
+      "gatilho": "termo",
+      "abre": "**Termo de Custódia dos Ativos de Informação**, preenchido pelo responsável da **ETIR**."
+    },
+    {
+      "enunciado": "\"comunicação imediata ao órgão de polícia judiciária e ao Ministério Público\"",
+      "gatilho": "de imediato",
+      "abre": "Incidente **penalmente relevante**, item 4.1 do PIILC-PJ."
+    },
+    {
+      "enunciado": "\"geração de resumos criptográficos dos arquivos coletados\"",
+      "gatilho": "resumo criptográfico",
+      "abre": "É como se prova que o material não foi alterado depois da coleta."
+    }
   ],
   "questoes": [
     {
@@ -102,7 +130,13 @@
     {
       "id": "cus-q2",
       "enunciado": "Segundo o mesmo protocolo, os registros históricos de eventos devem ser armazenados pelo período mínimo de",
-      "alternativas": ["30 dias.", "90 dias.", "6 meses.", "1 ano.", "5 anos."],
+      "alternativas": [
+        "30 dias.",
+        "90 dias.",
+        "6 meses.",
+        "1 ano.",
+        "5 anos."
+      ],
       "correta": 2,
       "explicacao": "**Seis meses**, sem prejuízo de outros prazos previstos em normativos específicos. É um dos poucos números cravados do protocolo, então ele cai.",
       "card": "c2"
@@ -233,5 +267,6 @@
       "explicacao": "**Local e remoto.** Log que mora só na máquina invadida é log que o invasor apaga, e esse é o cenário que a recomendação tenta evitar.",
       "card": "c2"
     }
-  ]
+  ],
+  "diagrama": "custodia.svg"
 }

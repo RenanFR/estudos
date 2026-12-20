@@ -1,0 +1,106 @@
+{
+  "cabecalho": "Aula 06, COBIT 2019",
+  "roteiro": "/Users/renanrodrigues/Documents/Carreira/Estudo-TRF3/aulas/Aula06_roteiro.txt",
+  "audio": "/Users/renanrodrigues/Documents/Carreira/Estudo-TRF3/aulas/Aula06_COBIT_2019.mp3",
+  "saida": "/Users/renanrodrigues/Documents/Carreira/Estudo-TRF3/aulas/Aula06_COBIT_2019.mp4",
+  "slides": [
+    {
+      "capa": true,
+      "titulo": "COBIT 2019",
+      "nota": "Conhecimentos específicos, peso 2. Trinta e dois minutos."
+    },
+    {
+      "marca": "Primeiro, o que é essa coisa e de onde ela vem.",
+      "rotulo": "De onde vem",
+      "titulo": "Um framework escrito por auditores",
+      "linhas": [
+        "Publicado pela **ISACA**, a associação de auditores de sistemas",
+        "Diz **o que precisa existir** e como medir se existe",
+        "O **COBIT diz o quê**. O **ITIL diz o como**",
+        "4.1 era controle e auditoria. 2019 é customização"
+      ]
+    },
+    {
+      "marca": "Segundo, e isso é o conceito mais cobrado do COBIT inteiro",
+      "rotulo": "O conceito mais cobrado",
+      "titulo": "Governança não é gestão",
+      "linhas": [
+        "Governança tem três verbos: **avaliar, dirigir e monitorar**",
+        "Gestão tem quatro: **planejar, construir, executar e monitorar**",
+        "Monitorar aparece nos dois de propósito: a gestão monitora a operação, a governança monitora a gestão",
+        "Regra mecânica de prova: **EDM é governança, todo o resto é gestão**"
+      ]
+    },
+    {
+      "marca": "Terceiro, os princípios.",
+      "rotulo": "Princípios",
+      "titulo": "Seis para fora, três para dentro",
+      "linhas": [
+        "**6 princípios do sistema de governança**, sobre a sua casa",
+        "**3 princípios da estrutura de governança**, sobre o próprio COBIT",
+        "O quarto é o que mais cai: **governança distinta da gestão**",
+        "O erro comum do candidato é misturar os dois conjuntos"
+      ]
+    },
+    {
+      "marca": "Quarto, e o coração do COBIT: os quarenta objetivos",
+      "titulo": "Os cinco domínios",
+      "diagrama": "cobit.svg"
+    },
+    {
+      "marca": "Quinto, os sete componentes do sistema de governança.",
+      "rotulo": "Componentes",
+      "titulo": "Sete componentes: 1, 3 e 3",
+      "linhas": [
+        "O que faz: **processos**",
+        "De gente: **estruturas organizacionais**, **pessoas, habilidades e competências**, **cultura, ética e comportamento**",
+        "De recurso: **políticas e procedimentos**, **informação**, **serviços, infraestrutura e aplicativos**",
+        "Processo **não é o único componente**: implantar mexendo só em processo é o modo clássico de falhar"
+      ]
+    },
+    {
+      "marca": "Sexto, e o que mais diferencia a versão dois mil e dezenove",
+      "rotulo": "Fatores de design",
+      "titulo": "Onze fatores, em 2 + 4 + 4 + 1",
+      "linhas": [
+        "**2** do que a casa quer: estratégia e metas corporativas",
+        "**4** do que pode machucá-la: risco, questões de TI, ameaças e conformidade",
+        "**4** de como ela usa tecnologia: papel, fornecimento, estratégia e métodos",
+        "**1** de tamanho: o porte da empresa"
+      ]
+    },
+    {
+      "marca": "Sétimo, a cascata de objetivos.",
+      "rotulo": "Cascata de objetivos",
+      "titulo": "Quatro degraus, treze e treze",
+      "linhas": [
+        "Partes interessadas, metas da empresa, metas de alinhamento, objetivos de governança e gestão",
+        "**13 metas da empresa** e **13 metas de alinhamento**",
+        "No COBIT 5 eram **17 e 17**, e isso é pergunta direta",
+        "As metas da empresa seguem as quatro perspectivas do **BSC**"
+      ]
+    },
+    {
+      "marca": "Oitavo e último, a medição.",
+      "rotulo": "A medição",
+      "titulo": "Capacidade e maturidade não são a mesma coisa",
+      "linhas": [
+        "Capacidade vai de **0 a 5** e mede **um processo**",
+        "A fronteira cobrada é **2 para 3**: do jeito de quem faz para o jeito da organização",
+        "Maturidade mede **uma área de foco inteira**",
+        "Só se atinge quando todos os processos daquela área alcançam o nível"
+      ]
+    },
+    {
+      "marca": "Fechando, o que levar dessa caminhada.",
+      "rotulo": "O que levar",
+      "titulo": "Os números que caem",
+      "linhas": [
+        "**5 + 14 + 11 + 6 + 4 = 40** objetivos",
+        "**6 e 3** princípios, **7** componentes, **11** fatores de design",
+        "**13 e 13** na cascata, contra 17 e 17 do COBIT 5",
+        "EDM governa. APO, BAI, DSS e MEA gerem"
+      ]
+    }
+  ]
+}

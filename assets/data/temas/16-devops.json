@@ -74,13 +74,41 @@
     }
   ],
   "gatilhos": [
-    { "enunciado": "\"toda alteração aprovada vai automaticamente para produção\"", "gatilho": "automaticamente", "abre": "**Implantação contínua.** Com aprovação manual é **entrega contínua**." },
-    { "enunciado": "\"tempo para restaurar o serviço\"", "gatilho": "restaurar", "abre": "Uma das **quatro métricas DORA**, de estabilidade." },
-    { "enunciado": "\"análise do código-fonte sem executá-lo\"", "gatilho": "sem executar", "abre": "**SAST.** Com a aplicação em execução é **DAST**." },
-    { "enunciado": "\"análise de componentes de terceiros\"", "gatilho": "terceiros", "abre": "**SCA**, análise de composição de software." },
-    { "enunciado": "\"parcela reduzida dos usuários recebe a nova versão\"", "gatilho": "parcela reduzida", "abre": "**Canário.**" },
-    { "enunciado": "\"dois ambientes idênticos com troca de tráfego\"", "gatilho": "dois ambientes", "abre": "**Blue-green.**" },
-    { "enunciado": "\"testes demonstram a ausência de defeitos\"", "gatilho": "ausência", "abre": "**Errado.** Teste revela presença, nunca prova ausência." }
+    {
+      "enunciado": "\"toda alteração aprovada vai automaticamente para produção\"",
+      "gatilho": "automaticamente",
+      "abre": "**Implantação contínua.** Com aprovação manual é **entrega contínua**."
+    },
+    {
+      "enunciado": "\"tempo para restaurar o serviço\"",
+      "gatilho": "restaurar",
+      "abre": "Uma das **quatro métricas DORA**, de estabilidade."
+    },
+    {
+      "enunciado": "\"análise do código-fonte sem executá-lo\"",
+      "gatilho": "sem executar",
+      "abre": "**SAST.** Com a aplicação em execução é **DAST**."
+    },
+    {
+      "enunciado": "\"análise de componentes de terceiros\"",
+      "gatilho": "terceiros",
+      "abre": "**SCA**, análise de composição de software."
+    },
+    {
+      "enunciado": "\"parcela reduzida dos usuários recebe a nova versão\"",
+      "gatilho": "parcela reduzida",
+      "abre": "**Canário.**"
+    },
+    {
+      "enunciado": "\"dois ambientes idênticos com troca de tráfego\"",
+      "gatilho": "dois ambientes",
+      "abre": "**Blue-green.**"
+    },
+    {
+      "enunciado": "\"testes demonstram a ausência de defeitos\"",
+      "gatilho": "ausência",
+      "abre": "**Errado.** Teste revela presença, nunca prova ausência."
+    }
   ],
   "questoes": [
     {
@@ -128,7 +156,13 @@
     {
       "id": "dev-q4",
       "enunciado": "A técnica de análise de segurança que examina o código-fonte da aplicação sem executá-la é conhecida como",
-      "alternativas": ["DAST.", "SAST.", "IAST.", "SCA.", "pentest."],
+      "alternativas": [
+        "DAST.",
+        "SAST.",
+        "IAST.",
+        "SCA.",
+        "pentest."
+      ],
       "correta": 1,
       "explicacao": "**SAST é estática.** O DAST ataca a aplicação rodando, o IAST instrumenta por dentro durante a execução e o SCA olha as dependências.",
       "card": "c4"
@@ -136,7 +170,13 @@
     {
       "id": "dev-q5",
       "enunciado": "A estratégia de implantação em que a nova versão recebe inicialmente uma pequena parcela do tráfego, ampliada conforme o monitoramento, denomina-se",
-      "alternativas": ["blue-green.", "canário.", "rolling update.", "big bang.", "recreate."],
+      "alternativas": [
+        "blue-green.",
+        "canário.",
+        "rolling update.",
+        "big bang.",
+        "recreate."
+      ],
       "correta": 1,
       "explicacao": "**Canário.** O nome vem do pássaro levado à mina: ele adoece primeiro, e por isso ninguém mais desce junto.",
       "card": "c5"
@@ -239,5 +279,6 @@
       "explicacao": "**Os dois juntos.** Entrega frequente significa lote pequeno, e lote pequeno é mais fácil de testar, de revisar e, quando falha, de reverter.",
       "card": "c2"
     }
-  ]
+  ],
+  "diagrama": "devops.svg"
 }

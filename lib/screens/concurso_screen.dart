@@ -10,6 +10,7 @@ import '../theme/app_colors.dart';
 import '../widgets/cartoes.dart';
 import 'aulas_screen.dart';
 import 'caso_screen.dart';
+import 'cola_screen.dart';
 import 'erros_screen.dart';
 import 'gotas_screen.dart';
 import 'simulado_screen.dart';
@@ -118,6 +119,17 @@ class ConcursoScreen extends StatelessWidget {
             ),
             const SizedBox(height: 10),
             BotaoGrande(
+              titulo: 'Folha de revisão',
+              subtitulo:
+                  'os ${concurso.temas.length} temas condensados, sem explicação, para a véspera',
+              aoTocar: () => Navigator.of(context).push(
+                MaterialPageRoute<void>(
+                  builder: (_) => ColaScreen(concursoId: concurso.id),
+                ),
+              ),
+            ),
+            const SizedBox(height: 10),
+            BotaoGrande(
               titulo: 'Gotas de áudio',
               subtitulo:
                   'revisão falada de 30 minutos ou 1 hora, montada pelos seus erros',
@@ -157,8 +169,9 @@ class ConcursoScreen extends StatelessWidget {
               const SizedBox(height: 10),
               BotaoGrande(
                 titulo: 'Aulas em vídeo',
-                subtitulo:
-                    '${concurso.aulasEmVideo.length} aulas, com AirPlay para assistir na TV',
+                subtitulo: concurso.aulasEmVideo.length == 1
+                    ? 'Uma aula, com AirPlay para assistir na TV'
+                    : '${concurso.aulasEmVideo.length} aulas, com AirPlay para assistir na TV',
                 aoTocar: () => Navigator.of(context).push(
                   MaterialPageRoute<void>(
                     builder: (_) => AulasScreen(concursoId: concurso.id),

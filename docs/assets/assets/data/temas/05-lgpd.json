@@ -87,15 +87,51 @@
     }
   ],
   "gatilhos": [
-    { "enunciado": "\"pessoa natural identificada **ou identificável**\"", "gatilho": "identificável", "abre": "Definição de **dado pessoal**. Não precisa ter nome para ser dado pessoal." },
-    { "enunciado": "\"dado relativo a origem racial, convicção religiosa, opinião política, saúde, genético ou biométrico\"", "gatilho": "a lista", "abre": "**Dado pessoal sensível.** Dado financeiro não entra." },
-    { "enunciado": "\"dado que perdeu a possibilidade de associação ao titular\"", "gatilho": "perdeu a possibilidade", "abre": "**Anonimizado**, e fora do alcance da lei enquanto for irreversível. Pseudonimizado continua dentro." },
-    { "enunciado": "\"a quem competem as decisões referentes ao tratamento\"", "gatilho": "decisões", "abre": "**Controlador.** Quem executa em nome dele é o **operador**." },
-    { "enunciado": "\"canal de comunicação entre o controlador, os titulares e a ANPD\"", "gatilho": "canal", "abre": "**Encarregado.** No poder público a indicação é obrigatória e publicada." },
-    { "enunciado": "\"finalidade pública, persecução do interesse público e competência legal\"", "gatilho": "os três juntos", "abre": "**Art. 23**, o tripé do tratamento pelo poder público." },
-    { "enunciado": "\"limitação do tratamento ao mínimo necessário para atingir a finalidade\"", "gatilho": "mínimo necessário", "abre": "Princípio da **necessidade**, art. 6º, III." },
-    { "enunciado": "\"revisão de decisões tomadas unicamente com base em tratamento automatizado\"", "gatilho": "unicamente", "abre": "Art. 20. E a lei **não exige revisor humano**." },
-    { "enunciado": "\"multa simples de até 2% do faturamento\"", "gatilho": "2%", "abre": "Teto de **50 milhões por infração**, e **não se aplica a órgão público**." }
+    {
+      "enunciado": "\"pessoa natural identificada **ou identificável**\"",
+      "gatilho": "identificável",
+      "abre": "Definição de **dado pessoal**. Não precisa ter nome para ser dado pessoal."
+    },
+    {
+      "enunciado": "\"dado relativo a origem racial, convicção religiosa, opinião política, saúde, genético ou biométrico\"",
+      "gatilho": "a lista",
+      "abre": "**Dado pessoal sensível.** Dado financeiro não entra."
+    },
+    {
+      "enunciado": "\"dado que perdeu a possibilidade de associação ao titular\"",
+      "gatilho": "perdeu a possibilidade",
+      "abre": "**Anonimizado**, e fora do alcance da lei enquanto for irreversível. Pseudonimizado continua dentro."
+    },
+    {
+      "enunciado": "\"a quem competem as decisões referentes ao tratamento\"",
+      "gatilho": "decisões",
+      "abre": "**Controlador.** Quem executa em nome dele é o **operador**."
+    },
+    {
+      "enunciado": "\"canal de comunicação entre o controlador, os titulares e a ANPD\"",
+      "gatilho": "canal",
+      "abre": "**Encarregado.** No poder público a indicação é obrigatória e publicada."
+    },
+    {
+      "enunciado": "\"finalidade pública, persecução do interesse público e competência legal\"",
+      "gatilho": "os três juntos",
+      "abre": "**Art. 23**, o tripé do tratamento pelo poder público."
+    },
+    {
+      "enunciado": "\"limitação do tratamento ao mínimo necessário para atingir a finalidade\"",
+      "gatilho": "mínimo necessário",
+      "abre": "Princípio da **necessidade**, art. 6º, III."
+    },
+    {
+      "enunciado": "\"revisão de decisões tomadas unicamente com base em tratamento automatizado\"",
+      "gatilho": "unicamente",
+      "abre": "Art. 20. E a lei **não exige revisor humano**."
+    },
+    {
+      "enunciado": "\"multa simples de até 2% do faturamento\"",
+      "gatilho": "2%",
+      "abre": "Teto de **50 milhões por infração**, e **não se aplica a órgão público**."
+    }
   ],
   "questoes": [
     {
@@ -171,7 +207,13 @@
     {
       "id": "lgpd-q6",
       "enunciado": "O princípio da LGPD que determina a limitação do tratamento ao mínimo necessário para a realização de suas finalidades é o da",
-      "alternativas": ["finalidade.", "adequação.", "necessidade.", "prevenção.", "transparência."],
+      "alternativas": [
+        "finalidade.",
+        "adequação.",
+        "necessidade.",
+        "prevenção.",
+        "transparência."
+      ],
       "correta": 2,
       "explicacao": "**Necessidade.** Finalidade é ter propósito legítimo e informado; adequação é a compatibilidade entre o tratamento e esse propósito; necessidade é a tesoura: pedir só o que vai usar.",
       "card": "c5"
@@ -260,5 +302,6 @@
       "explicacao": "**Uma entre dez.** E no setor público a base típica é a execução de políticas públicas, porque pedir consentimento para o que o órgão faria de qualquer forma cria uma promessa de revogação que não existe.",
       "card": "c4"
     }
-  ]
+  ],
+  "diagrama": "lgpd.svg"
 }

@@ -65,12 +65,36 @@
     }
   ],
   "gatilhos": [
-    { "enunciado": "\"plano com horizonte de dois anos, com ações, projetos e orçamento\"", "gatilho": "ações e orçamento", "abre": "**PDTI.** Estratégico e longo é **PETI**." },
-    { "enunciado": "\"perspectiva de aprendizado e crescimento na base\"", "gatilho": "na base", "abre": "**BSC**. E no setor público o **cidadão sobe ao topo**." },
-    { "enunciado": "\"indicador que permite agir antes do resultado\"", "gatilho": "antes", "abre": "**Leading**, de tendência. O que confirma depois é **lagging**." },
-    { "enunciado": "\"resultados-chave vinculados à remuneração variável\"", "gatilho": "vinculados", "abre": "**Contraria o método do OKR.** Meta com bônus vira meta fácil." },
-    { "enunciado": "\"avaliar, dirigir e monitorar\"", "gatilho": "os três verbos", "abre": "**Governança**, e no COBIT é o domínio **EDM**." },
-    { "enunciado": "\"atingimento integral de todos os resultados-chave\"", "gatilho": "integral", "abre": "No OKR, sinal de meta fácil. O esperado é **60 a 70%**." }
+    {
+      "enunciado": "\"plano com horizonte de dois anos, com ações, projetos e orçamento\"",
+      "gatilho": "ações e orçamento",
+      "abre": "**PDTI.** Estratégico e longo é **PETI**."
+    },
+    {
+      "enunciado": "\"perspectiva de aprendizado e crescimento na base\"",
+      "gatilho": "na base",
+      "abre": "**BSC**. E no setor público o **cidadão sobe ao topo**."
+    },
+    {
+      "enunciado": "\"indicador que permite agir antes do resultado\"",
+      "gatilho": "antes",
+      "abre": "**Leading**, de tendência. O que confirma depois é **lagging**."
+    },
+    {
+      "enunciado": "\"resultados-chave vinculados à remuneração variável\"",
+      "gatilho": "vinculados",
+      "abre": "**Contraria o método do OKR.** Meta com bônus vira meta fácil."
+    },
+    {
+      "enunciado": "\"avaliar, dirigir e monitorar\"",
+      "gatilho": "os três verbos",
+      "abre": "**Governança**, e no COBIT é o domínio **EDM**."
+    },
+    {
+      "enunciado": "\"atingimento integral de todos os resultados-chave\"",
+      "gatilho": "integral",
+      "abre": "No OKR, sinal de meta fácil. O esperado é **60 a 70%**."
+    }
   ],
   "questoes": [
     {
@@ -90,7 +114,13 @@
     {
       "id": "pln-q2",
       "enunciado": "No Balanced Scorecard clássico, a perspectiva que se situa na base da relação de causa e efeito é a de",
-      "alternativas": ["financeiro.", "cliente.", "processos internos.", "aprendizado e crescimento.", "governança."],
+      "alternativas": [
+        "financeiro.",
+        "cliente.",
+        "processos internos.",
+        "aprendizado e crescimento.",
+        "governança."
+      ],
       "correta": 3,
       "explicacao": "**Aprendizado e crescimento.** É a base porque é a causa: sem gente capacitada e sistema, não há processo bom; sem processo bom, não há cliente satisfeito.",
       "card": "c2"
@@ -140,7 +170,13 @@
     {
       "id": "pln-q6",
       "enunciado": "No método OKR, o percentual de atingimento considerado saudável para resultados-chave ambiciosos situa-se em torno de",
-      "alternativas": ["30%.", "50%.", "60% a 70%.", "85%.", "100%."],
+      "alternativas": [
+        "30%.",
+        "50%.",
+        "60% a 70%.",
+        "85%.",
+        "100%."
+      ],
       "correta": 2,
       "explicacao": "**60 a 70%.** O método parte da premissa de que meta sempre batida é meta mal calibrada, o que só faz sentido porque o OKR não está vinculado a bônus.",
       "card": "c4"
@@ -215,5 +251,6 @@
       "explicacao": "**Descontinuidade.** O plano que executa vale dois anos; o que define o rumo vale quatro ou cinco. A iniciativa que atravessa uma troca de presidência depende de alguém querer terminar obra alheia.",
       "card": "c1"
     }
-  ]
+  ],
+  "diagrama": "planejamento.svg"
 }

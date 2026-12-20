@@ -1,4 +1,5 @@
 import 'package:flutter/material.dart';
+import 'package:flutter_svg/flutter_svg.dart';
 import 'package:provider/provider.dart';
 
 import '../models/conteudo.dart';
@@ -7,6 +8,7 @@ import '../services/simulado.dart';
 import '../theme/app_colors.dart';
 import '../widgets/cartoes.dart';
 import '../widgets/texto_marcado.dart';
+import 'cola_screen.dart';
 import 'simulado_screen.dart';
 import 'video_screen.dart';
 
@@ -59,6 +61,17 @@ class _TemaScreenState extends State<TemaScreen> {
     return Scaffold(
       appBar: AppBar(
         title: Text(tema.titulo, style: const TextStyle(fontSize: 18)),
+        actions: <Widget>[
+          TextButton(
+            onPressed: () => Navigator.of(context).push(
+              MaterialPageRoute<void>(
+                builder: (_) => ColaScreen(temaId: tema.id),
+              ),
+            ),
+            style: TextButton.styleFrom(foregroundColor: AppColors.roxoClaro),
+            child: const Text('Folha'),
+          ),
+        ],
       ),
       body: SafeArea(
         child: ListView(
@@ -114,6 +127,10 @@ class _TemaScreenState extends State<TemaScreen> {
                   ),
                 ),
               ),
+              const SizedBox(height: 14),
+            ],
+            if (tema.diagrama != null) ...<Widget>[
+              _Diagrama(arquivo: tema.diagrama!),
               const SizedBox(height: 14),
             ],
             ...cards.map(
@@ -227,6 +244,71 @@ class _CartaoDeGatilho extends StatelessWidget {
                   TextoMarcado(gatilho.abre, cor: AppColors.roxoClaro),
                 ],
               ],
+            ),
+          ),
+        ),
+      ),
+    );
+  }
+}
+
+class _Diagrama extends StatelessWidget {
+  const _Diagrama({required this.arquivo});
+
+  final String arquivo;
+
+  @override
+  Widget build(BuildContext context) {
+    return GestureDetector(
+      onTap: () => Navigator.of(context).push(
+        MaterialPageRoute<void>(
+          builder: (_) => _DiagramaAmpliado(arquivo: arquivo),
+        ),
+      ),
+      child: Container(
+        padding: const EdgeInsets.all(8),
+        decoration: BoxDecoration(
+          color: AppColors.fundoCard,
+          borderRadius: BorderRadius.circular(14),
+          border: Border.all(color: AppColors.borda),
+        ),
+        child: Column(
+          crossAxisAlignment: CrossAxisAlignment.start,
+          children: <Widget>[
+            SvgPicture.asset('assets/diagramas/$arquivo'),
+            const Padding(
+              padding: EdgeInsets.fromLTRB(8, 8, 8, 4),
+              child: Text(
+                'Toque para ver maior, deitando o aparelho',
+                style: TextStyle(fontSize: 12, color: AppColors.textoFraco),
+              ),
+            ),
+          ],
+        ),
+      ),
+    );
+  }
+}
+
+class _DiagramaAmpliado extends StatelessWidget {
+  const _DiagramaAmpliado({required this.arquivo});
+
+  final String arquivo;
+
+  @override
+  Widget build(BuildContext context) {
+    return Scaffold(
+      appBar: AppBar(
+        title: const Text('Diagrama', style: TextStyle(fontSize: 18)),
+      ),
+      body: SafeArea(
+        child: InteractiveViewer(
+          minScale: 0.6,
+          maxScale: 4,
+          child: Center(
+            child: Padding(
+              padding: const EdgeInsets.all(12),
+              child: SvgPicture.asset('assets/diagramas/$arquivo'),
             ),
           ),
         ),
