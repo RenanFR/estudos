@@ -1,0 +1,18 @@
+{
+  "id": "caso-governanca",
+  "titulo": "Painel de indicadores e planejamento de TI sem continuidade",
+  "temas": ["planejamento", "cobit", "itil", "riscos"],
+  "linhasMaximas": 30,
+  "comando": "Um tribunal encerra o ciclo do plano diretor de tecnologia da informação junto com o mandato da presidência. O novo gestor determina a suspensão de todos os projetos em andamento e a elaboração de um plano inteiramente novo. O painel de acompanhamento do órgão contém apenas indicadores de resultado, apurados anualmente. Os incidentes do sistema processual são fechados em prazo compatível com o acordo de nível de serviço, mas os mesmos chamados reaparecem todos os meses. A matriz de riscos do órgão lista, entre seus itens, a indisponibilidade ocorrida no mês anterior, ainda não resolvida.\n\nNa condição de analista judiciário, redija um texto apresentando: a) a crítica à decisão de suspender tudo e recomeçar, com o fundamento aplicável; b) a correção necessária no conjunto de indicadores; c) o que explica a reincidência dos chamados e qual prática a resolve; d) o erro técnico na matriz de riscos e sua correção.",
+  "espelho": [
+    { "id": "e1", "peso": 1.5, "ponto": "Invocar o princípio de começar onde se está, avaliando o existente antes de descartar, e apontar que o PDTI deriva do PETI e do plano estratégico institucional, que têm horizonte maior que o mandato", "tema": "itil", "card": "c3" },
+    { "id": "e2", "peso": 1.0, "ponto": "Apontar que a descontinuidade decorre do desalinhamento entre o horizonte do plano operacional e o do plano estratégico, e não de defeito dos projetos em curso", "tema": "planejamento", "card": "c1" },
+    { "id": "e3", "peso": 1.5, "ponto": "Incluir indicadores de tendência, ao lado dos de resultado, por permitirem intervenção antes da consumação do desempenho, com periodicidade de apuração compatível com o ciclo de decisão", "tema": "planejamento", "card": "c3" },
+    { "id": "e4", "peso": 1.0, "ponto": "Distinguir KGI, aferido ao final e ligado ao objetivo, de KPI, aferido durante e ligado ao processo", "tema": "planejamento", "card": "c3" },
+    { "id": "e5", "peso": 1.5, "ponto": "Identificar que o órgão pratica apenas gerenciamento de incidentes, restaurando o serviço sem tratar a causa, e indicar o gerenciamento de problemas como prática aplicável", "tema": "itil", "card": "c4" },
+    { "id": "e6", "peso": 1.0, "ponto": "Distinguir incidente, problema, solução de contorno e erro conhecido, demonstrando que o cumprimento do acordo de nível de serviço não resolve a reincidência", "tema": "itil", "card": "c4" },
+    { "id": "e7", "peso": 1.5, "ponto": "Apontar que a indisponibilidade já ocorrida é problema, e não risco, pois risco é efeito da incerteza sobre objetivos e pressupõe evento que ainda não se materializou", "tema": "riscos", "card": "c3" },
+    { "id": "e8", "peso": 1.0, "ponto": "Corrigir a matriz com o registro do risco correspondente, com causa, consequência, avaliação e opção de tratamento, reservando o item consumado ao tratamento como problema ou plano de ação", "tema": "riscos", "card": "c2" }
+  ],
+  "observacao": "Caso de quatro perguntas independentes. Quem responde três com profundidade e esquece a quarta perde mais do que quem responde as quatro de forma correta e enxuta."
+}

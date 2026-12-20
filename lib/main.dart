@@ -3,8 +3,12 @@ import 'package:flutter/services.dart';
 import 'package:provider/provider.dart';
 import 'package:provider/single_child_widget.dart';
 
+import 'package:shared_preferences/shared_preferences.dart';
+
 import 'screens/inicio_screen.dart';
 import 'services/conteudo_service.dart';
+import 'services/configuracao_service.dart';
+import 'services/correcao_service.dart';
 import 'services/progresso_service.dart';
 import 'theme/app_colors.dart';
 
@@ -14,6 +18,9 @@ Future<void> main() async {
   final ConteudoService conteudo = ConteudoService();
   final ProgressoService progresso = ProgressoService();
   await Future.wait(<Future<void>>[conteudo.carregar(), progresso.carregar()]);
+  final ConfiguracaoService configuracao = ConfiguracaoService(
+    await SharedPreferences.getInstance(),
+  );
 
   SystemChrome.setSystemUIOverlayStyle(SystemUiOverlayStyle.light);
 
@@ -21,6 +28,8 @@ Future<void> main() async {
     MultiProvider(
       providers: <SingleChildWidget>[
         Provider<ConteudoService>.value(value: conteudo),
+        Provider<ConfiguracaoService>.value(value: configuracao),
+        Provider<CorrecaoService>.value(value: CorrecaoService(configuracao)),
         ChangeNotifierProvider<ProgressoService>.value(value: progresso),
       ],
       child: const AplicativoDeEstudos(),

@@ -3,12 +3,14 @@ import 'dart:async';
 import 'package:flutter/material.dart';
 import 'package:provider/provider.dart';
 
+import '../models/caso.dart';
 import '../models/conteudo.dart';
 import '../services/progresso_service.dart';
 import '../services/simulado.dart';
 import '../theme/app_colors.dart';
 import '../widgets/cartoes.dart';
 import '../widgets/texto_marcado.dart';
+import 'caso_screen.dart';
 import 'resultado_screen.dart';
 import 'tema_screen.dart';
 
@@ -18,11 +20,13 @@ class SimuladoScreen extends StatefulWidget {
     required this.titulo,
     required this.itens,
     required this.tipo,
+    this.caso,
   });
 
   final String titulo;
   final List<ItemDeSimulado> itens;
   final TipoDeSessao tipo;
+  final Caso? caso;
 
   @override
   State<SimuladoScreen> createState() => _SimuladoScreenState();
@@ -97,13 +101,26 @@ class _SimuladoScreenState extends State<SimuladoScreen> {
     }
 
     final Apuracao apuracao = Simulado.apurar(widget.itens, _marcadas);
+    final Duration tempoUsado = RegraDaProva.duracao - _restante;
+    if (widget.tipo == TipoDeSessao.prova && widget.caso != null) {
+      Navigator.of(context).pushReplacement(
+        MaterialPageRoute<void>(
+          builder: (_) => CasoScreen(
+            caso: widget.caso!,
+            apuracao: apuracao,
+            tempoUsado: tempoUsado,
+          ),
+        ),
+      );
+      return;
+    }
     Navigator.of(context).pushReplacement(
       MaterialPageRoute<void>(
         builder: (_) => ResultadoScreen(
           titulo: widget.titulo,
           apuracao: apuracao,
           ehProva: widget.tipo == TipoDeSessao.prova,
-          tempoUsado: RegraDaProva.duracao - _restante,
+          tempoUsado: tempoUsado,
         ),
       ),
     );

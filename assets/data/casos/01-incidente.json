@@ -1,0 +1,19 @@
+{
+  "id": "caso-incidente",
+  "titulo": "Vazamento de dados em sistema do tribunal",
+  "temas": ["seguranca", "custodia", "lgpd"],
+  "linhasMaximas": 30,
+  "comando": "Em uma madrugada de sexta-feira, o monitoramento de um Tribunal Regional Federal identifica acesso não autorizado a um servidor de aplicação que hospeda sistema administrativo com dados de servidores e de terceirizados, incluindo CPF, endereço, dados bancários e laudos médicos de perícia. O invasor manteve acesso por cerca de quarenta horas. Há indício de exfiltração de parte da base. A área de tecnologia da informação quer desligar e reinstalar o servidor imediatamente para restabelecer o serviço antes do expediente de segunda-feira.\n\nNa condição de analista judiciário responsável, redija um texto apresentando: a) a conduta imediata quanto à coleta e preservação das evidências e a razão pela qual o restabelecimento imediato proposto é inadequado na forma pretendida; b) as comunicações obrigatórias, indicando destinatários e fundamento; c) as providências decorrentes da legislação de proteção de dados, considerando a natureza dos dados atingidos; d) duas medidas estruturais de prevenção, justificadas.",
+  "espelho": [
+    { "id": "e1", "peso": 1.5, "ponto": "Preservar as mídias dos dispositivos afetados ou suas imagens forenses e coletar os dados voláteis, com destaque para a memória RAM, antes de qualquer desligamento", "tema": "custodia", "card": "c3" },
+    { "id": "e2", "peso": 1.0, "ponto": "Invocar a regra de que as ações de restabelecimento do serviço não podem comprometer a coleta e a preservação da integridade das evidências, admitindo-se a cópia dos arquivos afetados com preservação de estrutura de diretórios e metadados quando a mídia não puder ser preservada", "tema": "custodia", "card": "c4" },
+    { "id": "e3", "peso": 1.0, "ponto": "Gerar resumos criptográficos dos arquivos coletados, lacrar o material e preencher o Termo de Custódia dos Ativos de Informação, sob responsabilidade do agente da ETIR", "tema": "custodia", "card": "c5" },
+    { "id": "e4", "peso": 1.0, "ponto": "Comunicar de imediato o órgão de polícia judiciária e o Ministério Público, por se tratar de incidente penalmente relevante, nos termos do protocolo de investigação de ilícitos cibernéticos", "tema": "custodia", "card": "c6" },
+    { "id": "e5", "peso": 1.0, "ponto": "Comunicar o incidente ao CPTRIC-PJ e acionar a ETIR local, bem como avaliar a instauração do Comitê de Crise se configurada crise cibernética", "tema": "seguranca", "card": "c4" },
+    { "id": "e6", "peso": 1.5, "ponto": "Reconhecer que laudos médicos são dados pessoais sensíveis e que dados bancários e CPF, embora não sensíveis, exigem tratamento com segurança e prevenção, nos termos da LGPD", "tema": "lgpd", "card": "c2" },
+    { "id": "e7", "peso": 1.5, "ponto": "Comunicar o incidente à Autoridade Nacional de Proteção de Dados e aos titulares afetados, por meio do encarregado, com descrição dos dados, dos riscos e das medidas adotadas", "tema": "lgpd", "card": "c3" },
+    { "id": "e8", "peso": 0.75, "ponto": "Medida estrutural de detecção e registro: armazenamento de logs também de forma remota, com retenção mínima de seis meses e registro de acesso aos próprios registros de auditoria", "tema": "custodia", "card": "c2" },
+    { "id": "e9", "peso": 0.75, "ponto": "Medida estrutural de redução de superfície: segmentação, privilégio mínimo e múltiplo fator de autenticação para acesso administrativo, em linha com zero trust", "tema": "transformacao", "card": "c5" }
+  ],
+  "observacao": "O caso premia quem resolve o conflito entre restabelecer e preservar citando a regra expressa do protocolo. Quem só descreve boas práticas genéricas de segurança perde metade da grade."
+}

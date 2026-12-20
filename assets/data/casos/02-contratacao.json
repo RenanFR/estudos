@@ -1,0 +1,19 @@
+{
+  "id": "caso-contratacao",
+  "titulo": "Contratação de solução de TIC com requisito mal formado",
+  "temas": ["contratacoes", "requisitos", "moreq"],
+  "linhasMaximas": 30,
+  "comando": "A área de gestão documental de um tribunal solicita, por mensagem eletrônica informal à área de tecnologia da informação, a contratação urgente de um sistema de gestão de documentos digitais. O pedido indica o nome de um produto específico de mercado, afirma que a solução é a única capaz de atender e sugere a dispensa de licitação pela urgência. O prazo alegado decorre do término do contrato atual em noventa dias. Não há estudo técnico preliminar, e a área de tecnologia da informação pretende redigir sozinha o termo de referência copiando a descrição do produto indicado.\n\nNa condição de analista judiciário lotado na área de tecnologia da informação, redija um texto apresentando: a) os vícios do procedimento proposto; b) o caminho correto de instrução da contratação, com os documentos e os responsáveis em cada etapa; c) os requisitos específicos que a solução deve atender por força da norma de gestão documental do Poder Judiciário; d) de que forma especificar o objeto sem direcionamento indevido.",
+  "espelho": [
+    { "id": "e1", "peso": 1.5, "ponto": "Apontar a ausência de documento de oficialização da demanda e de estudo técnico preliminar, e que a demanda informal por mensagem eletrônica não instrui contratação", "tema": "contratacoes", "card": "c5" },
+    { "id": "e2", "peso": 1.0, "ponto": "Afastar a dispensa por urgência quando a urgência decorre de desídia do próprio órgão, que conhecia o termo final do contrato vigente", "tema": "contratacoes", "card": "c1" },
+    { "id": "e3", "peso": 1.0, "ponto": "Apontar o direcionamento indevido na indicação de produto específico e na cópia de sua descrição para o termo de referência, com ofensa à isonomia e à competitividade", "tema": "contratacoes", "card": "c4" },
+    { "id": "e4", "peso": 1.5, "ponto": "Indicar as três fases da contratação de solução de TIC no Judiciário: planejamento da contratação, seleção do fornecedor e gestão do contrato", "tema": "contratacoes", "card": "c5" },
+    { "id": "e5", "peso": 1.0, "ponto": "Indicar a Equipe de Planejamento da Contratação com integrante demandante, técnico e administrativo, afastando a elaboração isolada pela área de tecnologia da informação", "tema": "contratacoes", "card": "c5" },
+    { "id": "e6", "peso": 1.0, "ponto": "Indicar os elementos obrigatórios do estudo técnico preliminar, com destaque para a análise de alternativas e o posicionamento conclusivo sobre a adequação da contratação", "tema": "contratacoes", "card": "c2" },
+    { "id": "e7", "peso": 1.5, "ponto": "Exigir aderência ao MoReq-Jus, com as propriedades de autenticidade, integridade, confiabilidade, disponibilidade, acessibilidade, interoperabilidade e preservação, inclusive se a solução for segmentada em microsserviços", "tema": "moreq", "card": "c2" },
+    { "id": "e8", "peso": 1.0, "ponto": "Apontar que a aderência ao modelo é condição para disponibilização no catálogo da PDPJ e que a coordenação da aplicação do modelo cabe à unidade de gestão documental, com apoio da tecnologia da informação", "tema": "moreq", "card": "c3" },
+    { "id": "e9", "peso": 0.5, "ponto": "Especificar o objeto por requisitos funcionais e não funcionais mensuráveis e por resultado esperado, admitindo-se referência a marca apenas como parâmetro de qualidade acompanhado da expressão ou similar, devidamente justificada", "tema": "requisitos", "card": "c2" }
+  ],
+  "observacao": "A banca quer ver a cadeia completa: vício, norma violada e caminho correto. Resposta que apenas condena a dispensa, sem desenhar o procedimento adequado, fica na metade da nota."
+}

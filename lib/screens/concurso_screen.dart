@@ -4,11 +4,14 @@ import 'package:provider/provider.dart';
 import '../models/conteudo.dart';
 import '../services/conteudo_service.dart';
 import '../services/progresso_service.dart';
+import '../models/caso.dart';
 import '../services/simulado.dart';
 import '../theme/app_colors.dart';
 import '../widgets/cartoes.dart';
 import 'aulas_screen.dart';
+import 'caso_screen.dart';
 import 'erros_screen.dart';
+import 'gotas_screen.dart';
 import 'simulado_screen.dart';
 import 'tema_screen.dart';
 
@@ -102,6 +105,8 @@ class ConcursoScreen extends StatelessWidget {
               titulo: 'Refazer os erros',
               subtitulo: emAberto.isEmpty
                   ? 'Nenhum erro em aberto'
+                  : emAberto.length == 1
+                  ? 'Uma questão errada na última tentativa'
                   : '${emAberto.length} questões erradas na última tentativa',
               aoTocar: emAberto.isEmpty
                   ? null
@@ -111,6 +116,43 @@ class ConcursoScreen extends StatelessWidget {
                       ),
                     ),
             ),
+            const SizedBox(height: 10),
+            BotaoGrande(
+              titulo: 'Gotas de áudio',
+              subtitulo:
+                  'revisão falada de 30 minutos ou 1 hora, montada pelos seus erros',
+              aoTocar: () => Navigator.of(context).push(
+                MaterialPageRoute<void>(
+                  builder: (_) => GotasScreen(concursoId: concurso.id),
+                ),
+              ),
+            ),
+            if (concurso.casos.isNotEmpty) ...<Widget>[
+              const SizedBox(height: 22),
+              const Text(
+                'Estudo de caso',
+                style: TextStyle(fontSize: 20, fontWeight: FontWeight.w600),
+              ),
+              const SizedBox(height: 4),
+              const Text(
+                '30 linhas, nota de 0 a 10, elimina abaixo de 5,00. Só os 100 primeiros têm o caso corrigido.',
+                style: TextStyle(fontSize: 13, color: AppColors.textoFraco),
+              ),
+              const SizedBox(height: 10),
+              ...concurso.casos.map(
+                (Caso caso) => LinhaDeLista(
+                  marcador: 'EC',
+                  titulo: caso.titulo,
+                  subtitulo:
+                      '${caso.espelho.length} itens no espelho · ${caso.linhasMaximas} linhas',
+                  aoTocar: () => Navigator.of(context).push(
+                    MaterialPageRoute<void>(
+                      builder: (_) => CasoScreen(caso: caso),
+                    ),
+                  ),
+                ),
+              ),
+            ],
             if (concurso.aulasEmVideo.isNotEmpty) ...<Widget>[
               const SizedBox(height: 10),
               BotaoGrande(
@@ -155,7 +197,8 @@ class ConcursoScreen extends StatelessWidget {
           '60 questões, 36 específicas de peso 2 e 24 gerais de peso 1.\n\n'
           '4 horas e 30 minutos no relógio. Quando zera, encerra sozinho.\n\n'
           'Sem gabarito durante a prova, e dá para voltar e trocar resposta.\n\n'
-          'Aprovação exige 12 das 24 gerais, 18 das 36 específicas e média ponderada 6,00.',
+          'Aprovação exige 12 das 24 gerais, 18 das 36 específicas e média ponderada 6,00.\n\n'
+          'No fim entra o estudo de caso, em 30 linhas, que vale de 0 a 10 e elimina abaixo de 5,00.',
         ),
         actions: <Widget>[
           TextButton(
@@ -173,6 +216,7 @@ class ConcursoScreen extends StatelessWidget {
     if (!(comecar ?? false) || !context.mounted) return;
 
     final List<ItemDeSimulado> itens = Simulado.modoProva(concurso.temas);
+    final List<Caso> casos = Simulado.embaralhar(concurso.casos);
     if (!context.mounted) return;
     Navigator.of(context).push(
       MaterialPageRoute<void>(
@@ -180,6 +224,7 @@ class ConcursoScreen extends StatelessWidget {
           titulo: 'Modo prova',
           itens: itens,
           tipo: TipoDeSessao.prova,
+          caso: casos.isEmpty ? null : casos.first,
         ),
       ),
     );

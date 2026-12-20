@@ -49,13 +49,16 @@ class DesempenhoDoTema {
 
 class ProgressoService extends ChangeNotifier {
   static const String _chave = 'estudos:progresso:v1';
+  static const String _chaveRascunhos = 'estudos:rascunhos:v1';
 
   final Map<String, RegistroDeQuestao> _registros =
       <String, RegistroDeQuestao>{};
+  final Map<String, String> _rascunhos = <String, String>{};
   SharedPreferences? _preferencias;
 
   Future<void> carregar() async {
     _preferencias = await SharedPreferences.getInstance();
+    _carregarRascunhos();
     final String? bruto = _preferencias!.getString(_chave);
     if (bruto == null) return;
     try {
@@ -71,6 +74,25 @@ class ProgressoService extends ChangeNotifier {
         'Progresso guardado estava ilegível, começando do zero. Motivo: $erro',
       );
     }
+  }
+
+  void _carregarRascunhos() {
+    final String? bruto = _preferencias?.getString(_chaveRascunhos);
+    if (bruto == null) return;
+    try {
+      (jsonDecode(bruto) as Map<String, dynamic>).forEach(
+        (String casoId, dynamic texto) => _rascunhos[casoId] = texto as String,
+      );
+    } catch (erro) {
+      debugPrint('Rascunho guardado estava ilegível. Motivo: $erro');
+    }
+  }
+
+  String rascunho(String casoId) => _rascunhos[casoId] ?? '';
+
+  Future<void> guardarRascunho(String casoId, String texto) async {
+    _rascunhos[casoId] = texto;
+    await _preferencias?.setString(_chaveRascunhos, jsonEncode(_rascunhos));
   }
 
   Future<void> _gravar() async {
@@ -138,7 +160,9 @@ class ProgressoService extends ChangeNotifier {
 
   Future<void> limpar() async {
     _registros.clear();
+    _rascunhos.clear();
     await _preferencias?.remove(_chave);
+    await _preferencias?.remove(_chaveRascunhos);
     notifyListeners();
   }
 }

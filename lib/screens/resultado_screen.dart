@@ -1,12 +1,14 @@
 import 'package:flutter/material.dart';
 import 'package:provider/provider.dart';
 
+import '../models/caso.dart';
 import '../services/conteudo_service.dart';
 import '../services/progresso_service.dart';
 import '../services/simulado.dart';
 import '../theme/app_colors.dart';
 import '../widgets/cartoes.dart';
 import '../widgets/texto_marcado.dart';
+import 'correcao_screen.dart';
 import 'simulado_screen.dart';
 import 'tema_screen.dart';
 
@@ -17,12 +19,16 @@ class ResultadoScreen extends StatelessWidget {
     required this.apuracao,
     required this.ehProva,
     required this.tempoUsado,
+    this.caso,
+    this.correcao,
   });
 
   final String titulo;
   final Apuracao apuracao;
   final bool ehProva;
   final Duration tempoUsado;
+  final Caso? caso;
+  final CorrecaoDoCaso? correcao;
 
   @override
   Widget build(BuildContext context) {
@@ -58,7 +64,9 @@ class ResultadoScreen extends StatelessWidget {
               Center(
                 child: Text(
                   apuracao.aprovado
-                      ? 'Passaria para a correção do estudo de caso'
+                      ? (correcao == null
+                            ? 'Passaria para a correção do estudo de caso'
+                            : 'Habilitado nas objetivas')
                       : 'Reprovado pelas regras do edital',
                   textAlign: TextAlign.center,
                   style: TextStyle(
@@ -112,6 +120,19 @@ class ResultadoScreen extends StatelessWidget {
                 texto: '${apuracao.motivosDaReprovacao.join('; ')}.',
                 alerta: true,
               ),
+            ],
+            if (correcao != null) ...<Widget>[
+              const SizedBox(height: 22),
+              const Text(
+                'Estudo de caso',
+                style: TextStyle(fontSize: 20, fontWeight: FontWeight.w600),
+              ),
+              const SizedBox(height: 12),
+              NotaDoCaso(correcao: correcao!),
+              const SizedBox(height: 18),
+              _FechamentoDaProva(apuracao: apuracao, correcao: correcao!),
+              const SizedBox(height: 18),
+              ...blocosDaCorrecao(context, caso!, correcao!),
             ],
             const SizedBox(height: 20),
             Text(
@@ -286,6 +307,64 @@ class _CartaoDeErro extends StatelessWidget {
               ),
             ),
             child: const Text('Revisar o material deste ponto'),
+          ),
+        ],
+      ),
+    );
+  }
+}
+
+class _FechamentoDaProva extends StatelessWidget {
+  const _FechamentoDaProva({required this.apuracao, required this.correcao});
+
+  final Apuracao apuracao;
+  final CorrecaoDoCaso correcao;
+
+  @override
+  Widget build(BuildContext context) {
+    final bool corrigiriam = apuracao.aprovado;
+    final bool passou = corrigiriam && correcao.habilitado;
+    final double notaFinal = apuracao.nota + correcao.nota;
+    final String motivo = !corrigiriam
+        ? 'As objetivas não habilitaram, então o estudo de caso sequer seria corrigido: ${apuracao.motivosDaReprovacao.join('; ')}.'
+        : !correcao.habilitado
+        ? 'As objetivas habilitaram, mas a discursiva ficou abaixo de 5,00, o que elimina.'
+        : 'Habilitado nas duas provas. A nota final soma a média ponderada das objetivas com a nota do estudo de caso, e a classificação depende do desempenho dos demais candidatos.';
+
+    return Container(
+      padding: const EdgeInsets.all(16),
+      decoration: BoxDecoration(
+        color: AppColors.fundoCard,
+        borderRadius: BorderRadius.circular(14),
+        border: Border.all(
+          color: passou ? const Color(0xFF1F5F41) : const Color(0xFF6A2B30),
+        ),
+      ),
+      child: Column(
+        crossAxisAlignment: CrossAxisAlignment.start,
+        children: <Widget>[
+          Text(
+            passou ? 'Aprovado na simulação' : 'Eliminado na simulação',
+            style: TextStyle(
+              fontSize: 18,
+              fontWeight: FontWeight.w700,
+              color: passou ? AppColors.verde : AppColors.vermelho,
+            ),
+          ),
+          const SizedBox(height: 10),
+          Text(
+            'Nota final: ${notaFinal.toStringAsFixed(2).replaceAll('.', ',')} de 20,00, sendo ${apuracao.nota.toStringAsFixed(2).replaceAll('.', ',')} das objetivas mais ${correcao.nota.toStringAsFixed(2).replaceAll('.', ',')} do estudo de caso.',
+            style: const TextStyle(fontSize: 14),
+          ),
+          const SizedBox(height: 8),
+          Text(
+            motivo,
+            style: const TextStyle(fontSize: 14, color: AppColors.textoFraco),
+          ),
+          const SizedBox(height: 8),
+          const Text(
+            'Lembrete do edital: só os 100 primeiros das objetivas, mais os cotistas habilitados, têm o estudo de caso corrigido.',
+            style: TextStyle(fontSize: 13, color: AppColors.textoFraco),
           ),
         ],
       ),

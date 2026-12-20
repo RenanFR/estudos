@@ -7,6 +7,7 @@ import '../services/conteudo_service.dart';
 import '../services/progresso_service.dart';
 import '../theme/app_colors.dart';
 import '../widgets/cartoes.dart';
+import 'configuracao_screen.dart';
 import 'concurso_screen.dart';
 import 'entrevista_screen.dart';
 
@@ -93,6 +94,19 @@ class InicioScreen extends StatelessWidget {
                 alignment: Alignment.centerLeft,
               ),
               child: const Text('Zerar o progresso'),
+            ),
+            TextButton(
+              onPressed: () => Navigator.of(context).push(
+                MaterialPageRoute<bool>(
+                  builder: (_) => const ConfiguracaoScreen(),
+                ),
+              ),
+              style: TextButton.styleFrom(
+                foregroundColor: AppColors.roxoClaro,
+                padding: EdgeInsets.zero,
+                alignment: Alignment.centerLeft,
+              ),
+              child: const Text('Correção e áudio'),
             ),
           ],
         ),

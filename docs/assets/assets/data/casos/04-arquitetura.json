@@ -1,0 +1,19 @@
+{
+  "id": "caso-arquitetura",
+  "titulo": "Modernização de sistema legado e adesão à plataforma",
+  "temas": ["arquitetura", "pdpj", "devops", "dados"],
+  "linhasMaximas": 30,
+  "comando": "Um tribunal mantém sistema administrativo monolítico, com dez anos de uso, banco de dados único e implantações trimestrais realizadas em finais de semana, com janela de indisponibilidade de oito horas e reversão manual. A direção determina a migração para microsserviços em seis meses e a disponibilização do sistema no catálogo da Plataforma Digital do Poder Judiciário. A equipe propõe dividir o sistema em vinte serviços que continuarão acessando o mesmo banco de dados, mantendo o processo atual de implantação.\n\nNa condição de analista judiciário, redija um texto apresentando: a) a crítica técnica à proposta da equipe; b) os pré-requisitos que a adoção de microsserviços exige para não degradar a operação; c) os requisitos normativos para que a solução integre o catálogo da plataforma; d) as mudanças no processo de implantação que reduzem o risco e a janela de indisponibilidade.",
+  "espelho": [
+    { "id": "e1", "peso": 1.5, "ponto": "Apontar que serviços que compartilham o mesmo banco de dados não têm implantação independente, configurando monólito distribuído, que soma o acoplamento do monólito à latência e à falha de rede", "tema": "arquitetura", "card": "c4" },
+    { "id": "e2", "peso": 1.0, "ponto": "Indicar banco de dados por serviço e contratos versionados entre serviços, com consistência tratada por padrões como saga quando a operação atravessar serviços", "tema": "arquitetura", "card": "c4" },
+    { "id": "e3", "peso": 1.0, "ponto": "Condicionar a adoção a observabilidade, automação de implantação e testes automatizados, sem os quais o custo operacional supera o ganho", "tema": "devops", "card": "c1" },
+    { "id": "e4", "peso": 1.0, "ponto": "Questionar o prazo de seis meses como meta de arquitetura e propor decomposição incremental por domínio, começando pelos módulos de maior valor e menor acoplamento", "tema": "arquitetura", "card": "c4" },
+    { "id": "e5", "peso": 1.5, "ponto": "Indicar a exigência de código aberto e de disponibilização no catálogo da PDPJ, com observância dos padrões de interoperabilidade e de integração definidos pela plataforma", "tema": "pdpj", "card": "c1" },
+    { "id": "e6", "peso": 1.0, "ponto": "Indicar que a aderência ao MoReq-Jus é condição para o ingresso no catálogo, inclusive para solução segmentada em microsserviços", "tema": "moreq", "card": "c3" },
+    { "id": "e7", "peso": 1.5, "ponto": "Propor integração e entrega contínuas, com testes automatizados em pirâmide e reversão automatizada, substituindo a janela de oito horas", "tema": "devops", "card": "c1" },
+    { "id": "e8", "peso": 1.0, "ponto": "Propor estratégia de implantação com reversão rápida, como blue-green ou canário, e uso de feature flag para separar implantação de liberação", "tema": "devops", "card": "c5" },
+    { "id": "e9", "peso": 0.5, "ponto": "Adotar métricas de desempenho de entrega, com destaque para o tempo de restauração do serviço, demonstrando que velocidade e estabilidade não se opõem", "tema": "devops", "card": "c2" }
+  ],
+  "observacao": "O caso testa se o candidato sabe dizer não a uma determinação mal formulada mantendo tom institucional. Crítica sem proposta alternativa concreta não pontua."
+}

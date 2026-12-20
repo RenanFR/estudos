@@ -2,6 +2,7 @@ import 'dart:convert';
 
 import 'package:flutter/services.dart';
 
+import '../models/caso.dart';
 import '../models/conteudo.dart';
 import '../models/entrevista.dart';
 
@@ -29,7 +30,17 @@ class ConteudoService {
         temas.add(Tema.deJson(temaJson));
       }
       temas.sort((Tema um, Tema outro) => um.numero.compareTo(outro.numero));
-      concursosCarregados.add(concurso.comTemas(temas));
+      final List<Caso> casos = <Caso>[];
+      for (final dynamic arquivo
+          in json['casos'] as List<dynamic>? ?? <dynamic>[]) {
+        final Map<String, dynamic> casoJson =
+            jsonDecode(
+                  await rootBundle.loadString('assets/data/casos/$arquivo'),
+                )
+                as Map<String, dynamic>;
+        casos.add(Caso.deJson(casoJson));
+      }
+      concursosCarregados.add(concurso.comConteudo(temas, casos));
     }
 
     final List<Entrevista> entrevistasCarregadas = <Entrevista>[];
@@ -67,4 +78,13 @@ class ConteudoService {
 
   List<Tema> get todosOsTemas =>
       concursos.expand((Concurso concurso) => concurso.temas).toList();
+
+  Caso? casoPorId(String id) {
+    for (final Concurso concurso in concursos) {
+      for (final Caso caso in concurso.casos) {
+        if (caso.id == id) return caso;
+      }
+    }
+    return null;
+  }
 }

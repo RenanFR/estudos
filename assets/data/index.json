@@ -32,6 +32,12 @@
         "21-portugues.json",
         "22-sustentabilidade.json",
         "23-direitos.json"
+      ],
+      "casos": [
+        "01-incidente.json",
+        "02-contratacao.json",
+        "03-governanca.json",
+        "04-arquitetura.json"
       ]
     }
   ],

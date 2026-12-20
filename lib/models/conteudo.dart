@@ -1,3 +1,5 @@
+import 'caso.dart';
+
 class Questao {
   const Questao({
     required this.id,
@@ -192,6 +194,7 @@ class Concurso {
     required this.situacao,
     required this.formatoDaProva,
     required this.temas,
+    required this.casos,
   });
 
   final String id;
@@ -201,6 +204,7 @@ class Concurso {
   final String situacao;
   final String formatoDaProva;
   final List<Tema> temas;
+  final List<Caso> casos;
 
   int get diasAteAProva {
     final Duration diferenca = prova.difference(DateTime.now());
@@ -214,15 +218,17 @@ class Concurso {
   List<Tema> get aulasEmVideo =>
       temas.where((Tema tema) => tema.video != null).toList();
 
-  Concurso comTemas(List<Tema> novosTemas) => Concurso(
-    id: id,
-    titulo: titulo,
-    cargo: cargo,
-    prova: prova,
-    situacao: situacao,
-    formatoDaProva: formatoDaProva,
-    temas: novosTemas,
-  );
+  Concurso comConteudo(List<Tema> novosTemas, List<Caso> novosCasos) =>
+      Concurso(
+        id: id,
+        titulo: titulo,
+        cargo: cargo,
+        prova: prova,
+        situacao: situacao,
+        formatoDaProva: formatoDaProva,
+        temas: novosTemas,
+        casos: novosCasos,
+      );
 
   factory Concurso.deJson(Map<String, dynamic> json) {
     return Concurso(
@@ -233,6 +239,7 @@ class Concurso {
       situacao: json['situacao'] as String? ?? '',
       formatoDaProva: json['prova_formato'] as String? ?? '',
       temas: const <Tema>[],
+      casos: const <Caso>[],
     );
   }
 }
