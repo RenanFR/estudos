@@ -1,0 +1,188 @@
+{
+  "id": "algoritmos",
+  "numero": 16,
+  "titulo": "Algoritmos: Big O e os cinco padrões",
+  "bloco": "engenharia",
+  "peso": 2,
+  "aula": "Cola 08 e cadernos Big O e DSA",
+  "analogia": {
+    "titulo": "O avaliador está olhando como você pensa, não se você acerta.",
+    "texto": "A sua cola diz que **falar enquanto pensa é metade da pontuação**, e o protocolo que você já escreveu resolve o nervosismo: clarificar, escrever dois exemplos incluindo o caso de borda, dizer a força bruta em voz alta, declarar a complexidade antes de submeter e rodar o exemplo mentalmente. Quem começa a digitar antes disso perde pontos mesmo acertando."
+  },
+  "cards": [
+    {
+      "id": "c1",
+      "tipo": "mecanismo",
+      "rotulo": "Protocolo",
+      "titulo": "Os cinco passos antes de digitar",
+      "itens": [
+        "**Clarificar**: está ordenado, pode ter negativo, o que devolvo com entrada vazia.",
+        "**Exemplos**: escreva dois, um deles de borda.",
+        "**Força bruta primeiro**: diga a solução quadrática em voz alta antes de otimizar.",
+        "**Complexidade**: anuncie tempo e espaço antes de submeter.",
+        "**Teste mental** com o exemplo que você mesmo escreveu."
+      ]
+    },
+    {
+      "id": "c2",
+      "tipo": "mecanismo",
+      "rotulo": "Diagnóstico",
+      "titulo": "Como achar o padrão pelo enunciado",
+      "itens": [
+        "**Par que soma, existe duplicata, frequência, anagrama**: mapa ou conjunto de dispersão.",
+        "**Subcadeia contígua, janela, maior ou menor com condição**: janela deslizante.",
+        "**Vetor ordenado, palíndromo, remover duplicata**: dois ponteiros.",
+        "**Menor número de passos, nível por nível, ilhas**: busca em largura.",
+        "**Todas as combinações, subconjuntos, permutações, caminho em árvore**: busca em profundidade com retrocesso.",
+        "**K maiores, topo K, mediana**: fila de prioridade."
+      ]
+    },
+    {
+      "id": "c3",
+      "tipo": "numeros",
+      "rotulo": "Complexidade",
+      "titulo": "O que dizer em voz alta",
+      "itens": [
+        "**O(1)**: não depende da entrada. Acesso por índice, busca em mapa.",
+        "**O(log n)**: divide a cada passo. Busca binária, árvore balanceada.",
+        "**O(n)**: percorre uma vez.",
+        "**O(n log n)**: ordenação. É o piso para comparar elementos.",
+        "**O(n²)**: dois laços aninhados. Costuma ser a força bruta que você vai otimizar.",
+        "Espaço também conta: o mapa que você criou para ganhar tempo custa O(n) de memória."
+      ]
+    },
+    {
+      "id": "c4",
+      "tipo": "mecanismo",
+      "rotulo": "Estrutura certa",
+      "titulo": "A tabela de decisão",
+      "itens": [
+        "Existência ou frequência rápida: `HashMap` ou `HashSet`.",
+        "Primeiro a entrar primeiro a sair: `ArrayDeque` como fila.",
+        "Último a entrar primeiro a sair: `ArrayDeque` como pilha, nunca a `Stack` antiga.",
+        "Menor ou maior rápido: `PriorityQueue`.",
+        "Ordenado com acesso rápido: `TreeMap` ou `TreeSet`.",
+        "Cadeia mutável em laço: `StringBuilder`, senão vira quadrático."
+      ]
+    },
+    {
+      "id": "c5",
+      "tipo": "pegadinha",
+      "rotulo": "Do seu código",
+      "titulo": "A otimização real que vale citar",
+      "itens": [
+        "**N+1 virando uma consulta com IN** no repositório de atividades: a mesma troca de laço aninhado por acesso em lote.",
+        "É o tipo de exemplo que o avaliador valoriza mais do que um exercício resolvido, porque aconteceu em produção.",
+        "A regra de ouro da sua cola: force a força bruta, depois pergunte se dá para trocar o laço interno por uma estrutura de dados. Quase sempre é mapa ou ordenação."
+      ]
+    }
+  ],
+  "gatilhos": [
+    {
+      "enunciado": "\"Preciso saber se um elemento já apareceu.\"",
+      "gatilho": "já apareceu",
+      "abre": "Conjunto de dispersão, O(1) por consulta. Se precisa contar, mapa de elemento para contagem."
+    },
+    {
+      "enunciado": "\"Menor caminho em um grid.\"",
+      "gatilho": "Menor caminho",
+      "abre": "Busca em largura, sempre. Profundidade acha caminho, mas não garante o menor."
+    },
+    {
+      "enunciado": "\"Maior subcadeia sem repetir caractere.\"",
+      "gatilho": "subcadeia",
+      "abre": "Janela deslizante com mapa da última posição: o ponteiro da direita expande e o da esquerda pula para depois da repetição. O(n)."
+    },
+    {
+      "enunciado": "\"Qual a complexidade da sua solução?\"",
+      "gatilho": "complexidade",
+      "abre": "Diga tempo e espaço, e diga antes de submeter. Se não souber, raciocine em voz alta a partir dos laços e das estruturas usadas."
+    }
+  ],
+  "questoes": [
+    {
+      "id": "al-q1",
+      "enunciado": "Para encontrar dois números em um vetor não ordenado cuja soma seja um valor alvo, a solução de melhor tempo é",
+      "alternativas": [
+        "dois laços aninhados, em O(n²).",
+        "um único percurso com mapa de dispersão guardando o complemento, em O(n) de tempo e O(n) de espaço.",
+        "ordenar e aplicar busca binária, em O(n²).",
+        "busca em largura, em O(n log n).",
+        "fila de prioridade, em O(1)."
+      ],
+      "correta": 1,
+      "explicacao": "**Troca laço interno por consulta em mapa.** É a aplicação direta da regra de ouro: pergunte se dá para eliminar o laço interno com uma estrutura.",
+      "card": "c2"
+    },
+    {
+      "id": "al-q2",
+      "enunciado": "A complexidade de tempo da busca binária em um vetor ordenado é",
+      "alternativas": [
+        "O(1)",
+        "O(log n)",
+        "O(n)",
+        "O(n log n)",
+        "O(n²)"
+      ],
+      "correta": 1,
+      "explicacao": "**Metade a cada passo.** Vale só se o vetor já estiver ordenado; ordenar antes custa O(n log n).",
+      "card": "c3"
+    },
+    {
+      "id": "al-q3",
+      "enunciado": "Para encontrar o menor número de passos entre dois pontos de um grid, o algoritmo indicado é",
+      "alternativas": [
+        "busca em profundidade com retrocesso.",
+        "busca em largura.",
+        "ordenação por mesclagem.",
+        "programação dinâmica com memorização.",
+        "busca binária."
+      ],
+      "correta": 1,
+      "explicacao": "**Largura explora por nível**, e por isso o primeiro encontro é o caminho mais curto em grafo sem peso.",
+      "card": "c2"
+    },
+    {
+      "id": "al-q4",
+      "enunciado": "Concatenar String dentro de um laço com milhares de iterações resulta em",
+      "alternativas": [
+        "complexidade linear, pois a JVM otimiza automaticamente.",
+        "complexidade quadrática, por criar uma nova cadeia a cada iteração.",
+        "erro de compilação.",
+        "estouro de pilha.",
+        "complexidade logarítmica."
+      ],
+      "correta": 1,
+      "explicacao": "**String é imutável.** Cada concatenação copia tudo de novo; `StringBuilder` resolve.",
+      "card": "c4"
+    },
+    {
+      "id": "al-q5",
+      "enunciado": "O padrão janela deslizante é indicado quando o enunciado pede",
+      "alternativas": [
+        "todas as permutações de um conjunto.",
+        "o maior ou menor subconjunto contíguo que satisfaça uma condição.",
+        "o k-ésimo maior elemento.",
+        "a existência de um ciclo em um grafo.",
+        "o caminho mais curto entre dois nós."
+      ],
+      "correta": 1,
+      "explicacao": "**Contíguo é a palavra-chave.** A janela expande pela direita e contrai pela esquerda.",
+      "card": "c2"
+    },
+    {
+      "id": "al-q6",
+      "enunciado": "Para obter os k maiores elementos de um fluxo de dados, a estrutura mais adequada é",
+      "alternativas": [
+        "ArrayList ordenada a cada inserção.",
+        "fila de prioridade de tamanho k, com remoção do menor a cada inserção.",
+        "HashSet.",
+        "pilha.",
+        "lista ligada."
+      ],
+      "correta": 1,
+      "explicacao": "**Heap de tamanho k.** Custa O(n log k) e não exige guardar o fluxo inteiro.",
+      "card": "c4"
+    }
+  ]
+}

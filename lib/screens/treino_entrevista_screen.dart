@@ -70,7 +70,7 @@ class _TreinoEntrevistaScreenState extends State<TreinoEntrevistaScreen> {
                 children: <Widget>[
                   Expanded(
                     child: Text(
-                      '${_entrevista.empresa} · ${_atual + 1} de ${_perguntas.length}',
+                      '${_entrevista.empresa}, ${_atual + 1} de ${_perguntas.length}',
                       style: const TextStyle(
                         fontSize: 14,
                         color: AppColors.textoFraco,

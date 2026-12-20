@@ -1,0 +1,185 @@
+{
+  "id": "java-streams",
+  "numero": 3,
+  "titulo": "Java: streams, lambdas e Optional",
+  "bloco": "engenharia",
+  "peso": 2,
+  "aula": "Caderno Java Streams",
+  "analogia": {
+    "titulo": "Stream não guarda dado, é modelo de processamento.",
+    "texto": "A sua anotação começa exatamente assim, e é a frase que responde metade das perguntas: **stream não é estrutura de dados**, é uma esteira. A coleção é o depósito. Enquanto você só encadeia `filter` e `map`, nada acontece: a esteira só liga quando chega a **operação terminal**. E ela roda uma vez só."
+  },
+  "cards": [
+    {
+      "id": "c1",
+      "tipo": "mecanismo",
+      "rotulo": "As quatro propriedades",
+      "titulo": "O que define um stream",
+      "itens": [
+        "**Estilo funcional**: o processamento vem de lambda e referência de método.",
+        "**Esteira**: fonte, operações intermediárias, operação terminal.",
+        "**Preguiçoso**: as intermediárias só executam quando a terminal é chamada.",
+        "**Consumo único**: percorrido uma vez, o stream não volta. Reutilizar lança `IllegalStateException`."
+      ]
+    },
+    {
+      "id": "c2",
+      "tipo": "mecanismo",
+      "rotulo": "Operações",
+      "titulo": "Intermediárias e terminais",
+      "itens": [
+        "**Intermediárias** devolvem stream: `filter`, `map`, `flatMap`, `sorted`, `distinct`, `limit`, `skip`, `peek`.",
+        "**Terminais** fecham e devolvem resultado: `forEach`, `collect`, `reduce`, `count`, `anyMatch`, `findFirst`.",
+        "`map` transforma um para um; **`flatMap` achata** um para muitos, que é a resposta quando o resultado seria `Stream<List<X>>`.",
+        "`Collectors.groupingBy` e `partitioningBy` são os coletores que mais aparecem em entrevista.",
+        "`findFirst` respeita a ordem, `findAny` não, e por isso `findAny` é o certo em stream paralelo."
+      ]
+    },
+    {
+      "id": "c3",
+      "tipo": "pegadinha",
+      "rotulo": "Paralelo",
+      "titulo": "Quando parallelStream ajuda, e quando atrapalha",
+      "itens": [
+        "A sua anotação já traz a ressalva: **só faz sentido com volume grande e operação segura entre threads**.",
+        "Ele usa o **ForkJoinPool comum**, compartilhado pela aplicação inteira. Em servidor web isso compete com o resto.",
+        "Operação com estado compartilhado ou com entrada e saída bloqueante piora em paralelo.",
+        "Ordem deixa de ser garantida, e `forEachOrdered` custa o ganho de volta.",
+        "Resposta curta e honesta: em serviço de requisição, prefira pool próprio ou assincronia, não `parallelStream`."
+      ]
+    },
+    {
+      "id": "c4",
+      "tipo": "mecanismo",
+      "rotulo": "Optional",
+      "titulo": "O uso certo e o errado",
+      "itens": [
+        "Existe para **retorno que pode não existir**, forçando o chamador a decidir.",
+        "Encadeie: `Optional.ofNullable(x).map(...).filter(...).orElse(...)`. É o estilo que você já usa no OND.",
+        "**`get` sem `isPresent` é o erro clássico**, e `orElseThrow` é a forma honesta de dizer que ali é obrigatório.",
+        "`orElse` sempre avalia o argumento; `orElseGet` só avalia se estiver vazio. Com chamada cara, `orElseGet`.",
+        "Não use em campo de entidade, em parâmetro nem em coleção: lista vazia já diz o que precisa."
+      ]
+    },
+    {
+      "id": "c5",
+      "tipo": "mecanismo",
+      "rotulo": "Lambda",
+      "titulo": "Interface funcional e referência de método",
+      "itens": [
+        "Lambda implementa **interface funcional**, que é interface com um único método abstrato.",
+        "As quatro do dia a dia: `Function`, `Predicate`, `Consumer`, `Supplier`.",
+        "Variável usada dentro da lambda precisa ser **efetivamente final**.",
+        "`String::toUpperCase` é referência de método, e o `this` dentro da lambda é o da classe que a criou, não um objeto novo."
+      ]
+    }
+  ],
+  "gatilhos": [
+    {
+      "enunciado": "\"Qual a diferença entre map e flatMap?\"",
+      "gatilho": "flatMap",
+      "abre": "`map` troca cada elemento por outro. `flatMap` troca cada elemento por um stream e **junta tudo em um só**, resolvendo o `Stream<List<X>>`."
+    },
+    {
+      "enunciado": "\"Stream é avaliado quando?\"",
+      "gatilho": "avaliado",
+      "abre": "Só na **operação terminal**. Sem ela, o `filter` e o `map` nem rodam."
+    },
+    {
+      "enunciado": "\"Quando você usaria parallelStream em produção?\"",
+      "gatilho": "parallelStream",
+      "abre": "Com volume grande, operação pura e fora do caminho da requisição. Em serviço web, ele disputa o pool comum: melhor pool próprio ou processamento assíncrono."
+    },
+    {
+      "enunciado": "\"Optional como parâmetro de método?\"",
+      "gatilho": "parâmetro",
+      "abre": "Não. Optional é para retorno. Em parâmetro, sobrecarga ou nulo documentado resolve melhor."
+    }
+  ],
+  "questoes": [
+    {
+      "id": "js-q1",
+      "enunciado": "Sobre operações de stream, é correto afirmar que",
+      "alternativas": [
+        "filter e map são executados imediatamente ao serem encadeados.",
+        "as operações intermediárias são preguiçosas e só executam quando há uma operação terminal.",
+        "collect é uma operação intermediária.",
+        "um stream pode ser percorrido quantas vezes for necessário.",
+        "sorted é uma operação terminal."
+      ],
+      "correta": 1,
+      "explicacao": "**Preguiça é a regra.** Sem terminal, nada roda; e o stream é de consumo único.",
+      "card": "c1"
+    },
+    {
+      "id": "js-q2",
+      "enunciado": "Para transformar um Stream<List<Activity>> em um Stream<Activity>, utiliza-se",
+      "alternativas": [
+        "map",
+        "flatMap",
+        "collect",
+        "reduce",
+        "peek"
+      ],
+      "correta": 1,
+      "explicacao": "**flatMap achata.** É a operação que troca cada elemento por um stream e concatena os resultados.",
+      "card": "c2"
+    },
+    {
+      "id": "js-q3",
+      "enunciado": "Em relação ao Optional, representa uso inadequado",
+      "alternativas": [
+        "retornar Optional em um método de busca que pode não encontrar o registro.",
+        "encadear map e orElse a partir de um Optional.",
+        "chamar get sem verificar a presença do valor.",
+        "usar orElseThrow quando a ausência caracteriza erro.",
+        "usar orElseGet quando o valor alternativo é caro de produzir."
+      ],
+      "correta": 2,
+      "explicacao": "**get sem verificação troca um nulo por uma exceção.** Se a ausência é erro, `orElseThrow` deixa isso explícito.",
+      "card": "c4"
+    },
+    {
+      "id": "js-q4",
+      "enunciado": "Sobre parallelStream, é correto afirmar que",
+      "alternativas": [
+        "sempre melhora o desempenho em qualquer volume de dados.",
+        "utiliza por padrão o ForkJoinPool comum, compartilhado pela aplicação.",
+        "garante a ordem dos elementos em todas as operações.",
+        "é indicado para operações bloqueantes de entrada e saída.",
+        "dispensa que as operações sejam seguras entre threads."
+      ],
+      "correta": 1,
+      "explicacao": "**Pool comum é o detalhe que derruba candidato.** Em aplicação web, o paralelismo do stream compete com todo o resto do processo.",
+      "card": "c3"
+    },
+    {
+      "id": "js-q5",
+      "enunciado": "Uma interface funcional é caracterizada por",
+      "alternativas": [
+        "possuir exatamente um método abstrato.",
+        "ser obrigatoriamente anotada com @FunctionalInterface para funcionar.",
+        "não permitir métodos default.",
+        "possuir apenas métodos estáticos.",
+        "herdar de java.util.function.Function."
+      ],
+      "correta": 0,
+      "explicacao": "**Um método abstrato basta.** A anotação é só uma trava de compilação, e métodos default e estáticos são permitidos.",
+      "card": "c5"
+    },
+    {
+      "id": "js-q6",
+      "enunciado": "O coletor adequado para agrupar uma lista de atividades por dia da viagem é",
+      "alternativas": [
+        "Collectors.toList",
+        "Collectors.joining",
+        "Collectors.groupingBy",
+        "Collectors.counting",
+        "Collectors.summingInt"
+      ],
+      "correta": 2,
+      "explicacao": "**groupingBy devolve Map de chave para lista.** Combinado com `counting` ou `mapping`, resolve quase toda agregação de entrevista.",
+      "card": "c2"
+    }
+  ]
+}

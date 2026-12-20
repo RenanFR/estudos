@@ -1,0 +1,187 @@
+{
+  "id": "spring",
+  "numero": 5,
+  "titulo": "Spring Boot, injeção, JPA e Quarkus",
+  "bloco": "engenharia",
+  "peso": 2,
+  "aula": "Colas 01 e 12",
+  "analogia": {
+    "titulo": "No primeiro dia de trabalho você não compra as suas ferramentas.",
+    "texto": "A analogia é a sua: o RH entrega notebook, crachá e acesso já configurados. Isso é **injeção de dependência**. O serviço não dá `new` no repositório; ele declara no construtor o que precisa e o contêiner entrega pronto. O ganho que a entrevista quer ouvir não é economia de linha, é **testabilidade**: no teste você entrega um falso pelo mesmo construtor."
+  },
+  "cards": [
+    {
+      "id": "c1",
+      "tipo": "mecanismo",
+      "rotulo": "Inversão de controle",
+      "titulo": "IoC, DI e por que construtor",
+      "itens": [
+        "**IoC**: quem cria e gerencia o objeto é o contêiner, não você.",
+        "**DI**: a dependência chega de fora. Por construtor, por campo ou por método.",
+        "**Sempre por construtor**: deixa a dependência obrigatória, permite campo final e denuncia ciclo no arranque.",
+        "Injeção por campo esconde dependência e só quebra em execução.",
+        "Bean é **singleton por padrão**, e singleton com estado mutável é bug de concorrência esperando acontecer."
+      ]
+    },
+    {
+      "id": "c2",
+      "tipo": "mecanismo",
+      "rotulo": "Estereótipos",
+      "titulo": "As anotações e o que cada uma significa",
+      "itens": [
+        "`@Component` é o genérico; `@Service` marca regra de negócio; `@Repository` traduz exceção de persistência.",
+        "`@RestController` é `@Controller` mais `@ResponseBody`.",
+        "`@Configuration` com `@Bean` para o que você não escreveu, como cliente de terceiro.",
+        "`@Transactional` é **proxy**: chamada interna do mesmo objeto não passa pelo proxy e a transação não abre.",
+        "Perfil (`@Profile`) e `application-<perfil>.properties` separam ambiente sem trocar imagem."
+      ]
+    },
+    {
+      "id": "c3",
+      "tipo": "pegadinha",
+      "rotulo": "JPA",
+      "titulo": "O N+1 e os outros três clássicos",
+      "itens": [
+        "**N+1**: busca 100 viagens e dispara uma consulta por viagem. Resolve com `JOIN FETCH` ou consulta com `IN`, como no seu `findByDayPlanIds`.",
+        "**LazyInitializationException**: acessar coleção preguiçosa fora da transação. A saída não é `EAGER` em tudo, é buscar o que precisa.",
+        "`@Transactional(readOnly = true)` desliga a verificação de sujeira e barateia a leitura.",
+        "**JPA é a especificação, Hibernate é a implementação**, e Spring Data gera o repositório a partir da interface.",
+        "Entidade não é DTO: expor entidade na API acopla o contrato ao banco."
+      ]
+    },
+    {
+      "id": "c4",
+      "tipo": "mecanismo",
+      "rotulo": "Segurança",
+      "titulo": "A cadeia de filtros e o token",
+      "itens": [
+        "Toda requisição passa pela **cadeia de filtros** antes do controlador.",
+        "`OncePerRequestFilter` valida o token uma vez por requisição e põe a autenticação no `SecurityContextHolder`.",
+        "**JWT é assinado, não criptografado**: não coloque dado sensível no corpo dele.",
+        "`@PreAuthorize` autoriza por método; aspecto com anotação própria centraliza regra de acesso, como o seu `TripAccessAspect`.",
+        "Autenticação diz quem é; **autorização diz o que pode**. 401 é sem token, 403 é com token e sem permissão."
+      ]
+    },
+    {
+      "id": "c5",
+      "tipo": "mecanismo",
+      "rotulo": "Quarkus",
+      "titulo": "O que muda, e a resposta de uma linha",
+      "itens": [
+        "Spring resolve em execução o que o **Quarkus resolve em tempo de compilação**, e daí vem o arranque curto.",
+        "Imagem nativa com GraalVM: arranque em dezenas de milissegundos e memória em dezenas de megabytes.",
+        "O preço é o **mundo fechado**: reflexão dinâmica precisa ser declarada, e o build nativo demora minutos.",
+        "CDI troca `@Autowired` por `@Inject` e `@Service` por `@ApplicationScoped`; JAX-RS troca `@GetMapping` por `@GET` e `@Path`.",
+        "A frase que fecha: **Jakarta define a especificação, Spring e Quarkus são implementações** com pegada diferente."
+      ]
+    }
+  ],
+  "gatilhos": [
+    {
+      "enunciado": "\"Por que injeção por construtor e não por campo?\"",
+      "gatilho": "construtor",
+      "abre": "Dependência obrigatória e explícita, campo final, teste sem contêiner e ciclo detectado no arranque."
+    },
+    {
+      "enunciado": "\"Por que o @Transactional não funcionou?\"",
+      "gatilho": "@Transactional",
+      "abre": "Provavelmente **chamada interna**: o método foi chamado de outro método da mesma classe, então não passou pelo proxy. Também falha em método privado."
+    },
+    {
+      "enunciado": "\"O que é o problema N+1?\"",
+      "gatilho": "N+1",
+      "abre": "Uma consulta para a lista e mais uma por item. Diagnostica ligando o log de SQL e resolve com `JOIN FETCH`, lote ou consulta com `IN`."
+    },
+    {
+      "enunciado": "\"Escopo singleton com estado dá problema?\"",
+      "gatilho": "singleton",
+      "abre": "Dá. O bean é compartilhado por todas as requisições: campo mutável vira dado de um usuário aparecendo para outro."
+    }
+  ],
+  "questoes": [
+    {
+      "id": "sp-q1",
+      "enunciado": "A injeção de dependências por construtor é preferida porque",
+      "alternativas": [
+        "reduz o número de linhas da classe.",
+        "torna as dependências obrigatórias e explícitas, permite campos finais e facilita o teste sem contêiner.",
+        "é a única forma suportada pelo Spring Boot 3.",
+        "evita a necessidade de interfaces.",
+        "impede que a classe seja um singleton."
+      ],
+      "correta": 1,
+      "explicacao": "**Explícito e testável.** Injeção por campo esconde dependência e só falha em execução.",
+      "card": "c1"
+    },
+    {
+      "id": "sp-q2",
+      "enunciado": "Um método anotado com @Transactional é chamado por outro método da mesma classe. O resultado é que",
+      "alternativas": [
+        "a transação é aberta normalmente.",
+        "a chamada não passa pelo proxy e a transação não é aberta.",
+        "a aplicação lança exceção no arranque.",
+        "a transação é aberta e imediatamente revertida.",
+        "o Spring cria uma segunda instância do bean."
+      ],
+      "correta": 1,
+      "explicacao": "**Autoinvocação não passa pelo proxy.** É a causa mais comum de transação que parece não existir.",
+      "card": "c2"
+    },
+    {
+      "id": "sp-q3",
+      "enunciado": "Sobre o problema N+1 em JPA, assinale a alternativa correta.",
+      "alternativas": [
+        "É resolvido trocando todas as associações para EAGER.",
+        "Ocorre quando uma consulta à coleção principal dispara uma consulta adicional por elemento.",
+        "Só ocorre em bancos NoSQL.",
+        "É resolvido aumentando o pool de conexões.",
+        "Não afeta o desempenho em listas pequenas porque o Hibernate agrupa as consultas automaticamente."
+      ],
+      "correta": 1,
+      "explicacao": "**Uma mais N consultas.** Trocar tudo para EAGER troca um problema por outro, trazendo o grafo inteiro em toda busca.",
+      "card": "c3"
+    },
+    {
+      "id": "sp-q4",
+      "enunciado": "Na segurança do Spring, a diferença entre os códigos 401 e 403 é que",
+      "alternativas": [
+        "401 indica ausência ou invalidez de autenticação e 403 indica autenticação válida sem permissão.",
+        "401 indica falta de permissão e 403 indica token expirado.",
+        "ambos indicam a mesma condição, variando apenas por servidor.",
+        "403 é usado apenas para recursos inexistentes.",
+        "401 só se aplica a autenticação básica."
+      ],
+      "correta": 0,
+      "explicacao": "**401 é quem é você, 403 é você não pode.** É pergunta de triagem e erra muita gente.",
+      "card": "c4"
+    },
+    {
+      "id": "sp-q5",
+      "enunciado": "O principal ganho do Quarkus em relação ao Spring Boot em ambientes com muitos contêineres é",
+      "alternativas": [
+        "maior vazão de pico em processamento de longa duração.",
+        "tempo de arranque e consumo de memória menores, por resolver em tempo de compilação o que o Spring resolve em execução.",
+        "suporte exclusivo a Kafka.",
+        "dispensa de testes automatizados pela compilação nativa.",
+        "ausência de injeção de dependências."
+      ],
+      "correta": 1,
+      "explicacao": "**Trabalho antecipado para o build.** O custo é o mundo fechado da imagem nativa, que exige declarar reflexão.",
+      "card": "c5"
+    },
+    {
+      "id": "sp-q6",
+      "enunciado": "Um bean com escopo singleton que mantém estado mutável em um campo de instância",
+      "alternativas": [
+        "é seguro, pois o Spring sincroniza o acesso automaticamente.",
+        "pode expor dados de uma requisição a outra, por ser compartilhado entre todas elas.",
+        "deixa de ser singleton automaticamente.",
+        "só apresenta problema em aplicações reativas.",
+        "é o padrão recomendado para cache de requisição."
+      ],
+      "correta": 1,
+      "explicacao": "**Singleton é compartilhado.** Estado por requisição vai em variável local, parâmetro ou escopo de requisição.",
+      "card": "c1"
+    }
+  ]
+}

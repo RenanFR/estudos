@@ -1,24 +1,16 @@
 import 'package:flutter/material.dart';
-import 'package:provider/provider.dart';
-
 import '../models/conteudo.dart';
-import '../services/conteudo_service.dart';
 import '../theme/app_colors.dart';
 import '../widgets/cartoes.dart';
 import 'video_screen.dart';
 
 class AulasScreen extends StatelessWidget {
-  const AulasScreen({super.key, required this.concursoId});
+  const AulasScreen({super.key, required this.temas});
 
-  final String concursoId;
+  final List<Tema> temas;
 
   @override
   Widget build(BuildContext context) {
-    final Concurso concurso = context
-        .read<ConteudoService>()
-        .concursos
-        .firstWhere((Concurso item) => item.id == concursoId);
-
     return Scaffold(
       appBar: AppBar(title: const Text('Aulas em vídeo')),
       body: SafeArea(
@@ -30,14 +22,18 @@ class AulasScreen extends StatelessWidget {
               style: TextStyle(fontSize: 14, color: AppColors.textoFraco),
             ),
             const SizedBox(height: 16),
-            ...concurso.aulasEmVideo.map(
+            ...temas.map(
               (Tema tema) => LinhaDeLista(
                 marcador: tema.numero.toString().padLeft(2, '0'),
                 titulo: tema.titulo,
                 subtitulo: tema.video!.duracao,
                 aoTocar: () => Navigator.of(context).push(
                   MaterialPageRoute<void>(
-                    builder: (_) => VideoScreen(temaId: tema.id),
+                    builder: (_) => VideoScreen(
+                      titulo: tema.titulo,
+                      video: tema.video!,
+                      tema: tema,
+                    ),
                   ),
                 ),
               ),

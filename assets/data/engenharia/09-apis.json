@@ -1,0 +1,200 @@
+{
+  "id": "apis",
+  "numero": 9,
+  "titulo": "REST, HTTP e GraphQL",
+  "bloco": "engenharia",
+  "peso": 2,
+  "aula": "Cadernos REST, HTTP e GraphQL, cola 01",
+  "analogia": {
+    "titulo": "Idempotente é poder repetir sem medo.",
+    "texto": "GET repetido devolve o mesmo e não muda nada. DELETE repetido deixa o sistema no mesmo estado, mesmo que a segunda chamada ache que já não existe. **POST cria de novo a cada chamada**, e é por isso que ele não é idempotente, e por isso que pagamento e criação de pedido precisam de chave de idempotência."
+  },
+  "cards": [
+    {
+      "id": "c1",
+      "tipo": "mecanismo",
+      "rotulo": "Verbos",
+      "titulo": "Uso correto e idempotência",
+      "itens": [
+        "**GET** busca e nunca altera estado. Idempotente e cacheável.",
+        "**POST** cria. **Não é idempotente.**",
+        "**PUT** substitui o recurso inteiro. Idempotente.",
+        "**PATCH** altera parte. Não necessariamente idempotente.",
+        "**DELETE** remove. Idempotente: o estado final é o mesmo na segunda chamada."
+      ]
+    },
+    {
+      "id": "c2",
+      "tipo": "numeros",
+      "rotulo": "Códigos",
+      "titulo": "Os que você precisa acertar na hora",
+      "itens": [
+        "**200** devolve corpo, **201** criou e aponta o recurso no Location, **204** fez e não tem corpo.",
+        "**400** o pedido está malformado, **401** sem autenticação, **403** autenticado sem permissão, **404** não existe.",
+        "**409** conflito de estado, **422** sintaxe válida com semântica errada, como data no passado.",
+        "**429** excedeu o limite, com Retry-After.",
+        "**500** é erro do servidor, **502 e 504** são o intermediário dizendo que o de trás falhou ou demorou."
+      ]
+    },
+    {
+      "id": "c3",
+      "tipo": "mecanismo",
+      "rotulo": "REST",
+      "titulo": "Os princípios que valem citar",
+      "itens": [
+        "**Recurso com URI estável**, substantivo no plural e hierarquia por barra: `/trips/42/activities/7`. Verbo nunca entra na URI.",
+        "**Sem estado**: o servidor não guarda sessão entre requisições, e é isso que permite escalar na horizontal.",
+        "**Representação**: o cliente negocia por Accept, o servidor responde o Content-Type.",
+        "**HATEOAS**: a resposta traz os próximos passos. Raro em API privada, relevante em API pública longeva.",
+        "**Versionar** por caminho (`/v1`) é o mais simples de operar e o mais fácil de depreciar."
+      ]
+    },
+    {
+      "id": "c4",
+      "tipo": "mecanismo",
+      "rotulo": "HTTP",
+      "titulo": "O que está por baixo",
+      "itens": [
+        "**HTTPS é HTTP sobre TLS**: confidencialidade, integridade e identidade do servidor por certificado.",
+        "Aperto de mão TLS troca chaves, valida o certificado e negocia uma **chave simétrica de sessão**, que é rápida.",
+        "No seu desenho, o **balanceador termina o TLS** e fala HTTP com os contêineres dentro da rede privada.",
+        "Cache: `Cache-Control`, `ETag` e `If-None-Match` com 304, que economiza corpo inteiro.",
+        "**HTTP/2** multiplexa várias trocas na mesma conexão; **HTTP/3** roda sobre QUIC e sobrevive melhor à troca de rede no celular."
+      ]
+    },
+    {
+      "id": "c5",
+      "tipo": "mecanismo",
+      "rotulo": "GraphQL",
+      "titulo": "Quando trocar REST por ele",
+      "itens": [
+        "Uma rota só, o **cliente escolhe os campos**, o que mata o excesso e a falta de dados do REST.",
+        "Ganha quando há muitos clientes diferentes e telas que juntam dados de várias fontes.",
+        "Custa: cache HTTP deixa de funcionar de graça, e consulta profunda pode derrubar o servidor sem limite de complexidade.",
+        "**Problema N+1 é a praga do resolvedor**, e a resposta é carregador em lote.",
+        "Você tem caso real: tipar mais de 80 fontes de um gateway GraphQL na Riot, trocando retorno solto por tipo parametrizado."
+      ]
+    },
+    {
+      "id": "c6",
+      "tipo": "mecanismo",
+      "rotulo": "OAuth e JWT",
+      "titulo": "Autorização e formato do token",
+      "itens": [
+        "**OAuth é autorização, não autenticação.** A analogia da cola: chave do manobrista, que move o carro mas não abre a sua casa.",
+        "Papéis: dono do recurso, cliente, servidor de autorização e servidor de recurso.",
+        "Fluxo de código de autorização: o cliente recebe um código e troca por token, sem ver a senha.",
+        "**JWT é formato**, não protocolo: cabeçalho, corpo e assinatura. Assinado, não criptografado.",
+        "O seu caso: o Firebase emite o JWT e o backend valida localmente, sem ida e volta a cada requisição."
+      ]
+    }
+  ],
+  "gatilhos": [
+    {
+      "enunciado": "\"PUT ou PATCH?\"",
+      "gatilho": "PATCH",
+      "abre": "PUT substitui o recurso inteiro e é idempotente. PATCH altera parte, e só é idempotente se a operação enviada for."
+    },
+    {
+      "enunciado": "\"Como garantir que um pedido não seja criado duas vezes?\"",
+      "gatilho": "duas vezes",
+      "abre": "Chave de idempotência enviada pelo cliente, guardada com o resultado. A repetição devolve a mesma resposta em vez de criar de novo."
+    },
+    {
+      "enunciado": "\"401 ou 403?\"",
+      "gatilho": "403",
+      "abre": "401 é sem identidade válida. 403 é identidade válida sem permissão. Dar 404 no lugar de 403 é escolha de segurança para não revelar existência."
+    },
+    {
+      "enunciado": "\"Quando você não usaria GraphQL?\"",
+      "gatilho": "GraphQL",
+      "abre": "API pública simples, forte dependência de cache HTTP ou time pequeno. O ganho só aparece com muitos clientes e telas compostas."
+    }
+  ],
+  "questoes": [
+    {
+      "id": "ap-q1",
+      "enunciado": "São considerados métodos HTTP idempotentes",
+      "alternativas": [
+        "GET, PUT e DELETE.",
+        "POST e PATCH.",
+        "apenas GET.",
+        "POST, PUT e DELETE.",
+        "todos os métodos HTTP."
+      ],
+      "correta": 0,
+      "explicacao": "**POST cria a cada chamada.** PATCH depende da operação enviada, e por isso não é garantido.",
+      "card": "c1"
+    },
+    {
+      "id": "ap-q2",
+      "enunciado": "A resposta adequada para uma requisição cujo corpo é sintaticamente válido, mas viola uma regra de negócio, é",
+      "alternativas": [
+        "400 Bad Request",
+        "401 Unauthorized",
+        "409 Conflict",
+        "422 Unprocessable Content",
+        "500 Internal Server Error"
+      ],
+      "correta": 3,
+      "explicacao": "**422 é semântica.** 400 é malformado, 409 é conflito com o estado atual do recurso.",
+      "card": "c2"
+    },
+    {
+      "id": "ap-q3",
+      "enunciado": "A característica de ausência de estado em REST implica que",
+      "alternativas": [
+        "o servidor armazena a sessão do cliente em memória para acelerar requisições seguintes.",
+        "cada requisição carrega tudo o que o servidor precisa para processá-la, o que viabiliza escala horizontal sem sessão presa a uma instância.",
+        "o cliente não pode manter estado algum.",
+        "o uso de cache é proibido.",
+        "a API não pode usar cookies em nenhuma hipótese."
+      ],
+      "correta": 1,
+      "explicacao": "**Sem estado no servidor é o que permite o balanceador mandar a requisição para qualquer instância.**",
+      "card": "c3"
+    },
+    {
+      "id": "ap-q4",
+      "enunciado": "Sobre JWT, é correto afirmar que",
+      "alternativas": [
+        "o conteúdo do payload é criptografado por padrão.",
+        "é assinado, de modo que a integridade é verificável, mas o conteúdo é legível por quem obtiver o token.",
+        "só pode ser emitido por servidores OAuth.",
+        "não pode ser validado sem consultar o emissor a cada requisição.",
+        "substitui o uso de HTTPS."
+      ],
+      "correta": 1,
+      "explicacao": "**Assinado não é criptografado.** Dado sensível no corpo do token é exposição.",
+      "card": "c6"
+    },
+    {
+      "id": "ap-q5",
+      "enunciado": "Em uma API GraphQL, o problema N+1 ocorre tipicamente quando",
+      "alternativas": [
+        "a consulta solicita campos demais em uma única chamada.",
+        "cada resolvedor de campo de uma lista dispara sua própria consulta à fonte de dados.",
+        "o esquema não define tipos escalares.",
+        "o cliente usa fragmentos.",
+        "o servidor responde com código 200 para erros."
+      ],
+      "correta": 1,
+      "explicacao": "**Resolvedor por item.** A correção padrão é o carregador em lote, que agrupa as chaves de um mesmo ciclo.",
+      "card": "c5"
+    },
+    {
+      "id": "ap-q6",
+      "enunciado": "No fluxo de código de autorização do OAuth 2.0, o aplicativo cliente",
+      "alternativas": [
+        "recebe a senha do usuário e a repassa ao servidor de recurso.",
+        "recebe um código temporário e o troca por um token de acesso, sem nunca ver a senha do usuário.",
+        "emite o próprio token de acesso.",
+        "valida as credenciais diretamente no servidor de recurso.",
+        "armazena as credenciais do usuário para renovação automática."
+      ],
+      "correta": 1,
+      "explicacao": "**Código em troca de token.** A senha fica entre o usuário e o servidor de autorização.",
+      "card": "c6"
+    }
+  ]
+}

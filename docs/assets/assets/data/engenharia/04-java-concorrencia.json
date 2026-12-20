@@ -1,0 +1,187 @@
+{
+  "id": "java-concorrencia",
+  "numero": 4,
+  "titulo": "Java: concorrência e threads",
+  "bloco": "engenharia",
+  "peso": 2,
+  "aula": "Caderno Concurrency problems e cola 01",
+  "analogia": {
+    "titulo": "Um cozinheiro alternando tarefas é concorrência. Três cozinheiros é paralelismo.",
+    "texto": "A sua cola usa essa imagem e ela resolve a primeira pergunta de toda entrevista de concorrência. **Concorrência** é intercalar no mesmo núcleo, com troca de contexto. **Paralelismo** é executar ao mesmo tempo em núcleos diferentes. Os problemas de um não são os do outro: concorrência traz corrida e impasse, paralelismo traz coordenação de resultado."
+  },
+  "cards": [
+    {
+      "id": "c1",
+      "tipo": "mecanismo",
+      "rotulo": "Os quatro problemas",
+      "titulo": "Corrida, impasse, livelock e inanição",
+      "itens": [
+        "**Condição de corrida**: duas threads mexem no mesmo dado e pelo menos uma escreve, então o resultado depende da ordem.",
+        "**Impasse (deadlock)**: A segura o cadeado 1 e espera o 2, B segura o 2 e espera o 1. Ninguém anda.",
+        "**Livelock**: as threads mudam de estado o tempo todo reagindo uma à outra, e não progridem.",
+        "**Inanição (starvation)**: uma thread nunca pega processador ou recurso porque outras têm prioridade.",
+        "A saída clássica do impasse é **adquirir os cadeados sempre na mesma ordem**, e usar `tryLock` com tempo limite."
+      ]
+    },
+    {
+      "id": "c2",
+      "tipo": "pegadinha",
+      "rotulo": "Visibilidade",
+      "titulo": "volatile garante enxergar, não garante somar",
+      "itens": [
+        "Cada thread tem **cache de processador**. Sem garantia, uma lê valor velho que a outra já mudou.",
+        "**volatile** força ler e escrever na memória principal: resolve **visibilidade**, não resolve atomicidade.",
+        "`contador++` são três operações: ler, somar, gravar. Com volatile ainda dá resultado errado.",
+        "Para contador, **AtomicInteger** com `incrementAndGet`, que usa comparação e troca sem cadeado.",
+        "**synchronized** garante os dois: exclusão mútua e visibilidade ao soltar o cadeado."
+      ]
+    },
+    {
+      "id": "c3",
+      "tipo": "mecanismo",
+      "rotulo": "Ferramentas",
+      "titulo": "O que existe em java.util.concurrent",
+      "itens": [
+        "**ExecutorService**: pool reaproveitável, em vez de criar thread na mão a cada chamada.",
+        "**CompletableFuture**: esteira assíncrona com `thenApply`, `thenCompose` e `exceptionally`, sem bloquear quem chamou.",
+        "**ConcurrentHashMap** trava por segmento; **CopyOnWriteArrayList** copia na escrita e é para lista muito lida e pouco escrita.",
+        "**BlockingQueue** é a base de produtor e consumidor, e é o que está por dentro do pool.",
+        "**ReentrantLock** quando você precisa de tentativa com tempo limite ou de condição; fora isso, `synchronized` basta."
+      ]
+    },
+    {
+      "id": "c4",
+      "tipo": "numeros",
+      "rotulo": "Dimensionar",
+      "titulo": "O pool do Spring que você configurou",
+      "itens": [
+        "No `AsyncConfig` do admin: **núcleo igual ao número de processadores, máximo o dobro, fila de 50**.",
+        "Se a fila enche e não há thread livre, a tarefa é **rejeitada**. Política de rejeição é decisão, não detalhe.",
+        "Tarefa que espera entrada e saída aceita pool maior; tarefa de processador puro não passa do número de núcleos.",
+        "**Virtual threads do Java 21** mudam essa conta para carga bloqueante: milhares de threads leves em vez de pool grande.",
+        "Prefixo no nome da thread (`async-notify-`) é o que torna o log legível quando algo trava."
+      ]
+    },
+    {
+      "id": "c5",
+      "tipo": "mecanismo",
+      "rotulo": "No seu código",
+      "titulo": "Onde isso aparece no OND",
+      "itens": [
+        "**Pool de 5 threads** no serviço de atrações para consultar provedores em paralelo.",
+        "**Ticker agendado** avisando progresso a cada 3 segundos durante a geração do roteiro.",
+        "**CompletableFuture** para disparar a geração sem segurar a requisição HTTP.",
+        "**@Async** nos serviços de notificação e de alerta de lead, com o pool do `AsyncConfig`.",
+        "**Idempotência** no consumidor de fila com `tryAcquireProcessing`, porque entrega ao menos uma vez traz duplicata."
+      ]
+    }
+  ],
+  "gatilhos": [
+    {
+      "enunciado": "\"volatile resolve condição de corrida?\"",
+      "gatilho": "volatile",
+      "abre": "Não. Resolve **visibilidade**. Para ler, modificar e escrever, precisa de `synchronized` ou de classe atômica."
+    },
+    {
+      "enunciado": "\"Como você evita deadlock?\"",
+      "gatilho": "deadlock",
+      "abre": "Ordem única de aquisição dos cadeados, menor escopo possível, tempo limite com `tryLock`, e evitar chamar código de terceiro segurando cadeado."
+    },
+    {
+      "enunciado": "\"synchronized ou ReentrantLock?\"",
+      "gatilho": "ReentrantLock",
+      "abre": "`synchronized` é simples e solta o cadeado sozinho. `ReentrantLock` quando precisa de tentativa com tempo, justiça ou várias condições."
+    },
+    {
+      "enunciado": "\"O que mudou com virtual threads?\"",
+      "gatilho": "virtual threads",
+      "abre": "Thread leve gerenciada pela máquina virtual: bloquear deixou de ser caro, então código bloqueante simples volta a ser viável sem pool grande. Não ajuda em carga de processador."
+    }
+  ],
+  "questoes": [
+    {
+      "id": "jcc-q1",
+      "enunciado": "O modificador volatile aplicado a uma variável garante",
+      "alternativas": [
+        "atomicidade das operações de incremento.",
+        "exclusão mútua no acesso ao bloco onde ela aparece.",
+        "visibilidade imediata das alterações entre threads, sem garantir atomicidade.",
+        "que a variável não será coletada pelo coletor de lixo.",
+        "ordenação total de todas as operações do programa."
+      ],
+      "correta": 2,
+      "explicacao": "**Visibilidade sim, atomicidade não.** `contador++` continua quebrando com volatile.",
+      "card": "c2"
+    },
+    {
+      "id": "jcc-q2",
+      "enunciado": "Duas threads mantêm, cada uma, um recurso e aguardam o recurso da outra indefinidamente. Esse cenário caracteriza",
+      "alternativas": [
+        "condição de corrida.",
+        "impasse (deadlock).",
+        "livelock.",
+        "inanição.",
+        "inversão de prioridade."
+      ],
+      "correta": 1,
+      "explicacao": "**Espera circular é impasse.** No livelock elas continuam mudando de estado sem progredir; na inanição uma delas nunca é escolhida.",
+      "card": "c1"
+    },
+    {
+      "id": "jcc-q3",
+      "enunciado": "Para um contador compartilhado entre várias threads, a opção mais adequada é",
+      "alternativas": [
+        "declarar a variável como volatile.",
+        "usar AtomicInteger com incrementAndGet.",
+        "usar int comum, pois o incremento é atômico na JVM.",
+        "usar ThreadLocal.",
+        "sincronizar a classe inteira com synchronized no nível do tipo."
+      ],
+      "correta": 1,
+      "explicacao": "**Classe atômica usa comparação e troca**, sem cadeado e sem o custo do bloco sincronizado.",
+      "card": "c2"
+    },
+    {
+      "id": "jcc-q4",
+      "enunciado": "A coleção indicada para uma lista de ouvintes lida com altíssima frequência e alterada raramente é",
+      "alternativas": [
+        "ArrayList sincronizada com Collections.synchronizedList.",
+        "CopyOnWriteArrayList, que copia o arranjo na escrita e dispensa bloqueio na leitura.",
+        "LinkedList, por inserir em O(1).",
+        "ConcurrentHashMap com valores booleanos.",
+        "Vector, por ser sincronizada por padrão."
+      ],
+      "correta": 1,
+      "explicacao": "**Copia na escrita, lê sem cadeado.** É exatamente o caso de lista de ouvintes, que quase nunca muda.",
+      "card": "c3"
+    },
+    {
+      "id": "jcc-q5",
+      "enunciado": "Sobre o ExecutorService, é correto afirmar que",
+      "alternativas": [
+        "cria uma nova thread a cada tarefa submetida.",
+        "reaproveita threads de um pool, evitando o custo de criação a cada chamada.",
+        "não permite agendamento de tarefas periódicas em nenhuma implementação.",
+        "executa sempre na thread chamadora.",
+        "dispensa tratamento de exceção nas tarefas submetidas."
+      ],
+      "correta": 1,
+      "explicacao": "**Pool existe para reaproveitar thread.** Para agendamento há o `ScheduledExecutorService`, e exceção em tarefa submetida se perde se ninguém olhar o `Future`.",
+      "card": "c3"
+    },
+    {
+      "id": "jcc-q6",
+      "enunciado": "Em um consumidor de fila com entrega ao menos uma vez, a propriedade que precisa ser garantida pelo consumidor é",
+      "alternativas": [
+        "ordenação total das mensagens.",
+        "idempotência, de modo que processar a mesma mensagem duas vezes não altere o resultado.",
+        "exclusividade de consumo por thread.",
+        "transação distribuída em duas fases.",
+        "confirmação automática antes do processamento."
+      ],
+      "correta": 1,
+      "explicacao": "**Ao menos uma vez implica duplicata.** No OND isso é o `tryAcquireProcessing` antes de gerar o roteiro de novo.",
+      "card": "c5"
+    }
+  ]
+}

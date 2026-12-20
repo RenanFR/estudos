@@ -1,0 +1,189 @@
+{
+  "id": "escala",
+  "numero": 14,
+  "titulo": "Escala, cache e requisitos não funcionais",
+  "bloco": "engenharia",
+  "peso": 2,
+  "aula": "Cadernos Systems design e requisitos não funcionais",
+  "analogia": {
+    "titulo": "Em vez de um caixa super-rápido, abrir mais caixas normais.",
+    "texto": "A sua cola usa essa imagem para escala horizontal, e ela já embute o requisito: **só dá para abrir mais caixas se nenhum caixa guardar a sua sacola**. Serviço com estado em memória local quebra assim que o balanceador manda a próxima requisição para outra instância. Por isso sessão em Redis ou token autocontido."
+  },
+  "cards": [
+    {
+      "id": "c1",
+      "tipo": "mecanismo",
+      "rotulo": "Vertical e horizontal",
+      "titulo": "A ordem certa das duas",
+      "itens": [
+        "**Vertical**: mais processador e memória na mesma máquina. Simples, sem mudar código, e com teto.",
+        "**Horizontal**: mais máquinas atrás de um balanceador. Quase infinita, e exige serviço sem estado.",
+        "**Otimize o que você tem antes de distribuir.** Vertical primeiro é a recomendação do seu caderno.",
+        "Banco de escrita escala vertical primeiro, porque transação distribuída é cara. Leitura escala horizontal com réplica.",
+        "Consumidor de fila escala horizontal de graça: mais consumidores na mesma fila."
+      ]
+    },
+    {
+      "id": "c2",
+      "tipo": "mecanismo",
+      "rotulo": "Cache",
+      "titulo": "Camadas, estratégias e invalidação",
+      "itens": [
+        "Três camadas: **borda** para estático, **aplicação** para dado quente, **cliente** para o que já foi baixado.",
+        "**Cache ao lado** é o padrão: procura no cache, erra, busca na origem e grava.",
+        "**Invalidação é o problema difícil.** Tempo de expiração por domínio resolve a maior parte sem complicação.",
+        "No OND: aeroporto 12 horas, voo 30 minutos, notícia 6 horas. Tempo por natureza do dado, não um número só.",
+        "Medir a taxa de acerto é o que prova que o cache serve para alguma coisa.",
+        "**Debandada de cache**: expirou e mil requisições vão juntas na origem. Trava ou expiração escalonada resolve."
+      ]
+    },
+    {
+      "id": "c3",
+      "tipo": "numeros",
+      "rotulo": "Requisitos não funcionais",
+      "titulo": "A sua folha, resumida",
+      "itens": [
+        "**Desempenho**: cache, índice, menos dados na resposta, sem N+1, compressão, borda.",
+        "**Escalabilidade**: sem estado, horizontal, partição, fila para aparar pico, leitura separada da escrita.",
+        "**Disponibilidade**: várias zonas, réplica, verificação de saúde, disjuntor, nova tentativa.",
+        "**Confiabilidade**: consumidor idempotente, fila morta, tempo limite claro, degradação graciosa.",
+        "**Segurança**: TLS, criptografia em repouso, menor privilégio, rotação de segredo, limite de taxa.",
+        "**Observabilidade**: registro estruturado, métrica por rota, rastreamento distribuído, objetivos de serviço com p95 e p99."
+      ]
+    },
+    {
+      "id": "c4",
+      "tipo": "mecanismo",
+      "rotulo": "Mobile",
+      "titulo": "Os requisitos que só aparecem no celular",
+      "itens": [
+        "**Uso fora de rede**: armazenamento local, sincronização incremental, fila de operação para repetir quando voltar.",
+        "**Resolução de conflito**: último a escrever vence, ou regra de negócio explícita.",
+        "**Velocidade percebida**: interface otimista, esqueleto de tela, carregamento progressivo.",
+        "**Bateria e dados**: agrupar requisição, imagem no tamanho certo, trabalho pesado em segundo plano.",
+        "O seu caso real: imagem de cidade de 4 a 15 MB decodificada inteira derrubou o aplicativo por memória no iPhone."
+      ]
+    },
+    {
+      "id": "c5",
+      "tipo": "pegadinha",
+      "rotulo": "Custo",
+      "titulo": "O requisito que ninguém lista e todo mundo paga",
+      "itens": [
+        "Dimensionar a instância para o uso real, e desligar o que fica ocioso.",
+        "Camada fria para dado antigo, e retenção definida para registro de log.",
+        "Sem servidor compensa carga esporádica, e fica caro em carga contínua.",
+        "**Custo por funcionalidade** é o que permite decidir o que cortar.",
+        "Você tem caso real: três trabalhos diários pagando modelo de linguagem, síntese de voz e armazenamento antes de entregar valor."
+      ]
+    }
+  ],
+  "gatilhos": [
+    {
+      "enunciado": "\"Por que serviço sem estado é requisito para escalar na horizontal?\"",
+      "gatilho": "sem estado",
+      "abre": "Porque a próxima requisição pode cair em outra instância. Sessão em memória local se perde; a saída é Redis ou token autocontido."
+    },
+    {
+      "enunciado": "\"Qual tempo de expiração você usaria?\"",
+      "gatilho": "expiração",
+      "abre": "Depende da natureza do dado. Catálogo quase estático aceita horas; preço aceita minutos. Dado do usuário não entra em cache compartilhado sem chave por usuário."
+    },
+    {
+      "enunciado": "\"O que é debandada de cache?\"",
+      "gatilho": "debandada",
+      "abre": "Chave popular expira e todas as requisições vão à origem ao mesmo tempo. Resolve com trava de recarga ou expiração escalonada."
+    },
+    {
+      "enunciado": "\"Como você mede latência?\"",
+      "gatilho": "latência",
+      "abre": "Por percentil, não por média: p95 e p99 por rota. Média esconde justamente a cauda que o usuário sente."
+    }
+  ],
+  "questoes": [
+    {
+      "id": "es-q1",
+      "enunciado": "A escala horizontal exige que a aplicação seja sem estado porque",
+      "alternativas": [
+        "o balanceador de carga não suporta sessões.",
+        "requisições consecutivas do mesmo usuário podem ser atendidas por instâncias diferentes.",
+        "a memória das instâncias é compartilhada.",
+        "o protocolo HTTP não permite estado.",
+        "o auto escalonamento exige instâncias idênticas em hardware."
+      ],
+      "correta": 1,
+      "explicacao": "**Qualquer instância atende qualquer requisição.** Estado local quebra na segunda chamada.",
+      "card": "c1"
+    },
+    {
+      "id": "es-q2",
+      "enunciado": "No padrão cache ao lado (cache-aside), a aplicação",
+      "alternativas": [
+        "escreve sempre primeiro no cache e depois no banco.",
+        "consulta o cache, e em caso de ausência busca na origem e grava o resultado no cache.",
+        "mantém cache e banco sincronizados por transação distribuída.",
+        "delega ao banco a responsabilidade de popular o cache.",
+        "nunca define tempo de expiração."
+      ],
+      "correta": 1,
+      "explicacao": "**Procura, erra, busca, grava.** É o padrão mais usado justamente porque o cache pode cair sem derrubar a aplicação.",
+      "card": "c2"
+    },
+    {
+      "id": "es-q3",
+      "enunciado": "Para medir a experiência real de latência de um endpoint, o indicador mais adequado é",
+      "alternativas": [
+        "a média aritmética do tempo de resposta.",
+        "percentis altos, como p95 e p99.",
+        "o tempo da requisição mais rápida.",
+        "a quantidade de requisições por minuto.",
+        "o uso de processador da instância."
+      ],
+      "correta": 1,
+      "explicacao": "**A média esconde a cauda.** O usuário insatisfeito está no p99, não na média.",
+      "card": "c3"
+    },
+    {
+      "id": "es-q4",
+      "enunciado": "Em aplicações móveis, a estratégia de uso fora de rede exige principalmente",
+      "alternativas": [
+        "aumentar o tempo limite das requisições.",
+        "armazenamento local, sincronização incremental e política explícita de resolução de conflito.",
+        "cache apenas no servidor.",
+        "conexão permanente por websocket.",
+        "redução do número de telas."
+      ],
+      "correta": 1,
+      "explicacao": "**Guardar, sincronizar e resolver conflito.** Sem a terceira parte, o dado diverge em silêncio.",
+      "card": "c4"
+    },
+    {
+      "id": "es-q5",
+      "enunciado": "A debandada de cache (cache stampede) ocorre quando",
+      "alternativas": [
+        "o cache é invalidado manualmente durante um deploy.",
+        "uma chave muito acessada expira e diversas requisições simultâneas vão à origem ao mesmo tempo.",
+        "o cache fica indisponível por falha de rede.",
+        "o tempo de expiração é muito longo.",
+        "a taxa de acerto do cache ultrapassa 90 por cento."
+      ],
+      "correta": 1,
+      "explicacao": "**Expiração simultânea concentra carga na origem.** Trava de recarga ou expiração escalonada evitam o pico.",
+      "card": "c2"
+    },
+    {
+      "id": "es-q6",
+      "enunciado": "Sobre escala de banco de dados, é correto afirmar que",
+      "alternativas": [
+        "a escrita escala naturalmente na horizontal sem mudanças de modelo.",
+        "a leitura escala com réplicas, enquanto a escrita costuma escalar primeiro na vertical, por ser mais complexa de distribuir.",
+        "réplicas de leitura garantem consistência forte imediata.",
+        "o particionamento por chave elimina a necessidade de índices.",
+        "a desnormalização sempre reduz o custo de escrita."
+      ],
+      "correta": 1,
+      "explicacao": "**Leitura é fácil de espalhar, escrita não.** E réplica traz atraso, o que exige tratar a leitura do que se acabou de escrever.",
+      "card": "c1"
+    }
+  ]
+}

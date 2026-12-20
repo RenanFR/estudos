@@ -1,0 +1,186 @@
+{
+  "id": "microsservicos",
+  "numero": 11,
+  "titulo": "Microsserviços, saga e resiliência",
+  "bloco": "engenharia",
+  "peso": 2,
+  "aula": "Cola 06 e caderno Microsserviços",
+  "analogia": {
+    "titulo": "Sem disjuntor, a falha de um serviço derruba a cadeia inteira.",
+    "texto": "A sua cola diz isso em uma linha: sem **circuit breaker**, uma dependência lenta vira tempo esgotado em cascata, e o sistema todo cai por causa de um pedaço. O disjuntor abre, para de bater na porta do serviço caído e devolve resposta de reserva. É o mesmo raciocínio do disjuntor de casa: desligar o ramo para não queimar a instalação."
+  },
+  "cards": [
+    {
+      "id": "c1",
+      "tipo": "mecanismo",
+      "rotulo": "Síncrono ou assíncrono",
+      "titulo": "A primeira decisão do desenho",
+      "itens": [
+        "**REST síncrono** quando a resposta é necessária agora. O preço é o acoplamento temporal: A só funciona se B estiver no ar.",
+        "**gRPC** quando a chamada é interna, frequente e o contrato forte compensa.",
+        "**Mensageria** para processo demorado e para absorver pico. O preço é consistência eventual e depuração mais difícil.",
+        "No OND: REST para o aplicativo e o admin, fila para a geração do roteiro, que leva de 30 a 60 segundos com modelo de linguagem."
+      ]
+    },
+    {
+      "id": "c2",
+      "tipo": "mecanismo",
+      "rotulo": "Transação distribuída",
+      "titulo": "Saga, e as duas formas",
+      "itens": [
+        "Sem transação de duas fases: a saga é **uma sequência de transações locais com compensação**.",
+        "**Coreografia**: cada serviço publica evento e o próximo reage. Descentralizado, e difícil de enxergar inteiro.",
+        "**Orquestração**: um maestro manda comando a cada serviço. Mais fácil de ver, e vira ponto central.",
+        "**Caixa de saída (outbox)**: grava o evento na mesma transação do dado e publica depois, resolvendo a escrita dupla.",
+        "O seu caso é coreografia com fila: pedido criado, consumidor processa, sucesso grava estado e falha vai para a fila morta."
+      ]
+    },
+    {
+      "id": "c3",
+      "tipo": "mecanismo",
+      "rotulo": "Resiliência",
+      "titulo": "Os padrões que se citam juntos",
+      "itens": [
+        "**Nova tentativa com espera crescente e aleatória**, senão todo mundo repete junto e derruba o serviço na volta.",
+        "**Tempo limite sempre**, em todo cliente. Chamada sem prazo é vazamento de thread.",
+        "**Disjuntor** com limiar de falha, tempo aberto e janela deslizante.",
+        "**Anteparo (bulkhead)**: pool separado por dependência, para uma lenta não comer todas as threads.",
+        "**Degradação graciosa**: resposta de reserva com dado do cache em vez de erro."
+      ]
+    },
+    {
+      "id": "c4",
+      "tipo": "pegadinha",
+      "rotulo": "CAP",
+      "titulo": "O teorema sem decoreba",
+      "itens": [
+        "**Consistência, disponibilidade e tolerância a partição.** Partição acontece, então ela é dada.",
+        "A escolha real é: diante de partição, ficar **consistente e indisponível** ou **disponível e possivelmente desatualizado**.",
+        "Banco relacional gerenciado tende a CP; cache e banco de chave e valor tendem a AP.",
+        "**Consistência eventual** não é desculpa: diga em quanto tempo converge e o que o usuário vê enquanto isso.",
+        "Leia o que acabou de escrever é requisito comum, e precisa ser tratado de propósito."
+      ]
+    },
+    {
+      "id": "c5",
+      "tipo": "mecanismo",
+      "rotulo": "Quando não",
+      "titulo": "A resposta que mostra maturidade",
+      "itens": [
+        "**Monólito bem modular primeiro.** Microsserviço paga operação, rede, observabilidade e transação distribuída.",
+        "Dividir por time e por domínio, não por camada técnica.",
+        "Banco por serviço é o que dá autonomia. Vários serviços no mesmo banco é monólito distribuído, o pior dos dois mundos.",
+        "Doze fatores: configuração em variável de ambiente, processo sem estado, registro em fluxo de saída padrão, escala horizontal.",
+        "Em time de uma pessoa, microsserviço é custo quase puro. Dizer isso é ponto, não demérito."
+      ]
+    }
+  ],
+  "gatilhos": [
+    {
+      "enunciado": "\"Como você garante consistência entre dois serviços?\"",
+      "gatilho": "consistência",
+      "abre": "Saga com transações locais e compensação, mais caixa de saída para não perder o evento. Transação de duas fases não escala."
+    },
+    {
+      "enunciado": "\"O que é o padrão outbox?\"",
+      "gatilho": "outbox",
+      "abre": "Gravar o evento numa tabela na mesma transação do dado e publicar depois por um leitor. Resolve o caso de gravar no banco e falhar ao publicar."
+    },
+    {
+      "enunciado": "\"Quando você não faria microsserviços?\"",
+      "gatilho": "não faria",
+      "abre": "Time pequeno, domínio ainda indefinido, sem observabilidade pronta. Monólito modular entrega o mesmo e custa menos."
+    },
+    {
+      "enunciado": "\"Como evitar falha em cascata?\"",
+      "gatilho": "cascata",
+      "abre": "Tempo limite, disjuntor, anteparo por dependência e resposta de reserva. Nova tentativa sem espera crescente piora."
+    }
+  ],
+  "questoes": [
+    {
+      "id": "ms-q1",
+      "enunciado": "O padrão saga é utilizado para",
+      "alternativas": [
+        "garantir transações ACID distribuídas entre serviços.",
+        "coordenar transações locais com ações de compensação em caso de falha.",
+        "substituir o uso de filas de mensagens.",
+        "replicar o banco de dados entre regiões.",
+        "sincronizar relógios entre nós."
+      ],
+      "correta": 1,
+      "explicacao": "**Transações locais e compensação.** É a alternativa ao protocolo de duas fases, que trava recursos e não escala.",
+      "card": "c2"
+    },
+    {
+      "id": "ms-q2",
+      "enunciado": "O padrão outbox resolve especificamente o problema de",
+      "alternativas": [
+        "gravar no banco e publicar o evento sem que as duas operações possam divergir.",
+        "ordenar mensagens em partições distintas.",
+        "limitar a taxa de requisições de um cliente.",
+        "autenticar serviços entre si.",
+        "reduzir o tamanho das mensagens publicadas."
+      ],
+      "correta": 0,
+      "explicacao": "**Escrita dupla.** O evento é gravado na mesma transação do dado e publicado depois por um processo leitor.",
+      "card": "c2"
+    },
+    {
+      "id": "ms-q3",
+      "enunciado": "Em relação ao teorema CAP, em um sistema distribuído sujeito a partições de rede",
+      "alternativas": [
+        "é possível garantir simultaneamente consistência e disponibilidade durante a partição.",
+        "a escolha prática é entre manter consistência, sacrificando disponibilidade, ou manter disponibilidade, aceitando dados desatualizados.",
+        "a tolerância a partição é opcional em sistemas em nuvem.",
+        "bancos relacionais são sempre AP.",
+        "consistência eventual equivale a ausência de consistência."
+      ],
+      "correta": 1,
+      "explicacao": "**Partição é dada.** O que se escolhe é o comportamento durante ela.",
+      "card": "c4"
+    },
+    {
+      "id": "ms-q4",
+      "enunciado": "A função do disjuntor (circuit breaker) é",
+      "alternativas": [
+        "repetir a chamada indefinidamente até obter sucesso.",
+        "interromper chamadas a uma dependência que está falhando, evitando esgotamento de recursos e falha em cascata.",
+        "balancear a carga entre instâncias.",
+        "criptografar a comunicação entre serviços.",
+        "garantir ordem de processamento das mensagens."
+      ],
+      "correta": 1,
+      "explicacao": "**Abrir o circuito protege o chamador.** Combinado com resposta de reserva, degrada em vez de derrubar.",
+      "card": "c3"
+    },
+    {
+      "id": "ms-q5",
+      "enunciado": "Vários microsserviços compartilhando o mesmo banco de dados caracterizam",
+      "alternativas": [
+        "a aplicação correta do princípio de banco por serviço.",
+        "um monólito distribuído, que soma o acoplamento do monólito ao custo operacional dos serviços.",
+        "o padrão de agregação de dados.",
+        "uma arquitetura orientada a eventos.",
+        "uma aplicação dos doze fatores."
+      ],
+      "correta": 1,
+      "explicacao": "**Pior dos dois mundos.** Sem autonomia de dado, mudar esquema vira coordenação entre times e implantações.",
+      "card": "c5"
+    },
+    {
+      "id": "ms-q6",
+      "enunciado": "Ao implementar nova tentativa automática em chamadas a um serviço externo, a boa prática é",
+      "alternativas": [
+        "repetir imediatamente, em intervalo fixo e sem limite.",
+        "usar espera crescente com componente aleatório e um número máximo de tentativas.",
+        "repetir apenas em erros 4xx.",
+        "remover o tempo limite para dar mais chance à dependência.",
+        "repetir somente operações não idempotentes."
+      ],
+      "correta": 1,
+      "explicacao": "**Espera crescente com aleatoriedade** evita que todos repitam no mesmo instante e derrubem o serviço assim que ele volta.",
+      "card": "c3"
+    }
+  ]
+}

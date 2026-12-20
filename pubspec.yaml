@@ -30,4 +30,5 @@ flutter:
     - assets/data/temas/
     - assets/data/entrevistas/
     - assets/data/casos/
+    - assets/data/engenharia/
     - assets/diagramas/

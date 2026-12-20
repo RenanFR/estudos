@@ -124,7 +124,7 @@ class ConcursoScreen extends StatelessWidget {
                   'os ${concurso.temas.length} temas condensados, sem explicação, para a véspera',
               aoTocar: () => Navigator.of(context).push(
                 MaterialPageRoute<void>(
-                  builder: (_) => ColaScreen(concursoId: concurso.id),
+                  builder: (_) => ColaScreen(temas: concurso.temas),
                 ),
               ),
             ),
@@ -135,7 +135,7 @@ class ConcursoScreen extends StatelessWidget {
                   'revisão falada de 30 minutos ou 1 hora, montada pelos seus erros',
               aoTocar: () => Navigator.of(context).push(
                 MaterialPageRoute<void>(
-                  builder: (_) => GotasScreen(concursoId: concurso.id),
+                  builder: (_) => GotasScreen(temas: concurso.temas),
                 ),
               ),
             ),
@@ -156,7 +156,7 @@ class ConcursoScreen extends StatelessWidget {
                   marcador: 'EC',
                   titulo: caso.titulo,
                   subtitulo:
-                      '${caso.espelho.length} itens no espelho · ${caso.linhasMaximas} linhas',
+                      '${caso.espelho.length} itens no espelho, ${caso.linhasMaximas} linhas',
                   aoTocar: () => Navigator.of(context).push(
                     MaterialPageRoute<void>(
                       builder: (_) => CasoScreen(caso: caso),
@@ -174,7 +174,7 @@ class ConcursoScreen extends StatelessWidget {
                     : '${concurso.aulasEmVideo.length} aulas, com AirPlay para assistir na TV',
                 aoTocar: () => Navigator.of(context).push(
                   MaterialPageRoute<void>(
-                    builder: (_) => AulasScreen(concursoId: concurso.id),
+                    builder: (_) => AulasScreen(temas: concurso.aulasEmVideo),
                   ),
                 ),
               ),
@@ -295,7 +295,7 @@ class _ListaDeTemas extends StatelessWidget {
           return LinhaDeLista(
             marcador: tema.numero.toString().padLeft(2, '0'),
             titulo: tema.titulo,
-            subtitulo: '${tema.aula} · ${tema.questoes.length} questões',
+            subtitulo: '${tema.aula}, ${tema.questoes.length} questões',
             direita: percentual == null ? '—' : '$percentual%',
             corDaDireita: percentual == null
                 ? null

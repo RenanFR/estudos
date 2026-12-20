@@ -121,6 +121,28 @@ class Simulado {
     return escolhidos;
   }
 
+  static List<ItemDeSimulado> rodizio(List<Tema> temas, int quantidade) {
+    final List<List<ItemDeSimulado>> porTema = embaralhar(
+      temas.map((Tema tema) => embaralhar(_itensDoTema(tema))).toList(),
+    );
+
+    final List<ItemDeSimulado> escolhidos = <ItemDeSimulado>[];
+    int rodada = 0;
+    while (escolhidos.length < quantidade) {
+      bool entrouAlgum = false;
+      for (final List<ItemDeSimulado> fila in porTema) {
+        if (escolhidos.length >= quantidade) break;
+        if (fila.length > rodada) {
+          escolhidos.add(fila[rodada]);
+          entrouAlgum = true;
+        }
+      }
+      if (!entrouAlgum) break;
+      rodada++;
+    }
+    return escolhidos;
+  }
+
   static List<ItemDeSimulado> modoProva(List<Tema> temas) {
     final List<ItemDeSimulado> especificas = _porBloco(
       temas,

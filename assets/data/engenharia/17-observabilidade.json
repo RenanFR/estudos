@@ -1,0 +1,160 @@
+{
+  "id": "observabilidade",
+  "numero": 17,
+  "titulo": "Observabilidade e vida em produção",
+  "bloco": "engenharia",
+  "peso": 2,
+  "aula": "Cola 09 e caderno OpenTelemetry",
+  "analogia": {
+    "titulo": "Métrica diz que dói. Registro diz o que aconteceu. Rastro diz onde dói.",
+    "texto": "Os três pilares da sua cola respondem perguntas diferentes, e misturá-los é o erro clássico. **Métrica** é número agregado no tempo: latência, taxa de erro. **Registro** é o evento exato. **Rastro** é o caminho da requisição atravessando os serviços, e é o único que responde onde está o gargalo quando há cinco saltos."
+  },
+  "cards": [
+    {
+      "id": "c1",
+      "tipo": "mecanismo",
+      "rotulo": "Os três pilares",
+      "titulo": "O que cada um responde",
+      "itens": [
+        "**Métrica**: está ruim agora? Latência p95 e p99, taxa de erro, vazão, saturação.",
+        "**Registro**: o que aconteceu exatamente nesta requisição?",
+        "**Rastro**: por onde passou e onde demorou?",
+        "**Identificador de correlação** amarra os três: o mesmo identificador no registro de todos os serviços.",
+        "Você tem caso real para citar: Datadog em produção na Riot, com métrica de latência e rastro distribuído entre serviços."
+      ]
+    },
+    {
+      "id": "c2",
+      "tipo": "mecanismo",
+      "rotulo": "Registro",
+      "titulo": "Como registrar sem atrapalhar",
+      "itens": [
+        "**Marcadores do arranjo de registro, não concatenação**, para não montar a cadeia quando o nível está desligado.",
+        "Nível com sentido: erro é alguém acordar, aviso é olhar amanhã, informação é marco de negócio.",
+        "**Registro é fluxo**: a aplicação escreve na saída padrão e a infraestrutura coleta.",
+        "Nunca registrar dado pessoal, token ou SQL com valor em produção.",
+        "**Retenção definida**: registro sem prazo vira conta no fim do mês."
+      ]
+    },
+    {
+      "id": "c3",
+      "tipo": "mecanismo",
+      "rotulo": "Saúde",
+      "titulo": "Verificações e o que o balanceador vê",
+      "itens": [
+        "**Vivacidade** diz se o processo está vivo; **prontidão** diz se pode receber tráfego.",
+        "A verificação de saúde fica pública para o balanceador; o resto dos pontos de gerenciamento, não.",
+        "Métrica útil de graça: pool de conexões, acerto de cache, memória da máquina virtual, fila do pool de threads.",
+        "**Pool de conexões acima de 80 por cento** costuma ser vazamento de conexão, não falta de capacidade.",
+        "No OND, as estatísticas do cache ficam ligadas de propósito, para medir acerto por domínio."
+      ]
+    },
+    {
+      "id": "c4",
+      "tipo": "mecanismo",
+      "rotulo": "Alerta",
+      "titulo": "Alertar no sintoma, não na causa",
+      "itens": [
+        "Alerta por **sintoma do usuário**: erro e latência. Processador alto sozinho acorda gente à toa.",
+        "**Objetivo de nível de serviço** define o aceitável, e o orçamento de erro define quando parar de lançar e consertar.",
+        "Alerta que ninguém age é ruído, e ruído treina o time a ignorar alerta de verdade.",
+        "Toda falha repetida vira análise sem culpado, com ação registrada.",
+        "No seu ecossistema: registro no CloudWatch, métrica no Datadog, e a decisão de custo de não mandar tudo para os dois."
+      ]
+    }
+  ],
+  "gatilhos": [
+    {
+      "enunciado": "\"Como você acha o gargalo entre cinco serviços?\"",
+      "gatilho": "gargalo",
+      "abre": "Rastro distribuído com identificador de correlação propagado por cabeçalho. Métrica mostra que piorou, o rastro mostra em qual salto."
+    },
+    {
+      "enunciado": "\"O que você monitora em uma aplicação Spring Boot?\"",
+      "gatilho": "monitora",
+      "abre": "Latência por rota em percentil, taxa de erro, vazão, pool de conexões, memória e coleta de lixo, acerto de cache e fila do pool assíncrono."
+    },
+    {
+      "enunciado": "\"Em que nível você registra isso?\"",
+      "gatilho": "nível",
+      "abre": "Erro para o que exige ação, aviso para o que degrada, informação para marco de negócio, depuração só em ambiente de desenvolvimento."
+    },
+    {
+      "enunciado": "\"Como você sabe que o cache está ajudando?\"",
+      "gatilho": "ajudando",
+      "abre": "Taxa de acerto por cache e latência antes e depois. Cache sem medida é fé, não engenharia."
+    }
+  ],
+  "questoes": [
+    {
+      "id": "ob-q1",
+      "enunciado": "O pilar de observabilidade que permite identificar em qual serviço de uma cadeia está o gargalo é",
+      "alternativas": [
+        "métricas.",
+        "registros de log.",
+        "rastros distribuídos.",
+        "alertas.",
+        "painéis."
+      ],
+      "correta": 2,
+      "explicacao": "**O rastro mostra o caminho e o tempo de cada salto.** Métrica diz que piorou; registro diz o que aconteceu em um ponto.",
+      "card": "c1"
+    },
+    {
+      "id": "ob-q2",
+      "enunciado": "A principal razão para usar marcadores de substituição no registro de log em vez de concatenação de cadeias é",
+      "alternativas": [
+        "melhorar a legibilidade apenas.",
+        "evitar a construção da mensagem quando o nível de log está desabilitado.",
+        "permitir a tradução automática das mensagens.",
+        "garantir a ordenação dos registros.",
+        "reduzir o tamanho do arquivo de log."
+      ],
+      "correta": 1,
+      "explicacao": "**O custo é montar a cadeia.** Com marcador, ela só é montada se o nível estiver ativo, o que dispensa condicional de nível no código.",
+      "card": "c2"
+    },
+    {
+      "id": "ob-q3",
+      "enunciado": "Um alerta adequado para a saúde de um serviço voltado ao usuário deve se basear preferencialmente em",
+      "alternativas": [
+        "uso de processador da instância.",
+        "sintomas percebidos pelo usuário, como taxa de erro e latência em percentis altos.",
+        "número de implantações por dia.",
+        "quantidade de linhas de log geradas.",
+        "memória livre do host."
+      ],
+      "correta": 1,
+      "explicacao": "**Alerta no sintoma.** Processador alto pode ser normal, e alerta que ninguém age treina o time a ignorar.",
+      "card": "c4"
+    },
+    {
+      "id": "ob-q4",
+      "enunciado": "Um pool de conexões consistentemente acima de 80 por cento de utilização indica mais provavelmente",
+      "alternativas": [
+        "necessidade imediata de aumentar o tamanho do pool.",
+        "possível vazamento de conexões ou consultas lentas segurando conexões.",
+        "falha no balanceador de carga.",
+        "configuração incorreta do cache.",
+        "excesso de réplicas de leitura."
+      ],
+      "correta": 1,
+      "explicacao": "**Aumentar o pool esconde o problema.** Primeiro olhe conexão não devolvida e consulta lenta.",
+      "card": "c3"
+    },
+    {
+      "id": "ob-q5",
+      "enunciado": "Sobre o identificador de correlação, é correto afirmar que",
+      "alternativas": [
+        "é gerado pelo banco de dados a cada transação.",
+        "é propagado entre serviços por cabeçalho e incluído nos registros, permitindo reconstruir a jornada de uma requisição.",
+        "substitui a necessidade de rastros distribuídos.",
+        "deve conter dados do usuário para facilitar a busca.",
+        "só funciona em arquiteturas monolíticas."
+      ],
+      "correta": 1,
+      "explicacao": "**Um identificador atravessando tudo.** É o que permite juntar os registros de serviços diferentes de uma mesma requisição.",
+      "card": "c1"
+    }
+  ]
+}

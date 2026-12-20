@@ -1,0 +1,160 @@
+{
+  "id": "mensageria",
+  "numero": 10,
+  "titulo": "Mensageria: fila, tópico, Kafka e SQS",
+  "bloco": "engenharia",
+  "peso": 2,
+  "aula": "Cola 05",
+  "analogia": {
+    "titulo": "Fila é caixa de supermercado. Tópico é canal de TV.",
+    "texto": "Na fila, quem pega o item da esteira consome, e sumiu para os outros. No tópico, todo mundo assiste ao mesmo conteúdo, cada um no seu aparelho. É a analogia da sua cola, e ela já responde a pergunta seguinte: **Kafka é um jornal impresso**, o assinante lê no ritmo dele e, se perdeu a edição de ontem, o arquivo ainda está lá."
+  },
+  "cards": [
+    {
+      "id": "c1",
+      "tipo": "mecanismo",
+      "rotulo": "Kafka",
+      "titulo": "Os conceitos centrais",
+      "itens": [
+        "**Tópico** é um registro apenas de acréscimo; **partição** divide o tópico e dá paralelismo.",
+        "**Deslocamento (offset)** é a posição do consumidor, e é por isso que dá para rebobinar.",
+        "**Grupo de consumidores**: os membros dividem as partições. Mais consumidores que partições deixa gente ociosa.",
+        "**A mesma chave cai na mesma partição**, e é assim que se garante ordem por entidade.",
+        "Fator de replicação 3 tolera a queda de dois nós."
+      ]
+    },
+    {
+      "id": "c2",
+      "tipo": "numeros",
+      "rotulo": "Garantias",
+      "titulo": "As três entregas",
+      "itens": [
+        "**No máximo uma vez**: confirma antes de processar. Pode perder mensagem.",
+        "**Ao menos uma vez**: confirma depois de processar. Pode duplicar. **É o padrão.**",
+        "**Exatamente uma vez**: produtor idempotente e transação. Custa latência e complexidade.",
+        "Como o padrão é ao menos uma vez, **o consumidor tem que ser idempotente**. Não tem saída elegante.",
+        "No SQS, padrão é ao menos uma vez e FIFO garante ordem e evita duplicata, com vazão menor."
+      ]
+    },
+    {
+      "id": "c3",
+      "tipo": "pegadinha",
+      "rotulo": "SQS",
+      "titulo": "Tempo de visibilidade e a duplicata que você mesmo cria",
+      "itens": [
+        "Ao receber, a mensagem fica **invisível** para os outros consumidores pelo tempo configurado.",
+        "Confirmou, a mensagem some. Travou sem confirmar, ela volta e outro consumidor pega.",
+        "**Se o processamento demora mais que o tempo de visibilidade, a mensagem reaparece e vira duplicata.** É a pegadinha.",
+        "**Fila de mensagens mortas** depois de N tentativas, senão uma mensagem ruim trava o consumo em laço.",
+        "No OND: confirmação manual, nova tentativa com modelo de repetição e envio para a fila morta, mais a trava de idempotência antes de processar."
+      ]
+    },
+    {
+      "id": "c4",
+      "tipo": "mecanismo",
+      "rotulo": "Comparação",
+      "titulo": "Kafka, SQS e RabbitMQ em uma linha cada",
+      "itens": [
+        "**Kafka**: registro distribuído, retenção configurável, rebobina, vazão altíssima, ordem por partição.",
+        "**SQS**: fila gerenciada, até 14 dias, sem rebobinar, operação quase zero.",
+        "**RabbitMQ**: corretor com roteamento rico, bom para encaminhamento complexo.",
+        "**SNS** é publicação e assinatura para fazer leque; o padrão clássico na AWS é SNS para várias SQS.",
+        "A frase honesta da sua cola: **conheço o padrão pelo SQS; Kafka acrescenta persistência, rebobinagem e escala.**"
+      ]
+    }
+  ],
+  "gatilhos": [
+    {
+      "enunciado": "\"Como você garante ordem das mensagens?\"",
+      "gatilho": "ordem",
+      "abre": "Chave de partição por entidade, por exemplo o identificador do cliente. Ordem global não existe sem perder paralelismo."
+    },
+    {
+      "enunciado": "\"Como lidar com mensagem duplicada?\"",
+      "gatilho": "duplicada",
+      "abre": "Consumidor idempotente: identificador do processamento gravado, ou verificação de estado antes de agir. No OND é a trava antes de gerar o roteiro."
+    },
+    {
+      "enunciado": "\"Para que serve a fila de mensagens mortas?\"",
+      "gatilho": "mensagens mortas",
+      "abre": "Receber o que falhou N vezes, para analisar e reenviar sem travar o consumo da fila principal."
+    },
+    {
+      "enunciado": "\"Quando Kafka em vez de fila simples?\"",
+      "gatilho": "Kafka",
+      "abre": "Quando precisa rebobinar, ter vários consumidores independentes do mesmo evento, auditoria ou vazão muito alta."
+    }
+  ],
+  "questoes": [
+    {
+      "id": "mg-q1",
+      "enunciado": "A garantia de entrega padrão em sistemas de mensageria como Kafka e SQS é",
+      "alternativas": [
+        "no máximo uma vez, o que pode causar perda de mensagens.",
+        "ao menos uma vez, o que exige consumidores idempotentes.",
+        "exatamente uma vez, sem configuração adicional.",
+        "ordenação global garantida entre todas as partições.",
+        "entrega síncrona com confirmação do produtor."
+      ],
+      "correta": 1,
+      "explicacao": "**Ao menos uma vez é o padrão**, e a consequência prática é que o consumidor precisa tolerar repetição.",
+      "card": "c2"
+    },
+    {
+      "id": "mg-q2",
+      "enunciado": "Em uma fila SQS, o processamento de uma mensagem leva 60 segundos e o tempo de visibilidade está configurado em 30 segundos. O efeito é que",
+      "alternativas": [
+        "a mensagem é descartada após 30 segundos.",
+        "a mensagem volta a ficar visível antes da confirmação e pode ser processada por outro consumidor.",
+        "o consumidor é desconectado da fila.",
+        "a mensagem vai automaticamente para a fila de mensagens mortas.",
+        "o tempo de visibilidade é estendido automaticamente pela AWS."
+      ],
+      "correta": 1,
+      "explicacao": "**Visibilidade curta gera duplicata.** Ou estende o tempo, ou processa mais rápido, ou garante idempotência.",
+      "card": "c3"
+    },
+    {
+      "id": "mg-q3",
+      "enunciado": "Em Kafka, a ordem das mensagens é garantida",
+      "alternativas": [
+        "globalmente em todo o tópico.",
+        "dentro de cada partição, de modo que mensagens com a mesma chave mantêm ordem entre si.",
+        "apenas quando há um único consumidor no grupo.",
+        "somente com transações habilitadas.",
+        "por ordem de chegada ao cluster, independentemente da partição."
+      ],
+      "correta": 1,
+      "explicacao": "**Ordem é por partição.** Mesma chave, mesma partição, ordem preservada por entidade.",
+      "card": "c1"
+    },
+    {
+      "id": "mg-q4",
+      "enunciado": "A principal diferença entre uma fila e um tópico é que",
+      "alternativas": [
+        "a fila entrega a mesma mensagem a todos os consumidores e o tópico a apenas um.",
+        "na fila a mensagem é consumida por um consumidor e removida, enquanto no tópico vários assinantes independentes leem a mesma mensagem.",
+        "tópicos não suportam múltiplos produtores.",
+        "filas não permitem mais de um produtor.",
+        "tópicos não permitem retenção de mensagens."
+      ],
+      "correta": 1,
+      "explicacao": "**Caixa de supermercado contra canal de TV.** É a analogia que resolve a pergunta na hora.",
+      "card": "c1"
+    },
+    {
+      "id": "mg-q5",
+      "enunciado": "Em um grupo de consumidores Kafka com 6 partições e 3 consumidores,",
+      "alternativas": [
+        "cada consumidor processa todas as 6 partições.",
+        "cada consumidor assume 2 partições, processando em paralelo.",
+        "apenas um consumidor fica ativo e os demais ociosos.",
+        "as partições são divididas por mensagem, não por consumidor.",
+        "o grupo é rejeitado por desequilíbrio."
+      ],
+      "correta": 1,
+      "explicacao": "**Partição é a unidade de paralelismo.** Com mais consumidores do que partições, alguém fica parado.",
+      "card": "c1"
+    }
+  ]
+}

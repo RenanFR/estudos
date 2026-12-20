@@ -1,0 +1,207 @@
+{
+  "cabecalho": "Preparação, MyFitnessPal via X-Team",
+  "roteiro": "/Users/renanrodrigues/Documents/Pessoal/Planejamento_2027/roteiro_audio_myfitnesspal_3240.txt",
+  "audio": "/Users/renanrodrigues/Documents/Pessoal/Planejamento_2027/preparacao_myfitnesspal_3240.mp3",
+  "saida": "/Users/renanrodrigues/Documents/Pessoal/Planejamento_2027/preparacao_myfitnesspal_3240.mp4",
+  "slides": [
+    {
+      "capa": true,
+      "titulo": "MyFitnessPal via X-Team, vaga 3240",
+      "nota": "Etapa 1, encaixe e não código.",
+      "segundos": 0.0
+    },
+    {
+      "marca": "BLOCO UM.",
+      "rotulo": "A empresa",
+      "titulo": "Por que essa vaga existe agora",
+      "linhas": [
+        "Comprada pela Under Armour em 2015 por 475 milhões, vendida em 2020 por 345 milhões a um fundo de private equity",
+        "Em abril a Reuters noticiou que o fundo **explora a venda**, mirando acima de 1 bilhão",
+        "Empresa em janela de venda precisa de **produto novo defensável**: daí a Cal AI, o AI Coach e a aba Plan",
+        "Dado de saúde no meio: peso, alimentação e uso de GLP-1. **Privacidade entra como engenharia, não como discurso**"
+      ],
+      "segundos": 17.48
+    },
+    {
+      "marca": "BLOCO DOIS.",
+      "rotulo": "A vaga",
+      "titulo": "O que cada requisito está perguntando",
+      "linhas": [
+        "Backend sênior de produção: é o seu chão, 8 anos de Java e Spring",
+        "**Sistemas agênticos em produção**, com o modelo escolhendo ferramenta e compondo a resposta: é o desenho do OND",
+        "Desenvolvimento assistido: a segunda metade da frase é **verificar o que o agente escreveu**",
+        "Diferenciais: servidor MCP, subagentes, hooks e skills. É a sua rotina e o objeto da patente"
+      ],
+      "segundos": 180.28
+    },
+    {
+      "marca": "BLOCO TRÊS.",
+      "rotulo": "O processo",
+      "titulo": "Três etapas, e você está na primeira",
+      "linhas": [
+        "Inicial não técnica, depois a avaliação de habilidades, depois o cliente",
+        "**45 minutos de encaixe**: trajetória, contractor, fuso, inglês, taxa e interesse",
+        "A sua taxa declarada é 40 dólares por hora. **Não baixe na primeira call**",
+        "Entrar na X-Team não é ser alocado: pergunte o que acontece entre contratos"
+      ],
+      "segundos": 337.92
+    },
+    {
+      "marca": "BLOCO QUATRO.",
+      "rotulo": "A abertura",
+      "titulo": "Comece pelo arco, não pela primeira empresa",
+      "linhas": [
+        "Oito anos na camada onde o serviço encontra o sistema dos outros",
+        "Dois anos construindo a outra metade: **assistente em produção onde o modelo escolhe a ferramenta**",
+        "A orquestração virou patente, publicada pelo INPI em outubro",
+        "**35 segundos e pare.** Deixe ela perguntar"
+      ],
+      "segundos": 422.08
+    },
+    {
+      "marca": "BLOCO CINCO.",
+      "rotulo": "O banco pronto",
+      "titulo": "Não reescreva o que você já escreveu",
+      "linhas": [
+        "Caderno de entrevista: desafio técnico, prazo, mentoria, legado e por que sair",
+        "Storytelling: over-employment em inglês, pronto, com o fecho do histórico transparente",
+        "A peça que vale mais: **orquestração de conversa por regex antes de existir LLM**, na Claro",
+        "Slot, confirmação e reprompt são os três portões do OND Vai. Mudou quem ocupa o lugar da linguagem"
+      ],
+      "segundos": 485.4
+    },
+    {
+      "marca": "História um, o agente em produção",
+      "rotulo": "História 1",
+      "titulo": "O agente em produção",
+      "linhas": [
+        "A tese: **o modelo é dono da linguagem, o código é dono do estado, da validação e de toda escrita**",
+        "Esquema fixo por turno: o que falar, dados estruturados, próximo campo tipado por enum, e se terminou",
+        "Todo turno passa por pipeline determinístico: sanitiza contato, resolve cidade contra o catálogo, descarta o que não existe",
+        "**Encerrar passa por três portões**, não um. Vinte turnos difusos entram, um objeto validado sai"
+      ],
+      "segundos": 842.94
+    },
+    {
+      "marca": "História dois, avaliação",
+      "rotulo": "História 2",
+      "titulo": "Como eu avalio o agente",
+      "linhas": [
+        "Modelo como juiz, em job de lote, sobre conversas reais",
+        "**Taxonomia fechada em dez categorias**: vira contagem e tendência, não prosa",
+        "O juiz devolve motivo, sinais e a própria confiança. **Juiz sem evidência é oráculo**",
+        "Diga o limite antes de perguntarem: **a metade de regressão ainda não existe**, e o corpus classificado é a semente dela"
+      ],
+      "segundos": 934.9
+    },
+    {
+      "marca": "História três, memória",
+      "rotulo": "História 3",
+      "titulo": "Memória entre sessões",
+      "linhas": [
+        "A continuidade é presa à **identidade**, nunca ao aparelho",
+        "Anônimo mora na chave do dispositivo; ao identificar, o documento migra inteiro no meio da conversa",
+        "O que volta não é transcrição: volta **o estado capturado e qual campo era esperado**",
+        "O gancho para eles: quem registra alimentação alterna celular e navegador o dia inteiro"
+      ],
+      "segundos": 1021.46
+    },
+    {
+      "marca": "História quatro, quando o agente errou",
+      "rotulo": "História 4",
+      "titulo": "Quando o agente errou",
+      "linhas": [
+        "O caso: o parser escolhia tarja de aviso e ícone por **lista de palavras em português**",
+        "Fora do português, nenhum aviso aparecia e toda ficha caía no ícone genérico",
+        "A lição: **comportamento não pode depender de catálogo de palavra num idioma**, tem que vir da estrutura ou de campo tipado na borda",
+        "Vale porque mostra **falha silenciosa, não falha barulhenta**"
+      ],
+      "segundos": 1095.74
+    },
+    {
+      "marca": "História cinco, custo e latência",
+      "rotulo": "História 5",
+      "titulo": "Custo por chamada",
+      "linhas": [
+        "Com 280 milhões de membros, **a primeira pergunta de engenharia sobre IA é quanto custa por chamada**",
+        "O seu caso real: três jobs diários pagando modelo, voz e armazenamento antes de entregar valor",
+        "Como reduzir sem derrubar qualidade: cache de resposta, modelo menor na tarefa fácil, batelada",
+        "E cortar trabalho que ninguém lê"
+      ],
+      "segundos": 1132.58
+    },
+    {
+      "marca": "BLOCO SETE.",
+      "rotulo": "Comportamentais",
+      "titulo": "Quase nada aqui é escrever, é reler",
+      "linhas": [
+        "Por que essa vaga: **a mesma classe de sistema, em outro domínio**. Nunca diga que já construiu o Coach deles",
+        "Dois cortes obrigatórios: o OND não é renda passiva, e nada de querer empresa com estrutura",
+        "Contractor é regime, não tentativa: CNPJ, nunca dois CLT, horário americano hoje",
+        "Como se organiza sozinho: Fácil Pay, equipe pequena, autonomia real, criar do zero"
+      ],
+      "segundos": 1161.9
+    },
+    {
+      "marca": "BLOCO OITO.",
+      "rotulo": "Técnicas",
+      "titulo": "Saga, outbox e idempotência costurados",
+      "linhas": [
+        "Saga: passos pequenos com compensação, e **quando não usar**, que quase ninguém diz",
+        "Outbox: dado e evento na mesma transação, publicação por processo separado",
+        "**Idempotência é a sua melhor carta**: chave por cliente, resposta guardada, reenvio devolve o mesmo",
+        "O gateway da Fácil Pay e o concierge do OND: **cinco anos separando as duas e o mesmo critério**"
+      ],
+      "segundos": 1365.98
+    },
+    {
+      "marca": "BLOCO NOVE.",
+      "rotulo": "As suas perguntas",
+      "titulo": "O que perguntar, e para quem",
+      "linhas": [
+        "Para a X-Team: quantos candidatos, prazo do cliente, contrato contra CNPJ ou pessoa física, quem paga a taxa",
+        "**Quanto tempo em média alguém fica entre projetos.** É a pergunta do aviso que veio de dentro",
+        "Para o cliente: quantas pessoas no Coach, o que é protótipo e o que é produção, como medem qualidade",
+        "E quem é dono do risco quando o Coach erra uma recomendação de nutrição"
+      ],
+      "segundos": 1692.02
+    },
+    {
+      "marca": "BLOCO DEZ.",
+      "rotulo": "Armadilhas",
+      "titulo": "Cinco coisas suas, específicas",
+      "linhas": [
+        "**Go você não tem.** Uma frase e siga, sem construir ponte",
+        "Datas sobrepostas: a resposta já está escrita. Reler na terça, não decidir",
+        "A taxa: **não negocie contra você mesmo antes de existir oferta**",
+        "Não cite os outros processos, e fale do OND como engenharia, não como empresa"
+      ],
+      "segundos": 1753.62
+    },
+    {
+      "marca": "BLOCO ONZE.",
+      "rotulo": "Depois da call",
+      "titulo": "Catalogar no mesmo dia",
+      "linhas": [
+        "Toda pergunta que te pegou sem resposta pronta, com a palavra exata",
+        "Nome e cargo de cada pessoa, e qual exemplo você usou em cada resposta",
+        "Se perguntaram taxa, qual número saiu e qual foi a reação",
+        "**O formato prometido da próxima etapa, e a data**",
+        "E as três coisas ainda em aberto: quantas avaliações citar, o incidente de dado não confirmado, e qual narrativa de datas vale"
+      ],
+      "segundos": 1802.46
+    },
+    {
+      "marca": "FECHAMENTO.",
+      "rotulo": "O objetivo",
+      "titulo": "Um só, e nada além disso",
+      "linhas": [
+        "A vaga mais aderente ao seu perfil real de todo o funil de 2026",
+        "O risco não é técnico, é de processo: a primeira etapa é de encaixe",
+        "**Sair da call com a data da segunda etapa marcada e o formato dela escrito**",
+        "Nada mais"
+      ],
+      "segundos": 1856.94
+    }
+  ]
+}

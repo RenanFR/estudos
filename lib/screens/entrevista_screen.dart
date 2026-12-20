@@ -4,10 +4,17 @@ import 'package:provider/provider.dart';
 import '../models/conteudo.dart';
 import '../models/entrevista.dart';
 import '../services/conteudo_service.dart';
+import '../services/simulado.dart';
 import '../theme/app_colors.dart';
 import '../widgets/cartoes.dart';
+import 'aulas_screen.dart';
+import 'cola_screen.dart';
+import 'gotas_screen.dart';
 import 'historia_screen.dart';
+import 'simulado_screen.dart';
+import 'tema_screen.dart';
 import 'treino_entrevista_screen.dart';
+import 'video_screen.dart';
 
 class EntrevistaScreen extends StatelessWidget {
   const EntrevistaScreen({super.key, required this.entrevistaId});
@@ -99,6 +106,107 @@ class EntrevistaScreen extends StatelessWidget {
                 ),
               ),
             ),
+            if (entrevista.aula != null) ...<Widget>[
+              const SizedBox(height: 10),
+              BotaoGrande(
+                titulo: 'Aula de preparação',
+                subtitulo:
+                    'a vaga, as histórias e as armadilhas em ${entrevista.aula!.duracao}, com AirPlay para a TV',
+                aoTocar: () => Navigator.of(context).push(
+                  MaterialPageRoute<void>(
+                    builder: (_) => VideoScreen(
+                      titulo: 'Preparação, ${entrevista.empresa}',
+                      video: entrevista.aula!,
+                    ),
+                  ),
+                ),
+              ),
+            ],
+            if (entrevista.temas.isNotEmpty) ...<Widget>[
+              const SizedBox(height: 22),
+              const Text(
+                'Revisão de engenharia',
+                style: TextStyle(fontSize: 20, fontWeight: FontWeight.w600),
+              ),
+              const SizedBox(height: 4),
+              Text(
+                'Suas anotações do caderno e as colas do job tracker, viradas em ${entrevista.temas.length} temas com questão.',
+                style: const TextStyle(
+                  fontSize: 13,
+                  color: AppColors.textoFraco,
+                ),
+              ),
+              const SizedBox(height: 10),
+              BotaoGrande(
+                titulo: 'Treino de engenharia',
+                subtitulo:
+                    '20 questões sorteadas entre os temas, uma de cada vez',
+                destaque: true,
+                aoTocar: () => Navigator.of(context).push(
+                  MaterialPageRoute<void>(
+                    builder: (_) => SimuladoScreen(
+                      titulo: 'Treino de engenharia',
+                      itens: Simulado.rodizio(entrevista.temas, 20),
+                      tipo: TipoDeSessao.tema,
+                    ),
+                  ),
+                ),
+              ),
+              const SizedBox(height: 10),
+              BotaoGrande(
+                titulo: 'Folha de revisão',
+                subtitulo:
+                    'os ${entrevista.temas.length} temas condensados, para bater o olho antes da call',
+                aoTocar: () => Navigator.of(context).push(
+                  MaterialPageRoute<void>(
+                    builder: (_) => ColaScreen(temas: entrevista.temas),
+                  ),
+                ),
+              ),
+              const SizedBox(height: 10),
+              BotaoGrande(
+                titulo: 'Gotas de áudio',
+                subtitulo:
+                    'revisão falada de 30 minutos ou 1 hora, montada pelos seus erros',
+                aoTocar: () => Navigator.of(context).push(
+                  MaterialPageRoute<void>(
+                    builder: (_) => GotasScreen(temas: entrevista.temas),
+                  ),
+                ),
+              ),
+              if (entrevista.temas.any(
+                (Tema tema) => tema.video != null,
+              )) ...<Widget>[
+                const SizedBox(height: 10),
+                BotaoGrande(
+                  titulo: 'Aulas em vídeo',
+                  subtitulo:
+                      '${entrevista.temas.where((Tema tema) => tema.video != null).length} aulas, com AirPlay para assistir na TV',
+                  aoTocar: () => Navigator.of(context).push(
+                    MaterialPageRoute<void>(
+                      builder: (_) => AulasScreen(
+                        temas: entrevista.temas
+                            .where((Tema tema) => tema.video != null)
+                            .toList(),
+                      ),
+                    ),
+                  ),
+                ),
+              ],
+              const SizedBox(height: 10),
+              ...entrevista.temas.map(
+                (Tema tema) => LinhaDeLista(
+                  marcador: tema.numero.toString().padLeft(2, '0'),
+                  titulo: tema.titulo,
+                  subtitulo: '${tema.aula}, ${tema.questoes.length} questões',
+                  aoTocar: () => Navigator.of(context).push(
+                    MaterialPageRoute<void>(
+                      builder: (_) => TemaScreen(temaId: tema.id),
+                    ),
+                  ),
+                ),
+              ),
+            ],
             if (entrevista.abertura != null) ...<Widget>[
               const SizedBox(height: 22),
               const Text(
@@ -163,6 +271,18 @@ class EntrevistaScreen extends StatelessWidget {
               CartaoDeEstudo(
                 rotulo: 'No fim da call',
                 itens: entrevista.minhasPerguntas,
+              ),
+            ],
+            if (entrevista.depois.isNotEmpty) ...<Widget>[
+              const SizedBox(height: 10),
+              const Text(
+                'Depois da call',
+                style: TextStyle(fontSize: 20, fontWeight: FontWeight.w600),
+              ),
+              const SizedBox(height: 10),
+              CartaoDeEstudo(
+                rotulo: 'Anotar no mesmo dia',
+                itens: entrevista.depois,
               ),
             ],
             if (entrevista.armadilhas.isNotEmpty) ...<Widget>[

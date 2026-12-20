@@ -1,0 +1,157 @@
+{
+  "id": "padroes",
+  "numero": 7,
+  "titulo": "Padrões de projeto na prática",
+  "bloco": "engenharia",
+  "peso": 2,
+  "aula": "Caderno Design Patterns e cola 01",
+  "analogia": {
+    "titulo": "Proxy você não sabe que está usando. Decorator você empilha de propósito.",
+    "texto": "Essa é a distinção que mais derruba gente, e a sua cola já resolve com dois exemplos do próprio Spring: **`@Transactional` é proxy**, porque você chama o seu método e alguém abriu transação sem você ver; **a cadeia de filtros do Spring Security é decorator**, porque você empilha filtro por filtro de propósito."
+  },
+  "cards": [
+    {
+      "id": "c1",
+      "tipo": "mecanismo",
+      "rotulo": "Criacionais",
+      "titulo": "Como criar objeto",
+      "itens": [
+        "**Singleton**: uma instância só. No Spring, todo bean já é, então cuidado com estado.",
+        "**Factory**: cria sem expor a lógica de criação ao chamador.",
+        "**Builder**: constrói objeto complexo passo a passo e evita construtor gigante. `@Builder` e `ResponseEntity.ok()`.",
+        "**Prototype**: clona um objeto pronto quando criar do zero é caro."
+      ]
+    },
+    {
+      "id": "c2",
+      "tipo": "mecanismo",
+      "rotulo": "Estruturais",
+      "titulo": "Como compor",
+      "itens": [
+        "**Proxy**: controla o acesso. É transparente para quem chama, e é como funcionam `@Transactional` e `@Cacheable`.",
+        "**Decorator**: acrescenta responsabilidade em tempo de execução, empilhável e explícito.",
+        "**Adapter**: traduz uma interface na outra. É o que você escreve na borda de uma API de terceiro.",
+        "**Facade**: uma porta simples para um subsistema complicado."
+      ]
+    },
+    {
+      "id": "c3",
+      "tipo": "mecanismo",
+      "rotulo": "Comportamentais",
+      "titulo": "Como se comunicar",
+      "itens": [
+        "**Strategy**: troca o algoritmo em execução sem mexer no chamador. É o seu provedor de atrações.",
+        "**Observer**: avisa vários interessados quando o estado muda, sem acoplar. `ApplicationEvent` e `@EventListener`.",
+        "**Template method**: o esqueleto fica na base e o passo variável na subclasse.",
+        "**Chain of responsibility**: cada elo decide se trata ou repassa. Cadeia de filtros é isso."
+      ]
+    },
+    {
+      "id": "c4",
+      "tipo": "pegadinha",
+      "rotulo": "Resposta madura",
+      "titulo": "Padrão não é meta",
+      "itens": [
+        "Nomear o padrão é bom; **dizer o problema que ele resolveu no seu código é melhor**.",
+        "Singleton é o mais usado e o mais criticado: estado global atrapalha teste.",
+        "Factory em excesso vira indireção sem ganho.",
+        "Se a resposta honesta é condicional simples, diga isso: padrão aplicado sem problema é complexidade de graça.",
+        "Padrão arquitetural (MVC, MVVM, camadas) não é padrão de projeto, e misturar os dois na resposta denuncia decoreba."
+      ]
+    }
+  ],
+  "gatilhos": [
+    {
+      "enunciado": "\"Qual a diferença entre proxy e decorator?\"",
+      "gatilho": "decorator",
+      "abre": "**Proxy controla acesso** e é transparente. **Decorator acrescenta comportamento** e é empilhado de propósito pelo chamador."
+    },
+    {
+      "enunciado": "\"Onde você usou Strategy?\"",
+      "gatilho": "Strategy",
+      "abre": "Interface de provedor de atração com Google Places e OpenTripMap, escolhidos por qualificador. O chamador só conhece a interface."
+    },
+    {
+      "enunciado": "\"Qual padrão o Spring usa em @Transactional?\"",
+      "gatilho": "@Transactional",
+      "abre": "Proxy, via AOP. Por isso a chamada interna do mesmo objeto não abre transação."
+    },
+    {
+      "enunciado": "\"Builder ou construtor?\"",
+      "gatilho": "Builder",
+      "abre": "Builder quando há muitos campos opcionais e o construtor viraria uma fila de parâmetros iguais. Com poucos campos, construtor ou record."
+    }
+  ],
+  "questoes": [
+    {
+      "id": "pd-q1",
+      "enunciado": "A diferença essencial entre Proxy e Decorator é que",
+      "alternativas": [
+        "Proxy controla o acesso ao objeto, enquanto Decorator acrescenta comportamento de forma empilhável e explícita.",
+        "Decorator é criacional e Proxy é estrutural.",
+        "Proxy só pode ser aplicado a interfaces e Decorator só a classes.",
+        "Decorator exige herança e Proxy exige composição.",
+        "ambos são sinônimos em frameworks modernos."
+      ],
+      "correta": 0,
+      "explicacao": "**Controle contra acréscimo.** `@Transactional` é proxy; a cadeia de filtros é decorator.",
+      "card": "c2"
+    },
+    {
+      "id": "pd-q2",
+      "enunciado": "Para permitir a troca do algoritmo de busca de atrações em tempo de execução sem alterar o serviço que o consome, o padrão indicado é",
+      "alternativas": [
+        "Singleton",
+        "Strategy",
+        "Template method",
+        "Facade",
+        "Prototype"
+      ],
+      "correta": 1,
+      "explicacao": "**Strategy é OCP em ação.** O chamador depende da interface, e cada provedor é uma implementação.",
+      "card": "c3"
+    },
+    {
+      "id": "pd-q3",
+      "enunciado": "Sobre o padrão Singleton, é correto afirmar que",
+      "alternativas": [
+        "garante a ausência de estado compartilhado.",
+        "é o padrão recomendado para armazenar estado mutável de requisição.",
+        "é criticado por introduzir estado global, o que dificulta testes.",
+        "não é utilizado por frameworks de injeção de dependência.",
+        "exige herança múltipla."
+      ],
+      "correta": 2,
+      "explicacao": "**Estado global é o preço.** No Spring o escopo padrão já é singleton, e por isso o bean não deve guardar estado mutável.",
+      "card": "c1"
+    },
+    {
+      "id": "pd-q4",
+      "enunciado": "Um conjunto de filtros em que cada elemento decide tratar a requisição ou repassá-la ao próximo caracteriza o padrão",
+      "alternativas": [
+        "Observer",
+        "Chain of responsibility",
+        "Adapter",
+        "Builder",
+        "Facade"
+      ],
+      "correta": 1,
+      "explicacao": "**Cada elo decide.** É o desenho da cadeia de filtros do Spring Security.",
+      "card": "c3"
+    },
+    {
+      "id": "pd-q5",
+      "enunciado": "O padrão Adapter é indicado quando",
+      "alternativas": [
+        "é necessário notificar vários interessados sobre uma mudança de estado.",
+        "a interface oferecida por um componente externo não corresponde à esperada pelo sistema.",
+        "um objeto complexo precisa ser construído passo a passo.",
+        "o acesso a um objeto precisa ser controlado.",
+        "existe apenas uma instância possível do objeto."
+      ],
+      "correta": 1,
+      "explicacao": "**Adapter traduz contrato.** É o que se escreve na borda para isolar o modelo de terceiro.",
+      "card": "c2"
+    }
+  ]
+}

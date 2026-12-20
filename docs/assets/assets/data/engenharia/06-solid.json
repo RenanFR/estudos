@@ -1,0 +1,185 @@
+{
+  "id": "solid",
+  "numero": 6,
+  "titulo": "SOLID, clean code e cheiros de código",
+  "bloco": "engenharia",
+  "peso": 2,
+  "aula": "Cola 10 e caderno SOLID",
+  "analogia": {
+    "titulo": "Se você precisa checar instanceof antes de usar o objeto, você já violou Liskov.",
+    "texto": "Esse é o teste prático que está na sua cola, e vale mais do que a definição decorada. A sigla toda cabe em uma frase: **um motivo para mudar, extensão sem edição, substituição sem surpresa, interface pequena e dependência em abstração**. O que o entrevistador quer é um exemplo seu, não a sigla."
+  },
+  "cards": [
+    {
+      "id": "c1",
+      "tipo": "mecanismo",
+      "rotulo": "S, O, L",
+      "titulo": "Responsabilidade, extensão e substituição",
+      "itens": [
+        "**S**: um motivo para mudar. Serviço faz negócio, repositório faz dado, mapeador faz transformação.",
+        "**O**: aberto para extensão, fechado para modificação. A cadeia de `if (tipo == ...)` é o sintoma; a interface com implementações é a cura.",
+        "**L**: subtipo entra no lugar do tipo base sem quebrar quem chama. `Square extends Rectangle` quebra porque o setter de largura mexe na altura.",
+        "O seu exemplo pronto: **AttractionProvider** com Google Places e OpenTripMap. Provedor novo é classe nova, sem tocar no que existe."
+      ]
+    },
+    {
+      "id": "c2",
+      "tipo": "mecanismo",
+      "rotulo": "I e D",
+      "titulo": "Segregação e inversão",
+      "itens": [
+        "**I**: cliente não depende de método que não usa. Interface de 15 métodos onde cada implementação usa 3 é o cheiro.",
+        "**D**: dependa da abstração. O serviço recebe a interface do repositório, e quem decide a implementação é o contêiner.",
+        "Injeção por construtor **é** inversão de dependência aplicada, e é assim que você responde sem teorizar.",
+        "Inversão não é o mesmo que injeção: injeção é a técnica, inversão é o princípio."
+      ]
+    },
+    {
+      "id": "c3",
+      "tipo": "mecanismo",
+      "rotulo": "Clean code",
+      "titulo": "As regras que caem em revisão",
+      "itens": [
+        "**Nome revela intenção**: `elapsedDays`, não `d`. Vale também em lambda, onde `x` e `e` escondem o que passa ali.",
+        "**Função faz uma coisa.** Método de 80 linhas que busca, transforma, grava e notifica vira quatro métodos.",
+        "**Sem número mágico**: constante nomeada no lugar de `3` e `12`.",
+        "**Erro explícito**: nada de `catch` vazio. Registra com contexto e relança embrulhado.",
+        "**Comentário só para o porquê não óbvio.** O que o código faz, o código já diz."
+      ]
+    },
+    {
+      "id": "c4",
+      "tipo": "pegadinha",
+      "rotulo": "Cheiros",
+      "titulo": "Reconhecer na hora, pelo nome certo",
+      "itens": [
+        "**Classe deus**: sabe de tudo e muda por qualquer motivo.",
+        "**Inveja de dados**: o método usa mais campos de outra classe do que da própria.",
+        "**Aglomerado de dados**: três ou mais parâmetros que andam sempre juntos pedem um objeto.",
+        "**Cirurgia com espingarda**: uma mudança obriga a mexer em dez classes.",
+        "**Obsessão por primitivo**: CPF e e-mail como String, em vez de objeto de valor que valida."
+      ]
+    },
+    {
+      "id": "c5",
+      "tipo": "mecanismo",
+      "rotulo": "Os outros três",
+      "titulo": "KISS, DRY e YAGNI, e quando brigam",
+      "itens": [
+        "**KISS**: a solução mais simples que funciona. Abstração genérica para problema específico é o oposto.",
+        "**DRY**: o conhecimento tem uma representação só. Duas regras parecidas por acaso não são repetição.",
+        "**YAGNI**: não implemente para futuro hipotético.",
+        "YAGNI não briga com SOLID: **SOLID se aplica ao que existe, YAGNI ao que ainda não existe**.",
+        "Duplicar código é mais barato do que a abstração errada. Essa é a resposta madura."
+      ]
+    }
+  ],
+  "gatilhos": [
+    {
+      "enunciado": "\"Me dá um exemplo seu de open/closed.\"",
+      "gatilho": "open/closed",
+      "abre": "Interface de provedor de atração com duas implementações: entrou provedor novo como classe nova, sem alterar o chamador. Strategy é OCP aplicado."
+    },
+    {
+      "enunciado": "\"Como você sabe que violou Liskov?\"",
+      "gatilho": "Liskov",
+      "abre": "Se precisa de `instanceof` ou de uma condição por subtipo antes de usar o objeto, o contrato da base não está sendo honrado."
+    },
+    {
+      "enunciado": "\"Quando duplicar é melhor que abstrair?\"",
+      "gatilho": "duplicar",
+      "abre": "Quando as duas cópias ainda não provaram que mudam juntas. Abstração prematura acopla casos que só pareciam iguais."
+    },
+    {
+      "enunciado": "\"O que você olha primeiro em um code review?\"",
+      "gatilho": "code review",
+      "abre": "Nome, tamanho de método, tratamento de erro e teste. Depois acoplamento: o que essa classe precisa saber para funcionar."
+    }
+  ],
+  "questoes": [
+    {
+      "id": "so-q1",
+      "enunciado": "O princípio aberto/fechado é melhor exemplificado por",
+      "alternativas": [
+        "uma classe que concentra todas as regras de exportação em uma cadeia de condicionais por tipo de arquivo.",
+        "uma interface de exportação com implementações distintas por formato, permitindo acrescentar formato sem alterar as existentes.",
+        "uma classe final que impede herança.",
+        "um método privado que não pode ser sobrescrito.",
+        "o uso de injeção por campo."
+      ],
+      "correta": 1,
+      "explicacao": "**Extensão por classe nova.** A cadeia de condicionais é justamente o que o princípio combate.",
+      "card": "c1"
+    },
+    {
+      "id": "so-q2",
+      "enunciado": "O princípio da inversão de dependência estabelece que",
+      "alternativas": [
+        "módulos de alto nível devem depender de abstrações, e não de implementações concretas.",
+        "toda classe deve implementar ao menos uma interface.",
+        "as dependências devem ser criadas dentro da própria classe que as utiliza.",
+        "a injeção deve ocorrer por campo para reduzir acoplamento.",
+        "interfaces devem conter o maior número possível de métodos."
+      ],
+      "correta": 0,
+      "explicacao": "**Abstração no lugar de concreto.** Injeção por construtor é a técnica que materializa isso.",
+      "card": "c2"
+    },
+    {
+      "id": "so-q3",
+      "enunciado": "Um método que utiliza predominantemente dados de outra classe caracteriza o cheiro de código conhecido como",
+      "alternativas": [
+        "classe deus.",
+        "inveja de dados.",
+        "obsessão por primitivo.",
+        "cirurgia com espingarda.",
+        "código morto."
+      ],
+      "correta": 1,
+      "explicacao": "**Inveja de dados.** O comportamento está na classe errada: ele pertence a quem é dono dos dados.",
+      "card": "c4"
+    },
+    {
+      "id": "so-q4",
+      "enunciado": "Sobre a relação entre YAGNI e SOLID, é correto afirmar que",
+      "alternativas": [
+        "são contraditórios, pois SOLID exige antecipar extensões futuras.",
+        "SOLID se aplica à estrutura do código existente, enquanto YAGNI trata de não implementar o que ainda não é necessário.",
+        "YAGNI substitui SOLID em projetos ágeis.",
+        "ambos recomendam criar abstrações genéricas desde o início.",
+        "SOLID só se aplica a linguagens sem herança múltipla."
+      ],
+      "correta": 1,
+      "explicacao": "**Escopos diferentes.** Um fala do que existe, o outro do que não existe ainda.",
+      "card": "c5"
+    },
+    {
+      "id": "so-q5",
+      "enunciado": "A violação do princípio da substituição de Liskov costuma ser detectada quando",
+      "alternativas": [
+        "a classe base possui muitos métodos.",
+        "o código precisa verificar o tipo concreto antes de usar o objeto polimórfico.",
+        "a interface é implementada por mais de uma classe.",
+        "a herança tem mais de dois níveis.",
+        "o método é sobrecarregado em vez de sobrescrito."
+      ],
+      "correta": 1,
+      "explicacao": "**instanceof antes do uso é o sinal.** O subtipo não cumpre o contrato prometido pela base.",
+      "card": "c1"
+    },
+    {
+      "id": "so-q6",
+      "enunciado": "Três ou mais parâmetros que sempre aparecem juntos nas assinaturas de método indicam",
+      "alternativas": [
+        "aglomerado de dados, que pede a criação de um objeto que os represente.",
+        "violação do princípio aberto/fechado.",
+        "necessidade de tornar o método estático.",
+        "acoplamento temporal.",
+        "uso indevido de genéricos."
+      ],
+      "correta": 0,
+      "explicacao": "**Aglomerado de dados.** Virar objeto de valor melhora nome, validação e assinatura.",
+      "card": "c4"
+    }
+  ]
+}

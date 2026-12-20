@@ -488,6 +488,21 @@
         "Certificação da Anthropic, as três nuvens, Salesforce AgentForce e o MBA em arquitetura.",
         "E o argumento mais forte: o seu ambiente de desenvolvimento é construído por você, não consumido pronto."
       ]
+    },
+    {
+      "id": "mfp-p23",
+      "tipo": "Comportamental",
+      "pergunta": "You would be working remotely and mostly on your own. How do you organize yourself?",
+      "fonte": "Caiu na Fácil Pay, e cai em toda vaga de contratante remoto.",
+      "pontos": [
+        "Comece pelo fato, não pela intenção: há três anos você toca um produto no ar sozinho, do backend à loja, sem ninguém cobrando prazo.",
+        "O mecanismo concreto: trabalho quebrado em entrega pequena, uma branch e um PR por assunto, nota de release a cada versão publicada.",
+        "Decisão escrita no repositório em vez de guardada na cabeça, porque daqui a três meses você é outra pessoa lendo aquilo.",
+        "Rastreador próprio para o que está em aberto, com estado por item. Você mantém um para candidatura, com mais de cem registros.",
+        "Ritmo de comunicação: o que eu reporto, com que frequência, e o que eu levanto antes de virar problema. Peça o ritmo esperado por eles.",
+        "Fecha com o limite: sozinho você perde revisão de par, então compensa com teste e com pergunta cedo. Admitir isso é ponto, não fraqueza."
+      ],
+      "armadilha": "Não responda com adjetivo (disciplinado, organizado, proativo). Responda com o que você faz na segunda-feira de manhã."
     }
   ],
   "minhasPerguntas": [
@@ -507,7 +522,90 @@
     "**Golang**: você não tem Go. Se aparecer, diga isso em uma frase e siga. Não construa ponte.",
     "**A taxa**: ela já está declarada no seu perfil da X-Team. Confirme o número que está lá e deixe a reação ser deles. Não negocie contra você mesmo antes de existir oferta.",
     "**Outros processos**: não cite nenhum outro processo seletivo em andamento nessa call. Estar em vários é bom e não é assunto da primeira conversa.",
-    "**O seu produto próprio**: fale do OND como engenharia, não como empresa. Eles estão contratando engenheiro, e empreendedor com empresa em paralelo às vezes assusta contratante. A patente e o sistema em produção são o que interessa.",
-    "**Depois da call, no mesmo dia**: anote toda pergunta que te pegou sem resposta pronta, o nome e o cargo de quem apareceu, qual exemplo você usou e se funcionou, o que disseram sobre o cliente que não estava no anúncio, e o formato prometido da próxima etapa."
-  ]
+    "**O seu produto próprio**: fale do OND como engenharia, não como empresa. Eles estão contratando engenheiro, e empreendedor com empresa em paralelo às vezes assusta contratante. A patente e o sistema em produção são o que interessa."
+  ],
+  "depois": [
+    "Toda pergunta que te pegou sem resposta pronta, com a palavra exata que ele usou.",
+    "Nome e cargo de cada pessoa que apareceu na call.",
+    "Qual exemplo você usou em cada resposta, e se ele funcionou.",
+    "Se perguntaram taxa, qual número saiu da sua boca e qual foi a reação.",
+    "O que disseram sobre o cliente que não estava no anúncio.",
+    "O formato prometido da próxima etapa, e a data.",
+    "Tudo isso vai para o tracker no mesmo dia, enquanto está fresco."
+  ],
+  "aula": {
+    "url": "https://firebasestorage.googleapis.com/v0/b/agama-tec.appspot.com/o/estudos%2Fentrevistas%2Fpreparacao-mfp-3240.mp4?alt=media&token=aac80458-59d4-4ad6-9868-fdd6a43c6846",
+    "poster": "https://firebasestorage.googleapis.com/v0/b/agama-tec.appspot.com/o/estudos%2Fentrevistas%2Fpreparacao-mfp-3240.jpg?alt=media&token=aac80458-59d4-4ad6-9868-fdd6a43c6846",
+    "duracao": "32 min",
+    "capitulos": [
+      {
+        "titulo": "MyFitnessPal via X-Team, vaga 3240",
+        "t": 0
+      },
+      {
+        "titulo": "Por que essa vaga existe agora",
+        "t": 17
+      },
+      {
+        "titulo": "O que cada requisito está perguntando",
+        "t": 180
+      },
+      {
+        "titulo": "Três etapas, e você está na primeira",
+        "t": 338
+      },
+      {
+        "titulo": "Comece pelo arco, não pela primeira empresa",
+        "t": 422
+      },
+      {
+        "titulo": "Não reescreva o que você já escreveu",
+        "t": 485
+      },
+      {
+        "titulo": "O agente em produção",
+        "t": 843
+      },
+      {
+        "titulo": "Como eu avalio o agente",
+        "t": 935
+      },
+      {
+        "titulo": "Memória entre sessões",
+        "t": 1021
+      },
+      {
+        "titulo": "Quando o agente errou",
+        "t": 1096
+      },
+      {
+        "titulo": "Custo por chamada",
+        "t": 1133
+      },
+      {
+        "titulo": "Quase nada aqui é escrever, é reler",
+        "t": 1162
+      },
+      {
+        "titulo": "Saga, outbox e idempotência costurados",
+        "t": 1366
+      },
+      {
+        "titulo": "O que perguntar, e para quem",
+        "t": 1692
+      },
+      {
+        "titulo": "Cinco coisas suas, específicas",
+        "t": 1754
+      },
+      {
+        "titulo": "Catalogar no mesmo dia",
+        "t": 1802
+      },
+      {
+        "titulo": "Um só, e nada além disso",
+        "t": 1857
+      }
+    ]
+  }
 }

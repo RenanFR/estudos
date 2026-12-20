@@ -1,0 +1,188 @@
+{
+  "id": "java-colecoes",
+  "numero": 2,
+  "titulo": "Java: coleções e o custo de cada uma",
+  "bloco": "engenharia",
+  "peso": 2,
+  "aula": "Caderno Java Collections",
+  "analogia": {
+    "titulo": "Você já escreveu isso com o seu domínio: Itinerary é List, categoria de custo é EnumMap.",
+    "texto": "A sua anotação não lista estrutura por lista: ela amarra cada uma a um caso do OND. **`List<Destination>`** porque a ordem dos destinos é a apresentação da viagem. **`Map<TravelCostCategory, BigDecimal>` em EnumMap** porque a chave é enum e o mapa vira um array interno. Na entrevista, é isso que separa decorar de ter usado."
+  },
+  "cards": [
+    {
+      "id": "c1",
+      "tipo": "mecanismo",
+      "rotulo": "As quatro interfaces",
+      "titulo": "O que cada uma modela",
+      "itens": [
+        "**List**: sequência indexada, aceita duplicata, ordem de inserção. Implementações: `ArrayList` (padrão) e `LinkedList`.",
+        "**Set**: unicidade, sem duplicata, decidida por **equals e hashCode**. `HashSet`, `LinkedHashSet`, `TreeSet`, `EnumSet`.",
+        "**Map**: chave para valor, chave única, e **não herda de Collection**. `HashMap`, `LinkedHashMap`, `TreeMap`, `EnumMap`.",
+        "**Queue e Deque**: processamento por ordem de entrada, por pilha ou por prioridade. `ArrayDeque` e `PriorityQueue`.",
+        "Declare pela interface: `List<String> nomes = new ArrayList<>()`. Trocar a implementação depois não muda assinatura nenhuma."
+      ]
+    },
+    {
+      "id": "c2",
+      "tipo": "numeros",
+      "rotulo": "Custo",
+      "titulo": "A tabela que decide a escolha",
+      "itens": [
+        "**ArrayList**: acesso por índice O(1), inserção no fim O(1) amortizado, remoção no meio O(n).",
+        "**LinkedList**: acesso por índice O(n), inserção e remoção nas pontas O(1). Na prática perde quase sempre para o ArrayDeque.",
+        "**HashSet e HashMap**: busca, inserção e remoção O(1) em média, sem ordem nenhuma.",
+        "**TreeSet e TreeMap**: O(log n), com ordem natural ou comparador, e consulta por faixa.",
+        "**PriorityQueue**: topo em O(1), inserção e remoção em O(log n). Não é ordenada ao percorrer."
+      ]
+    },
+    {
+      "id": "c3",
+      "tipo": "mecanismo",
+      "rotulo": "Por dentro",
+      "titulo": "Como o HashMap funciona quando perguntam",
+      "itens": [
+        "O hashCode escolhe o **balde**; dentro do balde o equals resolve a colisão.",
+        "Fator de carga padrão **0,75**: ao passar disso o mapa dobra e **redistribui tudo**.",
+        "Desde o Java 8, balde muito cheio vira **árvore balanceada** em vez de lista, o que troca O(n) por O(log n) no pior caso.",
+        "Dimensionar o mapa no construtor evita redistribuição quando você já sabe o tamanho.",
+        "**HashMap não é seguro entre threads.** A versão concorrente é o `ConcurrentHashMap`."
+      ]
+    },
+    {
+      "id": "c4",
+      "tipo": "pegadinha",
+      "rotulo": "Armadilhas",
+      "titulo": "As que aparecem em code review",
+      "itens": [
+        "**Modificar a coleção dentro do for melhorado** lança `ConcurrentModificationException`. Para remover, use iterador ou `removeIf`.",
+        "`Arrays.asList` devolve lista de **tamanho fixo**, e `List.of` devolve lista **imutável**: `add` estoura em ambas.",
+        "Chave mutável em HashMap: se o campo do hash muda depois de inserida, a entrada fica inacessível.",
+        "`HashMap` aceita uma chave nula; `ConcurrentHashMap` e `TreeMap` não aceitam.",
+        "`Collections.synchronizedList` trava o objeto inteiro. Para lista lida muito e escrita pouco, `CopyOnWriteArrayList`."
+      ]
+    },
+    {
+      "id": "c5",
+      "tipo": "mecanismo",
+      "rotulo": "Escolha",
+      "titulo": "A frase de uma linha para cada caso",
+      "itens": [
+        "Preciso saber se **já vi** este item: `HashSet`.",
+        "Preciso **contar ocorrência**: `Map<K, Integer>` com `merge` ou `computeIfAbsent`.",
+        "Preciso **manter a ordem de chegada**: `LinkedHashMap` ou `LinkedHashSet`.",
+        "Preciso de **faixa ou do menor e maior**: `TreeMap`, com `firstKey`, `lastKey` e `subMap`.",
+        "Chave é **enum**: `EnumMap` e `EnumSet`, que viram array e máscara de bits por dentro.",
+        "Preciso **sempre do menor primeiro**: `PriorityQueue`."
+      ]
+    }
+  ],
+  "gatilhos": [
+    {
+      "enunciado": "\"ArrayList ou LinkedList?\"",
+      "gatilho": "LinkedList",
+      "abre": "`ArrayList` em quase tudo: memória contígua, cache amigável, acesso por índice O(1). `LinkedList` só quando o acesso é pelas pontas, e aí o `ArrayDeque` costuma ser melhor."
+    },
+    {
+      "enunciado": "\"Como o HashMap resolve colisão?\"",
+      "gatilho": "colisão",
+      "abre": "Mesmo balde, lista encadeada comparada por equals, e desde o Java 8 vira árvore quando o balde passa de oito elementos."
+    },
+    {
+      "enunciado": "\"Como remover itens de uma lista enquanto percorre?\"",
+      "gatilho": "enquanto percorre",
+      "abre": "`removeIf`, ou `Iterator.remove`. O for melhorado com `list.remove` lança `ConcurrentModificationException`."
+    },
+    {
+      "enunciado": "\"Qual coleção para cache compartilhado entre threads?\"",
+      "gatilho": "compartilhado",
+      "abre": "`ConcurrentHashMap`: trava por segmento e leitura sem lock. Se o cache precisa expirar, Caffeine ou Redis em vez de mapa na memória."
+    }
+  ],
+  "questoes": [
+    {
+      "id": "jc-q1",
+      "enunciado": "Em um cenário com muitas buscas por chave e sem necessidade de ordenação, a estrutura mais adequada é",
+      "alternativas": [
+        "TreeMap, por garantir O(1) nas buscas.",
+        "HashMap, com custo médio O(1) para busca, inserção e remoção.",
+        "LinkedList, por permitir inserção em O(1).",
+        "ArrayList, por permitir acesso por índice.",
+        "PriorityQueue, por manter os elementos ordenados."
+      ],
+      "correta": 1,
+      "explicacao": "**HashMap é O(1) médio.** TreeMap é O(log n) e só vale quando a ordem ou a consulta por faixa importa.",
+      "card": "c2"
+    },
+    {
+      "id": "jc-q2",
+      "enunciado": "A exceção ConcurrentModificationException ocorre tipicamente quando",
+      "alternativas": [
+        "duas threads leem a mesma coleção simultaneamente.",
+        "a coleção é modificada estruturalmente durante a iteração com for melhorado.",
+        "uma coleção imutável é percorrida.",
+        "o HashMap excede o fator de carga.",
+        "um TreeMap recebe chave nula."
+      ],
+      "correta": 1,
+      "explicacao": "**É falha rápida de iterador**, e acontece até com uma thread só. O caminho correto é `removeIf` ou `Iterator.remove`.",
+      "card": "c4"
+    },
+    {
+      "id": "jc-q3",
+      "enunciado": "Sobre o funcionamento interno do HashMap a partir do Java 8, é correto afirmar que",
+      "alternativas": [
+        "colisões são sempre resolvidas por lista encadeada, independentemente do tamanho do balde.",
+        "o fator de carga padrão é 1,0.",
+        "baldes com muitas colisões passam a usar árvore balanceada, reduzindo o pior caso para O(log n).",
+        "o redimensionamento não exige redistribuição das chaves.",
+        "o HashMap é seguro para uso concorrente."
+      ],
+      "correta": 2,
+      "explicacao": "**A arvorização é a novidade do 8.** O fator de carga é 0,75, o redimensionamento redistribui tudo e o HashMap não é seguro entre threads.",
+      "card": "c3"
+    },
+    {
+      "id": "jc-q4",
+      "enunciado": "Para um mapa cuja chave é um enum, a implementação mais eficiente é",
+      "alternativas": [
+        "HashMap, por ser a implementação padrão.",
+        "TreeMap, por manter a ordem de declaração.",
+        "EnumMap, que usa internamente um array indexado pela ordinal do enum.",
+        "LinkedHashMap, por preservar a ordem de inserção.",
+        "ConcurrentHashMap, por evitar colisões."
+      ],
+      "correta": 2,
+      "explicacao": "**EnumMap vira array.** Sem hash, sem colisão, com ordem de declaração. É o que você usou no estimador de custo da viagem.",
+      "card": "c5"
+    },
+    {
+      "id": "jc-q5",
+      "enunciado": "A lista retornada por List.of(\"a\", \"b\") ao receber uma chamada add",
+      "alternativas": [
+        "insere o elemento normalmente.",
+        "lança UnsupportedOperationException, por ser imutável.",
+        "lança IndexOutOfBoundsException.",
+        "cria uma cópia da lista com o novo elemento.",
+        "retorna false sem alterar a lista."
+      ],
+      "correta": 1,
+      "explicacao": "**List.of é imutável.** `Arrays.asList` é diferente: tem tamanho fixo, aceita `set` e recusa `add`.",
+      "card": "c4"
+    },
+    {
+      "id": "jc-q6",
+      "enunciado": "A estrutura indicada para processar sempre o elemento de maior prioridade primeiro é",
+      "alternativas": [
+        "ArrayDeque, por ser uma fila dupla.",
+        "PriorityQueue, implementada como heap, com inserção e remoção em O(log n).",
+        "LinkedHashSet, por preservar a ordem de inserção.",
+        "TreeSet, por não admitir duplicatas.",
+        "Stack, por ser LIFO."
+      ],
+      "correta": 1,
+      "explicacao": "**PriorityQueue é um heap.** O topo sai em O(1) e a reorganização custa O(log n). Percorrer a fila não devolve ordem total.",
+      "card": "c5"
+    }
+  ]
+}

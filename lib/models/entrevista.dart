@@ -112,8 +112,11 @@ class Entrevista {
     required this.perguntas,
     required this.minhasPerguntas,
     required this.armadilhas,
+    required this.depois,
+    required this.temas,
     this.data,
     this.abertura,
+    this.aula,
   });
 
   final String id;
@@ -130,6 +133,29 @@ class Entrevista {
   final List<PerguntaDeEntrevista> perguntas;
   final List<String> minhasPerguntas;
   final List<String> armadilhas;
+  final List<String> depois;
+  final List<Tema> temas;
+  final AulaEmVideo? aula;
+
+  Entrevista comTemas(List<Tema> novosTemas) => Entrevista(
+    id: id,
+    empresa: empresa,
+    vaga: vaga,
+    etapa: etapa,
+    quando: quando,
+    situacao: situacao,
+    objetivo: objetivo,
+    data: data,
+    abertura: abertura,
+    aula: aula,
+    contexto: contexto,
+    historias: historias,
+    perguntas: perguntas,
+    minhasPerguntas: minhasPerguntas,
+    armadilhas: armadilhas,
+    depois: depois,
+    temas: novosTemas,
+  );
 
   int? get diasAte {
     if (data == null) return null;
@@ -180,6 +206,11 @@ class Entrevista {
               .cast<String>(),
       armadilhas: (json['armadilhas'] as List<dynamic>? ?? <dynamic>[])
           .cast<String>(),
+      depois: (json['depois'] as List<dynamic>? ?? <dynamic>[]).cast<String>(),
+      temas: const <Tema>[],
+      aula: json['aula'] == null
+          ? null
+          : AulaEmVideo.deJson(json['aula'] as Map<String, dynamic>),
     );
   }
 }

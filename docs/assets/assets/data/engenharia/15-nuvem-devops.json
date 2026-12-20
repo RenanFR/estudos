@@ -1,0 +1,188 @@
+{
+  "id": "nuvem-devops",
+  "numero": 15,
+  "titulo": "AWS, contêiner, Kubernetes e entrega",
+  "bloco": "engenharia",
+  "peso": 2,
+  "aula": "Colas 02, 03, 04 e cadernos Docker e IaC",
+  "analogia": {
+    "titulo": "O contêiner é o do navio. O Kubernetes é a central logística.",
+    "texto": "As duas analogias são suas. O contêiner padroniza a carga: o guindaste não sabe nem se importa com o que tem dentro, move sempre igual. O Kubernetes é a central que decide quantos caminhões rodam, substitui o que quebrou e manda mais quando a demanda sobe. Daí sai a resposta de uma linha: **Docker empacota e roda um, o orquestrador cuida de centenas**."
+  },
+  "cards": [
+    {
+      "id": "c1",
+      "tipo": "mecanismo",
+      "rotulo": "Contêiner",
+      "titulo": "Contra máquina virtual, e o que é efêmero",
+      "itens": [
+        "**Máquina virtual isola o sistema inteiro**, pesa gigabytes e sobe em minutos. **Contêiner isola o processo**, pesa megabytes e sobe em segundos.",
+        "Imagem é o molde imutável, contêiner é a instância em execução. Imagem está para classe como contêiner está para objeto.",
+        "**Contêiner é efêmero**: o que foi gravado lá dentro some. Dado que precisa durar vai em volume ou serviço externo.",
+        "**Construção em dois estágios**: compila em uma imagem com ferramenta e copia só o artefato para a imagem final. Sai de 600 para 150 MB.",
+        "Segredo não vai na imagem. Vai em variável de ambiente, gerenciador de segredo ou parâmetro."
+      ]
+    },
+    {
+      "id": "c2",
+      "tipo": "mecanismo",
+      "rotulo": "Kubernetes",
+      "titulo": "Estado desejado e os objetos",
+      "itens": [
+        "Você declara **três réplicas** e o orquestrador reconcilia sem parar. Nunca se manda criar; se declara o que se quer.",
+        "**Pod** é a menor unidade; **Deployment** cuida de réplicas, atualização e reversão. Pod solto em produção, nunca.",
+        "**Service** dá endereço estável; **Ingress** faz o roteamento HTTP externo.",
+        "**ConfigMap** para configuração e **Secret** para dado sensível, que é só base 64, não criptografia.",
+        "**Sondas**: viva reinicia o pod, pronta tira do balanceamento. Sem a de prontidão, chega tráfego em pod que ainda está subindo e dá 502."
+      ]
+    },
+    {
+      "id": "c3",
+      "tipo": "mecanismo",
+      "rotulo": "AWS",
+      "titulo": "O essencial, e o modelo de responsabilidade",
+      "itens": [
+        "**Região é a cidade, zona é o bairro com infraestrutura própria, borda é o quiosque de entrega rápida.**",
+        "Várias zonas protegem contra queda de centro de dados; várias regiões protegem contra queda de região.",
+        "Computação: máquina virtual, contêiner gerenciado, função sem servidor, Kubernetes gerenciado.",
+        "Mensageria: fila com um consumidor, publicação e assinatura para leque, barramento de evento com regra.",
+        "**A AWS cuida da segurança da nuvem, você cuida da segurança na nuvem**: dado, identidade e configuração são seus.",
+        "Nunca credencial fixa no código: papel de identidade para serviço, e gerenciador de segredo com rotação."
+      ]
+    },
+    {
+      "id": "c4",
+      "tipo": "mecanismo",
+      "rotulo": "Entrega",
+      "titulo": "Estratégias de implantação e reversão",
+      "itens": [
+        "**Azul e verde**: dois ambientes iguais, troca o apontamento. Reversão em segundos.",
+        "**Canário**: a versão nova recebe uma fatia do tráfego, observa, e vai subindo.",
+        "**Atualização contínua**: troca pod a pod, sem parada, e reverte com um comando.",
+        "**Bandeira de funcionalidade**: código novo implantado e desligado. Reverter é desligar a chave, sem nova implantação.",
+        "**Entrega contínua** deixa pronto e alguém aperta o botão; **implantação contínua** não tem botão."
+      ]
+    },
+    {
+      "id": "c5",
+      "tipo": "mecanismo",
+      "rotulo": "Infraestrutura como código",
+      "titulo": "E o fluxo de ramos",
+      "itens": [
+        "Ambiente descrito em arquivo versionado: reproduzível, revisável, auditável.",
+        "**Idempotência**: aplicar a mesma receita duas vezes leva ao mesmo estado.",
+        "Fluxo de ramos clássico: principal estável, desenvolvimento integra, funcionalidade sai de desenvolvimento, correção urgente sai da principal e volta para as duas.",
+        "**Baseado em tronco** é a alternativa moderna: todo mundo na principal, com bandeira de funcionalidade.",
+        "Versão semântica: maior quebra, menor acrescenta, correção conserta. É a regra que você aplica em cada publicação do aplicativo."
+      ]
+    }
+  ],
+  "gatilhos": [
+    {
+      "enunciado": "\"Qual a diferença entre contêiner e máquina virtual?\"",
+      "gatilho": "máquina virtual",
+      "abre": "A máquina virtual isola o sistema operacional inteiro, com hipervisor. O contêiner isola o processo e compartilha o núcleo do hospedeiro, por espaço de nomes e grupo de controle."
+    },
+    {
+      "enunciado": "\"Para que serve a sonda de prontidão?\"",
+      "gatilho": "prontidão",
+      "abre": "Para dizer que o pod ainda não pode receber tráfego. Sem ela, requisição chega em processo que está inicializando e vira erro 502."
+    },
+    {
+      "enunciado": "\"Como reduzir o tamanho da imagem?\"",
+      "gatilho": "tamanho da imagem",
+      "abre": "Construção em dois estágios, imagem base enxuta, arquivo de exclusão e poucas camadas. A ferramenta de compilação não vai para produção."
+    },
+    {
+      "enunciado": "\"Como você reverte um deploy ruim?\"",
+      "gatilho": "reverte",
+      "abre": "Se foi por bandeira, desliga a chave. Se foi versão, reverte o lançamento ou troca o apontamento azul e verde. Reversão de banco é o caso difícil, por isso migração compatível para trás."
+    }
+  ],
+  "questoes": [
+    {
+      "id": "nd-q1",
+      "enunciado": "A diferença fundamental entre contêiner e máquina virtual é que",
+      "alternativas": [
+        "o contêiner executa um sistema operacional completo próprio.",
+        "o contêiner isola processos compartilhando o núcleo do hospedeiro, enquanto a máquina virtual virtualiza hardware e executa um sistema operacional próprio.",
+        "a máquina virtual é sempre mais leve.",
+        "contêineres não podem ser executados dentro de máquinas virtuais.",
+        "contêineres garantem isolamento de segurança equivalente ao de máquinas virtuais."
+      ],
+      "correta": 1,
+      "explicacao": "**Processo contra hardware.** E o isolamento do contêiner é mais fraco, o que importa em ambiente de várias organizações.",
+      "card": "c1"
+    },
+    {
+      "id": "nd-q2",
+      "enunciado": "Em Kubernetes, a ausência de sonda de prontidão (readiness probe) provoca",
+      "alternativas": [
+        "reinício contínuo do pod.",
+        "envio de tráfego para pods que ainda estão inicializando, resultando em erros.",
+        "falha na criação do Deployment.",
+        "impossibilidade de escalar horizontalmente.",
+        "perda dos ConfigMaps associados."
+      ],
+      "correta": 1,
+      "explicacao": "**A sonda de vida reinicia, a de prontidão tira do balanceamento.** Sem a segunda, o tráfego chega cedo demais.",
+      "card": "c2"
+    },
+    {
+      "id": "nd-q3",
+      "enunciado": "A construção de imagem em múltiplos estágios tem como principal objetivo",
+      "alternativas": [
+        "permitir a execução de vários contêineres simultaneamente.",
+        "manter as ferramentas de compilação fora da imagem final, reduzindo tamanho e superfície de ataque.",
+        "acelerar a execução do contêiner em tempo real.",
+        "substituir o uso de volumes.",
+        "versionar automaticamente a imagem."
+      ],
+      "correta": 1,
+      "explicacao": "**Compila num estágio, copia o artefato para outro.** A imagem final tem só o que roda.",
+      "card": "c1"
+    },
+    {
+      "id": "nd-q4",
+      "enunciado": "A estratégia de implantação que permite reverter desligando uma configuração, sem nova implantação, é",
+      "alternativas": [
+        "azul e verde.",
+        "canário.",
+        "atualização contínua.",
+        "bandeira de funcionalidade.",
+        "recriação."
+      ],
+      "correta": 3,
+      "explicacao": "**O código já está lá, desligado.** Por isso bandeira de funcionalidade é a reversão mais barata que existe.",
+      "card": "c4"
+    },
+    {
+      "id": "nd-q5",
+      "enunciado": "No modelo de responsabilidade compartilhada da nuvem, cabe ao cliente",
+      "alternativas": [
+        "a manutenção do hardware dos centros de dados.",
+        "a aplicação de correções no hipervisor.",
+        "a configuração de acesso, a criptografia e a proteção dos próprios dados.",
+        "a disponibilidade física das zonas de disponibilidade.",
+        "a atualização do sistema operacional dos serviços totalmente gerenciados."
+      ],
+      "correta": 2,
+      "explicacao": "**A nuvem é segura, o que você põe nela é com você.** Identidade, dado e configuração são sempre do cliente.",
+      "card": "c3"
+    },
+    {
+      "id": "nd-q6",
+      "enunciado": "Sobre Secret do Kubernetes, é correto afirmar que",
+      "alternativas": [
+        "é criptografado por padrão em repouso em qualquer cluster.",
+        "armazena o valor codificado em base 64, o que não constitui criptografia.",
+        "substitui a necessidade de um gerenciador de segredos em produção.",
+        "não pode ser montado como variável de ambiente.",
+        "é sincronizado automaticamente com o gerenciador de segredos da nuvem."
+      ],
+      "correta": 1,
+      "explicacao": "**Base 64 é codificação, não proteção.** Em produção, criptografia em repouso no cluster ou gerenciador externo.",
+      "card": "c2"
+    }
+  ]
+}

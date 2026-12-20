@@ -7,7 +7,6 @@ import 'package:provider/provider.dart';
 
 import '../models/conteudo.dart';
 import '../services/configuracao_service.dart';
-import '../services/conteudo_service.dart';
 import '../services/correcao_service.dart';
 import '../services/gotas.dart';
 import '../services/progresso_service.dart';
@@ -16,9 +15,9 @@ import '../widgets/cartoes.dart';
 import 'configuracao_screen.dart';
 
 class GotasScreen extends StatefulWidget {
-  const GotasScreen({super.key, required this.concursoId});
+  const GotasScreen({super.key, required this.temas});
 
-  final String concursoId;
+  final List<Tema> temas;
 
   @override
   State<GotasScreen> createState() => _GotasScreenState();
@@ -50,17 +49,10 @@ class _GotasScreenState extends State<GotasScreen> {
   }
 
   void _montar() {
-    final ConteudoService conteudo = context.read<ConteudoService>();
-    final List<Tema> temas = conteudo.concursos
-        .firstWhere(
-          (Concurso concurso) => concurso.id == widget.concursoId,
-          orElse: () => conteudo.concursos.first,
-        )
-        .temas;
     setState(() {
       _gota = Gotas.montar(
         janela: _janela,
-        temas: temas,
+        temas: widget.temas,
         progresso: context.read<ProgressoService>(),
       );
       _audios.clear();

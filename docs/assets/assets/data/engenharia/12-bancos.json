@@ -1,0 +1,201 @@
+{
+  "id": "bancos",
+  "numero": 12,
+  "titulo": "Bancos: SQL, NoSQL, índice e transação",
+  "bloco": "engenharia",
+  "peso": 2,
+  "aula": "Cola 11 e caderno MongoDB",
+  "analogia": {
+    "titulo": "Índice acelera a leitura e cobra na escrita.",
+    "texto": "O índice é o sumário do livro: achar o capítulo fica instantâneo, e toda vez que você acrescenta uma página precisa atualizar o sumário. Por isso **não se indexa tudo**: cada índice é uma estrutura a mais para manter em INSERT, UPDATE e DELETE, e espaço em disco. A pergunta certa não é se indexa, é qual consulta justifica."
+  },
+  "cards": [
+    {
+      "id": "c1",
+      "tipo": "mecanismo",
+      "rotulo": "ACID",
+      "titulo": "As quatro letras e o que cada uma protege",
+      "itens": [
+        "**Atomicidade**: tudo ou nada, confirma ou desfaz por inteiro.",
+        "**Consistência**: a transação leva de um estado válido a outro válido, respeitando as restrições.",
+        "**Isolamento**: transações concorrentes não se enxergam pela metade.",
+        "**Durabilidade**: confirmou, sobrevive a queda.",
+        "No Spring, `@Transactional` entrega atomicidade e isolamento; o resto é do banco."
+      ]
+    },
+    {
+      "id": "c2",
+      "tipo": "numeros",
+      "rotulo": "Isolamento",
+      "titulo": "Os níveis e o que cada um ainda permite",
+      "itens": [
+        "**Leitura não confirmada**: permite leitura suja. Quase nunca usado.",
+        "**Leitura confirmada**: sem leitura suja, ainda permite leitura não repetível e fantasma. **É o padrão do PostgreSQL.**",
+        "**Leitura repetível**: sem leitura não repetível, ainda admite fantasma no padrão.",
+        "**Serializável**: nenhum dos três, e o custo é bloqueio ou falha de serialização.",
+        "Relatório longo pede nível mais alto; caminho de requisição quase sempre fica no padrão."
+      ]
+    },
+    {
+      "id": "c3",
+      "tipo": "mecanismo",
+      "rotulo": "Índices",
+      "titulo": "O que escolher e o que quebra",
+      "itens": [
+        "**Árvore B é o padrão**: serve para igualdade, faixa e ordenação. Hash só para igualdade.",
+        "**Índice composto: a ordem importa.** Um índice em (email, status) serve para filtrar por email, e não serve para filtrar só por status.",
+        "**Função sobre a coluna mata o índice**: `WHERE upper(email) = ...` exige índice sobre a expressão.",
+        "Índice parcial cobre só um subconjunto de linhas e sai mais barato.",
+        "**Meça em produção**: plano de execução muda com volume e estatística, e índice novo pode expor outro gargalo."
+      ]
+    },
+    {
+      "id": "c4",
+      "tipo": "mecanismo",
+      "rotulo": "NoSQL",
+      "titulo": "Os cinco tipos, em uma linha cada",
+      "itens": [
+        "**Documento**: JSON aninhado e esquema flexível. Catálogo, perfil, conteúdo.",
+        "**Chave e valor**: busca por chave. Sessão, limite de taxa, contador.",
+        "**Coluna larga**: escrita massiva, série temporal, telemetria.",
+        "**Grafo**: relacionamento rico, recomendação, fraude.",
+        "**Busca**: índice invertido para texto. É projeção, nunca fonte da verdade.",
+        "No OND: relacional para o núcleo, Redis para cache, Firestore para leitura rápida e uso fora de rede no celular."
+      ]
+    },
+    {
+      "id": "c5",
+      "tipo": "pegadinha",
+      "rotulo": "Migração",
+      "titulo": "A regra de ouro do versionamento de esquema",
+      "itens": [
+        "Liquibase e Flyway são **git do banco**: cada mudança é um registro aplicado e rastreado.",
+        "**Nunca edite uma mudança já aplicada em produção.** A ferramenta compara a assinatura do arquivo e quebra o histórico.",
+        "Correção entra como mudança nova.",
+        "Liquibase tem reversão por mudança e aceita XML, YAML ou SQL; Flyway é SQL numerado e mais simples.",
+        "No ecossistema do OND é Liquibase, com o autor padronizado em todo conjunto de mudanças."
+      ]
+    },
+    {
+      "id": "c6",
+      "tipo": "mecanismo",
+      "rotulo": "Escala",
+      "titulo": "Réplica, partição e desnormalização",
+      "itens": [
+        "**Réplica de leitura** resolve leitura pesada; escrita continua no primário.",
+        "**Partição por chave (sharding)** divide escrita e armazenamento, e a chave escolhida define o ponto quente.",
+        "**Normalizar** evita anomalia de atualização; **desnormalizar** acelera leitura e cobra consistência.",
+        "A primeira a terceira forma normal resolvem o dia a dia: valor atômico, dependência da chave inteira, sem dependência transitiva.",
+        "Antes de distribuir, **escale vertical**: é mais simples e costuma bastar."
+      ]
+    }
+  ],
+  "gatilhos": [
+    {
+      "enunciado": "\"Quando você escolheria NoSQL?\"",
+      "gatilho": "NoSQL",
+      "abre": "Esquema variável ou hierárquico, acesso por chave conhecida, escala horizontal massiva ou escrita muito pesada. Com dado relacional e transação, relacional."
+    },
+    {
+      "enunciado": "\"Um índice em (email, status) serve para buscar por status?\"",
+      "gatilho": "status",
+      "abre": "Não. Índice composto é usado da esquerda para a direita; para filtrar só por status, precisa de índice próprio."
+    },
+    {
+      "enunciado": "\"Qual o nível de isolamento padrão do PostgreSQL?\"",
+      "gatilho": "isolamento padrão",
+      "abre": "Leitura confirmada. Sem leitura suja, mas ainda com leitura não repetível e fantasma."
+    },
+    {
+      "enunciado": "\"Como você investiga uma consulta lenta?\"",
+      "gatilho": "lenta",
+      "abre": "Plano de execução primeiro, depois índice, depois N+1 do mapeamento objeto relacional. Medir em produção, porque o plano muda com o volume."
+    }
+  ],
+  "questoes": [
+    {
+      "id": "bd-q1",
+      "enunciado": "No nível de isolamento leitura confirmada, ainda podem ocorrer",
+      "alternativas": [
+        "leitura suja e leitura fantasma.",
+        "leitura não repetível e leitura fantasma.",
+        "apenas leitura suja.",
+        "nenhum dos fenômenos de concorrência.",
+        "somente perda de atualização."
+      ],
+      "correta": 1,
+      "explicacao": "**Leitura confirmada elimina a leitura suja.** Os outros dois continuam possíveis, e é o padrão do PostgreSQL.",
+      "card": "c2"
+    },
+    {
+      "id": "bd-q2",
+      "enunciado": "Sobre índices compostos, é correto afirmar que",
+      "alternativas": [
+        "a ordem das colunas é irrelevante para o otimizador.",
+        "um índice em (a, b) pode ser usado para filtros em a, mas não para filtros apenas em b.",
+        "um índice em (a, b) só funciona quando ambas as colunas aparecem no filtro.",
+        "índices compostos substituem a necessidade de estatísticas.",
+        "índices compostos aceleram tanto leitura quanto escrita."
+      ],
+      "correta": 1,
+      "explicacao": "**Prefixo à esquerda.** Filtro só pela segunda coluna não aproveita o índice.",
+      "card": "c3"
+    },
+    {
+      "id": "bd-q3",
+      "enunciado": "A regra fundamental no uso de ferramentas de versionamento de esquema como Liquibase e Flyway é",
+      "alternativas": [
+        "editar a migração existente sempre que houver correção.",
+        "nunca alterar uma migração já aplicada em produção, criando uma nova para corrigir.",
+        "executar as migrações manualmente em cada ambiente.",
+        "manter todas as migrações em um único arquivo.",
+        "desabilitar a verificação de integridade dos arquivos."
+      ],
+      "correta": 1,
+      "explicacao": "**A assinatura do arquivo é conferida.** Editar o que já rodou quebra o histórico em todo ambiente que já aplicou.",
+      "card": "c5"
+    },
+    {
+      "id": "bd-q4",
+      "enunciado": "Uma consulta com WHERE upper(email) = 'A@B.COM' em uma coluna indexada por árvore B",
+      "alternativas": [
+        "usa o índice normalmente.",
+        "não aproveita o índice da coluna, exigindo índice sobre a expressão.",
+        "força a criação automática de um índice funcional.",
+        "é otimizada pelo banco com reescrita automática em qualquer SGBD.",
+        "só funciona em bancos NoSQL."
+      ],
+      "correta": 1,
+      "explicacao": "**Função sobre a coluna invalida o índice.** A saída é índice sobre a expressão ou normalizar o dado na gravação.",
+      "card": "c3"
+    },
+    {
+      "id": "bd-q5",
+      "enunciado": "Em um sistema com leitura muito superior à escrita, a estratégia mais direta para escalar é",
+      "alternativas": [
+        "particionar imediatamente o banco por chave.",
+        "adicionar réplicas de leitura, direcionando consultas para elas e mantendo a escrita no primário.",
+        "remover todos os índices.",
+        "elevar o nível de isolamento para serializável.",
+        "migrar para banco de grafos."
+      ],
+      "correta": 1,
+      "explicacao": "**Réplica primeiro, partição depois.** Particionar traz chave de distribuição, ponto quente e consulta entre partições.",
+      "card": "c6"
+    },
+    {
+      "id": "bd-q6",
+      "enunciado": "O banco de dados do tipo busca, como Elasticsearch, deve ser utilizado preferencialmente",
+      "alternativas": [
+        "como fonte da verdade do sistema.",
+        "como projeção de outro banco, para busca textual e filtros facetados.",
+        "para transações financeiras.",
+        "como cache de sessão.",
+        "para garantir integridade referencial."
+      ],
+      "correta": 1,
+      "explicacao": "**Projeção, não fonte da verdade.** O dado canônico continua no banco transacional.",
+      "card": "c4"
+    }
+  ]
+}

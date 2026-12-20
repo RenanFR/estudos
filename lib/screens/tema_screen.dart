@@ -65,7 +65,8 @@ class _TemaScreenState extends State<TemaScreen> {
           TextButton(
             onPressed: () => Navigator.of(context).push(
               MaterialPageRoute<void>(
-                builder: (_) => ColaScreen(temaId: tema.id),
+                builder: (_) =>
+                    ColaScreen(temas: <Tema>[tema], folhaDeUmTema: true),
               ),
             ),
             style: TextButton.styleFrom(foregroundColor: AppColors.roxoClaro),
@@ -123,7 +124,11 @@ class _TemaScreenState extends State<TemaScreen> {
                 subtitulo: 'vídeo com os pontos na tela, espelha na TV',
                 aoTocar: () => Navigator.of(context).push(
                   MaterialPageRoute<void>(
-                    builder: (_) => VideoScreen(temaId: tema.id),
+                    builder: (_) => VideoScreen(
+                      titulo: tema.titulo,
+                      video: tema.video!,
+                      tema: tema,
+                    ),
                   ),
                 ),
               ),

@@ -46,14 +46,31 @@ class ConteudoService {
     final List<Entrevista> entrevistasCarregadas = <Entrevista>[];
     for (final dynamic bruto
         in indice['entrevistas'] as List<dynamic>? ?? <dynamic>[]) {
-      final String arquivo =
-          (bruto as Map<String, dynamic>)['arquivo'] as String;
+      final Map<String, dynamic> entrada = bruto as Map<String, dynamic>;
+      final String arquivo = entrada['arquivo'] as String;
       final Map<String, dynamic> json =
           jsonDecode(
                 await rootBundle.loadString('assets/data/entrevistas/$arquivo'),
               )
               as Map<String, dynamic>;
-      entrevistasCarregadas.add(Entrevista.deJson(json));
+      final List<Tema> temasDeEngenharia = <Tema>[];
+      for (final dynamic nomeDoArquivo
+          in entrada['temas'] as List<dynamic>? ?? <dynamic>[]) {
+        final Map<String, dynamic> temaJson =
+            jsonDecode(
+                  await rootBundle.loadString(
+                    'assets/data/engenharia/$nomeDoArquivo',
+                  ),
+                )
+                as Map<String, dynamic>;
+        temasDeEngenharia.add(Tema.deJson(temaJson));
+      }
+      temasDeEngenharia.sort(
+        (Tema um, Tema outro) => um.numero.compareTo(outro.numero),
+      );
+      entrevistasCarregadas.add(
+        Entrevista.deJson(json).comTemas(temasDeEngenharia),
+      );
     }
 
     concursos = concursosCarregados;
@@ -61,10 +78,8 @@ class ConteudoService {
   }
 
   Tema? temaPorId(String id) {
-    for (final Concurso concurso in concursos) {
-      for (final Tema tema in concurso.temas) {
-        if (tema.id == id) return tema;
-      }
+    for (final Tema tema in todosOsTemas) {
+      if (tema.id == id) return tema;
     }
     return null;
   }
@@ -76,8 +91,10 @@ class ConteudoService {
     return null;
   }
 
-  List<Tema> get todosOsTemas =>
-      concursos.expand((Concurso concurso) => concurso.temas).toList();
+  List<Tema> get todosOsTemas => <Tema>[
+    ...concursos.expand((Concurso concurso) => concurso.temas),
+    ...entrevistas.expand((Entrevista entrevista) => entrevista.temas),
+  ];
 
   Caso? casoPorId(String id) {
     for (final Concurso concurso in concursos) {

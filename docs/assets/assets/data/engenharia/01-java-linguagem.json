@@ -1,0 +1,230 @@
+{
+  "id": "java-linguagem",
+  "numero": 1,
+  "titulo": "Java: a linguagem na entrevista",
+  "bloco": "engenharia",
+  "peso": 2,
+  "aula": "Cola 01 e caderno OOP",
+  "analogia": {
+    "titulo": "equals e hashCode são o RG e o CEP do objeto.",
+    "texto": "O **hashCode** diz em que gaveta o objeto foi guardado, o **equals** diz se é ele mesmo. Se dois objetos iguais devolvem gavetas diferentes, o HashMap guarda em uma e procura na outra, e o seu `contains` responde false para um objeto que está lá dentro. Por isso os dois se sobrescrevem juntos, sempre."
+  },
+  "cards": [
+    {
+      "id": "c1",
+      "tipo": "mecanismo",
+      "rotulo": "Os quatro pilares",
+      "titulo": "O que cada um quer dizer em uma linha",
+      "itens": [
+        "**Encapsulamento**: o estado interno não vaza, o acesso passa por método público controlado.",
+        "**Herança**: `extends` reaproveita comportamento, e cria acoplamento forte. Use com moderação.",
+        "**Polimorfismo**: mesmo contrato, comportamento diferente por tipo em tempo de execução.",
+        "**Abstração**: interface ou classe abstrata define o contrato, não a implementação.",
+        "A pergunta que vem junto é **herança ou composição**: herde quando é um, componha quando tem um."
+      ]
+    },
+    {
+      "id": "c2",
+      "tipo": "pegadinha",
+      "rotulo": "O contrato",
+      "titulo": "equals, hashCode e as regras que ninguém decora",
+      "itens": [
+        "Objetos **iguais por equals obrigatoriamente têm o mesmo hashCode**. O contrário não vale: mesmo hash não significa iguais, é colisão.",
+        "O equals tem que ser **reflexivo, simétrico, transitivo e consistente**, e `x.equals(null)` sempre false.",
+        "Quebrar isso não dá erro de compilação. Dá bug silencioso em `HashMap`, `HashSet` e `distinct()`.",
+        "**Nunca use campo mutável** no hashCode: se o campo muda depois de inserido, o objeto se perde na coleção.",
+        "`record` gera os dois por você, e é a resposta curta quando perguntarem como você evita esse bug."
+      ]
+    },
+    {
+      "id": "c3",
+      "tipo": "mecanismo",
+      "rotulo": "Imutabilidade",
+      "titulo": "String, pool e por que isso cai",
+      "itens": [
+        "**String é imutável**: toda operação devolve uma nova. Concatenar em laço cria lixo e vira O(n²), por isso `StringBuilder`.",
+        "`new String(\"a\") != \"a\"` por referência, e `equals` continua true. É a pegadinha clássica do `==` com objetos.",
+        "**Imutável é thread safe de graça**, e é esse o argumento a dar na entrevista, não a economia de memória do pool.",
+        "`record` e campos `final` são o caminho curto para objeto de valor imutável."
+      ]
+    },
+    {
+      "id": "c4",
+      "tipo": "mecanismo",
+      "rotulo": "Exceções",
+      "titulo": "Checked, unchecked e o que fazer com elas",
+      "itens": [
+        "**Checked** herda de `Exception` e o compilador obriga a tratar ou declarar. **Unchecked** herda de `RuntimeException`.",
+        "`Error` não é para tratar: `OutOfMemoryError` e `StackOverflowError` são falhas da máquina virtual.",
+        "O pecado de code review é o **catch vazio**. Ou trata, ou relança embrulhada com contexto.",
+        "`finally` roda sempre, e **try com recursos** fecha o recurso sozinho, que é a resposta esperada hoje.",
+        "Spring reverte transação em **unchecked** por padrão. Para reverter em checked, `@Transactional(rollbackFor = ...)`."
+      ]
+    },
+    {
+      "id": "c5",
+      "tipo": "numeros",
+      "rotulo": "Java moderno",
+      "titulo": "O que cada versão trouxe que vale citar",
+      "itens": [
+        "**8**: lambda, stream, `Optional`, interface com método default.",
+        "**11**: `var` em variável local, cliente HTTP novo, e é a versão de suporte longo que ainda roda em muito lugar.",
+        "**17**: `record`, `sealed`, switch com padrão, texto em bloco. É o patamar que a vaga costuma pedir.",
+        "**21**: **virtual threads**, que é a resposta nova para muita requisição esperando entrada e saída sem pool gigante.",
+        "Dizer a versão que você usa em produção vale mais do que listar recurso: você usa 21 no admin do OND."
+      ]
+    },
+    {
+      "id": "c6",
+      "tipo": "pegadinha",
+      "rotulo": "Genéricos",
+      "titulo": "Apagamento de tipo",
+      "itens": [
+        "Genérico existe **em tempo de compilação**. Em execução o tipo é apagado, então `List<String>` e `List<Integer>` são a mesma classe.",
+        "Daí sair que não dá para fazer `new T[]` nem `instanceof List<String>`.",
+        "`? extends T` é para ler, `? super T` é para escrever. O lembrete é **produtor extends, consumidor super**.",
+        "Pergunta comum: por que `List<Object>` não aceita `List<String>`. Porque genérico é invariante, senão daria para inserir um Integer na lista de String."
+      ]
+    },
+    {
+      "id": "c7",
+      "tipo": "mecanismo",
+      "rotulo": "Memória",
+      "titulo": "Pilha, heap e coleta de lixo",
+      "itens": [
+        "**Pilha** guarda quadro de método e referência. **Heap** guarda objeto. Vazamento em Java é referência viva que ninguém usa mais.",
+        "Coleta geracional: objeto nasce no **jovem**, sobrevive e vai para o **velho**. A maioria morre jovem.",
+        "**G1 é o padrão** desde o 9. ZGC e Shenandoah existem para pausa curta em heap grande.",
+        "`finalize` está morto. Para liberar recurso, try com recursos.",
+        "Causa real de vazamento que dá para contar: coleção estática que só cresce, e cache sem tempo de expiração."
+      ]
+    }
+  ],
+  "gatilhos": [
+    {
+      "enunciado": "\"Qual a diferença entre == e equals?\"",
+      "gatilho": "==",
+      "abre": "`==` compara **referência**, equals compara **conteúdo**, se a classe o implementar. Em tipo primitivo, `==` compara valor."
+    },
+    {
+      "enunciado": "\"O que é uma classe imutável e por que importa?\"",
+      "gatilho": "imutável",
+      "abre": "Estado não muda depois do construtor: campos finais, sem setter, cópia defensiva do que for mutável. Importa porque **é segura entre threads sem lock**."
+    },
+    {
+      "enunciado": "\"Interface ou classe abstrata?\"",
+      "gatilho": "abstrata",
+      "abre": "**Interface** quando é só contrato e a classe pode implementar várias. **Abstrata** quando há estado ou comportamento comum para herdar. Com método default a fronteira ficou menor, mas estado continua só na abstrata."
+    },
+    {
+      "enunciado": "\"Para que serve o Optional?\"",
+      "gatilho": "Optional",
+      "abre": "Para **retorno** que pode não existir, forçando o chamador a tratar. Não é para campo de entidade nem para parâmetro."
+    },
+    {
+      "enunciado": "\"O que o record resolve?\"",
+      "gatilho": "record",
+      "abre": "Classe de dados imutável sem repetição: construtor, acessores, equals, hashCode e toString gerados. É o objeto de valor da linguagem."
+    }
+  ],
+  "questoes": [
+    {
+      "id": "jl-q1",
+      "enunciado": "Uma classe sobrescreve equals mas não hashCode. O efeito prático é que",
+      "alternativas": [
+        "o código não compila.",
+        "dois objetos iguais por equals podem cair em posições diferentes de um HashMap, e a busca falha.",
+        "o equals passa a ser ignorado pelo compilador.",
+        "a classe não pode mais ser serializada.",
+        "o hashCode passa a ser calculado pelos mesmos campos do equals automaticamente."
+      ],
+      "correta": 1,
+      "explicacao": "**O contrato quebra em silêncio.** O HashMap escolhe o balde pelo hashCode, que continua sendo o da identidade, então objetos iguais vão para baldes diferentes e o `contains` devolve false.",
+      "card": "c2"
+    },
+    {
+      "id": "jl-q2",
+      "enunciado": "Sobre exceções em Java, é correto afirmar que",
+      "alternativas": [
+        "exceções checked herdam de RuntimeException.",
+        "o bloco finally deixa de executar quando há return dentro do try.",
+        "exceções unchecked não exigem tratamento nem declaração pelo compilador.",
+        "Error deve ser capturado e tratado pela aplicação.",
+        "try com recursos exige um bloco finally explícito para fechar o recurso."
+      ],
+      "correta": 2,
+      "explicacao": "**Unchecked é livre:** herda de `RuntimeException` e o compilador não cobra. O finally roda mesmo com return, e o try com recursos dispensa o finally.",
+      "card": "c4"
+    },
+    {
+      "id": "jl-q3",
+      "enunciado": "O apagamento de tipo (type erasure) dos genéricos implica que",
+      "alternativas": [
+        "o tipo genérico está disponível em tempo de execução por reflexão em qualquer caso.",
+        "List<String> e List<Integer> são classes distintas em tempo de execução.",
+        "não é possível criar um array de tipo genérico nem testar instanceof com o parâmetro de tipo.",
+        "genéricos só funcionam com tipos primitivos.",
+        "o compilador insere conversões explícitas no código-fonte do desenvolvedor."
+      ],
+      "correta": 2,
+      "explicacao": "**O tipo some na compilação.** Sobra `List` crua, por isso nada de `new T[]` nem `instanceof List<String>`.",
+      "card": "c6"
+    },
+    {
+      "id": "jl-q4",
+      "enunciado": "Em relação a String, assinale a alternativa correta.",
+      "alternativas": [
+        "String é mutável quando declarada sem final.",
+        "Concatenar String dentro de um laço é equivalente em custo a usar StringBuilder.",
+        "String é imutável, e concatenação em laço cria objetos intermediários, o que torna StringBuilder preferível.",
+        "O operador == compara o conteúdo de duas String.",
+        "O pool de String armazena todas as instâncias criadas com new."
+      ],
+      "correta": 2,
+      "explicacao": "**Imutável significa nova instância a cada operação.** Em laço isso vira custo quadrático; o `StringBuilder` existe para esse caso.",
+      "card": "c3"
+    },
+    {
+      "id": "jl-q5",
+      "enunciado": "Sobre coleta de lixo e memória na JVM, é correto afirmar que",
+      "alternativas": [
+        "chamar System.gc() garante a coleta imediata.",
+        "um vazamento de memória em Java ocorre quando há referência alcançável para objeto que não será mais usado.",
+        "objetos locais de método são alocados na pilha.",
+        "o método finalize é a forma recomendada de liberar recursos.",
+        "o coletor padrão desde o Java 9 é o Serial."
+      ],
+      "correta": 1,
+      "explicacao": "**Vazamento em Java é referência esquecida**, tipicamente coleção estática ou cache sem expiração. O objeto fica no heap, a referência fica na pilha, o finalize está depreciado e o padrão é o G1.",
+      "card": "c7"
+    },
+    {
+      "id": "jl-q6",
+      "enunciado": "A regra PECS (producer extends, consumer super) orienta que",
+      "alternativas": [
+        "use ? extends T quando a coleção fornece elementos e ? super T quando a coleção recebe elementos.",
+        "use ? super T para leitura e ? extends T para escrita.",
+        "genéricos sejam sempre declarados sem curinga.",
+        "o curinga só possa ser usado em métodos estáticos.",
+        "coleções genéricas sejam covariantes como arrays."
+      ],
+      "correta": 0,
+      "explicacao": "**Produtor fornece, consumidor recebe.** De um `? extends T` você lê com segurança; em um `? super T` você escreve com segurança.",
+      "card": "c6"
+    },
+    {
+      "id": "jl-q7",
+      "enunciado": "Sobre o record introduzido no Java 16, é correto afirmar que",
+      "alternativas": [
+        "gera automaticamente setters para seus componentes.",
+        "é uma classe imutável que gera construtor canônico, acessores, equals, hashCode e toString.",
+        "pode estender outra classe livremente.",
+        "substitui a necessidade de interfaces no modelo de domínio.",
+        "não pode implementar interfaces."
+      ],
+      "correta": 1,
+      "explicacao": "**Record é objeto de valor.** Não tem setter, não estende classe (já estende Record), e pode implementar interface.",
+      "card": "c5"
+    }
+  ]
+}

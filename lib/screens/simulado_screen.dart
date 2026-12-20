@@ -159,7 +159,7 @@ class _SimuladoScreenState extends State<SimuladoScreen> {
                 children: <Widget>[
                   Expanded(
                     child: Text(
-                      '${widget.titulo} · ${_atual + 1} de ${widget.itens.length}',
+                      '${widget.titulo}, ${_atual + 1} de ${widget.itens.length}',
                       style: const TextStyle(
                         fontSize: 14,
                         color: AppColors.textoFraco,
@@ -206,7 +206,7 @@ class _SimuladoScreenState extends State<SimuladoScreen> {
                 children: <Widget>[
                   if (widget.tipo != TipoDeSessao.tema) ...<Widget>[
                     Text(
-                      '${item.tema.titulo} · ${item.tema.ehGeral ? 'gerais, peso 1' : 'específicas, peso 2'}',
+                      '${item.tema.titulo}, ${item.tema.ehGeral ? 'gerais, peso 1' : 'específicas, peso 2'}',
                       style: const TextStyle(
                         fontSize: 13,
                         color: AppColors.textoFraco,

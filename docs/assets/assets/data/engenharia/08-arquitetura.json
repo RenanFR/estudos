@@ -1,0 +1,161 @@
+{
+  "id": "arquitetura-limpa",
+  "numero": 8,
+  "titulo": "Clean Architecture, DDD e hexagonal",
+  "bloco": "engenharia",
+  "peso": 2,
+  "aula": "Cadernos Clean Architecture, DDD e Ubiquitous Language",
+  "analogia": {
+    "titulo": "A pizzaria: a receita não muda porque trocou o garçom.",
+    "texto": "A analogia é sua, do caderno. **A regra de negócio é a receita e o modo de preparo.** A interface é o garçom ou o site, e pode mudar sem mexer na receita. O banco é onde você anota o pedido, do bloco de notas ao sistema. O forno industrial e o iFood são frameworks externos. A regra das dependências cai daí sozinha: **tudo aponta para dentro, nunca o contrário**."
+  },
+  "cards": [
+    {
+      "id": "c1",
+      "tipo": "mecanismo",
+      "rotulo": "Clean Architecture",
+      "titulo": "Os cinco princípios do seu caderno",
+      "itens": [
+        "**Separação de camadas**: negócio, casos de uso, interface e infraestrutura.",
+        "**Regra das dependências**: as dependências apontam para dentro. O de fora conhece o de dentro, nunca o inverso.",
+        "**Inversão de dependências**: a camada de dentro define a interface que a de fora implementa. O exemplo do caderno é o enviador de e-mail.",
+        "**Independência de framework**: o núcleo funciona sem Spring, sem Android, sem Retrofit.",
+        "**Testabilidade**: é consequência dos quatro anteriores, não um princípio solto."
+      ]
+    },
+    {
+      "id": "c2",
+      "tipo": "mecanismo",
+      "rotulo": "Hexagonal",
+      "titulo": "Domínio, portas e adaptadores",
+      "itens": [
+        "**Domínio** no centro: entidade, objeto de valor, serviço de domínio e invariante.",
+        "**Aplicação**: caso de uso, limite de transação e orquestração.",
+        "**Portas**: interfaces de que a aplicação precisa, de entrada e de saída.",
+        "**Adaptadores**: implementações das portas para HTTP, banco, fila.",
+        "O objetivo declarado no seu caderno: trocar entrada e saída sem tocar no núcleo, e testar sem subir infraestrutura."
+      ]
+    },
+    {
+      "id": "c3",
+      "tipo": "mecanismo",
+      "rotulo": "DDD",
+      "titulo": "Os blocos que caem na entrevista",
+      "itens": [
+        "**Linguagem ubíqua**: os mesmos termos no código, no teste e na conversa com o especialista.",
+        "**Contexto delimitado**: o mesmo nome significa coisas diferentes em contextos diferentes, e modelo não se compartilha entre eles.",
+        "**Entidade e objeto de valor**: identidade contra valor imutável.",
+        "**Agregado e raiz**: fronteira de consistência, e a alteração entra sempre pela raiz.",
+        "**Camada anticorrupção**: protege o seu modelo do modelo alheio.",
+        "O caderno é explícito sobre quando usar: domínio complexo e de vida longa. **Não para CRUD simples.**"
+      ]
+    },
+    {
+      "id": "c4",
+      "tipo": "pegadinha",
+      "rotulo": "Honestidade",
+      "titulo": "O que não dizer",
+      "itens": [
+        "Não chame camada de pacote: três pastas chamadas controller, service e repository não são arquitetura limpa.",
+        "Se o seu serviço importa anotação do Spring no núcleo, o núcleo não é independente. Diga isso em vez de fingir.",
+        "Agregado grande demais vira trava de concorrência; pequeno demais espalha a regra.",
+        "**Microsserviço não é contexto delimitado**: o contexto é de modelo, não de implantação.",
+        "Adotar DDD inteiro em time de uma pessoa é custo, e reconhecer isso pesa a favor."
+      ]
+    }
+  ],
+  "gatilhos": [
+    {
+      "enunciado": "\"O que é a regra das dependências?\"",
+      "gatilho": "regra das dependências",
+      "abre": "O código de fora depende do de dentro, nunca o contrário. Banco e framework são detalhes que a camada de negócio não conhece."
+    },
+    {
+      "enunciado": "\"Quando DDD não compensa?\"",
+      "gatilho": "não compensa",
+      "abre": "CRUD simples, domínio raso ou sistema de vida curta. O custo da linguagem e dos agregados só se paga em domínio complexo e duradouro."
+    },
+    {
+      "enunciado": "\"Entidade ou objeto de valor?\"",
+      "gatilho": "objeto de valor",
+      "abre": "Se importa quem é, mesmo mudando os atributos, é entidade. Se importa só o valor, é objeto de valor e deve ser imutável."
+    },
+    {
+      "enunciado": "\"Para que serve a camada anticorrupção?\"",
+      "gatilho": "anticorrupção",
+      "abre": "Para o modelo de um sistema externo não invadir o seu. Traduz na borda e mantém o domínio falando a sua língua."
+    }
+  ],
+  "questoes": [
+    {
+      "id": "ar-q1",
+      "enunciado": "Na arquitetura limpa, a regra das dependências estabelece que",
+      "alternativas": [
+        "as camadas internas podem depender das externas desde que por interface.",
+        "as dependências apontam das camadas externas para as internas, e nunca o contrário.",
+        "a camada de domínio deve conhecer o framework de persistência.",
+        "a interface de usuário deve ser independente da camada de casos de uso.",
+        "todas as camadas podem depender umas das outras livremente."
+      ],
+      "correta": 1,
+      "explicacao": "**Tudo aponta para dentro.** Para a camada interna chamar a externa, ela define a interface e a externa implementa.",
+      "card": "c1"
+    },
+    {
+      "id": "ar-q2",
+      "enunciado": "Em DDD, a fronteira de consistência dentro da qual as invariantes são garantidas é",
+      "alternativas": [
+        "o contexto delimitado.",
+        "o agregado.",
+        "o repositório.",
+        "o serviço de domínio.",
+        "o objeto de valor."
+      ],
+      "correta": 1,
+      "explicacao": "**Agregado é fronteira de consistência**, e as alterações passam pela raiz. O contexto delimitado é a fronteira de significado.",
+      "card": "c3"
+    },
+    {
+      "id": "ar-q3",
+      "enunciado": "Na arquitetura hexagonal, as portas correspondem a",
+      "alternativas": [
+        "implementações concretas de acesso a banco e filas.",
+        "interfaces que a aplicação define para entrada e saída, implementadas por adaptadores.",
+        "endpoints HTTP expostos pela aplicação.",
+        "pacotes de infraestrutura compartilhados.",
+        "eventos publicados pelo domínio."
+      ],
+      "correta": 1,
+      "explicacao": "**Porta é contrato, adaptador é implementação.** HTTP, banco e fila entram como adaptadores.",
+      "card": "c2"
+    },
+    {
+      "id": "ar-q4",
+      "enunciado": "A linguagem ubíqua em DDD tem como propósito",
+      "alternativas": [
+        "padronizar o idioma de comentários do código.",
+        "garantir que os mesmos termos sejam usados no código, nos testes e nas conversas com os especialistas do negócio.",
+        "traduzir os nomes de tabelas para inglês.",
+        "definir o padrão de nomenclatura de endpoints REST.",
+        "substituir a documentação de arquitetura."
+      ],
+      "correta": 1,
+      "explicacao": "**Um vocabulário só.** Quando o código chama de uma coisa e a área de negócio de outra, a tradução vira defeito.",
+      "card": "c3"
+    },
+    {
+      "id": "ar-q5",
+      "enunciado": "Assinale a afirmação correta sobre contexto delimitado.",
+      "alternativas": [
+        "Corresponde sempre a um microsserviço implantado separadamente.",
+        "Define uma fronteira de significado, dentro da qual um termo tem um sentido único, e modelos não são compartilhados entre contextos.",
+        "É sinônimo de módulo Maven.",
+        "Exige banco de dados distinto por contexto.",
+        "É um padrão de criação de objetos."
+      ],
+      "correta": 1,
+      "explicacao": "**Fronteira de modelo, não de implantação.** Dois contextos podem viver no mesmo processo, e um microsserviço pode conter mais de um contexto, embora não seja o ideal.",
+      "card": "c4"
+    }
+  ]
+}

@@ -1,0 +1,201 @@
+{
+  "id": "system-design",
+  "numero": 13,
+  "titulo": "System design: o roteiro da resposta",
+  "bloco": "engenharia",
+  "peso": 2,
+  "aula": "Caderno Systems design e cola 07",
+  "analogia": {
+    "titulo": "Não comece a desenhar antes de clarificar o requisito.",
+    "texto": "A sua cola marca isso com aviso, e é o erro número um: **quem mergulha no desenho sem perguntar fica preso no meio**. O entrevistador está avaliando a ordem do seu pensamento, não o diagrama. Vale mais gastar três minutos perguntando quem usa, quantos são e o que é obrigatório do que meia hora desenhando a coisa errada."
+  },
+  "cards": [
+    {
+      "id": "c1",
+      "tipo": "mecanismo",
+      "rotulo": "O roteiro",
+      "titulo": "Os seis passos do seu caderno",
+      "itens": [
+        "**Clarificar requisitos**: casos de uso principais, otimiza leitura ou escrita, escala, latência, confiabilidade. E repetir em voz alta o que entendeu.",
+        "**Definir a API e o modelo de dados**: três a cinco rotas e as entidades. O contrato vem antes da arquitetura.",
+        "**Desenho de alto nível**: cliente, borda, serviço, cache, banco, fila, armazenamento de objeto.",
+        "**Mergulho em duas ou três partes críticas**: cache, atualização em tempo real, consistência.",
+        "**Requisitos não funcionais e trocas**: escala, confiabilidade, custo.",
+        "**Fechamento**: repetir a decisão principal e o que você faria diferente com mais tempo."
+      ]
+    },
+    {
+      "id": "c2",
+      "tipo": "numeros",
+      "rotulo": "Conta de guardanapo",
+      "titulo": "Os números que você já tem anotados",
+      "itens": [
+        "**1 milhão de usuários com 10 ações por dia dá cerca de 115 requisições por segundo.** A conta é usuários vezes ações divididos por 86.400.",
+        "**Mil requisições por segundo já é carga alta** para a maioria dos sistemas.",
+        "Texto de uma publicação cerca de 1 KB, foto cerca de 1 MB, linha de banco cerca de 100 bytes.",
+        "**10 milhões de linhas por volta de 1 GB.**",
+        "Diga a conta em voz alta e arredonde: o avaliador quer a ordem de grandeza, não a precisão."
+      ]
+    },
+    {
+      "id": "c3",
+      "tipo": "mecanismo",
+      "rotulo": "Componentes",
+      "titulo": "Quando usar cada um",
+      "itens": [
+        "**Cache** para dado lido com frequência que tolera leve atraso: sessão, perfil, contagem.",
+        "**CDN** para ativo estático, aproximando do usuário.",
+        "**Fila** para desacoplar, absorver pico e tirar trabalho pesado do caminho da requisição.",
+        "**Réplica de leitura** para consulta pesada sem afetar a escrita.",
+        "**Busca** para texto livre e filtro facetado, nunca como fonte da verdade.",
+        "**Armazenamento de objeto** para binário grande, guardando no banco apenas a URL."
+      ]
+    },
+    {
+      "id": "c4",
+      "tipo": "mecanismo",
+      "rotulo": "Trocas",
+      "titulo": "As quatro que você cita antes de perguntarem",
+      "itens": [
+        "**Relacional ou NoSQL**: consistência forte e consulta flexível contra escala automática por chave conhecida.",
+        "**Síncrono ou assíncrono**: simples e consistente contra desacoplado e resiliente.",
+        "**Monólito ou microsserviços**: simples de operar contra escala independente, que só compensa com time grande.",
+        "**Cache curto ou longo**: dado fresco com mais buscas na origem contra dado velho com mais acerto. Você usa 12 horas para aeroporto, que quase não muda.",
+        "Citar a troca antes de ser perguntado é o que separa quem já operou de quem leu."
+      ]
+    },
+    {
+      "id": "c5",
+      "tipo": "mecanismo",
+      "rotulo": "O seu exemplo",
+      "titulo": "O OND como resposta pronta",
+      "itens": [
+        "Cliente, balanceador com encerramento de TLS, serviço em contêiner, banco relacional gerenciado, cache, armazenamento de objeto e fila.",
+        "**Fila porque o modelo de linguagem leva de 30 a 60 segundos**, e isso não pode segurar a requisição HTTP.",
+        "**Eventos enviados pelo servidor** entregam a primeira versão do roteiro assim que fica pronta.",
+        "**Firestore como repositório secundário** para leitura rápida e uso fora de rede no celular, com o relacional como fonte da verdade.",
+        "**Interface otimista na edição**: o aplicativo já tem a versão mais nova, edita local, manda o conteúdo e o servidor valida e responde rápido, atualizando o resto em segundo plano.",
+        "Tudo isso está no seu caderno de desenho mobile, com as suas palavras. É a sua melhor resposta de desenho de sistema porque está no ar."
+      ]
+    },
+    {
+      "id": "c6",
+      "tipo": "mecanismo",
+      "rotulo": "Clássicos",
+      "titulo": "Os dois que mais caem",
+      "itens": [
+        "**Encurtador de URL**: POST devolve código, GET redireciona com 302. Código em base 62 do identificador, cache dos populares, leitura dominante com réplica e borda.",
+        "**Limitador de taxa**: balde de fichas ou janela deslizante, no gateway ou no serviço, contador com expiração em Redis por usuário e janela, devolvendo 429 com Retry-After.",
+        "Feed, bate-papo e notificação caem depois, e o padrão é sempre o mesmo: leque na escrita ou na leitura, e a escolha depende de quem tem mais seguidores."
+      ]
+    }
+  ],
+  "gatilhos": [
+    {
+      "enunciado": "\"Projete o serviço por trás do assistente para milhões de usuários.\"",
+      "gatilho": "milhões",
+      "abre": "Clarifique primeiro: leitura ou escrita dominante, latência aceitável, o que é obrigatório. Depois API, modelo, desenho, e só então mergulho em cache e geração assíncrona."
+    },
+    {
+      "enunciado": "\"Quantas requisições por segundo isso dá?\"",
+      "gatilho": "por segundo",
+      "abre": "Usuários ativos vezes ações por dia dividido por 86.400. Um milhão com dez ações dá cerca de 115 por segundo."
+    },
+    {
+      "enunciado": "\"Como você entrega resultado que demora um minuto?\"",
+      "gatilho": "demora",
+      "abre": "Aceita e devolve identificador, processa em fila e avisa por eventos do servidor ou notificação. Nunca segurando a requisição."
+    },
+    {
+      "enunciado": "\"Onde você colocaria cache nesse desenho?\"",
+      "gatilho": "cache",
+      "abre": "Três camadas: borda para estático, aplicação para dado quente com tempo de expiração por domínio, e cliente para o que já foi baixado. Diga também como invalida."
+    }
+  ],
+  "questoes": [
+    {
+      "id": "sd-q1",
+      "enunciado": "O primeiro passo recomendado em uma entrevista de desenho de sistema é",
+      "alternativas": [
+        "desenhar imediatamente o diagrama de alto nível.",
+        "clarificar requisitos, usuários, escala e o que é obrigatório.",
+        "escolher o banco de dados.",
+        "estimar o custo mensal da infraestrutura.",
+        "definir a linguagem de programação."
+      ],
+      "correta": 1,
+      "explicacao": "**Pergunta antes de desenhar.** Quem mergulha no diagrama sem clarificar trava no meio.",
+      "card": "c1"
+    },
+    {
+      "id": "sd-q2",
+      "enunciado": "Um sistema com 1 milhão de usuários ativos, cada um realizando 10 ações por dia, gera aproximadamente",
+      "alternativas": [
+        "12 requisições por segundo.",
+        "115 requisições por segundo.",
+        "1.000 requisições por segundo.",
+        "10.000 requisições por segundo.",
+        "115.000 requisições por segundo."
+      ],
+      "correta": 1,
+      "explicacao": "**10 milhões divididos por 86.400** dá cerca de 115 por segundo. Pico costuma ser duas a três vezes a média.",
+      "card": "c2"
+    },
+    {
+      "id": "sd-q3",
+      "enunciado": "Para uma operação que leva de 30 a 60 segundos, o desenho adequado é",
+      "alternativas": [
+        "processar de forma síncrona e aumentar o tempo limite do cliente.",
+        "aceitar a requisição, devolver um identificador, processar de forma assíncrona e notificar o cliente quando concluir.",
+        "replicar o banco para acelerar a operação.",
+        "aumentar o número de réplicas do serviço.",
+        "manter a conexão aberta com repetidas tentativas."
+      ],
+      "correta": 1,
+      "explicacao": "**Trabalho longo sai do caminho da requisição.** É o desenho do OND: fila, e entrega pelo canal de eventos quando fica pronto.",
+      "card": "c5"
+    },
+    {
+      "id": "sd-q4",
+      "enunciado": "Em um encurtador de URL, a característica dominante do tráfego e a decisão correspondente são",
+      "alternativas": [
+        "escrita dominante, exigindo particionamento imediato.",
+        "leitura dominante, favorecendo cache dos códigos populares e réplicas de leitura.",
+        "equilíbrio entre leitura e escrita, dispensando cache.",
+        "leitura dominante, exigindo consistência forte em todas as leituras.",
+        "escrita dominante, exigindo banco de grafos."
+      ],
+      "correta": 1,
+      "explicacao": "**Cria uma vez, lê milhares.** Cache e borda resolvem a maior parte antes de chegar ao banco.",
+      "card": "c6"
+    },
+    {
+      "id": "sd-q5",
+      "enunciado": "A implementação usual de um limitador de taxa distribuído utiliza",
+      "alternativas": [
+        "contador em memória local de cada instância.",
+        "contador em armazenamento compartilhado, como Redis, com chave por usuário e janela de tempo, respondendo 429 ao exceder o limite.",
+        "bloqueio por endereço IP no banco relacional.",
+        "fila de mensagens com prioridade.",
+        "verificação no banco a cada requisição, sem cache."
+      ],
+      "correta": 1,
+      "explicacao": "**Contador local não funciona com várias instâncias.** Cada uma contaria a sua parte e o limite real seria o múltiplo.",
+      "card": "c6"
+    },
+    {
+      "id": "sd-q6",
+      "enunciado": "Ao optar por interface otimista na edição de dados, o sistema",
+      "alternativas": [
+        "bloqueia a interface até a confirmação do servidor.",
+        "atualiza a interface imediatamente e trata a confirmação e a eventual divergência em segundo plano.",
+        "elimina a necessidade de validação no servidor.",
+        "garante consistência forte entre cliente e servidor.",
+        "exige transação distribuída entre cliente e servidor."
+      ],
+      "correta": 1,
+      "explicacao": "**Velocidade percebida.** O servidor continua validando, e o cliente precisa saber reconciliar quando a validação recusa.",
+      "card": "c5"
+    }
+  ]
+}

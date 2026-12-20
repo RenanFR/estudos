@@ -44,7 +44,26 @@
   "entrevistas": [
     {
       "id": "xteam-mfp",
-      "arquivo": "xteam-mfp.json"
+      "arquivo": "xteam-mfp.json",
+      "temas": [
+        "01-java-linguagem.json",
+        "02-java-colecoes.json",
+        "03-java-streams.json",
+        "04-java-concorrencia.json",
+        "05-spring.json",
+        "06-solid.json",
+        "07-padroes.json",
+        "08-arquitetura.json",
+        "09-apis.json",
+        "10-mensageria.json",
+        "11-microsservicos.json",
+        "12-bancos.json",
+        "13-system-design.json",
+        "14-escala.json",
+        "15-nuvem-devops.json",
+        "16-algoritmos.json",
+        "17-observabilidade.json"
+      ]
     }
   ]
 }

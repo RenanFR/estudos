@@ -111,6 +111,9 @@ def inicios(aula, duracao):
     total = len(roteiro)
     tempos = []
     for slide in aula["slides"]:
+        if slide.get("segundos") is not None:
+            tempos.append(float(slide["segundos"]))
+            continue
         marca = slide.get("marca")
         if marca is None:
             tempos.append(0.0)

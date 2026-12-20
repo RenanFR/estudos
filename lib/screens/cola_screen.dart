@@ -1,32 +1,24 @@
 import 'package:flutter/material.dart';
 import 'package:flutter_svg/flutter_svg.dart';
-import 'package:provider/provider.dart';
 
 import '../models/conteudo.dart';
-import '../services/conteudo_service.dart';
 import '../theme/app_colors.dart';
 import '../widgets/texto_marcado.dart';
 import 'tema_screen.dart';
 
 class ColaScreen extends StatelessWidget {
-  const ColaScreen({super.key, this.concursoId, this.temaId});
+  const ColaScreen({
+    super.key,
+    required this.temas,
+    this.folhaDeUmTema = false,
+  });
 
-  final String? concursoId;
-  final String? temaId;
+  final List<Tema> temas;
+  final bool folhaDeUmTema;
 
   @override
   Widget build(BuildContext context) {
-    final ConteudoService conteudo = context.read<ConteudoService>();
-    final Concurso concurso = conteudo.concursos.firstWhere(
-      (Concurso candidato) => temaId == null
-          ? candidato.id == concursoId
-          : candidato.temas.any((Tema tema) => tema.id == temaId),
-      orElse: () => conteudo.concursos.first,
-    );
-    final List<Tema> temas = temaId == null
-        ? concurso.temas
-        : concurso.temas.where((Tema tema) => tema.id == temaId).toList();
-    final bool folhaInteira = temaId == null;
+    final bool folhaInteira = !folhaDeUmTema;
 
     return Scaffold(
       appBar: AppBar(
