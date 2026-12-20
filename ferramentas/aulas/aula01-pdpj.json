@@ -1,0 +1,119 @@
+{
+  "cabecalho": "Aula 01, PDPJ e Resolução 335",
+  "roteiro": "/Users/renanrodrigues/Documents/Carreira/Estudo-TRF3/aulas/Aula01_v2_roteiro.txt",
+  "audio": "/Users/renanrodrigues/Documents/Carreira/Estudo-TRF3/aulas/Aula01_v2_TRF3_e_PDPJ_tom_informal.mp3",
+  "saida": "/Users/renanrodrigues/Documents/Carreira/Estudo-TRF3/aulas/Aula01_PDPJ.mp4",
+  "slides": [
+    {
+      "capa": true,
+      "titulo": "PDPJ e a Resolução 335",
+      "nota": "Conhecimentos específicos, peso 2. Dezoito minutos."
+    },
+    {
+      "marca": "Então, primeiro: o que é um TRF.",
+      "rotulo": "Onde você vai trabalhar",
+      "titulo": "TRF é a segunda instância da Justiça Federal",
+      "linhas": [
+        "O país é fatiado em **seis regiões**, e a terceira cobre **São Paulo e Mato Grosso do Sul**",
+        "Justiça Federal julga tudo em que o governo federal é parte",
+        "O **CNJ administra e fiscaliza**, não julga, e é quem assina as resoluções"
+      ]
+    },
+    {
+      "marca": "A ementa da resolução já é questão de prova.",
+      "rotulo": "Resolução CNJ 335/2020",
+      "titulo": "A ementa tem três partes",
+      "linhas": [
+        "Institui **política pública** de governança do processo judicial eletrônico",
+        "Integra os tribunais com a criação da **PDPJ Brasil**",
+        "Mantém o **PJe como prioritário**, e prioritário não é único nem obrigatório"
+      ]
+    },
+    {
+      "marca": "Artigo segundo, os quatro objetivos da plataforma.",
+      "rotulo": "Artigo 2º",
+      "titulo": "Os quatro objetivos da plataforma",
+      "linhas": [
+        "Integrar e consolidar os sistemas do Judiciário num ambiente unificado",
+        "Implantar o **desenvolvimento comunitário**, em que todo tribunal contribui",
+        "Estabelecer padrões de desenvolvimento, arquitetura, experiência do usuário e operação",
+        "Plataforma única para aplicações, microsserviços e modelos de IA, em nuvem"
+      ]
+    },
+    {
+      "marca": "Artigo quarto, o coração técnico.",
+      "rotulo": "Artigo 4º",
+      "titulo": "Dezenove conceitos viraram norma jurídica",
+      "linhas": [
+        "**Baixo acoplamento**, **alta coesão**, modularização e microsserviços",
+        "Nuvem, autenticação uniformizada, interoperabilidade, portabilidade e mobilidade",
+        "Acessibilidade, usabilidade, segurança, adequação a IA e adequação à LGPD",
+        "**Utilização preferencial** de código aberto. Preferencial, não obrigatória"
+      ]
+    },
+    {
+      "marca": "Artigo quinto, o mais cobrado da resolução inteira",
+      "rotulo": "Artigo 5º",
+      "titulo": "O único artigo com dente",
+      "linhas": [
+        "Proibida a contratação de sistema privado que cause **dependência tecnológica**",
+        "A expressão de ouro: **mesmo de forma não onerosa**. Nem de graça, nem doado",
+        "Punição: **improbidade do ordenador de despesas**, com comunicação ao Tribunal de Contas",
+        "E apuração disciplinar dos gestores de TI e da administração do tribunal"
+      ]
+    },
+    {
+      "marca": "Artigo décimo quarto, a nuvem.",
+      "rotulo": "Artigos 14 e 15",
+      "titulo": "Nuvem com cinco condições",
+      "linhas": [
+        "**Datacenter em território nacional**, a condição que mais cai",
+        "Cumprimento da LGPD e requisitos de disponibilidade, escalabilidade, redundância e criptografia",
+        "Medição individualizada por cliente e conformidade com as normas da Presidência do CNJ",
+        "Artigo 15: o **PJe capitaneia** e o custo é **rateado por volumetria**"
+      ]
+    },
+    {
+      "marca": "O artigo quarto dela institui a Rede de Governança",
+      "rotulo": "Portaria 252",
+      "titulo": "A Rede de Governança, cinco integrantes",
+      "linhas": [
+        "Comissão Permanente de Tecnologia da Informação e Infraestrutura do CNJ",
+        "Comitê Gestor Nacional, Comitês Gestores dos Tribunais, Gerência Executiva e Grupos de Trabalho",
+        "Quem **coordena a rede** é a Comissão Permanente de TI e Infraestrutura"
+      ]
+    },
+    {
+      "marca": "O Comitê Gestor Nacional. Quem senta lá",
+      "rotulo": "Composição",
+      "titulo": "Quem senta no Comitê Gestor Nacional",
+      "linhas": [
+        "Presidido por um **Conselheiro do CNJ**, com dois juízes auxiliares como gerentes executivos",
+        "Representantes da Justiça Estadual, Federal, Militar, do Trabalho e Eleitoral",
+        "Um representante da Procuradoria-Geral da República, indicado pelo CNMP",
+        "E um representante indicado pelo **Conselho Federal da OAB**"
+      ]
+    },
+    {
+      "marca": "Duas portarias que faltam",
+      "rotulo": "As outras duas portarias",
+      "titulo": "252 governa, 253 codifica, 131 revisa",
+      "linhas": [
+        "**253**: diretrizes técnicas para desenvolver módulos e serviços na plataforma",
+        "**131**: institui o **Grupo Revisor de Código-Fonte** da plataforma e do PJe",
+        "O pull request precisou de um ato normativo da Presidência do CNJ"
+      ]
+    },
+    {
+      "marca": "Fechando, o que levar dessa caminhada.",
+      "rotulo": "O que levar",
+      "titulo": "Os pontos que pagam",
+      "linhas": [
+        "PJe **prioritário**, nunca obrigatório",
+        "Artigo 4º: dezenove conceitos, com código aberto **preferencial**",
+        "Artigo 5º: dependência tecnológica proibida, **mesmo de graça**",
+        "Artigo 14: datacenter no Brasil. Artigo 15: rateio por **volumetria**"
+      ]
+    }
+  ]
+}

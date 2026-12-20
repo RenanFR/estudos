@@ -1,0 +1,144 @@
+{
+  "cabecalho": "Aula 09, gestão de riscos",
+  "roteiro": "/Users/renanrodrigues/Documents/Carreira/Estudo-TRF3/aulas/Aula09_roteiro.txt",
+  "audio": "/Users/renanrodrigues/Documents/Carreira/Estudo-TRF3/aulas/Aula09_Gestao_de_Riscos_ISO_31000_27005_NIST.mp3",
+  "saida": "/Users/renanrodrigues/Documents/Carreira/Estudo-TRF3/aulas/Aula09_Riscos.mp4",
+  "slides": [
+    {
+      "capa": true,
+      "titulo": "ISO 31000, 27005 e NIST 800-30",
+      "nota": "Conhecimentos específicos, peso 2."
+    },
+    {
+      "marca": "Pela ISO trinta e um mil, risco é o efeito da incerteza nos objetivos.",
+      "rotulo": "Definição",
+      "titulo": "Efeito da incerteza nos objetivos",
+      "linhas": [
+        "**Objetivos**: risco não existe em abstrato, existe contra algo que se quer alcançar",
+        "**Incerteza**: com certeza não é risco, é problema",
+        "**Efeito**: não está escrito dano. O desvio pode ser **positivo ou negativo**",
+        "Se a questão disser que risco é sempre negativo, está errada"
+      ]
+    },
+    {
+      "marca": "E aqui está a melhor observação desta aula",
+      "rotulo": "Para o estudo de caso",
+      "titulo": "Ganho zero, perda ilimitada",
+      "linhas": [
+        "Projeto arriscado que dá certo: nada acontece com o gestor",
+        "Projeto que dá errado: processo, Tribunal de Contas, representação",
+        "A estratégia racional vira nunca assumir risco nenhum",
+        "A **assimetria entre punição e recompensa** explica o conservadorismo"
+      ]
+    },
+    {
+      "marca": "Princípios, Estrutura e Processo.",
+      "rotulo": "ISO 31000:2018",
+      "titulo": "Três partes, em ordem de dependência",
+      "linhas": [
+        "**Princípios** dizem por que e com que qualidade",
+        "**Estrutura** diz quem sustenta aquilo dentro da casa",
+        "**Processo** diz como se faz, passo a passo",
+        "Na estrutura, no centro está a **liderança e o comprometimento**"
+      ]
+    },
+    {
+      "marca": "Os oito princípios.",
+      "rotulo": "Os oito princípios",
+      "titulo": "Em volta da criação e proteção de valor",
+      "linhas": [
+        "Integrada, estruturada e abrangente, personalizada, inclusiva",
+        "Dinâmica, **melhor informação disponível**, **fatores humanos e culturais**, melhoria contínua",
+        "A melhor informação admite que se decide com dado incompleto",
+        "Fatores humanos reconhecem que percepção de risco não é objetiva"
+      ]
+    },
+    {
+      "marca": "E o Processo, que é a parte que mais cai.",
+      "rotulo": "O processo",
+      "titulo": "Seis elementos, e dois são transversais",
+      "linhas": [
+        "Comunicação e consulta. Escopo, contexto e critérios",
+        "**Processo de avaliação de riscos**. Tratamento. Monitoramento. Registro e relato",
+        "Comunicação e monitoramento acontecem **durante todo o processo**",
+        "Dentro da avaliação: **identificar, analisar, avaliar**, nessa ordem"
+      ]
+    },
+    {
+      "marca": "As sete: evitar o risco",
+      "rotulo": "Tratamento",
+      "titulo": "Sete opções, quatro verbos clássicos",
+      "linhas": [
+        "**Evitar** elimina a atividade. É o único em que o risco vai a zero",
+        "**Mitigar** mantém a atividade e age na probabilidade ou no impacto",
+        "**Transferir** passa a consequência, por seguro ou contrato",
+        "**Aceitar** mantém tudo, mas exige **decisão informada e registrada**"
+      ]
+    },
+    {
+      "marca": "E agora o ponto fino que separa o candidato bom",
+      "rotulo": "Aceitação",
+      "titulo": "Ou trata, ou aceita por escrito",
+      "linhas": [
+        "A norma diz **reter o risco por decisão informada**",
+        "Risco esquecido não é risco aceito",
+        "Aceitação documentada protege o gestor, porque demonstra decisão fundamentada",
+        "Nunca deixe o risco sem dono"
+      ]
+    },
+    {
+      "marca": "Risco inerente é o risco antes de qualquer controle.",
+      "rotulo": "Quatro conceitos",
+      "titulo": "Inerente, residual, apetite e tolerância",
+      "linhas": [
+        "**Inerente** é antes dos controles. **Residual** é o que sobra depois",
+        "**Apetite** é quanto a casa aceita assumir em busca de valor",
+        "**Tolerância** é a variação aceitável em torno disso",
+        "A **matriz de risco** é visual e fraca: trata estimativa grosseira como número"
+      ]
+    },
+    {
+      "marca": "Primeiro, situe a família, porque a banca cobra quem faz o quê.",
+      "rotulo": "ISO 27005",
+      "titulo": "Quem faz o quê na família 27000",
+      "linhas": [
+        "**27001 certifica**, é a norma de requisitos do SGSI",
+        "**27002 lista controles**",
+        "**27005 trata de risco** de segurança da informação",
+        "A edição de 2022 é recente, e por isso é pergunta provável"
+      ]
+    },
+    {
+      "marca": "A frase é esta: uma ameaça explora uma vulnerabilidade de um ativo",
+      "rotulo": "A cadeia",
+      "titulo": "Ameaça, vulnerabilidade, ativo, impacto",
+      "linhas": [
+        "A **ameaça** é o cara. A **vulnerabilidade** é a porta aberta",
+        "O **ativo** é o que está lá dentro. O **impacto** é o estrago",
+        "**Vulnerabilidade sozinha não é risco**, e ameaça sozinha também não",
+        "Risco exige o encontro dos dois"
+      ]
+    },
+    {
+      "marca": "A SP oitocentos e trinta, revisão um, de dois mil e doze",
+      "rotulo": "NIST SP 800-30",
+      "titulo": "Quatro passos",
+      "linhas": [
+        "**Preparar** a avaliação. **Conduzir** a avaliação",
+        "**Comunicar** os resultados. **Manter** a avaliação",
+        "A maioria das avaliações do mundo morre nos dois últimos"
+      ]
+    },
+    {
+      "marca": "Fechando, o que levar dessa caminhada.",
+      "rotulo": "O que levar",
+      "titulo": "Os pontos que pagam",
+      "linhas": [
+        "Risco é **efeito da incerteza**, e pode ser positivo",
+        "Princípios, estrutura e processo. Identificar, analisar, avaliar",
+        "Evitar zera, mitigar reduz, transferir passa, aceitar registra",
+        "Ameaça explora vulnerabilidade de um ativo, causando impacto"
+      ]
+    }
+  ]
+}

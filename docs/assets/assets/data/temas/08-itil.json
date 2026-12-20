@@ -301,5 +301,76 @@
       "card": "c2"
     }
   ],
-  "diagrama": "itil.svg"
+  "diagrama": "itil.svg",
+  "video": {
+    "url": "https://firebasestorage.googleapis.com/v0/b/agama-tec.appspot.com/o/estudos%2Ftrf3%2Faulas%2Faula07-itil.mp4?alt=media&token=4cffa9ff-6de6-4b9e-b2d1-b897faeb3833",
+    "poster": "https://firebasestorage.googleapis.com/v0/b/agama-tec.appspot.com/o/estudos%2Ftrf3%2Faulas%2Faula07-itil.jpg?alt=media&token=4cffa9ff-6de6-4b9e-b2d1-b897faeb3833",
+    "duracao": "35 min",
+    "capitulos": [
+      {
+        "titulo": "ITIL 4 e o Sistema de Valor de Serviço",
+        "t": 0
+      },
+      {
+        "titulo": "Nasceu no governo britânico",
+        "t": 155
+      },
+      {
+        "titulo": "De ciclo de vida para sistema de valor",
+        "t": 245
+      },
+      {
+        "titulo": "Valor é cocriado, não entregue",
+        "t": 334
+      },
+      {
+        "titulo": "Utilidade e garantia",
+        "t": 433
+      },
+      {
+        "titulo": "Serviço não é só tecnologia",
+        "t": 549
+      },
+      {
+        "titulo": "Entra oportunidade e demanda, sai valor",
+        "t": 683
+      },
+      {
+        "titulo": "A lista mais cobrada do ITIL 4",
+        "t": 785
+      },
+      {
+        "titulo": "Seis atividades",
+        "t": 998
+      },
+      {
+        "titulo": "Catorze, dezessete, três",
+        "t": 1227
+      },
+      {
+        "titulo": "A questão mais frequente do ITIL",
+        "t": 1386
+      },
+      {
+        "titulo": "Três tipos, e o nome mudou",
+        "t": 1545
+      },
+      {
+        "titulo": "Quanto custa contra do que depende",
+        "t": 1636
+      },
+      {
+        "titulo": "SLA, OLA e UC",
+        "t": 1757
+      },
+      {
+        "titulo": "Sete passos em forma de pergunta",
+        "t": 1801
+      },
+      {
+        "titulo": "Os pontos que pagam",
+        "t": 1845
+      }
+    ]
+  }
 }

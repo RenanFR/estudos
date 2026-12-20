@@ -61,11 +61,31 @@
     }
   ],
   "gatilhos": [
-    { "enunciado": "\"status de emenda constitucional\"", "gatilho": "status", "abre": "**Convenção sobre os Direitos das Pessoas com Deficiência**, Decreto 6.949/2009." },
-    { "enunciado": "\"concebido para uso por todas as pessoas, sem necessidade de adaptação\"", "gatilho": "sem adaptação", "abre": "**Desenho universal.** Ajuste no caso concreto é **adaptação razoável**." },
-    { "enunciado": "\"ônus desproporcional\"", "gatilho": "desproporcional", "abre": "Limite da **adaptação razoável**." },
-    { "enunciado": "\"perceptível, operável, compreensível e robusto\"", "gatilho": "os quatro", "abre": "Princípios das **WCAG**. Níveis A, AA, AAA." },
-    { "enunciado": "\"avaliação por equipe multiprofissional e interdisciplinar\"", "gatilho": "multiprofissional", "abre": "Avaliação **biopsicossocial** da LBI." }
+    {
+      "enunciado": "\"status de emenda constitucional\"",
+      "gatilho": "status",
+      "abre": "**Convenção sobre os Direitos das Pessoas com Deficiência**, Decreto 6.949/2009."
+    },
+    {
+      "enunciado": "\"concebido para uso por todas as pessoas, sem necessidade de adaptação\"",
+      "gatilho": "sem adaptação",
+      "abre": "**Desenho universal.** Ajuste no caso concreto é **adaptação razoável**."
+    },
+    {
+      "enunciado": "\"ônus desproporcional\"",
+      "gatilho": "desproporcional",
+      "abre": "Limite da **adaptação razoável**."
+    },
+    {
+      "enunciado": "\"perceptível, operável, compreensível e robusto\"",
+      "gatilho": "os quatro",
+      "abre": "Princípios das **WCAG**. Níveis A, AA, AAA."
+    },
+    {
+      "enunciado": "\"avaliação por equipe multiprofissional e interdisciplinar\"",
+      "gatilho": "multiprofissional",
+      "abre": "Avaliação **biopsicossocial** da LBI."
+    }
   ],
   "questoes": [
     {
@@ -141,7 +161,13 @@
     {
       "id": "dir-q6",
       "enunciado": "O nível de conformidade de acessibilidade web usualmente exigido como patamar mínimo em normas do setor público é",
-      "alternativas": ["A.", "AA.", "AAA.", "AAAA.", "não há níveis definidos."],
+      "alternativas": [
+        "A.",
+        "AA.",
+        "AAA.",
+        "AAAA.",
+        "não há níveis definidos."
+      ],
       "correta": 1,
       "explicacao": "**AA.** O nível A cobre o essencial e o AAA é inviável para conteúdo genérico, o que faz do AA o ponto de equilíbrio adotado nas normas.",
       "card": "c3"
@@ -149,7 +175,13 @@
     {
       "id": "dir-q7",
       "enunciado": "A reserva mínima de vagas para pessoas com deficiência em concursos públicos no âmbito da administração pública federal, nos termos do Decreto 9.508/2018, é de",
-      "alternativas": ["2%.", "5%.", "10%.", "20%.", "não há percentual mínimo."],
+      "alternativas": [
+        "2%.",
+        "5%.",
+        "10%.",
+        "20%.",
+        "não há percentual mínimo."
+      ],
       "correta": 1,
       "explicacao": "**Mínimo de 5%.** O percentual de até 20% vem da Lei 8.112 como teto da concorrência, e os dois números convivem sem se contradizer.",
       "card": "c4"
@@ -196,5 +228,68 @@
       "explicacao": "**Biopsicossocial e multiprofissional**, porque o modelo social exige avaliar também o ambiente e as barreiras, e isso não cabe em um laudo clínico isolado.",
       "card": "c2"
     }
-  ]
+  ],
+  "video": {
+    "url": "https://firebasestorage.googleapis.com/v0/b/agama-tec.appspot.com/o/estudos%2Ftrf3%2Faulas%2Faula22-direitos.mp4?alt=media&token=66ccda39-bdb5-4055-8498-262456b8ed03",
+    "poster": "https://firebasestorage.googleapis.com/v0/b/agama-tec.appspot.com/o/estudos%2Ftrf3%2Faulas%2Faula22-direitos.jpg?alt=media&token=66ccda39-bdb5-4055-8498-262456b8ed03",
+    "duracao": "30 min",
+    "capitulos": [
+      {
+        "titulo": "Direitos humanos e acessibilidade",
+        "t": 0
+      },
+      {
+        "titulo": "Humanos e fundamentais não são sinônimos",
+        "t": 136
+      },
+      {
+        "titulo": "Liberdade, igualdade, fraternidade",
+        "t": 183
+      },
+      {
+        "titulo": "Nenhum direito é absoluto",
+        "t": 292
+      },
+      {
+        "titulo": "Quatro fatos, e só isso",
+        "t": 409
+      },
+      {
+        "titulo": "O primeiro com status de emenda",
+        "t": 548
+      },
+      {
+        "titulo": "A deficiência está na interação",
+        "t": 610
+      },
+      {
+        "titulo": "Desenho universal e adaptação razoável",
+        "t": 687
+      },
+      {
+        "titulo": "A definição, elemento por elemento",
+        "t": 784
+      },
+      {
+        "titulo": "O item mais cobrado da LBI",
+        "t": 871
+      },
+      {
+        "titulo": "Capacidade, educação e reservas",
+        "t": 1008
+      },
+      {
+        "titulo": "Uma linha para cada",
+        "t": 1150
+      },
+      {
+        "titulo": "A norma da sua casa",
+        "t": 1381
+      },
+      {
+        "titulo": "Os pontos que pagam",
+        "t": 1650
+      }
+    ]
+  }
 }

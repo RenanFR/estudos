@@ -71,13 +71,41 @@
     }
   ],
   "gatilhos": [
-    { "enunciado": "\"ato de improbidade na modalidade culposa\"", "gatilho": "culposa", "abre": "**Não existe mais** desde 2021. Toda improbidade exige **dolo**." },
-    { "enunciado": "\"participar da gerência ou administração de sociedade privada\"", "gatilho": "gerência", "abre": "Proibição da **8.112, art. 117, X**. Ser só cotista é permitido." },
-    { "enunciado": "\"responsabilidade objetiva da pessoa jurídica\"", "gatilho": "objetiva", "abre": "**Lei 12.846.** Dirigente responde subjetivamente." },
-    { "enunciado": "\"o acordo de leniência isenta a empresa de reparar o dano\"", "gatilho": "isenta de reparar", "abre": "**Errado.** A reparação integral permanece." },
-    { "enunciado": "\"prazo de dez dias para recurso administrativo\"", "gatilho": "dez dias", "abre": "**Lei 9.784**, salvo disposição legal específica." },
-    { "enunciado": "\"anular atos de que decorram efeitos favoráveis\"", "gatilho": "efeitos favoráveis", "abre": "**5 anos**, salvo comprovada má-fé." },
-    { "enunciado": "\"absolvido no juízo criminal por falta de provas\"", "gatilho": "falta de provas", "abre": "**Não repercute** no administrativo. Só negativa de autoria ou inexistência do fato." }
+    {
+      "enunciado": "\"ato de improbidade na modalidade culposa\"",
+      "gatilho": "culposa",
+      "abre": "**Não existe mais** desde 2021. Toda improbidade exige **dolo**."
+    },
+    {
+      "enunciado": "\"participar da gerência ou administração de sociedade privada\"",
+      "gatilho": "gerência",
+      "abre": "Proibição da **8.112, art. 117, X**. Ser só cotista é permitido."
+    },
+    {
+      "enunciado": "\"responsabilidade objetiva da pessoa jurídica\"",
+      "gatilho": "objetiva",
+      "abre": "**Lei 12.846.** Dirigente responde subjetivamente."
+    },
+    {
+      "enunciado": "\"o acordo de leniência isenta a empresa de reparar o dano\"",
+      "gatilho": "isenta de reparar",
+      "abre": "**Errado.** A reparação integral permanece."
+    },
+    {
+      "enunciado": "\"prazo de dez dias para recurso administrativo\"",
+      "gatilho": "dez dias",
+      "abre": "**Lei 9.784**, salvo disposição legal específica."
+    },
+    {
+      "enunciado": "\"anular atos de que decorram efeitos favoráveis\"",
+      "gatilho": "efeitos favoráveis",
+      "abre": "**5 anos**, salvo comprovada má-fé."
+    },
+    {
+      "enunciado": "\"absolvido no juízo criminal por falta de provas\"",
+      "gatilho": "falta de provas",
+      "abre": "**Não repercute** no administrativo. Só negativa de autoria ou inexistência do fato."
+    }
   ],
   "questoes": [
     {
@@ -139,7 +167,13 @@
     {
       "id": "eti-q5",
       "enunciado": "Segundo a Lei 9.784/1999, o prazo para interposição de recurso administrativo, salvo disposição legal específica, é de",
-      "alternativas": ["5 dias.", "10 dias.", "15 dias.", "30 dias.", "60 dias."],
+      "alternativas": [
+        "5 dias.",
+        "10 dias.",
+        "15 dias.",
+        "30 dias.",
+        "60 dias."
+      ],
       "correta": 1,
       "explicacao": "**10 dias.** E o recurso tramita por até três instâncias, sem exigência de caução, o que a banca às vezes tenta inverter.",
       "card": "c4"
@@ -147,7 +181,13 @@
     {
       "id": "eti-q6",
       "enunciado": "O prazo decadencial para a administração anular atos administrativos de que decorram efeitos favoráveis para os destinatários, salvo comprovada má-fé, é de",
-      "alternativas": ["2 anos.", "3 anos.", "5 anos.", "10 anos.", "não há prazo, por tratar-se de ato nulo."],
+      "alternativas": [
+        "2 anos.",
+        "3 anos.",
+        "5 anos.",
+        "10 anos.",
+        "não há prazo, por tratar-se de ato nulo."
+      ],
       "correta": 2,
       "explicacao": "**5 anos**, contados da prática do ato. A alternativa E repete a velha tese de que ato nulo nunca convalesce, superada pelo próprio art. 54.",
       "card": "c4"
@@ -211,7 +251,13 @@
     {
       "id": "eti-q11",
       "enunciado": "O prazo prescricional para a aplicação da penalidade de demissão, na Lei 8.112/1990, é de",
-      "alternativas": ["180 dias.", "1 ano.", "2 anos.", "5 anos.", "10 anos."],
+      "alternativas": [
+        "180 dias.",
+        "1 ano.",
+        "2 anos.",
+        "5 anos.",
+        "10 anos."
+      ],
       "correta": 3,
       "explicacao": "**5 anos** para demissão e cassação, **2 anos** para suspensão e **180 dias** para advertência. Os três prazos caem juntos com frequência.",
       "card": "c1"
@@ -230,5 +276,72 @@
       "explicacao": "**Atenua, não isenta.** E a avaliação é de efetividade: programa que existe no papel e não é aplicado não serve de atenuante.",
       "card": "c3"
     }
-  ]
+  ],
+  "video": {
+    "url": "https://firebasestorage.googleapis.com/v0/b/agama-tec.appspot.com/o/estudos%2Ftrf3%2Faulas%2Faula17-etica.mp4?alt=media&token=365d6393-e7f9-4cee-8182-090ea1fa5f01",
+    "poster": "https://firebasestorage.googleapis.com/v0/b/agama-tec.appspot.com/o/estudos%2Ftrf3%2Faulas%2Faula17-etica.jpg?alt=media&token=365d6393-e7f9-4cee-8182-090ea1fa5f01",
+    "duracao": "28 min",
+    "capitulos": [
+      {
+        "titulo": "Leis 8.112, 8.429, 12.846 e 9.784",
+        "t": 0
+      },
+      {
+        "titulo": "Doze deveres, em quatro ideias",
+        "t": 104
+      },
+      {
+        "titulo": "A proibição que atinge a sua vida",
+        "t": 284
+      },
+      {
+        "titulo": "A regra é a vedação",
+        "t": 357
+      },
+      {
+        "titulo": "Seis, na ordem",
+        "t": 489
+      },
+      {
+        "titulo": "Trinta e sessenta",
+        "t": 604
+      },
+      {
+        "titulo": "Cinco anos, dois anos, 180 dias",
+        "t": 638
+      },
+      {
+        "titulo": "Três categorias, em gravidade decrescente",
+        "t": 726
+      },
+      {
+        "titulo": "Cinco mudanças",
+        "t": 765
+      },
+      {
+        "titulo": "Responsabilidade objetiva da empresa",
+        "t": 1046
+      },
+      {
+        "titulo": "Colaboração e compliance",
+        "t": 1191
+      },
+      {
+        "titulo": "Alcança o Judiciário quando ele administra",
+        "t": 1290
+      },
+      {
+        "titulo": "Trinta, cinco, três e dez",
+        "t": 1377
+      },
+      {
+        "titulo": "Anula por ilegalidade, revoga por conveniência",
+        "t": 1432
+      },
+      {
+        "titulo": "Os pontos que pagam",
+        "t": 1530
+      }
+    ]
+  }
 }

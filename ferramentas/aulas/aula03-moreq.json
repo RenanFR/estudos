@@ -1,0 +1,151 @@
+{
+  "cabecalho": "Aula 03, MoReq-Jus e Resolução 522",
+  "roteiro": "/Users/renanrodrigues/Documents/Carreira/Estudo-TRF3/aulas/Aula03_roteiro.txt",
+  "audio": "/Users/renanrodrigues/Documents/Carreira/Estudo-TRF3/aulas/Aula03_MoReq_Jus_Resolucao_522.mp3",
+  "saida": "/Users/renanrodrigues/Documents/Carreira/Estudo-TRF3/aulas/Aula03_MoReq.mp4",
+  "slides": [
+    {
+      "capa": true,
+      "titulo": "MoReq-Jus e a Resolução 522",
+      "nota": "Conhecimentos específicos, peso 2. Vinte e três minutos."
+    },
+    {
+      "marca": "Artigo nono da Resolução quinhentos e vinte e dois",
+      "rotulo": "Por que você está ouvindo isso",
+      "titulo": "A norma manda ser cobrada em concurso",
+      "linhas": [
+        "O artigo 9º determina que o MoReq-Jus seja **conteúdo programático de concurso**",
+        "Uma norma técnica que precisa de ato normativo para ser estudada",
+        "Você não está estudando isso por acaso: está no edital por obrigação dela"
+      ]
+    },
+    {
+      "marca": "Segundo: a história da norma",
+      "rotulo": "Linha do tempo",
+      "titulo": "Catorze anos entre uma e outra",
+      "linhas": [
+        "**Resolução 91/2009** criou o MoReq-Jus",
+        "**Resolução 522, de 18 de setembro de 2023**, aprova a segunda edição",
+        "Decore o par: 91/2009 criou, 522/2023 substituiu"
+      ]
+    },
+    {
+      "marca": "Os considerandos citam seis leis",
+      "rotulo": "Base legal",
+      "titulo": "Seis leis e dois programas",
+      "linhas": [
+        "8.159/91 Arquivos, 11.419/06 processo eletrônico, 12.527/11 LAI",
+        "12.682/12 digitalização, 13.709/18 LGPD, 14.063/20 assinatura eletrônica",
+        "**Proname**, o programa nacional de gestão documental, da Resolução 324/2020",
+        "E o programa **Justiça 4.0**"
+      ]
+    },
+    {
+      "marca": "A segunda parte do artigo segundo são as sete propriedades",
+      "rotulo": "Artigo 2º",
+      "titulo": "Sete propriedades, não quatro",
+      "linhas": [
+        "Confidencialidade, integridade, disponibilidade, autenticidade",
+        "**Não repúdio**, **conformidade** e **preservação**",
+        "A adesão vale **ainda que o sistema esteja segmentado em microsserviços**",
+        "Não repúdio é não poder negar o ato. Conformidade é cumprir e **poder provar**"
+      ]
+    },
+    {
+      "marca": "Artigo terceiro, o artigo técnico.",
+      "rotulo": "Artigo 3º",
+      "titulo": "Rastreabilidade de requisito, e o desempate",
+      "linhas": [
+        "Toda funcionalidade tem que apontar para o requisito do modelo que a justifica",
+        "Em **conflito entre requisitos, prevalece a segurança**",
+        "O ingresso na PDPJ depende de aderência ao MoReq-Jus",
+        "É a costura entre as três primeiras aulas"
+      ]
+    },
+    {
+      "marca": "Artigo quarto, a governança.",
+      "rotulo": "Artigos 4º e 5º",
+      "titulo": "Quem acompanha e o MoReq Aval",
+      "linhas": [
+        "Acompanha a **Comissão Permanente de Gestão Documental e de Memória**",
+        "Com apoio da Comissão Permanente de Tecnologia da Informação",
+        "**MoReq Aval** avalia o grau de aderência dos sistemas ao modelo",
+        "A avaliação é **autodeclaração**: o tribunal informa o que atendeu"
+      ]
+    },
+    {
+      "marca": "Até um ano, para recebimento, armazenamento e envio",
+      "rotulo": "Artigo 6º",
+      "titulo": "Três prazos, nessa ordem",
+      "linhas": [
+        "**Um ano**: 100% dos metadados, recebimento, armazenamento e envio",
+        "**Dois anos**: requisitos funcionais",
+        "**Três anos**: requisitos não funcionais",
+        "Metadado primeiro, porque sem metadado não existe o resto"
+      ]
+    },
+    {
+      "marca": "Artigo sétimo, e esse é bom.",
+      "rotulo": "Artigo 7º",
+      "titulo": "Trava de não regressão e guarda longa",
+      "linhas": [
+        "**Vedada a substituição** de sistema por outro menos aderente ao modelo",
+        "Guarda longa ou permanente vai para **RDC-Arq**, o repositório arquivístico digital confiável",
+        "RDC-Arq é específico e por isso cai. Não é storage qualquer"
+      ]
+    },
+    {
+      "marca": "Artigo oitavo, e aqui está a piada que eu guardei para o final",
+      "rotulo": "Artigo 8º",
+      "titulo": "Os prazos só começam depois dos instrumentos",
+      "linhas": [
+        "O CNJ tem **doze meses** para publicar os instrumentos de avaliação",
+        "Só a partir da publicação é que correm os prazos do artigo 6º",
+        "Par mecânico: 12 meses para os instrumentos, e o relógio do artigo 6º espera"
+      ]
+    },
+    {
+      "marca": "Segunda: a divisão entre requisito funcional e requisito não funcional",
+      "rotulo": "O manual",
+      "titulo": "RF, RNF e os dois níveis",
+      "linhas": [
+        "No manual o sistema genérico chama **GestãoDoc**",
+        "RNF se divide em **produto, organizacional e externo**",
+        "Níveis de obrigatoriedade são **dois**: O de obrigatório e D de desejável",
+        "Quem implementou um desejável não pode exigir que o outro sistema também tenha"
+      ]
+    },
+    {
+      "marca": "Os seis funcionais, na ordem do ciclo de vida do documento.",
+      "rotulo": "Os catorze capítulos",
+      "titulo": "Seis funcionais, oito não funcionais",
+      "linhas": [
+        "Funcionais: organização, captura, fluxo e tramitação, avaliação e destinação, pesquisa, segurança",
+        "Não funcionais: armazenamento, preservação, segurança estrutural, disponibilidade",
+        "Mais usabilidade, interoperabilidade, desempenho e implementação",
+        "**Segurança aparece duas vezes**: controle de acesso no funcional, criptografia no não funcional"
+      ]
+    },
+    {
+      "marca": "Quinta, e última: o anexo de metadados.",
+      "rotulo": "Metadados",
+      "titulo": "Cinco entidades",
+      "linhas": [
+        "**Documento, Classe, Eventos, Componente digital e Agente**",
+        "Documento é a unidade de registro, classe é a classificação",
+        "É um modelo de domínio escrito em prosa jurídica"
+      ]
+    },
+    {
+      "marca": "Fechando, o que levar dessa caminhada.",
+      "rotulo": "O que levar",
+      "titulo": "Os pontos que pagam",
+      "linhas": [
+        "Sete propriedades, **ainda que segmentado em microsserviços**",
+        "Conflito de requisito: prevalece **segurança**",
+        "1, 2 e 3 anos, contados só depois dos **12 meses** dos instrumentos",
+        "Guarda longa em **RDC-Arq**, cinco entidades de metadados"
+      ]
+    }
+  ]
+}

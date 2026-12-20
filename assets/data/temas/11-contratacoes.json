@@ -290,5 +290,64 @@
       "card": "c3"
     }
   ],
-  "diagrama": "contratacoes.svg"
+  "diagrama": "contratacoes.svg",
+  "video": {
+    "url": "https://firebasestorage.googleapis.com/v0/b/agama-tec.appspot.com/o/estudos%2Ftrf3%2Faulas%2Faula10-contratacoes.mp4?alt=media&token=0a05237b-4059-4ce1-b9ce-8a70e5eacba4",
+    "poster": "https://firebasestorage.googleapis.com/v0/b/agama-tec.appspot.com/o/estudos%2Ftrf3%2Faulas%2Faula10-contratacoes.jpg?alt=media&token=0a05237b-4059-4ce1-b9ce-8a70e5eacba4",
+    "duracao": "33 min",
+    "capitulos": [
+      {
+        "titulo": "Contratações de TI e a Lei 14.133",
+        "t": 0
+      },
+      {
+        "titulo": "A lei nova e a transição",
+        "t": 187
+      },
+      {
+        "titulo": "Os princípios em três famílias",
+        "t": 312
+      },
+      {
+        "titulo": "Sete fases, e a inversão",
+        "t": 470
+      },
+      {
+        "titulo": "Cinco modalidades, e duas extintas",
+        "t": 595
+      },
+      {
+        "titulo": "Seis critérios de julgamento",
+        "t": 813
+      },
+      {
+        "titulo": "Por que software vai a pregão mesmo assim",
+        "t": 870
+      },
+      {
+        "titulo": "A primeira etapa do planejamento",
+        "t": 1031
+      },
+      {
+        "titulo": "A questão mais provável do tema",
+        "t": 1151
+      },
+      {
+        "titulo": "Onde a contratação de TI vive ou morre",
+        "t": 1261
+      },
+      {
+        "titulo": "Agente, gestor e fiscal",
+        "t": 1409
+      },
+      {
+        "titulo": "Cinco, dez e quatro",
+        "t": 1648
+      },
+      {
+        "titulo": "Os pontos que pagam",
+        "t": 1746
+      }
+    ]
+  }
 }

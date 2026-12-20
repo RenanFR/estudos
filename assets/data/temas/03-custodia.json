@@ -268,5 +268,60 @@
       "card": "c2"
     }
   ],
-  "diagrama": "custodia.svg"
+  "diagrama": "custodia.svg",
+  "video": {
+    "url": "https://firebasestorage.googleapis.com/v0/b/agama-tec.appspot.com/o/estudos%2Ftrf3%2Faulas%2Faula02-custodia.mp4?alt=media&token=718444be-d071-4460-9425-2aa142bf072e",
+    "poster": "https://firebasestorage.googleapis.com/v0/b/agama-tec.appspot.com/o/estudos%2Ftrf3%2Faulas%2Faula02-custodia.jpg?alt=media&token=718444be-d071-4460-9425-2aa142bf072e",
+    "duracao": "14 min",
+    "capitulos": [
+      {
+        "titulo": "Portaria 162 e a cadeia de custódia",
+        "t": 0
+      },
+      {
+        "titulo": "Oito anexos, e a contagem é questão pronta",
+        "t": 15
+      },
+      {
+        "titulo": "Cinco funções copiadas do NIST",
+        "t": 72
+      },
+      {
+        "titulo": "Quatro fases, decoreba pura",
+        "t": 148
+      },
+      {
+        "titulo": "A equipe que recomenda e não manda",
+        "t": 155
+      },
+      {
+        "titulo": "Quatro gatilhos, e qualquer um basta",
+        "t": 234
+      },
+      {
+        "titulo": "Planejamento, execução e melhoria contínua",
+        "t": 271
+      },
+      {
+        "titulo": "Coleta, preservação e comunicação",
+        "t": 409
+      },
+      {
+        "titulo": "Sincronizar o relógio vem antes de tudo",
+        "t": 441
+      },
+      {
+        "titulo": "O que registrar, e por quanto tempo",
+        "t": 483
+      },
+      {
+        "titulo": "Coletar, preservar, lacrar",
+        "t": 522
+      },
+      {
+        "titulo": "Os pontos que pagam",
+        "t": 620
+      }
+    ]
+  }
 }

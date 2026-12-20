@@ -77,13 +77,41 @@
     }
   ],
   "gatilhos": [
-    { "enunciado": "\"a decisão judicial pode ser delegada a sistema de IA\"", "gatilho": "delegada", "abre": "**Errado.** Supervisão humana é limite inegociável." },
-    { "enunciado": "\"resolução sobre uso de inteligência artificial no Judiciário\"", "gatilho": "IA no Judiciário", "abre": "**Resolução CNJ 615/2025**, que substituiu a 332/2020." },
-    { "enunciado": "\"modelo decora o conjunto de treinamento e erra em dados novos\"", "gatilho": "decora", "abre": "**Sobreajuste.**" },
-    { "enunciado": "\"cifra-se com a chave privada e verifica-se com a pública\"", "gatilho": "privada para cifrar", "abre": "**Assinatura digital.** Garante autenticidade e não repúdio, não sigilo." },
-    { "enunciado": "\"função de mão única, saída de tamanho fixo\"", "gatilho": "mão única", "abre": "**Hash.**" },
-    { "enunciado": "\"nenhum usuário ou dispositivo é confiável por padrão\"", "gatilho": "por padrão", "abre": "**Zero trust.**" },
-    { "enunciado": "\"uso de consultas parametrizadas\"", "gatilho": "parametrizadas", "abre": "Defesa contra **injeção de SQL**." }
+    {
+      "enunciado": "\"a decisão judicial pode ser delegada a sistema de IA\"",
+      "gatilho": "delegada",
+      "abre": "**Errado.** Supervisão humana é limite inegociável."
+    },
+    {
+      "enunciado": "\"resolução sobre uso de inteligência artificial no Judiciário\"",
+      "gatilho": "IA no Judiciário",
+      "abre": "**Resolução CNJ 615/2025**, que substituiu a 332/2020."
+    },
+    {
+      "enunciado": "\"modelo decora o conjunto de treinamento e erra em dados novos\"",
+      "gatilho": "decora",
+      "abre": "**Sobreajuste.**"
+    },
+    {
+      "enunciado": "\"cifra-se com a chave privada e verifica-se com a pública\"",
+      "gatilho": "privada para cifrar",
+      "abre": "**Assinatura digital.** Garante autenticidade e não repúdio, não sigilo."
+    },
+    {
+      "enunciado": "\"função de mão única, saída de tamanho fixo\"",
+      "gatilho": "mão única",
+      "abre": "**Hash.**"
+    },
+    {
+      "enunciado": "\"nenhum usuário ou dispositivo é confiável por padrão\"",
+      "gatilho": "por padrão",
+      "abre": "**Zero trust.**"
+    },
+    {
+      "enunciado": "\"uso de consultas parametrizadas\"",
+      "gatilho": "parametrizadas",
+      "abre": "Defesa contra **injeção de SQL**."
+    }
   ],
   "questoes": [
     {
@@ -254,5 +282,72 @@
       "explicacao": "**O modelo aprende o passado inteiro, inclusive o que havia de errado nele.** Por isso a norma exige avaliação de viés e supervisão humana sobre o resultado da triagem.",
       "card": "c2"
     }
-  ]
+  ],
+  "video": {
+    "url": "https://firebasestorage.googleapis.com/v0/b/agama-tec.appspot.com/o/estudos%2Ftrf3%2Faulas%2Faula16-transformacao.mp4?alt=media&token=f16779b7-8521-4bd8-8b58-2b1af496554c",
+    "poster": "https://firebasestorage.googleapis.com/v0/b/agama-tec.appspot.com/o/estudos%2Ftrf3%2Faulas%2Faula16-transformacao.jpg?alt=media&token=f16779b7-8521-4bd8-8b58-2b1af496554c",
+    "duracao": "32 min",
+    "capitulos": [
+      {
+        "titulo": "Transformação digital, IA e segurança",
+        "t": 0
+      },
+      {
+        "titulo": "As iniciativas do programa",
+        "t": 55
+      },
+      {
+        "titulo": "Supervisionado, não supervisionado e por reforço",
+        "t": 270
+      },
+      {
+        "titulo": "Sobreajuste, subajuste e as métricas",
+        "t": 335
+      },
+      {
+        "titulo": "Ajuste fino contra RAG",
+        "t": 553
+      },
+      {
+        "titulo": "Solução de contorno automatizada",
+        "t": 699
+      },
+      {
+        "titulo": "Simétrica e assimétrica",
+        "t": 810
+      },
+      {
+        "titulo": "A pegadinha mais comum da matéria",
+        "t": 968
+      },
+      {
+        "titulo": "Assina-se o resumo, não o documento",
+        "t": 1050
+      },
+      {
+        "titulo": "X.509 e a ICP-Brasil",
+        "t": 1125
+      },
+      {
+        "titulo": "A lista de 2021",
+        "t": 1257
+      },
+      {
+        "titulo": "O par mais confundido",
+        "t": 1436
+      },
+      {
+        "titulo": "Autorização contra autenticação",
+        "t": 1458
+      },
+      {
+        "titulo": "O velho corporativo e o token moderno",
+        "t": 1604
+      },
+      {
+        "titulo": "Os pontos que pagam",
+        "t": 1758
+      }
+    ]
+  }
 }

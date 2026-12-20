@@ -82,13 +82,41 @@
     }
   ],
   "gatilhos": [
-    { "enunciado": "\"5 grupos de processos, 10 áreas de conhecimento\"", "gatilho": "grupos e áreas", "abre": "**PMBOK 6ª edição**, com 49 processos. A 7ª é 12 princípios e 8 domínios." },
-    { "enunciado": "\"esforço temporário para criar produto, serviço ou resultado único\"", "gatilho": "temporário e único", "abre": "Definição de **projeto**. Contínuo e repetitivo é **operação**." },
-    { "enunciado": "\"índice de desempenho de prazos\"", "gatilho": "prazos", "abre": "**SPI = VA / VP.** Custo é CPI = VA / CR." },
-    { "enunciado": "\"entregas parciais utilizáveis ao longo do projeto\"", "gatilho": "utilizáveis", "abre": "**Incremental.** Refinar o mesmo produto é **iterativo**." },
-    { "enunciado": "\"as três perguntas da reunião diária\"", "gatilho": "três perguntas", "abre": "**Não são obrigatórias desde o Guia 2020.**" },
-    { "enunciado": "\"compromisso associado ao Incremento\"", "gatilho": "compromisso", "abre": "**Definição de Pronto.** Backlog do produto tem a Meta do Produto; o da sprint, a Meta da Sprint." },
-    { "enunciado": "\"framework que adiciona níveis de planejamento e papéis de coordenação\"", "gatilho": "adiciona", "abre": "**SAFe.** O que remove camadas é o **LeSS**." }
+    {
+      "enunciado": "\"5 grupos de processos, 10 áreas de conhecimento\"",
+      "gatilho": "grupos e áreas",
+      "abre": "**PMBOK 6ª edição**, com 49 processos. A 7ª é 12 princípios e 8 domínios."
+    },
+    {
+      "enunciado": "\"esforço temporário para criar produto, serviço ou resultado único\"",
+      "gatilho": "temporário e único",
+      "abre": "Definição de **projeto**. Contínuo e repetitivo é **operação**."
+    },
+    {
+      "enunciado": "\"índice de desempenho de prazos\"",
+      "gatilho": "prazos",
+      "abre": "**SPI = VA / VP.** Custo é CPI = VA / CR."
+    },
+    {
+      "enunciado": "\"entregas parciais utilizáveis ao longo do projeto\"",
+      "gatilho": "utilizáveis",
+      "abre": "**Incremental.** Refinar o mesmo produto é **iterativo**."
+    },
+    {
+      "enunciado": "\"as três perguntas da reunião diária\"",
+      "gatilho": "três perguntas",
+      "abre": "**Não são obrigatórias desde o Guia 2020.**"
+    },
+    {
+      "enunciado": "\"compromisso associado ao Incremento\"",
+      "gatilho": "compromisso",
+      "abre": "**Definição de Pronto.** Backlog do produto tem a Meta do Produto; o da sprint, a Meta da Sprint."
+    },
+    {
+      "enunciado": "\"framework que adiciona níveis de planejamento e papéis de coordenação\"",
+      "gatilho": "adiciona",
+      "abre": "**SAFe.** O que remove camadas é o **LeSS**."
+    }
   ],
   "questoes": [
     {
@@ -122,7 +150,13 @@
     {
       "id": "prj-q3",
       "enunciado": "A abordagem de ciclo de vida em que o produto é refinado sucessivamente por meio de repetições, com a entrega ocorrendo ao final, denomina-se",
-      "alternativas": ["preditiva.", "iterativa.", "incremental.", "híbrida.", "preditiva adaptada."],
+      "alternativas": [
+        "preditiva.",
+        "iterativa.",
+        "incremental.",
+        "híbrida.",
+        "preditiva adaptada."
+      ],
       "correta": 1,
       "explicacao": "**Iterativo refina, incremental acrescenta.** O ágil junta os dois: refina e entrega pedaço utilizável a cada ciclo.",
       "card": "c4"
@@ -172,7 +206,13 @@
     {
       "id": "prj-q7",
       "enunciado": "Entre os frameworks de escala ágil, aquele que se caracteriza por partir do Scrum e reduzir camadas organizacionais, mantendo um único Product Owner e um único backlog de produto, é",
-      "alternativas": ["SAFe.", "LeSS.", "Nexus.", "Disciplined Agile.", "Modelo Spotify."],
+      "alternativas": [
+        "SAFe.",
+        "LeSS.",
+        "Nexus.",
+        "Disciplined Agile.",
+        "Modelo Spotify."
+      ],
       "correta": 1,
       "explicacao": "**LeSS tira camada, SAFe põe camada.** E o modelo Spotify nunca foi framework, era a foto de um organograma que a própria empresa abandonou.",
       "card": "c6"
@@ -236,10 +276,79 @@
     {
       "id": "prj-q12",
       "enunciado": "Um tribunal mantém contrato com escopo e cronograma fixos, mas sua equipe interna organiza a execução em sprints de duas semanas com entregas parciais. Essa configuração caracteriza abordagem",
-      "alternativas": ["preditiva pura.", "ágil pura.", "híbrida.", "incremental pura.", "iterativa pura."],
+      "alternativas": [
+        "preditiva pura.",
+        "ágil pura.",
+        "híbrida.",
+        "incremental pura.",
+        "iterativa pura."
+      ],
       "correta": 2,
       "explicacao": "**Híbrida**, e é o retrato do setor público: o instrumento contratual é preditivo porque o controle externo exige, e a execução é ágil porque o trabalho exige.",
       "card": "c4"
     }
-  ]
+  ],
+  "video": {
+    "url": "https://firebasestorage.googleapis.com/v0/b/agama-tec.appspot.com/o/estudos%2Ftrf3%2Faulas%2Faula08-projetos.mp4?alt=media&token=60716553-3088-465f-942a-5fc5cf7b752b",
+    "poster": "https://firebasestorage.googleapis.com/v0/b/agama-tec.appspot.com/o/estudos%2Ftrf3%2Faulas%2Faula08-projetos.jpg?alt=media&token=60716553-3088-465f-942a-5fc5cf7b752b",
+    "duracao": "31 min",
+    "capitulos": [
+      {
+        "titulo": "PMBOK 7 e métodos ágeis",
+        "t": 0
+      },
+      {
+        "titulo": "De processos para princípios",
+        "t": 309
+      },
+      {
+        "titulo": "Gente, entrega e incerteza",
+        "t": 411
+      },
+      {
+        "titulo": "Onde o projeto precisa ter desempenho",
+        "t": 505
+      },
+      {
+        "titulo": "Preditiva, adaptativa e híbrida",
+        "t": 542
+      },
+      {
+        "titulo": "Portfólio, programa, projeto",
+        "t": 718
+      },
+      {
+        "titulo": "VP, VA e CR",
+        "t": 816
+      },
+      {
+        "titulo": "Valor agregado sempre por cima",
+        "t": 881
+      },
+      {
+        "titulo": "Quatro valores, e a frase que todo mundo esquece",
+        "t": 960
+      },
+      {
+        "titulo": "Responsabilidades, não papéis",
+        "t": 1023
+      },
+      {
+        "titulo": "A pergunta favorita pós-2020",
+        "t": 1059
+      },
+      {
+        "titulo": "Sistema puxado, WIP e Lei de Little",
+        "t": 1114
+      },
+      {
+        "titulo": "SAFe, LeSS, Scrum at Scale e Spotify",
+        "t": 1415
+      },
+      {
+        "titulo": "Os pontos que pagam",
+        "t": 1637
+      }
+    ]
+  }
 }

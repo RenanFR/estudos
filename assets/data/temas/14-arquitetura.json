@@ -78,14 +78,46 @@
     }
   ],
   "gatilhos": [
-    { "enunciado": "\"subtipos devem poder substituir seus tipos base\"", "gatilho": "substituir", "abre": "**Liskov**, o L do SOLID." },
-    { "enunciado": "\"depender de abstrações e não de implementações\"", "gatilho": "abstrações", "abre": "**Inversão de dependência**, o D." },
-    { "enunciado": "\"repetir a requisição não altera o resultado\"", "gatilho": "repetir", "abre": "**Idempotente**: GET, PUT, DELETE. POST não é." },
-    { "enunciado": "\"usuário autenticado, mas sem permissão\"", "gatilho": "sem permissão", "abre": "**403.** Sem autenticação é **401**." },
-    { "enunciado": "\"atualização parcial do recurso\"", "gatilho": "parcial", "abre": "**PATCH.** O PUT substitui inteiro." },
-    { "enunciado": "\"cada serviço com seu próprio banco de dados\"", "gatilho": "próprio banco", "abre": "Característica de **microsserviços**." },
-    { "enunciado": "\"segurança da nuvem e segurança na nuvem\"", "gatilho": "da e na", "abre": "**Responsabilidade compartilhada.**" },
-    { "enunciado": "\"transações distribuídas com compensação\"", "gatilho": "compensação", "abre": "Padrão **Saga**." }
+    {
+      "enunciado": "\"subtipos devem poder substituir seus tipos base\"",
+      "gatilho": "substituir",
+      "abre": "**Liskov**, o L do SOLID."
+    },
+    {
+      "enunciado": "\"depender de abstrações e não de implementações\"",
+      "gatilho": "abstrações",
+      "abre": "**Inversão de dependência**, o D."
+    },
+    {
+      "enunciado": "\"repetir a requisição não altera o resultado\"",
+      "gatilho": "repetir",
+      "abre": "**Idempotente**: GET, PUT, DELETE. POST não é."
+    },
+    {
+      "enunciado": "\"usuário autenticado, mas sem permissão\"",
+      "gatilho": "sem permissão",
+      "abre": "**403.** Sem autenticação é **401**."
+    },
+    {
+      "enunciado": "\"atualização parcial do recurso\"",
+      "gatilho": "parcial",
+      "abre": "**PATCH.** O PUT substitui inteiro."
+    },
+    {
+      "enunciado": "\"cada serviço com seu próprio banco de dados\"",
+      "gatilho": "próprio banco",
+      "abre": "Característica de **microsserviços**."
+    },
+    {
+      "enunciado": "\"segurança da nuvem e segurança na nuvem\"",
+      "gatilho": "da e na",
+      "abre": "**Responsabilidade compartilhada.**"
+    },
+    {
+      "enunciado": "\"transações distribuídas com compensação\"",
+      "gatilho": "compensação",
+      "abre": "Padrão **Saga**."
+    }
   ],
   "questoes": [
     {
@@ -119,7 +151,13 @@
     {
       "id": "arq-q3",
       "enunciado": "Uma requisição de usuário devidamente autenticado, porém sem autorização para acessar o recurso, deve receber como resposta o código",
-      "alternativas": ["400.", "401.", "403.", "404.", "422."],
+      "alternativas": [
+        "400.",
+        "401.",
+        "403.",
+        "404.",
+        "422."
+      ],
       "correta": 2,
       "explicacao": "**403: eu sei quem você é e ainda assim não pode.** O 401 é para quem não se identificou, e trocá-los é a questão mais recorrente de REST.",
       "card": "c2"
@@ -127,7 +165,13 @@
     {
       "id": "arq-q4",
       "enunciado": "O método HTTP adequado para atualização parcial de um recurso é",
-      "alternativas": ["POST.", "PUT.", "PATCH.", "HEAD.", "OPTIONS."],
+      "alternativas": [
+        "POST.",
+        "PUT.",
+        "PATCH.",
+        "HEAD.",
+        "OPTIONS."
+      ],
       "correta": 2,
       "explicacao": "**PATCH altera pedaço, PUT substitui inteiro.** Usar PUT com payload parcial costuma apagar os campos ausentes, que é o bug silencioso favorito de API mal especificada.",
       "card": "c2"
@@ -135,7 +179,13 @@
     {
       "id": "arq-q5",
       "enunciado": "O padrão de projeto que permite a troca de algoritmos em tempo de execução, encapsulando cada um em uma classe própria com interface comum, é",
-      "alternativas": ["observer.", "strategy.", "decorator.", "facade.", "singleton."],
+      "alternativas": [
+        "observer.",
+        "strategy.",
+        "decorator.",
+        "facade.",
+        "singleton."
+      ],
       "correta": 1,
       "explicacao": "**Strategy.** Ele se parece com o state na estrutura, mas a intenção é outra: aqui quem escolhe o algoritmo é o cliente, e não o estado interno do objeto.",
       "card": "c3"
@@ -143,7 +193,13 @@
     {
       "id": "arq-q6",
       "enunciado": "O padrão que fornece uma interface simplificada para um conjunto de interfaces de um subsistema complexo é",
-      "alternativas": ["adapter.", "facade.", "proxy.", "bridge.", "composite."],
+      "alternativas": [
+        "adapter.",
+        "facade.",
+        "proxy.",
+        "bridge.",
+        "composite."
+      ],
       "correta": 1,
       "explicacao": "**Facade simplifica; adapter compatibiliza.** O adapter existe quando a interface é incompatível, o facade quando ela é apenas complicada demais.",
       "card": "c3"
@@ -207,7 +263,13 @@
     {
       "id": "arq-q11",
       "enunciado": "Para manter a consistência de uma operação de negócio que envolve vários microsserviços, sem transação distribuída tradicional, utiliza-se o padrão",
-      "alternativas": ["two-phase commit.", "saga.", "singleton.", "circuit breaker.", "bulkhead."],
+      "alternativas": [
+        "two-phase commit.",
+        "saga.",
+        "singleton.",
+        "circuit breaker.",
+        "bulkhead."
+      ],
       "correta": 1,
       "explicacao": "**Saga**, com transações locais e compensações. O circuit breaker e o bulkhead também são padrões de sistemas distribuídos, mas tratam de resiliência, não de consistência.",
       "card": "c4"
@@ -226,5 +288,68 @@
       "explicacao": "**O estado vai na requisição.** É isso que permite colocar várias instâncias atrás de um balanceador sem precisar grudar o usuário em um servidor específico.",
       "card": "c2"
     }
-  ]
+  ],
+  "video": {
+    "url": "https://firebasestorage.googleapis.com/v0/b/agama-tec.appspot.com/o/estudos%2Ftrf3%2Faulas%2Faula13-arquitetura.mp4?alt=media&token=4c98ab4f-4456-4cfd-95d5-8ae4d6279cc9",
+    "poster": "https://firebasestorage.googleapis.com/v0/b/agama-tec.appspot.com/o/estudos%2Ftrf3%2Faulas%2Faula13-arquitetura.jpg?alt=media&token=4c98ab4f-4456-4cfd-95d5-8ae4d6279cc9",
+    "duracao": "22 min",
+    "capitulos": [
+      {
+        "titulo": "SOLID, microsserviços, REST e nuvem",
+        "t": 0
+      },
+      {
+        "titulo": "Cinco princípios, do Uncle Bob",
+        "t": 36
+      },
+      {
+        "titulo": "Inversão não é injeção",
+        "t": 141
+      },
+      {
+        "titulo": "Cinco eixos de comparação",
+        "t": 232
+      },
+      {
+        "titulo": "A regra da dependência",
+        "t": 358
+      },
+      {
+        "titulo": "Roy Fielding, 2000",
+        "t": 486
+      },
+      {
+        "titulo": "Quatro níveis, de zero a três",
+        "t": 559
+      },
+      {
+        "titulo": "Seguro e idempotente",
+        "t": 613
+      },
+      {
+        "titulo": "Vinte e três padrões: 5, 7 e 11",
+        "t": 761
+      },
+      {
+        "titulo": "Adapter, Decorator e Proxy",
+        "t": 885
+      },
+      {
+        "titulo": "Cinco características essenciais",
+        "t": 993
+      },
+      {
+        "titulo": "A escada da responsabilidade",
+        "t": 1041
+      },
+      {
+        "titulo": "Privada, comunitária, pública e híbrida",
+        "t": 1117
+      },
+      {
+        "titulo": "Os pontos que pagam",
+        "t": 1213
+      }
+    ]
+  }
 }

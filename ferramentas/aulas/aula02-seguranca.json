@@ -1,0 +1,134 @@
+{
+  "cabecalho": "Aula 02 A, ENSEC-PJ e Resolução 396",
+  "roteiro": "/Users/renanrodrigues/Documents/Carreira/Estudo-TRF3/aulas/Aula02_roteiro.txt",
+  "audio": "/Users/renanrodrigues/Documents/Carreira/Estudo-TRF3/aulas/Aula02A_Resolucao_CNJ_396_ENSEC_PJ.mp3",
+  "saida": "/Users/renanrodrigues/Documents/Carreira/Estudo-TRF3/aulas/Aula02A_ENSEC.mp4",
+  "trecho": {
+    "ate": "Agora a Portaria cento e sessenta e dois, de dez de junho"
+  },
+  "slides": [
+    {
+      "capa": true,
+      "titulo": "ENSEC-PJ e a Resolução 396",
+      "nota": "Conhecimentos específicos, peso 2. Vinte e quatro minutos."
+    },
+    {
+      "marca": "Em três de novembro de dois mil e vinte",
+      "rotulo": "De onde essas normas nasceram",
+      "titulo": "3 de novembro de 2020",
+      "linhas": [
+        "Ransomware no **STJ**: sessões suspensas, processos inacessíveis, backup atingido",
+        "A Resolução 396 e a Portaria 162 vêm **sete meses depois**, em junho de 2021",
+        "Não existia comitê de segurança cibernética antes do ataque"
+      ]
+    },
+    {
+      "marca": "Mas o artigo primeiro traz uma pegadinha de ouro.",
+      "rotulo": "Artigo 1º",
+      "titulo": "A norma discorda do próprio título",
+      "linhas": [
+        "A ementa fala de **segurança cibernética**, o artigo 1º fala de **segurança da informação e cibernética**",
+        "Segurança da informação é o guarda-chuva, em qualquer suporte",
+        "A estratégia se aplica a todos os órgãos do Judiciário, **à exceção do STF**",
+        "Se a questão disser que alcança todos os órgãos sem ressalva, está errada"
+      ]
+    },
+    {
+      "marca": "E vale destacar o inciso quarto, porque ele traz as quatro propriedades",
+      "rotulo": "As quatro propriedades",
+      "titulo": "Disponibilidade, integridade, confidencialidade e autenticidade",
+      "linhas": [
+        "O ransomware do STJ quebrou a **disponibilidade**",
+        "Os dados seguiram íntegros e confidenciais, e ninguém conseguia usar",
+        "O parágrafo único do artigo 1º lista oito temas que a estratégia contempla"
+      ]
+    },
+    {
+      "marca": "Artigo sexto, os quatro objetivos da ENSEC PJ.",
+      "rotulo": "Artigo 6º",
+      "titulo": "Os quatro objetivos",
+      "linhas": [
+        "Tornar o Judiciário mais seguro e inclusivo no ambiente digital",
+        "Aumentar a **resiliência** às ameaças cibernéticas",
+        "Estabelecer governança e fortalecer a coordenação integrada das ações",
+        "Manter a continuidade dos serviços, ou restabelecer no menor tempo possível"
+      ]
+    },
+    {
+      "marca": "Artigo décimo primeiro, o único artigo técnico de verdade",
+      "rotulo": "Artigo 11",
+      "titulo": "As medidas que caem",
+      "linhas": [
+        "Instituir e manter **ETIR**, a equipe de tratamento e resposta a incidentes",
+        "Análise consolidada dos registros de auditoria e inteligência em ameaças",
+        "**Cópias de segurança atualizadas e segregadas**, que é a cicatriz do STJ",
+        "Avaliação e testes de conformidade **ao menos semestralmente**"
+      ]
+    },
+    {
+      "marca": "Artigo décimo quinto, a composição",
+      "rotulo": "Artigo 15",
+      "titulo": "O comitê nacional tem doze cadeiras",
+      "linhas": [
+        "Dois especialistas do CNJ e **dois do STF**, que é justamente quem está fora da regra",
+        "Um de cada: STJ, TSE, TST, CSJT, CJF e STM, mais dois dos Tribunais de Justiça estaduais",
+        "Coordenado por representante do CNJ designado pela Presidência",
+        "O parágrafo 4º exige **conhecimento técnico** de quem senta, e é o único comitê do edital com essa exigência"
+      ]
+    },
+    {
+      "marca": "Agora o artigo vigésimo primeiro",
+      "rotulo": "Artigo 21",
+      "titulo": "A estrutura de segurança sai de dentro da TI",
+      "linhas": [
+        "Subordinada **diretamente à alta administração** e **desvinculada da área de TIC**",
+        "A TI tem meta de entregar e de manter o sistema no ar. Segurança às vezes manda parar",
+        "Isso tem nome em governança: **segregação de funções**",
+        "Par mecânico de prova: alta administração sim, área de TIC não"
+      ]
+    },
+    {
+      "marca": "A norma tem duas coisas com nome parecido.",
+      "rotulo": "Política e estratégia",
+      "titulo": "Política acima, estratégia dentro",
+      "linhas": [
+        "Política é o conjunto de princípios e objetivos, o quê e o porquê",
+        "Estratégia é o caminho, o como, e é **instrumento da política**",
+        "Se a questão disser que a política é instrumento da estratégia, inverteu"
+      ]
+    },
+    {
+      "marca": "Artigo vigésimo quinto, e esse é decoreba pura",
+      "rotulo": "Artigo 25",
+      "titulo": "Os quatro instrumentos da política",
+      "linhas": [
+        "A **ENSEC-PJ**, a estratégia",
+        "O Protocolo de **Prevenção** de Incidentes Cibernéticos, PPINC-PJ",
+        "O Protocolo de **Gerenciamento de Crises** Cibernéticas",
+        "O Protocolo de **Investigação** para Ilícitos Cibernéticos, PIILC-PJ"
+      ]
+    },
+    {
+      "marca": "O artigo vigésimo sexto descreve o papel de cada protocolo",
+      "rotulo": "Artigo 26",
+      "titulo": "Prevenção, crise e investigação",
+      "linhas": [
+        "**Prevenção** é o cotidiano",
+        "**Crise** é quando a prevenção falhou e o problema vai durar",
+        "**Investigação** é quando o incidente é penalmente relevante",
+        "O protocolo de crises complementa o de prevenção, está no parágrafo único"
+      ]
+    },
+    {
+      "marca": "Fechando a resolução, duas revogações",
+      "rotulo": "O que levar",
+      "titulo": "Os pontos que pagam",
+      "linhas": [
+        "A estratégia alcança todo o Judiciário, **menos o STF**, que tem duas cadeiras no comitê",
+        "Comitê com **12 integrantes** em 9 incisos, reunião **semestral**",
+        "Estrutura de segurança **fora da TI**, ligada à alta administração",
+        "Política acima, estratégia dentro, mais os três protocolos"
+      ]
+    }
+  ]
+}

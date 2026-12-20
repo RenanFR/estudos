@@ -1,0 +1,145 @@
+{
+  "cabecalho": "Aula 11, CMMI, MPS.BR e pontos de função",
+  "roteiro": "/Users/renanrodrigues/Documents/Carreira/Estudo-TRF3/aulas/Aula11_roteiro.txt",
+  "audio": "/Users/renanrodrigues/Documents/Carreira/Estudo-TRF3/aulas/Aula11_CMMI_MPS_BR_e_Pontos_de_Funcao.mp3",
+  "saida": "/Users/renanrodrigues/Documents/Carreira/Estudo-TRF3/aulas/Aula11_Qualidade.mp4",
+  "slides": [
+    {
+      "capa": true,
+      "titulo": "CMMI, MPS.BR e pontos de função",
+      "nota": "Conhecimentos específicos, peso 2."
+    },
+    {
+      "marca": "A sigla é Capability Maturity Model Integration",
+      "rotulo": "CMMI",
+      "titulo": "Nasceu para classificar fornecedor",
+      "linhas": [
+        "Capability Maturity Model Integration, do **SEI, da Carnegie Mellon**, em 1991",
+        "Financiado pela Defesa americana, para escolher fornecedor confiável",
+        "Hoje é da **ISACA**, a mesma dona do COBIT",
+        "Quando a medida virou meta, deixou de ser boa medida: **Lei de Goodhart**"
+      ]
+    },
+    {
+      "marca": "Segundo, as duas representações.",
+      "rotulo": "As duas representações",
+      "titulo": "Maturidade é da organização, capacidade é do processo",
+      "linhas": [
+        "**Por estágios**: avalia a organização inteira e dá um **nível de maturidade** único",
+        "**Contínua**: avalia área por área e dá **nível de capacidade** a cada uma",
+        "É a mesma distinção que apareceu no COBIT",
+        "Não troque a unidade de medida: é o conceito mais cobrado do CMMI"
+      ]
+    },
+    {
+      "marca": "Zero: incompleto.",
+      "rotulo": "Níveis de maturidade",
+      "titulo": "Seis níveis, de zero a cinco",
+      "linhas": [
+        "0 incompleto, 1 inicial, 2 gerenciado, 3 definido",
+        "4 gerenciado quantitativamente, 5 em otimização",
+        "**2 é do projeto, 3 é da organização**: o padrão existe e o projeto adapta",
+        "O **nível zero é a novidade da versão 2.0**, e a banca adora"
+      ]
+    },
+    {
+      "marca": "Quarto, a estrutura da versão dois ponto zero",
+      "rotulo": "CMMI 2.0",
+      "titulo": "Quatro categorias",
+      "linhas": [
+        "**Fazer, Gerenciar, Habilitar e Melhorar**",
+        "Dentro delas, áreas de capacidade, e dentro delas áreas de prática",
+        "Em Melhorar está **sustentar o hábito e a persistência**",
+        "A versão 2.0 trouxe **visões**, o mesmo que as áreas de foco do COBIT"
+      ]
+    },
+    {
+      "marca": "Os sete níveis, com o nome de cada um.",
+      "rotulo": "MPS.BR",
+      "titulo": "Sete letras, de G a A",
+      "linhas": [
+        "**G** parcialmente gerenciado, **F** gerenciado, **E** parcialmente definido",
+        "**D** largamente definido, **C** definido, **B** gerenciado quantitativamente, **A** em otimização",
+        "G e F gerenciam. E, D e C definem. **B conta, A otimiza**",
+        "Três componentes: **MR-MPS, MA-MPS e MN-MPS**"
+      ]
+    },
+    {
+      "marca": "Pontos de função medem o tamanho funcional de um software",
+      "rotulo": "APF",
+      "titulo": "Medem tamanho, não esforço",
+      "linhas": [
+        "Criada por **Allan Albrecht, na IBM, em 1979**. Hoje mantida pelo **IFPUG**",
+        "Tamanho funcional **do ponto de vista do usuário**, independente de tecnologia",
+        "**Não medem esforço, custo, prazo, produtividade nem qualidade**",
+        "O esforço vem depois, aplicando índice de horas por ponto"
+      ]
+    },
+    {
+      "marca": "Grupo um, funções de dados.",
+      "rotulo": "Funções de dados",
+      "titulo": "ALI e AIE",
+      "linhas": [
+        "**ALI**: grupo de dados **mantido** pela aplicação. É seu",
+        "**AIE**: grupo de dados apenas **referenciado**. É do vizinho",
+        "Regra de desempate: se mantém é ALI, se só referencia é AIE",
+        "O mesmo arquivo pode ser ALI num sistema e AIE no outro"
+      ]
+    },
+    {
+      "marca": "Grupo dois, funções de transação.",
+      "rotulo": "Funções de transação",
+      "titulo": "EE, SE e CE",
+      "linhas": [
+        "**Entrada Externa**: processa dado de fora e mantém arquivo interno",
+        "**Saída Externa**: envia dado para fora **com cálculo ou dado derivado**",
+        "**Consulta Externa**: envia dado para fora por **simples recuperação**",
+        "S de soma é Saída. C de copia e mostra é Consulta"
+      ]
+    },
+    {
+      "marca": "Terceiro, a complexidade.",
+      "rotulo": "Complexidade",
+      "titulo": "TD, TR e AR",
+      "linhas": [
+        "**TD** (DET): campo único reconhecido pelo usuário",
+        "**TR** (RET): subgrupo de dados dentro de uma função de dados",
+        "**AR** (FTR): arquivo lido ou mantido por uma transação",
+        "**Dados usam TD e TR. Transações usam TD e AR**"
+      ]
+    },
+    {
+      "marca": "Depois de classificar tudo, você soma pesos de tabela",
+      "rotulo": "Ajuste e contagens",
+      "titulo": "Catorze características, de 0,65 a 1,35",
+      "linhas": [
+        "Pontos não ajustados, depois o fator de ajuste com **14 características gerais**",
+        "A faixa vai de **0,65 a 1,35**, simétrica em torno de 1",
+        "Hoje o ajuste é frequentemente dispensado, mas a banca cobra que ele existe",
+        "Três contagens: **desenvolvimento, melhoria e aplicação**"
+      ]
+    },
+    {
+      "marca": "Agora junte as duas coisas que você acabou de aprender nesta aula.",
+      "rotulo": "A crítica que vale ponto",
+      "titulo": "O que o ponto de função não paga",
+      "linhas": [
+        "Refatorar módulo inseguro: **zero**. Corrigir vulnerabilidade: **zero**",
+        "Reduzir a consulta de oito segundos para duzentos milissegundos: **zero**",
+        "Tela nova que ninguém pediu: **vale dinheiro de verdade**",
+        "É a Lei de Goodhart de novo, agora dentro do contrato"
+      ]
+    },
+    {
+      "marca": "Fechando, o que levar dessa caminhada.",
+      "rotulo": "O que levar",
+      "titulo": "Os pontos que pagam",
+      "linhas": [
+        "Estágios dá maturidade, contínua dá capacidade",
+        "CMMI 0 a 5. MPS.BR de G a A, sete níveis",
+        "ALI mantém, AIE referencia. Saída calcula, consulta recupera",
+        "Pontos de função medem **tamanho**, e não pagam requisito não funcional"
+      ]
+    }
+  ]
+}

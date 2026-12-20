@@ -87,15 +87,51 @@
     }
   ],
   "gatilhos": [
-    { "enunciado": "\"estrutura de segurança da informação subordinada diretamente à **alta administração**\"", "gatilho": "alta administração", "abre": "Art. 21, e ela é **desvinculada da área de TIC**." },
-    { "enunciado": "\"a estrutura de segurança será vinculada à área de tecnologia da informação\"", "gatilho": "vinculada à TIC", "abre": "**Errado.** É exatamente o contrário: desvinculada." },
-    { "enunciado": "\"são instrumentos da política: a estratégia e os protocolos de prevenção, crise e investigação\"", "gatilho": "instrumentos", "abre": "Art. 25. **4 instrumentos**: ENSEC-PJ, PPINC-PJ, PGCC-PJ e PIILC-PJ." },
-    { "enunciado": "\"a ENSEC-PJ é a norma máxima de segurança cibernética do Judiciário\"", "gatilho": "norma máxima", "abre": "**Errado.** Acima dela está a **PSEC-PJ**; a estratégia é instrumento da política." },
-    { "enunciado": "\"o comitê se reunirá ordinariamente a cada **seis meses**\"", "gatilho": "seis meses", "abre": "CGSI-PJ, art. 16. **Semestral**, igual à periodicidade mínima dos testes de segurança." },
-    { "enunciado": "\"todos os órgãos do Poder Judiciário, **à exceção do STF**\"", "gatilho": "à exceção do STF", "abre": "Marca registrada da Resolução 396. O STF é dispensado das obrigações e mesmo assim tem **2 cadeiras** no CGSI-PJ." },
-    { "enunciado": "\"canal oficial de ações preventivas e corretivas em caso de ameaça ou ataque\"", "gatilho": "canal oficial", "abre": "**CPTRIC-PJ**. A equipe local é a **ETIR**." },
-    { "enunciado": "\"preparação; detecção e análise; contenção, erradicação e recuperação; atividade pós-incidente\"", "gatilho": "pós-incidente", "abre": "As **4 fases do tratamento de incidente**, dos manuais da Portaria 162." },
-    { "enunciado": "\"identificar, proteger, detectar, responder e recuperar\"", "gatilho": "os cinco verbos", "abre": "Funções do **NIST CSF**, pano de fundo dos manuais. Na versão 2.0 entrou **governar**." }
+    {
+      "enunciado": "\"estrutura de segurança da informação subordinada diretamente à **alta administração**\"",
+      "gatilho": "alta administração",
+      "abre": "Art. 21, e ela é **desvinculada da área de TIC**."
+    },
+    {
+      "enunciado": "\"a estrutura de segurança será vinculada à área de tecnologia da informação\"",
+      "gatilho": "vinculada à TIC",
+      "abre": "**Errado.** É exatamente o contrário: desvinculada."
+    },
+    {
+      "enunciado": "\"são instrumentos da política: a estratégia e os protocolos de prevenção, crise e investigação\"",
+      "gatilho": "instrumentos",
+      "abre": "Art. 25. **4 instrumentos**: ENSEC-PJ, PPINC-PJ, PGCC-PJ e PIILC-PJ."
+    },
+    {
+      "enunciado": "\"a ENSEC-PJ é a norma máxima de segurança cibernética do Judiciário\"",
+      "gatilho": "norma máxima",
+      "abre": "**Errado.** Acima dela está a **PSEC-PJ**; a estratégia é instrumento da política."
+    },
+    {
+      "enunciado": "\"o comitê se reunirá ordinariamente a cada **seis meses**\"",
+      "gatilho": "seis meses",
+      "abre": "CGSI-PJ, art. 16. **Semestral**, igual à periodicidade mínima dos testes de segurança."
+    },
+    {
+      "enunciado": "\"todos os órgãos do Poder Judiciário, **à exceção do STF**\"",
+      "gatilho": "à exceção do STF",
+      "abre": "Marca registrada da Resolução 396. O STF é dispensado das obrigações e mesmo assim tem **2 cadeiras** no CGSI-PJ."
+    },
+    {
+      "enunciado": "\"canal oficial de ações preventivas e corretivas em caso de ameaça ou ataque\"",
+      "gatilho": "canal oficial",
+      "abre": "**CPTRIC-PJ**. A equipe local é a **ETIR**."
+    },
+    {
+      "enunciado": "\"preparação; detecção e análise; contenção, erradicação e recuperação; atividade pós-incidente\"",
+      "gatilho": "pós-incidente",
+      "abre": "As **4 fases do tratamento de incidente**, dos manuais da Portaria 162."
+    },
+    {
+      "enunciado": "\"identificar, proteger, detectar, responder e recuperar\"",
+      "gatilho": "os cinco verbos",
+      "abre": "Funções do **NIST CSF**, pano de fundo dos manuais. Na versão 2.0 entrou **governar**."
+    }
   ],
   "questoes": [
     {
@@ -266,5 +302,60 @@
       "explicacao": "A 162 é o **volume**: protocolos e manuais de referência, com glossário. Plataforma é a Resolução 335, comitê gestor da PDPJ é a Portaria 252, e MoReq-Jus é a Resolução 522.",
       "card": "c5"
     }
-  ]
+  ],
+  "video": {
+    "url": "https://firebasestorage.googleapis.com/v0/b/agama-tec.appspot.com/o/estudos%2Ftrf3%2Faulas%2Faula02-ensec.mp4?alt=media&token=310bae6a-dc46-4007-aa6a-7c903133b52f",
+    "poster": "https://firebasestorage.googleapis.com/v0/b/agama-tec.appspot.com/o/estudos%2Ftrf3%2Faulas%2Faula02-ensec.jpg?alt=media&token=310bae6a-dc46-4007-aa6a-7c903133b52f",
+    "duracao": "24 min",
+    "capitulos": [
+      {
+        "titulo": "ENSEC-PJ e a Resolução 396",
+        "t": 0
+      },
+      {
+        "titulo": "3 de novembro de 2020",
+        "t": 23
+      },
+      {
+        "titulo": "A norma discorda do próprio título",
+        "t": 247
+      },
+      {
+        "titulo": "Disponibilidade, integridade, confidencialidade e autenticidade",
+        "t": 403
+      },
+      {
+        "titulo": "Os quatro objetivos",
+        "t": 542
+      },
+      {
+        "titulo": "As medidas que caem",
+        "t": 670
+      },
+      {
+        "titulo": "O comitê nacional tem doze cadeiras",
+        "t": 807
+      },
+      {
+        "titulo": "A estrutura de segurança sai de dentro da TI",
+        "t": 1063
+      },
+      {
+        "titulo": "Política acima, estratégia dentro",
+        "t": 1165
+      },
+      {
+        "titulo": "Os quatro instrumentos da política",
+        "t": 1240
+      },
+      {
+        "titulo": "Prevenção, crise e investigação",
+        "t": 1295
+      },
+      {
+        "titulo": "Os pontos que pagam",
+        "t": 1380
+      }
+    ]
+  }
 }

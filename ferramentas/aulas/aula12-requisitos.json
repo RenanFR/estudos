@@ -1,0 +1,156 @@
+{
+  "cabecalho": "Aula 12, requisitos, BPMN e UML",
+  "roteiro": "/Users/renanrodrigues/Documents/Carreira/Estudo-TRF3/aulas/Aula12_roteiro.txt",
+  "audio": "/Users/renanrodrigues/Documents/Carreira/Estudo-TRF3/aulas/Aula12_Requisitos_BPMN_e_UML.mp3",
+  "saida": "/Users/renanrodrigues/Documents/Carreira/Estudo-TRF3/aulas/Aula12_Requisitos.mp4",
+  "slides": [
+    {
+      "capa": true,
+      "titulo": "Requisitos, BPMN e UML",
+      "nota": "Conhecimentos específicos, peso 2."
+    },
+    {
+      "marca": "Comece pela classificação, que é o que mais cai.",
+      "rotulo": "Engenharia de requisitos",
+      "titulo": "Funcional, não funcional e de domínio",
+      "linhas": [
+        "**Funcional** é o que o sistema faz. **Não funcional** é como ele faz",
+        "**De domínio** deriva do domínio do problema, e poucos conhecem",
+        "Por audiência: **de usuário** em linguagem natural, **de sistema** detalhado",
+        "Atividades: elicitação, análise, especificação, validação e gestão"
+      ]
+    },
+    {
+      "marca": "Agora o par de ouro",
+      "rotulo": "V e V",
+      "titulo": "Verificação e validação",
+      "linhas": [
+        "**Verificação**: estamos construindo o produto **corretamente**?",
+        "**Validação**: estamos construindo o **produto correto**?",
+        "Verificação compara com o documento, validação compara com a necessidade",
+        "Dá para passar na verificação e falhar na validação"
+      ]
+    },
+    {
+      "marca": "Técnicas de elicitação, decore a lista",
+      "rotulo": "Técnicas e vícios",
+      "titulo": "Elicitação, rastreabilidade e os dois problemas",
+      "linhas": [
+        "Entrevista, questionário, **workshop (JAD)**, observação, prototipação, análise de documentos",
+        "Bom requisito: completo, consistente, não ambíguo, **verificável**, rastreável",
+        "Rastreabilidade **para frente** liga ao que foi construído. **Para trás**, à origem",
+        "**Scope creep** é escopo crescendo. **Gold plating** é o time entregando o que ninguém pediu"
+      ]
+    },
+    {
+      "marca": "Segundo bloco: BPMN dois ponto zero.",
+      "rotulo": "BPMN",
+      "titulo": "Do OMG, e o nome mudou",
+      "linhas": [
+        "Na versão 1 era **Business Process Modeling Notation**",
+        "Na versão 2 virou **Model and Notation**",
+        "A versão 2 trouxe metamodelo formal, XML de intercâmbio e semântica de execução",
+        "Cinco categorias: fluxo, conexão, raias, artefatos e dados"
+      ]
+    },
+    {
+      "marca": "Os objetos de fluxo são três",
+      "rotulo": "Objetos de fluxo",
+      "titulo": "Eventos, atividades e gateways",
+      "linhas": [
+        "**Eventos**: círculo, em três posições, início, intermediário e fim",
+        "**Atividades**: retângulo arredondado. Tarefa é atômica, subprocesso é decomponível",
+        "Tarefa de **usuário** tem sistema envolvido. Tarefa **manual** não",
+        "**Gateways**: losango, o controle de fluxo"
+      ]
+    },
+    {
+      "marca": "Gateway exclusivo, que é o XOR",
+      "rotulo": "Gateways",
+      "titulo": "Cinco, e a pegadinha favorita",
+      "linhas": [
+        "**Exclusivo (XOR)**: escolhe exatamente um caminho",
+        "**Inclusivo (OR)**: um ou mais, conforme as condições verdadeiras",
+        "**Paralelo (AND)**: segue todos, **sem avaliar condição nenhuma**",
+        "**Baseado em evento** e **complexo**. Paralelo com condição na saída está errado"
+      ]
+    },
+    {
+      "marca": "Raias. Pool é o participante do processo",
+      "rotulo": "Raias",
+      "titulo": "A pergunta número um de BPMN",
+      "linhas": [
+        "**Pool** é o participante inteiro. **Lane** é a subdivisão dentro dele",
+        "**Fluxo de sequência não cruza a fronteira de um pool**",
+        "Entre pools, só **fluxo de mensagem**",
+        "Sequência é linha cheia, mensagem é tracejada, associação liga artefato"
+      ]
+    },
+    {
+      "marca": "UML é Unified Modeling Language",
+      "rotulo": "UML 2",
+      "titulo": "Catorze diagramas, sete e sete",
+      "linhas": [
+        "**Sete estruturais**: classes, objetos, componentes, estrutura composta, pacotes, implantação, perfil",
+        "**Sete comportamentais**: casos de uso, atividades, máquina de estados e **quatro de interação**",
+        "Interação: sequência, comunicação, visão geral da interação e tempo",
+        "O edital nomeia quatro: casos de uso, classes, sequência e atividades"
+      ]
+    },
+    {
+      "marca": "Segunda pegadinha, e essa é a questão mais frequente de UML",
+      "rotulo": "Casos de uso",
+      "titulo": "Inclusão e extensão",
+      "linhas": [
+        "**Include é obrigatório**: o base sempre executa o incluído",
+        "**Extend é opcional e condicional**: o base funciona sem ele",
+        "Pagamento **inclui** validar cartão. Cupom **estende** pagamento",
+        "Ator não é necessariamente pessoa: outro sistema é ator"
+      ]
+    },
+    {
+      "marca": "E agora os relacionamentos, que é o bloco mais cobrado",
+      "rotulo": "Classes",
+      "titulo": "Preenchido é forte",
+      "linhas": [
+        "**Agregação**: losango vazado, todo-parte fraca, a parte sobrevive sozinha",
+        "**Composição**: losango preenchido, a parte não existe sem o todo",
+        "**Generalização**: triângulo vazado. **Realização**: tracejada com triângulo",
+        "Visibilidade: + público, - privado, # protegido, ~ pacote"
+      ]
+    },
+    {
+      "marca": "Sequência. Mostra a interação entre objetos ao longo do tempo",
+      "rotulo": "Sequência",
+      "titulo": "O tempo corre de cima para baixo",
+      "linhas": [
+        "**Linha de vida** tracejada, **barra de ativação** sobre ela",
+        "**Síncrona**: ponta de seta preenchida, o remetente espera",
+        "**Assíncrona**: ponta aberta. Retorno é tracejado",
+        "**Fragmentos combinados**: alt, opt, loop, par, ref"
+      ]
+    },
+    {
+      "marca": "E a pegadinha, que é exatamente a mesma do BPMN",
+      "rotulo": "Atividades",
+      "titulo": "Decisão contra bifurcação",
+      "linhas": [
+        "**Decisão**: losango, com condição de guarda, **um caminho só**",
+        "**Bifurcação (fork)**: barra grossa, sem condição, **todos ao mesmo tempo**",
+        "Decisão fecha com **união (merge)**, que não sincroniza",
+        "Bifurcação fecha com **junção (join)**, que **espera todos**"
+      ]
+    },
+    {
+      "marca": "Fechando, o que levar dessa caminhada.",
+      "rotulo": "O que levar",
+      "titulo": "Os pontos que pagam",
+      "linhas": [
+        "Verificação é o documento, validação é a necessidade",
+        "Sequência não cruza pool. Paralelo não avalia condição",
+        "Include é obrigatório, extend é opcional",
+        "Losango preenchido é composição, e composição é forte"
+      ]
+    }
+  ]
+}

@@ -1,0 +1,142 @@
+{
+  "cabecalho": "Aula 04, LGPD no setor público",
+  "roteiro": "/Users/renanrodrigues/Documents/Carreira/Estudo-TRF3/aulas/Aula04_roteiro.txt",
+  "audio": "/Users/renanrodrigues/Documents/Carreira/Estudo-TRF3/aulas/Aula04_LGPD_no_Setor_Publico.mp3",
+  "saida": "/Users/renanrodrigues/Documents/Carreira/Estudo-TRF3/aulas/Aula04_LGPD.mp4",
+  "slides": [
+    {
+      "capa": true,
+      "titulo": "LGPD no setor público",
+      "nota": "Conhecimentos específicos, peso 2. Vinte e nove minutos."
+    },
+    {
+      "marca": "Primeiro, o alcance e as exceções, artigos primeiro ao quarto.",
+      "rotulo": "Artigos 1º a 4º",
+      "titulo": "Onde a lei não entra",
+      "linhas": [
+        "Fundamento central: **autodeterminação informativa**",
+        "Fora da lei: uso **particular**, uso **jornalístico, artístico e acadêmico**",
+        "E o buraco grande: **segurança pública, defesa nacional e investigação criminal**",
+        "Decore as quatro exceções, e principalmente a de segurança pública"
+      ]
+    },
+    {
+      "marca": "Dado pessoal é informação relacionada a pessoa natural",
+      "rotulo": "Artigo 5º",
+      "titulo": "Identificável já basta",
+      "linhas": [
+        "Não precisa do nome: se dá para chegar na pessoa cruzando dados, é dado pessoal",
+        "IP, placa, matrícula e **identificador de dispositivo** entram",
+        "**Sensível** é lista fechada: origem racial, convicção religiosa, opinião política, saúde, vida sexual, genético e biométrico",
+        "Anonimizado sai da lei. **Pseudonimizado continua dentro**, porque é reversível"
+      ]
+    },
+    {
+      "marca": "Os três papéis, e esses você não pode errar.",
+      "rotulo": "Os papéis",
+      "titulo": "Controlador, operador, encarregado",
+      "linhas": [
+        "**Controlador** decide sobre o tratamento",
+        "**Operador** trata em nome do controlador",
+        "**Encarregado** é o canal entre titular, autoridade e organização"
+      ]
+    },
+    {
+      "marca": "Grupo um, sobre o para quê.",
+      "rotulo": "Artigo 6º",
+      "titulo": "Dez princípios em três grupos",
+      "linhas": [
+        "Para quê: **finalidade, adequação e necessidade**, o núcleo da lei",
+        "Para o titular: livre acesso, qualidade dos dados, transparência",
+        "Dever de quem trata: segurança, prevenção, não discriminação",
+        "E **responsabilização e prestação de contas**, que inverte o ônus da prova"
+      ]
+    },
+    {
+      "marca": "Agora o erro que a banca explora com alegria",
+      "rotulo": "Artigo 7º",
+      "titulo": "A LGPD não é a lei do consentimento",
+      "linhas": [
+        "São **dez bases legais**, alternativas e não cumulativas. Basta uma",
+        "No setor público a base típica é a **execução de política pública** prevista em lei",
+        "Consentimento é manifestação livre, e com o Estado a relação não é livre",
+        "**Legítimo interesse é base do setor privado**, não do poder público"
+      ]
+    },
+    {
+      "marca": "Quinto bloco, os direitos do titular",
+      "rotulo": "Artigo 18",
+      "titulo": "Nove direitos: saber, consertar, mexer",
+      "linhas": [
+        "**Saber**: confirmação do tratamento e acesso aos dados",
+        "**Consertar**: correção, anonimização, bloqueio e eliminação",
+        "**Mexer**: portabilidade, informação sobre compartilhamento, revogação do consentimento",
+        "Artigo 20: direito à **revisão de decisão automatizada**"
+      ]
+    },
+    {
+      "marca": "Decore esse tripé, porque é questão pronta",
+      "rotulo": "Artigo 23",
+      "titulo": "O tripé do poder público",
+      "linhas": [
+        "**Finalidade pública**, **interesse público**, **competência ou atribuição legal**",
+        "Fora disso o órgão não tem autorização para tratar",
+        "Não vale coletar porque seria útil ou porque daria um painel bonito",
+        "Empresas públicas em regime de concorrência seguem as regras do setor privado"
+      ]
+    },
+    {
+      "marca": "Artigo vigésimo sexto, o compartilhamento",
+      "rotulo": "Artigo 26",
+      "titulo": "A regra é a vedação",
+      "linhas": [
+        "**Vedada** a transferência de dados do poder público a entidades privadas",
+        "As hipóteses de permissão são **exceção**, não a regra",
+        "Se a questão disser que o compartilhamento com privado é livre, está errada"
+      ]
+    },
+    {
+      "marca": "Artigo trigésimo sétimo: o controlador e o operador devem manter registro",
+      "rotulo": "Obrigações operacionais",
+      "titulo": "Registro, relatório de impacto e encarregado",
+      "linhas": [
+        "Artigo 37: **registro das operações de tratamento**, o inventário de dados",
+        "Artigo 38: a autoridade pode exigir **relatório de impacto**",
+        "Artigo 41: indicar **encarregado**, que atende titular e autoridade e orienta a equipe",
+        "Artigo 48: comunicar incidente à **autoridade e ao titular**"
+      ]
+    },
+    {
+      "marca": "O artigo quinquagésimo segundo lista as sanções",
+      "rotulo": "Artigo 52",
+      "titulo": "As sanções, e os números da multa",
+      "linhas": [
+        "Advertência, multa simples, multa diária, publicização, bloqueio, eliminação",
+        "Suspensão parcial, suspensão da atividade e proibição do tratamento",
+        "Multa de até **2% do faturamento**, limitada a **R$ 50 milhões por infração**"
+      ]
+    },
+    {
+      "marca": "Agora o parágrafo terceiro do mesmo artigo",
+      "rotulo": "A pegadinha do parágrafo 3º",
+      "titulo": "O poder público não leva multa",
+      "linhas": [
+        "As sanções de **multa simples e multa diária ficaram de fora** para o poder público",
+        "Sobra responsabilização pela Lei 8.112 e pela Lei de Improbidade",
+        "O risco é individual do servidor, não do órgão",
+        "Se a questão disser que a ANPD multa o órgão público, está errada"
+      ]
+    },
+    {
+      "marca": "Fechando, o que levar dessa caminhada.",
+      "rotulo": "O que levar",
+      "titulo": "Os pontos que pagam",
+      "linhas": [
+        "Identificável basta. Sensível é lista fechada. Pseudonimizado continua dentro",
+        "Base do setor público é **política pública**, nunca consentimento por padrão",
+        "Tripé do artigo 23 e **vedação** do artigo 26",
+        "Multa de 2% até R$ 50 milhões, **mas não contra o poder público**"
+      ]
+    }
+  ]
+}

@@ -69,14 +69,46 @@
     }
   ],
   "gatilhos": [
-    { "enunciado": "\"ambiente de **convergência** dos sistemas de processo eletrônico\"", "gatilho": "convergência", "abre": "PDPJ, art. 3º. Modelo de marketplace, não substituição de sistema." },
-    { "enunciado": "\"a plataforma é de uso **obrigatório** por todos os tribunais\"", "gatilho": "obrigatório", "abre": "**Errado.** A norma diz uso **prioritário**." },
-    { "enunciado": "\"vedada a contratação que gere dependência tecnológica, **ainda que sem ônus**\"", "gatilho": "ainda que sem ônus", "abre": "Art. 5º. E o descumprimento responsabiliza o **ordenador de despesas** por improbidade." },
-    { "enunciado": "\"os serviços poderão ser hospedados em qualquer jurisdição, desde que com cláusula de confidencialidade\"", "gatilho": "qualquer jurisdição", "abre": "**Errado.** Art. 14 exige datacenter em **território nacional**." },
-    { "enunciado": "\"o desenvolvimento adotará **obrigatoriamente** software livre\"", "gatilho": "obrigatoriamente livre", "abre": "**Errado.** Código aberto é **preferencial** no art. 4º, não imposição." },
-    { "enunciado": "\"o PJe foi **descontinuado** com a criação da plataforma\"", "gatilho": "descontinuado", "abre": "**Errado.** Art. 15: o PJe **capitaneia** a transição." },
-    { "enunciado": "\"rateio das despesas conforme a **volumetria** de uso\"", "gatilho": "volumetria", "abre": "Art. 15. Quem usa mais paga mais." },
-    { "enunciado": "\"institui o **Comitê Gestor** da plataforma\"", "gatilho": "comitê gestor", "abre": "**Portaria CNJ 252/2020**, a que manda." }
+    {
+      "enunciado": "\"ambiente de **convergência** dos sistemas de processo eletrônico\"",
+      "gatilho": "convergência",
+      "abre": "PDPJ, art. 3º. Modelo de marketplace, não substituição de sistema."
+    },
+    {
+      "enunciado": "\"a plataforma é de uso **obrigatório** por todos os tribunais\"",
+      "gatilho": "obrigatório",
+      "abre": "**Errado.** A norma diz uso **prioritário**."
+    },
+    {
+      "enunciado": "\"vedada a contratação que gere dependência tecnológica, **ainda que sem ônus**\"",
+      "gatilho": "ainda que sem ônus",
+      "abre": "Art. 5º. E o descumprimento responsabiliza o **ordenador de despesas** por improbidade."
+    },
+    {
+      "enunciado": "\"os serviços poderão ser hospedados em qualquer jurisdição, desde que com cláusula de confidencialidade\"",
+      "gatilho": "qualquer jurisdição",
+      "abre": "**Errado.** Art. 14 exige datacenter em **território nacional**."
+    },
+    {
+      "enunciado": "\"o desenvolvimento adotará **obrigatoriamente** software livre\"",
+      "gatilho": "obrigatoriamente livre",
+      "abre": "**Errado.** Código aberto é **preferencial** no art. 4º, não imposição."
+    },
+    {
+      "enunciado": "\"o PJe foi **descontinuado** com a criação da plataforma\"",
+      "gatilho": "descontinuado",
+      "abre": "**Errado.** Art. 15: o PJe **capitaneia** a transição."
+    },
+    {
+      "enunciado": "\"rateio das despesas conforme a **volumetria** de uso\"",
+      "gatilho": "volumetria",
+      "abre": "Art. 15. Quem usa mais paga mais."
+    },
+    {
+      "enunciado": "\"institui o **Comitê Gestor** da plataforma\"",
+      "gatilho": "comitê gestor",
+      "abre": "**Portaria CNJ 252/2020**, a que manda."
+    }
   ],
   "questoes": [
     {
@@ -247,5 +279,56 @@
       "explicacao": "É a aplicação direta do **mesmo de forma não onerosa**. A gratuidade não é salvo-conduto, ela é justamente a porta de entrada mais comum da dependência.",
       "card": "c3"
     }
-  ]
+  ],
+  "video": {
+    "url": "https://firebasestorage.googleapis.com/v0/b/agama-tec.appspot.com/o/estudos%2Ftrf3%2Faulas%2Faula01-pdpj.mp4?alt=media&token=e4955821-6054-413f-bac4-780be78b4b73",
+    "poster": "https://firebasestorage.googleapis.com/v0/b/agama-tec.appspot.com/o/estudos%2Ftrf3%2Faulas%2Faula01-pdpj.jpg?alt=media&token=e4955821-6054-413f-bac4-780be78b4b73",
+    "duracao": "19 min",
+    "capitulos": [
+      {
+        "titulo": "PDPJ e a Resolução 335",
+        "t": 0
+      },
+      {
+        "titulo": "TRF é a segunda instância da Justiça Federal",
+        "t": 16
+      },
+      {
+        "titulo": "A ementa tem três partes",
+        "t": 334
+      },
+      {
+        "titulo": "Os quatro objetivos da plataforma",
+        "t": 392
+      },
+      {
+        "titulo": "Dezenove conceitos viraram norma jurídica",
+        "t": 469
+      },
+      {
+        "titulo": "O único artigo com dente",
+        "t": 546
+      },
+      {
+        "titulo": "Nuvem com cinco condições",
+        "t": 638
+      },
+      {
+        "titulo": "A Rede de Governança, cinco integrantes",
+        "t": 783
+      },
+      {
+        "titulo": "Quem senta no Comitê Gestor Nacional",
+        "t": 859
+      },
+      {
+        "titulo": "252 governa, 253 codifica, 131 revisa",
+        "t": 994
+      },
+      {
+        "titulo": "Os pontos que pagam",
+        "t": 1043
+      }
+    ]
+  }
 }

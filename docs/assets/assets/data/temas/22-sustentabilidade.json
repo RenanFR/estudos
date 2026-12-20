@@ -59,11 +59,31 @@
     }
   ],
   "gatilhos": [
-    { "enunciado": "\"plano de logística sustentável\"", "gatilho": "PLS", "abre": "**Resolução CNJ 400/2021**, obrigatório em cada órgão." },
-    { "enunciado": "\"paz, justiça e instituições eficazes\"", "gatilho": "instituições eficazes", "abre": "**ODS 16**, dos 17 da Agenda 2030." },
-    { "enunciado": "\"destinação de recicláveis a cooperativas de catadores\"", "gatilho": "cooperativas", "abre": "**Decreto 5.940/2006**, coleta seletiva solidária." },
-    { "enunciado": "\"desenvolvimento nacional sustentável\"", "gatilho": "desenvolvimento", "abre": "**Objetivo do processo licitatório** na Lei 14.133." },
-    { "enunciado": "\"custo ao longo do ciclo de vida\"", "gatilho": "ciclo de vida", "abre": "Critério econômico que sustenta a compra sustentável." }
+    {
+      "enunciado": "\"plano de logística sustentável\"",
+      "gatilho": "PLS",
+      "abre": "**Resolução CNJ 400/2021**, obrigatório em cada órgão."
+    },
+    {
+      "enunciado": "\"paz, justiça e instituições eficazes\"",
+      "gatilho": "instituições eficazes",
+      "abre": "**ODS 16**, dos 17 da Agenda 2030."
+    },
+    {
+      "enunciado": "\"destinação de recicláveis a cooperativas de catadores\"",
+      "gatilho": "cooperativas",
+      "abre": "**Decreto 5.940/2006**, coleta seletiva solidária."
+    },
+    {
+      "enunciado": "\"desenvolvimento nacional sustentável\"",
+      "gatilho": "desenvolvimento",
+      "abre": "**Objetivo do processo licitatório** na Lei 14.133."
+    },
+    {
+      "enunciado": "\"custo ao longo do ciclo de vida\"",
+      "gatilho": "ciclo de vida",
+      "abre": "Critério econômico que sustenta a compra sustentável."
+    }
   ],
   "questoes": [
     {
@@ -97,7 +117,13 @@
     {
       "id": "sus-q3",
       "enunciado": "O Objetivo de Desenvolvimento Sustentável mais diretamente relacionado à atuação do Poder Judiciário é o de número",
-      "alternativas": ["4.", "8.", "13.", "16.", "17."],
+      "alternativas": [
+        "4.",
+        "8.",
+        "13.",
+        "16.",
+        "17."
+      ],
       "correta": 3,
       "explicacao": "**ODS 16, paz, justiça e instituições eficazes.** É por ele que o CNJ ancora a classificação dos processos e das metas nacionais na Agenda 2030.",
       "card": "c2"
@@ -200,5 +226,60 @@
       "explicacao": "**Comparabilidade.** Tribunal que cresce consome mais em números absolutos sem ter piorado em nada, e só o indicador por pessoa separa crescimento de desperdício.",
       "card": "c3"
     }
-  ]
+  ],
+  "video": {
+    "url": "https://firebasestorage.googleapis.com/v0/b/agama-tec.appspot.com/o/estudos%2Ftrf3%2Faulas%2Faula21-sustentabilidade.mp4?alt=media&token=4364ccef-45e4-4d70-a3a5-40e3a6a42e7e",
+    "poster": "https://firebasestorage.googleapis.com/v0/b/agama-tec.appspot.com/o/estudos%2Ftrf3%2Faulas%2Faula21-sustentabilidade.jpg?alt=media&token=4364ccef-45e4-4d70-a3a5-40e3a6a42e7e",
+    "duracao": "20 min",
+    "capitulos": [
+      {
+        "titulo": "Sustentabilidade e meio ambiente",
+        "t": 0
+      },
+      {
+        "titulo": "Relatório Brundtland, 1987",
+        "t": 41
+      },
+      {
+        "titulo": "O caput, elemento por elemento",
+        "t": 97
+      },
+      {
+        "titulo": "Tríplice responsabilidade e os cinco biomas",
+        "t": 172
+      },
+      {
+        "titulo": "Dezessete e cento e sessenta e nove",
+        "t": 301
+      },
+      {
+        "titulo": "Doze, treze e dezesseis",
+        "t": 341
+      },
+      {
+        "titulo": "O recorte ambiental",
+        "t": 446
+      },
+      {
+        "titulo": "Precaução não é prevenção",
+        "t": 561
+      },
+      {
+        "titulo": "Mitigação e adaptação",
+        "t": 666
+      },
+      {
+        "titulo": "O nome mudou, o número não",
+        "t": 757
+      },
+      {
+        "titulo": "Plano de Logística Sustentável",
+        "t": 880
+      },
+      {
+        "titulo": "Os pontos que pagam",
+        "t": 1051
+      }
+    ]
+  }
 }

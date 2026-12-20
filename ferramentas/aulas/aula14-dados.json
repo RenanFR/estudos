@@ -1,0 +1,177 @@
+{
+  "cabecalho": "Aula 14, banco de dados e engenharia de dados",
+  "roteiro": "/Users/renanrodrigues/Documents/Carreira/Estudo-TRF3/aulas/Aula14_roteiro.txt",
+  "audio": "/Users/renanrodrigues/Documents/Carreira/Estudo-TRF3/aulas/Aula14_Banco_de_Dados_e_Engenharia_de_Dados.mp3",
+  "saida": "/Users/renanrodrigues/Documents/Carreira/Estudo-TRF3/aulas/Aula14_Dados.mp4",
+  "slides": [
+    {
+      "capa": true,
+      "titulo": "Banco de dados e engenharia de dados",
+      "nota": "Conhecimentos específicos, peso 2."
+    },
+    {
+      "marca": "As chaves, que caem sempre.",
+      "rotulo": "Relacional",
+      "titulo": "Codd, 1970, e as chaves",
+      "linhas": [
+        "**Superchave** identifica unicamente. **Candidata** é mínima. **Primária** é a escolhida",
+        "**Estrangeira** referencia a primária de outra relação",
+        "**Integridade de entidade**: chave primária não pode ser nula",
+        "**Integridade referencial**: a estrangeira aponta para valor existente ou é nula"
+      ]
+    },
+    {
+      "marca": "E os princípios de transparência",
+      "rotulo": "Distribuído e OO",
+      "titulo": "Transparência é a resposta de prova",
+      "linhas": [
+        "Transparência de **localização, fragmentação e replicação**",
+        "O usuário enxerga um banco único, ainda que espalhado em vários nós",
+        "**Orientado a objetos** guarda o objeto direto, sem mapeamento objeto-relacional"
+      ]
+    },
+    {
+      "marca": "Três níveis de modelagem, e essa sequência é questão pronta.",
+      "rotulo": "Modelo ER",
+      "titulo": "Peter Chen, 1976",
+      "linhas": [
+        "**Conceitual**: independente de tecnologia, é o modelo entidade-relacionamento",
+        "**Lógico**: já no modelo do banco, com tabelas e chaves",
+        "**Físico**: índices, tipos e detalhes do gerenciador",
+        "Muitos para muitos vira **tabela associativa** no lógico"
+      ]
+    },
+    {
+      "marca": "Comece pelo problema.",
+      "rotulo": "Normalização",
+      "titulo": "As três anomalias",
+      "linhas": [
+        "**Inserção**: não consegue inserir um fato sem inventar outro",
+        "**Atualização**: muda num lugar e esquece no outro",
+        "**Exclusão**: apaga uma linha e perde um fato que não queria perder",
+        "O conceito que sustenta tudo é a **dependência funcional**"
+      ]
+    },
+    {
+      "marca": "Agora as formas normais.",
+      "rotulo": "Formas normais",
+      "titulo": "1FN, 2FN e 3FN",
+      "linhas": [
+        "**1FN**: só valores atômicos. Nenhuma célula guarda lista",
+        "**2FN**: nada depende de **parte** da chave composta",
+        "**3FN**: nenhum atributo não-chave depende de outro não-chave",
+        "Chave simples na 1FN **já está na 2FN**, e isso é questão clássica"
+      ]
+    },
+    {
+      "marca": "Forma normal de Boyce Codd",
+      "rotulo": "BCNF",
+      "titulo": "Mais forte que a terceira",
+      "linhas": [
+        "Todo lado esquerdo de toda dependência funcional tem que ser **superchave**",
+        "**Boyce-Codd é mais forte**: a 3FN não garante a BCNF",
+        "Existem ainda a 4FN, de dependência multivalorada, e a 5FN",
+        "**Desnormalização** é redundância deliberada por desempenho"
+      ]
+    },
+    {
+      "marca": "ACID, quatro letras",
+      "rotulo": "Transações",
+      "titulo": "ACID",
+      "linhas": [
+        "**Atomicidade**: ou tudo, ou nada",
+        "**Consistência**: de um estado válido para outro estado válido",
+        "**Isolamento**: concorrentes não interferem entre si",
+        "**Durabilidade**: efetivada, persiste mesmo com queda"
+      ]
+    },
+    {
+      "marca": "Leitura suja, em inglês dirty read",
+      "rotulo": "Concorrência",
+      "titulo": "Os três problemas e os quatro níveis",
+      "linhas": [
+        "**Leitura suja**: lê o que não foi efetivado",
+        "**Não repetível**: mesmo registro, valor diferente",
+        "**Fantasma**: mesma consulta, linhas novas",
+        "Níveis: read uncommitted, read committed, repeatable read, **serializable**"
+      ]
+    },
+    {
+      "marca": "DDL, Data Definition Language",
+      "rotulo": "SQL",
+      "titulo": "DDL, DML, DCL e TCL",
+      "linhas": [
+        "**DDL**: CREATE, ALTER, DROP e **TRUNCATE**",
+        "**DML**: INSERT, UPDATE, DELETE. **DCL**: GRANT e REVOKE",
+        "**TCL**: COMMIT, ROLLBACK e SAVEPOINT",
+        "Pegadinha: **TRUNCATE é DDL**, porque desaloca páginas em vez de apagar linha a linha"
+      ]
+    },
+    {
+      "marca": "Junção interna, INNER JOIN",
+      "rotulo": "Junções e agrupamento",
+      "titulo": "JOIN, WHERE e HAVING",
+      "linhas": [
+        "**INNER** só com correspondência. **LEFT/RIGHT/FULL OUTER** preenchem com nulo",
+        "**CROSS JOIN** é produto cartesiano. **SELF JOIN** resolve hierarquia",
+        "**WHERE filtra linhas antes**, **HAVING filtra grupos depois**",
+        "Ordem lógica: FROM, WHERE, GROUP BY, HAVING, SELECT, ORDER BY"
+      ]
+    },
+    {
+      "marca": "A diferença essencial em relação ao GROUP BY",
+      "rotulo": "Funções de janela",
+      "titulo": "Agrega sem colapsar as linhas",
+      "linhas": [
+        "Sintaxe: **OVER**, com **PARTITION BY** e **ORDER BY**",
+        "**ROW_NUMBER** não empata. **RANK** empata e **pula**. **DENSE_RANK** empata e **não pula**",
+        "**LAG e LEAD** acessam linha anterior e posterior",
+        "SUM e AVG com OVER dão total acumulado e média móvel"
+      ]
+    },
+    {
+      "marca": "Data Warehouse. A definição canônica é de Bill Inmon",
+      "rotulo": "Data Warehouse",
+      "titulo": "As quatro características de Inmon",
+      "linhas": [
+        "**Orientado a assunto, integrado, não volátil e variável no tempo**",
+        "**Inmon** é de cima para baixo, com warehouse corporativo primeiro",
+        "**Kimball** é de baixo para cima, com data marts dimensionais",
+        "Big Data: volume, velocidade e variedade de **Doug Laney**, mais veracidade e valor"
+      ]
+    },
+    {
+      "marca": "Os esquemas, três, decore os três.",
+      "rotulo": "Modelagem dimensional",
+      "titulo": "Fato, dimensão e os três esquemas",
+      "linhas": [
+        "**Fato é o que você soma. Dimensão é como você filtra e agrupa**",
+        "**Estrela**: dimensões **desnormalizadas**. **Floco de neve**: normalizadas",
+        "**Constelação**: vários fatos compartilhando dimensões",
+        "**Granularidade** é a decisão mais importante do projeto"
+      ]
+    },
+    {
+      "marca": "Nono e último, ETL e ELT.",
+      "rotulo": "ETL, ELT e lagos",
+      "titulo": "Onde a transformação acontece",
+      "linhas": [
+        "**ETL**: transforma **antes** da carga e **fora** do destino",
+        "**ELT**: transforma **depois** da carga e **dentro** do destino",
+        "**Data lake** guarda o bruto, com esquema aplicado na leitura",
+        "Sem governança, o lago vira **pântano de dados**"
+      ]
+    },
+    {
+      "marca": "Fechando, o que levar dessa caminhada.",
+      "rotulo": "O que levar",
+      "titulo": "Os pontos que pagam",
+      "linhas": [
+        "2FN é parte da chave, 3FN é atributo que depende de atributo",
+        "TRUNCATE é DDL. WHERE antes, HAVING depois",
+        "RANK pula, DENSE_RANK não pula",
+        "Estrela desnormaliza, floco normaliza. ETL antes, ELT depois"
+      ]
+    }
+  ]
+}

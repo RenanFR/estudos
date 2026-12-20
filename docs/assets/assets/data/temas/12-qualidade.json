@@ -69,19 +69,53 @@
     }
   ],
   "gatilhos": [
-    { "enunciado": "\"nível 0, incompleto\"", "gatilho": "nível 0", "abre": "**CMMI 2.0.** A versão antiga ia de 1 a 5." },
-    { "enunciado": "\"Fazer, Gerenciar, Habilitar e Melhorar\"", "gatilho": "as quatro", "abre": "**Categorias do CMMI 2.0.**" },
-    { "enunciado": "\"sete níveis de maturidade\"", "gatilho": "sete", "abre": "**MPS.BR**, de G até A. CMMI tem 5, ou 6 contando o 0." },
-    { "enunciado": "\"dado mantido por outra aplicação e apenas referenciado\"", "gatilho": "apenas referenciado", "abre": "**AIE.** Mantido dentro é **ALI**." },
-    { "enunciado": "\"apresenta informação sem processamento ou dado derivado\"", "gatilho": "sem processamento", "abre": "**Consulta externa.** Com cálculo é **saída**." },
-    { "enunciado": "\"tipos de registro e tipos de dados\"", "gatilho": "tipos de registro", "abre": "Complexidade de **função de dados** (ALI, AIE)." },
-    { "enunciado": "\"fator de ajuste entre 0,65 e 1,35\"", "gatilho": "0,65", "abre": "**14 características gerais do sistema.**" }
+    {
+      "enunciado": "\"nível 0, incompleto\"",
+      "gatilho": "nível 0",
+      "abre": "**CMMI 2.0.** A versão antiga ia de 1 a 5."
+    },
+    {
+      "enunciado": "\"Fazer, Gerenciar, Habilitar e Melhorar\"",
+      "gatilho": "as quatro",
+      "abre": "**Categorias do CMMI 2.0.**"
+    },
+    {
+      "enunciado": "\"sete níveis de maturidade\"",
+      "gatilho": "sete",
+      "abre": "**MPS.BR**, de G até A. CMMI tem 5, ou 6 contando o 0."
+    },
+    {
+      "enunciado": "\"dado mantido por outra aplicação e apenas referenciado\"",
+      "gatilho": "apenas referenciado",
+      "abre": "**AIE.** Mantido dentro é **ALI**."
+    },
+    {
+      "enunciado": "\"apresenta informação sem processamento ou dado derivado\"",
+      "gatilho": "sem processamento",
+      "abre": "**Consulta externa.** Com cálculo é **saída**."
+    },
+    {
+      "enunciado": "\"tipos de registro e tipos de dados\"",
+      "gatilho": "tipos de registro",
+      "abre": "Complexidade de **função de dados** (ALI, AIE)."
+    },
+    {
+      "enunciado": "\"fator de ajuste entre 0,65 e 1,35\"",
+      "gatilho": "0,65",
+      "abre": "**14 características gerais do sistema.**"
+    }
   ],
   "questoes": [
     {
       "id": "qld-q1",
       "enunciado": "Na representação por estágios do CMMI versão 2.0, os níveis de maturidade vão de",
-      "alternativas": ["1 a 5.", "0 a 5.", "1 a 6.", "0 a 4.", "A a G."],
+      "alternativas": [
+        "1 a 5.",
+        "0 a 5.",
+        "1 a 6.",
+        "0 a 4.",
+        "A a G."
+      ],
       "correta": 1,
       "explicacao": "**0 a 5**, sendo o nível 0, incompleto, novidade da versão 2.0. Alternativa com 1 a 5 é a versão anterior, e a E é o MPS.BR.",
       "card": "c1"
@@ -187,7 +221,13 @@
     {
       "id": "qld-q9",
       "enunciado": "Processo executado e que atinge seus objetivos, mas cuja realização não está padronizada na organização, corresponde, no CMMI, ao nível",
-      "alternativas": ["0.", "1.", "2.", "3.", "4."],
+      "alternativas": [
+        "0.",
+        "1.",
+        "2.",
+        "3.",
+        "4."
+      ],
       "correta": 2,
       "explicacao": "**Nível 2, gerenciado.** No nível 3 o processo passa a ser o da organização, derivado de um padrão, e não o jeito de cada equipe.",
       "card": "c1"
@@ -223,10 +263,75 @@
     {
       "id": "qld-q12",
       "enunciado": "A categoria do CMMI 2.0 que abriga a área de prática voltada a sustentar o hábito e a persistência das melhorias implantadas é",
-      "alternativas": ["Fazer.", "Gerenciar.", "Habilitar.", "Melhorar.", "Governar."],
+      "alternativas": [
+        "Fazer.",
+        "Gerenciar.",
+        "Habilitar.",
+        "Melhorar.",
+        "Governar."
+      ],
       "correta": 3,
       "explicacao": "**Melhorar.** O modelo tem uma área de prática dedicada a não desistir, o que diz mais sobre a história real dos programas de melhoria do que qualquer manual.",
       "card": "c1"
     }
-  ]
+  ],
+  "video": {
+    "url": "https://firebasestorage.googleapis.com/v0/b/agama-tec.appspot.com/o/estudos%2Ftrf3%2Faulas%2Faula11-qualidade.mp4?alt=media&token=e3565782-933e-4562-9a6d-e538d60ce428",
+    "poster": "https://firebasestorage.googleapis.com/v0/b/agama-tec.appspot.com/o/estudos%2Ftrf3%2Faulas%2Faula11-qualidade.jpg?alt=media&token=e3565782-933e-4562-9a6d-e538d60ce428",
+    "duracao": "34 min",
+    "capitulos": [
+      {
+        "titulo": "CMMI, MPS.BR e pontos de função",
+        "t": 0
+      },
+      {
+        "titulo": "Nasceu para classificar fornecedor",
+        "t": 198
+      },
+      {
+        "titulo": "Maturidade é da organização, capacidade é do processo",
+        "t": 322
+      },
+      {
+        "titulo": "Seis níveis, de zero a cinco",
+        "t": 431
+      },
+      {
+        "titulo": "Quatro categorias",
+        "t": 630
+      },
+      {
+        "titulo": "Sete letras, de G a A",
+        "t": 922
+      },
+      {
+        "titulo": "Medem tamanho, não esforço",
+        "t": 1107
+      },
+      {
+        "titulo": "ALI e AIE",
+        "t": 1192
+      },
+      {
+        "titulo": "EE, SE e CE",
+        "t": 1245
+      },
+      {
+        "titulo": "TD, TR e AR",
+        "t": 1404
+      },
+      {
+        "titulo": "Catorze características, de 0,65 a 1,35",
+        "t": 1498
+      },
+      {
+        "titulo": "O que o ponto de função não paga",
+        "t": 1583
+      },
+      {
+        "titulo": "Os pontos que pagam",
+        "t": 1719
+      }
+    ]
+  }
 }

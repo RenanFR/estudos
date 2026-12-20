@@ -1,0 +1,133 @@
+{
+  "cabecalho": "Aula 02 B, Portaria 162 e os três protocolos",
+  "roteiro": "/Users/renanrodrigues/Documents/Carreira/Estudo-TRF3/aulas/Aula02_roteiro.txt",
+  "audio": "/Users/renanrodrigues/Documents/Carreira/Estudo-TRF3/aulas/Aula02B_Portaria_162_e_os_tres_protocolos.mp3",
+  "saida": "/Users/renanrodrigues/Documents/Carreira/Estudo-TRF3/aulas/Aula02B_Custodia.mp4",
+  "trecho": {
+    "de": "Agora a Portaria cento e sessenta e dois, de dez de junho"
+  },
+  "slides": [
+    {
+      "capa": true,
+      "titulo": "Portaria 162 e a cadeia de custódia",
+      "nota": "Conhecimentos específicos, peso 2. Catorze minutos."
+    },
+    {
+      "marca": "A portaria é curta e o que ela faz é aprovar anexos.",
+      "rotulo": "Portaria CNJ 162/2021",
+      "titulo": "Oito anexos, e a contagem é questão pronta",
+      "linhas": [
+        "Artigo 1º aprova os anexos 1 a 3: os **três protocolos**",
+        "Artigo 2º aprova os anexos 4 a 7: **quatro manuais**",
+        "Artigo 3º aprova o anexo 8: o **glossário**",
+        "Resumo: 3 protocolos, 4 manuais, 1 glossário, **8 anexos**"
+      ]
+    },
+    {
+      "marca": "Protocolo de Prevenção, o PPINC PJ.",
+      "rotulo": "PPINC-PJ",
+      "titulo": "Cinco funções copiadas do NIST",
+      "linhas": [
+        "**Identificar, proteger, detectar, responder, recuperar**, nessa ordem",
+        "São as cinco funções do NIST Cybersecurity Framework",
+        "A banca embaralha a ordem, então decore a sequência"
+      ]
+    },
+    {
+      "marca": "E traz a gestão de incidentes com quatro fases",
+      "rotulo": "Gestão de incidentes",
+      "titulo": "Quatro fases, decoreba pura",
+      "linhas": [
+        "**Detecção, triagem, análise e resposta**",
+        "O protocolo traz ainda sete princípios críticos",
+        "Não confundir com as cinco funções do NIST"
+      ]
+    },
+    {
+      "marca": "Sobre a ETIR, três detalhes cobráveis.",
+      "rotulo": "ETIR",
+      "titulo": "A equipe que recomenda e não manda",
+      "linhas": [
+        "Obrigatória em todos os órgãos, **à exceção do STF**",
+        "Tem **autonomia compartilhada**: participa da decisão, não veta",
+        "Debate as ações, os impactos e a repercussão se a recomendação não for seguida",
+        "O funcionamento tem que estar em documento formal publicado no site do órgão"
+      ]
+    },
+    {
+      "marca": "São quatro gatilhos, qualquer um basta.",
+      "rotulo": "Crise cibernética",
+      "titulo": "Quatro gatilhos, e qualquer um basta",
+      "linhas": [
+        "Grave **dano material ou de imagem**",
+        "Evidência de que a resposta vai durar **dias, semanas ou meses**",
+        "Impacto na **atividade finalística** ou em serviço crítico",
+        "**Grande atenção da mídia** e da população"
+      ]
+    },
+    {
+      "marca": "O gerenciamento tem três fases.",
+      "rotulo": "Gerenciamento de crises",
+      "titulo": "Planejamento, execução e melhoria contínua",
+      "linhas": [
+        "No planejamento nascem a **sala de situação** e o **Comitê de Crises**",
+        "O comitê reúne alta administração e executivos, com apoio da ETIR",
+        "Especialistas de sete áreas, do jurídico à comunicação institucional",
+        "A chefia do comitê é de profissional indicado pela Presidência"
+      ]
+    },
+    {
+      "marca": "Último protocolo, o de Investigação para Ilícitos Cibernéticos",
+      "rotulo": "PIILC-PJ",
+      "titulo": "Coleta, preservação e comunicação",
+      "linhas": [
+        "Finalidade dupla: procedimentos de **coleta e preservação de evidências**",
+        "E a comunicação às autoridades quando o fato é penalmente relevante",
+        "É o protocolo mais técnico dos três"
+      ]
+    },
+    {
+      "marca": "Primeiro requisito, e é o mais cobrável do protocolo inteiro: o relógio.",
+      "rotulo": "Item 1 do PIILC",
+      "titulo": "Sincronizar o relógio vem antes de tudo",
+      "linhas": [
+        "Data, hora e **fuso** sincronizados em todos os sistemas",
+        "Evidência digital é cronologia: relógio errado derruba a prova",
+        "Por isso virou o item número um do protocolo"
+      ]
+    },
+    {
+      "marca": "Segundo, o que registrar.",
+      "rotulo": "Registros de auditoria",
+      "titulo": "O que registrar, e por quanto tempo",
+      "linhas": [
+        "Autenticações bem e malsucedidas e acesso a recursos privilegiados",
+        "E **acesso e alteração nos próprios registros**: logar quem mexeu no log",
+        "Cada registro com identificação inequívoca do usuário, natureza do evento, data e hora",
+        "Guarda por **no mínimo seis meses**"
+      ]
+    },
+    {
+      "marca": "Quarto, a coleta.",
+      "rotulo": "Cadeia de custódia",
+      "titulo": "Coletar, preservar, lacrar",
+      "linhas": [
+        "A ETIR coleta as **mídias** dos dispositivos afetados ou as imagens forenses",
+        "Preservação com **resumo criptográfico** (hash) dos arquivos coletados",
+        "Material **lacrado e custodiado** pelo responsável da ETIR, com **Termo de Custódia**",
+        "Restabelecer o serviço não pode comprometer a coleta"
+      ]
+    },
+    {
+      "marca": "Fechando. O resumo do que levar desta caminhada",
+      "rotulo": "O que levar",
+      "titulo": "Os pontos que pagam",
+      "linhas": [
+        "Portaria 162: **8 anexos**, 3 protocolos, 4 manuais, 1 glossário",
+        "Prevenção: cinco funções do NIST. Incidentes: quatro fases",
+        "Crise: quatro gatilhos, inclusive **atenção da mídia**",
+        "Investigação: relógio primeiro, log do log, **seis meses**, hash e termo de custódia"
+      ]
+    }
+  ]
+}

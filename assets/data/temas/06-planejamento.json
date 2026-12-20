@@ -252,5 +252,68 @@
       "card": "c1"
     }
   ],
-  "diagrama": "planejamento.svg"
+  "diagrama": "planejamento.svg",
+  "video": {
+    "url": "https://firebasestorage.googleapis.com/v0/b/agama-tec.appspot.com/o/estudos%2Ftrf3%2Faulas%2Faula05-planejamento.mp4?alt=media&token=e5c5b128-322f-4ef3-803d-18bdc01288ea",
+    "poster": "https://firebasestorage.googleapis.com/v0/b/agama-tec.appspot.com/o/estudos%2Ftrf3%2Faulas%2Faula05-planejamento.jpg?alt=media&token=e5c5b128-322f-4ef3-803d-18bdc01288ea",
+    "duracao": "33 min",
+    "capitulos": [
+      {
+        "titulo": "PEI, PETI, PDTI, BSC, KGI e OKR",
+        "t": 0
+      },
+      {
+        "titulo": "Governança decide, gestão executa",
+        "t": 266
+      },
+      {
+        "titulo": "Sete perguntas, sete frameworks",
+        "t": 411
+      },
+      {
+        "titulo": "A cadeia no Judiciário",
+        "t": 524
+      },
+      {
+        "titulo": "Três andares, e o par que mais cai",
+        "t": 653
+      },
+      {
+        "titulo": "Plano de cinco anos, mandato de dois",
+        "t": 826
+      },
+      {
+        "titulo": "Kaplan e Norton, quatro perspectivas",
+        "t": 925
+      },
+      {
+        "titulo": "A cadeia sobe de baixo para cima",
+        "t": 1017
+      },
+      {
+        "titulo": "O cidadão sobe e o dinheiro desce",
+        "t": 1186
+      },
+      {
+        "titulo": "O G é de meta, o P é de processo",
+        "t": 1255
+      },
+      {
+        "titulo": "Intel e Google, Andy Grove e John Doerr",
+        "t": 1364
+      },
+      {
+        "titulo": "O que separa OKR de BSC",
+        "t": 1406
+      },
+      {
+        "titulo": "Incompatibilidade estrutural, não desconhecimento",
+        "t": 1506
+      },
+      {
+        "titulo": "Os pontos que pagam",
+        "t": 1773
+      }
+    ]
+  }
 }

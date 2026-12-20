@@ -80,15 +80,51 @@
     }
   ],
   "gatilhos": [
-    { "enunciado": "\"ainda que segmentados em microsserviços\"", "gatilho": "microsserviços", "abre": "Art. 2º da Resolução 522. Arquitetura não dispensa requisito." },
-    { "enunciado": "\"em caso de conflito entre requisitos, prevalecerá ...\"", "gatilho": "conflito", "abre": "A **segurança da informação**. É a regra de desempate do art. 3º." },
-    { "enunciado": "\"a Resolução 522/2023 **alterou** a Resolução 91/2009\"", "gatilho": "alterou", "abre": "**Errado.** Ela **revogou**." },
-    { "enunciado": "\"caberá à área de tecnologia da informação coordenar a aplicação do modelo\"", "gatilho": "TI coordena", "abre": "**Errado.** Quem coordena é a **Gestão Documental**; a TI apoia." },
-    { "enunciado": "\"é vedada a substituição de sistema por outro **menos aderente**\"", "gatilho": "menos aderente", "abre": "Art. 7º. Não se anda para trás em conformidade." },
-    { "enunciado": "\"conformidade atestada pelo próprio órgão\"", "gatilho": "pelo próprio órgão", "abre": "**Autodeclaração**, art. 5º. Não existe certificadora externa aqui." },
-    { "enunciado": "\"repositório arquivístico digital confiável\"", "gatilho": "confiável", "abre": "**RDC Arq**, a base da preservação de longo prazo." },
-    { "enunciado": "\"requisito classificado como **desejável**\"", "gatilho": "desejável", "abre": "Nível **D**. O obrigatório é o **O**." },
-    { "enunciado": "\"a aderência ao modelo é condição para disponibilização no catálogo\"", "gatilho": "condição", "abre": "É a ponte com a **PDPJ**: sem MoReq-Jus, o módulo não entra na plataforma." }
+    {
+      "enunciado": "\"ainda que segmentados em microsserviços\"",
+      "gatilho": "microsserviços",
+      "abre": "Art. 2º da Resolução 522. Arquitetura não dispensa requisito."
+    },
+    {
+      "enunciado": "\"em caso de conflito entre requisitos, prevalecerá ...\"",
+      "gatilho": "conflito",
+      "abre": "A **segurança da informação**. É a regra de desempate do art. 3º."
+    },
+    {
+      "enunciado": "\"a Resolução 522/2023 **alterou** a Resolução 91/2009\"",
+      "gatilho": "alterou",
+      "abre": "**Errado.** Ela **revogou**."
+    },
+    {
+      "enunciado": "\"caberá à área de tecnologia da informação coordenar a aplicação do modelo\"",
+      "gatilho": "TI coordena",
+      "abre": "**Errado.** Quem coordena é a **Gestão Documental**; a TI apoia."
+    },
+    {
+      "enunciado": "\"é vedada a substituição de sistema por outro **menos aderente**\"",
+      "gatilho": "menos aderente",
+      "abre": "Art. 7º. Não se anda para trás em conformidade."
+    },
+    {
+      "enunciado": "\"conformidade atestada pelo próprio órgão\"",
+      "gatilho": "pelo próprio órgão",
+      "abre": "**Autodeclaração**, art. 5º. Não existe certificadora externa aqui."
+    },
+    {
+      "enunciado": "\"repositório arquivístico digital confiável\"",
+      "gatilho": "confiável",
+      "abre": "**RDC Arq**, a base da preservação de longo prazo."
+    },
+    {
+      "enunciado": "\"requisito classificado como **desejável**\"",
+      "gatilho": "desejável",
+      "abre": "Nível **D**. O obrigatório é o **O**."
+    },
+    {
+      "enunciado": "\"a aderência ao modelo é condição para disponibilização no catálogo\"",
+      "gatilho": "condição",
+      "abre": "É a ponte com a **PDPJ**: sem MoReq-Jus, o módulo não entra na plataforma."
+    }
   ],
   "questoes": [
     {
@@ -248,10 +284,79 @@
     {
       "id": "mrq-q12",
       "enunciado": "Sobre as entidades de metadados previstas no modelo, é correto afirmar que a rastreabilidade das ações praticadas sobre o documento é sustentada principalmente pela entidade",
-      "alternativas": ["órgão.", "documento.", "processo.", "pessoa.", "evento."],
+      "alternativas": [
+        "órgão.",
+        "documento.",
+        "processo.",
+        "pessoa.",
+        "evento."
+      ],
       "correta": 4,
       "explicacao": "**Evento.** É ele que registra o que foi feito, quando e por quem. As outras quatro descrevem o objeto e os envolvidos; só o evento conta a história.",
       "card": "c6"
     }
-  ]
+  ],
+  "video": {
+    "url": "https://firebasestorage.googleapis.com/v0/b/agama-tec.appspot.com/o/estudos%2Ftrf3%2Faulas%2Faula03-moreq.mp4?alt=media&token=194a2e13-aadb-4090-8274-2b80a524d1ff",
+    "poster": "https://firebasestorage.googleapis.com/v0/b/agama-tec.appspot.com/o/estudos%2Ftrf3%2Faulas%2Faula03-moreq.jpg?alt=media&token=194a2e13-aadb-4090-8274-2b80a524d1ff",
+    "duracao": "23 min",
+    "capitulos": [
+      {
+        "titulo": "MoReq-Jus e a Resolução 522",
+        "t": 0
+      },
+      {
+        "titulo": "A norma manda ser cobrada em concurso",
+        "t": 20
+      },
+      {
+        "titulo": "Catorze anos entre uma e outra",
+        "t": 166
+      },
+      {
+        "titulo": "Seis leis e dois programas",
+        "t": 241
+      },
+      {
+        "titulo": "Sete propriedades, não quatro",
+        "t": 406
+      },
+      {
+        "titulo": "Rastreabilidade de requisito, e o desempate",
+        "t": 481
+      },
+      {
+        "titulo": "Quem acompanha e o MoReq Aval",
+        "t": 628
+      },
+      {
+        "titulo": "Três prazos, nessa ordem",
+        "t": 767
+      },
+      {
+        "titulo": "Trava de não regressão e guarda longa",
+        "t": 805
+      },
+      {
+        "titulo": "Os prazos só começam depois dos instrumentos",
+        "t": 934
+      },
+      {
+        "titulo": "RF, RNF e os dois níveis",
+        "t": 1049
+      },
+      {
+        "titulo": "Seis funcionais, oito não funcionais",
+        "t": 1162
+      },
+      {
+        "titulo": "Cinco entidades",
+        "t": 1232
+      },
+      {
+        "titulo": "Os pontos que pagam",
+        "t": 1298
+      }
+    ]
+  }
 }

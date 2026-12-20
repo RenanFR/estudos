@@ -1,0 +1,167 @@
+{
+  "cabecalho": "Aula 15, DevOps, DevSecOps e testes",
+  "roteiro": "/Users/renanrodrigues/Documents/Carreira/Estudo-TRF3/aulas/Aula15_roteiro.txt",
+  "audio": "/Users/renanrodrigues/Documents/Carreira/Estudo-TRF3/aulas/Aula15_DevOps_DevSecOps_e_Testes.mp3",
+  "saida": "/Users/renanrodrigues/Documents/Carreira/Estudo-TRF3/aulas/Aula15_DevOps.mp4",
+  "slides": [
+    {
+      "capa": true,
+      "titulo": "DevOps, DevSecOps e testes",
+      "nota": "Conhecimentos específicos, peso 2."
+    },
+    {
+      "marca": "Dois acrônimos que caem.",
+      "rotulo": "DevOps",
+      "titulo": "CALMS e os Três Caminhos",
+      "linhas": [
+        "Termo de **2009**, com **Patrick Debois**, no primeiro DevOpsDays",
+        "**CALMS**: Cultura, Automação, Lean, Medição e Compartilhamento",
+        "Três Caminhos de **Gene Kim**: fluxo, feedback, aprendizado contínuo",
+        "O conflito é de incentivo: Dev é medido por entrega, Ops por estabilidade"
+      ]
+    },
+    {
+      "marca": "E as quatro métricas chave",
+      "rotulo": "DORA",
+      "titulo": "As quatro métricas",
+      "linhas": [
+        "**Frequência de implantação** e **tempo de atravessamento de mudanças**",
+        "**Taxa de falha de mudanças** e **tempo médio para restaurar**",
+        "O achado contraintuitivo: **velocidade e estabilidade andam juntas**",
+        "Quem entrega mais vezes quebra menos e se recupera mais rápido"
+      ]
+    },
+    {
+      "marca": "O conceito central é deslocar para a esquerda",
+      "rotulo": "DevSecOps",
+      "titulo": "Shift left e as quatro siglas",
+      "linhas": [
+        "**SAST**: analisa o código-fonte **sem executar**",
+        "**DAST**: ataca a aplicação **em execução**, de fora",
+        "**IAST**: combina os dois, instrumentando a aplicação",
+        "**SCA**: verifica **dependências de terceiros** e licenças"
+      ]
+    },
+    {
+      "marca": "Declarativo contra imperativo.",
+      "rotulo": "Infra como código",
+      "titulo": "Declarativo, idempotência e desvio",
+      "linhas": [
+        "**Declarativo** descreve o estado desejado. **Imperativo** descreve os passos",
+        "**Idempotência**: aplicar várias vezes dá o mesmo estado final",
+        "**Configuration drift**: a diferença que se acumula entre código e realidade",
+        "Quem corrigiu na mão e não no código criou o desvio"
+      ]
+    },
+    {
+      "marca": "As estratégias de ramificação, que caem como comparação.",
+      "rotulo": "Git",
+      "titulo": "Quatro estratégias",
+      "linhas": [
+        "**Git Flow**: main e develop, mais feature, release e hotfix",
+        "**GitHub Flow**: um principal sempre implantável e ramos curtos",
+        "**GitLab Flow**: acrescenta ramos de ambiente",
+        "**Trunk-based**: todos integram no principal pelo menos uma vez ao dia"
+      ]
+    },
+    {
+      "marca": "Integração contínua, em inglês Continuous Integration",
+      "rotulo": "CI e CD",
+      "titulo": "A fronteira que mais cai",
+      "linhas": [
+        "**Integração contínua**: integrar no principal ao menos diariamente, com build e teste",
+        "**Entrega contínua**: sempre pronto para produção, com **portão manual**",
+        "**Implantação contínua**: vai para produção **sem intervenção**",
+        "Entrega tem portão, implantação não tem"
+      ]
+    },
+    {
+      "marca": "E as estratégias de implantação, que caem como lista.",
+      "rotulo": "Implantação",
+      "titulo": "Azul-verde, canário e interruptor",
+      "linhas": [
+        "**Azul-verde**: dois ambientes idênticos, troca o tráfego de uma vez",
+        "**Canário**: fatia pequena primeiro, aumenta se der certo",
+        "**Interruptor de funcionalidade**: a entrega vai sem o recurso ligado",
+        "O interruptor separa implantar de liberar"
+      ]
+    },
+    {
+      "marca": "Imagem é o modelo imutável",
+      "rotulo": "Contêineres",
+      "titulo": "Imagem, contêiner e máquina virtual",
+      "linhas": [
+        "**Imagem** é o modelo imutável em camadas. **Contêiner** é a instância em execução",
+        "Máquina virtual virtualiza o **hardware**, com sistema operacional próprio",
+        "Contêiner virtualiza o **sistema operacional** e compartilha o núcleo",
+        "Contêiner é mais leve e tem **menor isolamento**"
+      ]
+    },
+    {
+      "marca": "Kubernetes. Orquestrador de contêineres",
+      "rotulo": "Kubernetes",
+      "titulo": "Os objetos que caem",
+      "linhas": [
+        "**Pod** é a menor unidade implantável, não o contêiner",
+        "**Deployment** gerencia réplicas e reversões via **ReplicaSet**",
+        "**Service** dá endereço estável. **Ingress** cuida do acesso externo HTTP",
+        "**ConfigMap e Secret** injetam configuração em vez de embutir na imagem"
+      ]
+    },
+    {
+      "marca": "Comece pelo trio que a banca adora",
+      "rotulo": "Testes",
+      "titulo": "Erro, defeito e falha",
+      "linhas": [
+        "**Erro** é a ação humana. **Defeito** é o bug no artefato",
+        "**Falha** é a manifestação do defeito na execução",
+        "A pessoa erra, o erro vira defeito, o defeito executado vira falha",
+        "Níveis: unitário, integração, sistema e aceitação"
+      ]
+    },
+    {
+      "marca": "Técnicas de teste, duas famílias",
+      "rotulo": "Caixa branca e preta",
+      "titulo": "Estrutural contra funcional",
+      "linhas": [
+        "**Caixa branca**: cobertura de comando, decisão, condição, caminho",
+        "**Decisão é mais forte que comando**",
+        "**Complexidade ciclomática**, de McCabe, 1976, conta caminhos independentes",
+        "**Caixa preta**: equivalência, valor limite, tabela de decisão, transição de estado, pairwise"
+      ]
+    },
+    {
+      "marca": "Teste estático contra dinâmico.",
+      "rotulo": "Tipos",
+      "titulo": "Estático, dinâmico, carga e estresse",
+      "linhas": [
+        "**Estático** não executa: revisão, inspeção e análise automatizada",
+        "Revisões: informal, **walkthrough** pelo autor, técnica e **inspeção** formal",
+        "**Regressão** verifica se o que funcionava continua funcionando",
+        "**Carga** é dentro do esperado. **Estresse** é além, para achar o limite"
+      ]
+    },
+    {
+      "marca": "TDD, Test Driven Development",
+      "rotulo": "TDD e vizinhos",
+      "titulo": "Vermelho, verde, refatorar",
+      "linhas": [
+        "O **teste vem antes** do código de produção",
+        "**BDD**, de Dan North, descreve comportamento em **dado, quando, então**",
+        "**ATDD** define o critério de aceite com o cliente antes do desenvolvimento",
+        "Se a questão disser que no TDD o teste vem depois, está errada"
+      ]
+    },
+    {
+      "marca": "Fechando, o que levar dessa caminhada.",
+      "rotulo": "O que levar",
+      "titulo": "Os pontos que pagam",
+      "linhas": [
+        "CALMS, três caminhos e as quatro métricas DORA",
+        "SAST não executa, DAST executa. Entrega tem portão, implantação não",
+        "Pod é a menor unidade. Erro, defeito, falha",
+        "Decisão é mais forte que comando. No TDD o teste vem antes"
+      ]
+    }
+  ]
+}

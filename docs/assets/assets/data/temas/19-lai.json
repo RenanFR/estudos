@@ -72,13 +72,41 @@
     }
   ],
   "gatilhos": [
-    { "enunciado": "\"exigir a indicação dos motivos do pedido\"", "gatilho": "motivos", "abre": "**Vedado** pela LAI." },
-    { "enunciado": "\"prazo de vinte dias, prorrogável por dez\"", "gatilho": "20 e 10", "abre": "Prazo de resposta da **LAI**." },
-    { "enunciado": "\"informação ultrassecreta\"", "gatilho": "ultrassecreta", "abre": "**25 anos**, renovável uma vez. Secreta 15, reservada 5." },
-    { "enunciado": "\"restrição de cem anos\"", "gatilho": "cem anos", "abre": "**Informação pessoal** ligada à intimidade, vida privada, honra e imagem." },
-    { "enunciado": "\"publicação independentemente de requerimento\"", "gatilho": "independentemente", "abre": "**Transparência ativa.**" },
-    { "enunciado": "\"prevalecendo-se de superioridade hierárquica\"", "gatilho": "prevalecendo-se", "abre": "**Assédio sexual**, art. 216-A, crime próprio." },
-    { "enunciado": "\"conduta abusiva reiterada que degrada o ambiente de trabalho\"", "gatilho": "reiterada", "abre": "**Assédio moral.**" }
+    {
+      "enunciado": "\"exigir a indicação dos motivos do pedido\"",
+      "gatilho": "motivos",
+      "abre": "**Vedado** pela LAI."
+    },
+    {
+      "enunciado": "\"prazo de vinte dias, prorrogável por dez\"",
+      "gatilho": "20 e 10",
+      "abre": "Prazo de resposta da **LAI**."
+    },
+    {
+      "enunciado": "\"informação ultrassecreta\"",
+      "gatilho": "ultrassecreta",
+      "abre": "**25 anos**, renovável uma vez. Secreta 15, reservada 5."
+    },
+    {
+      "enunciado": "\"restrição de cem anos\"",
+      "gatilho": "cem anos",
+      "abre": "**Informação pessoal** ligada à intimidade, vida privada, honra e imagem."
+    },
+    {
+      "enunciado": "\"publicação independentemente de requerimento\"",
+      "gatilho": "independentemente",
+      "abre": "**Transparência ativa.**"
+    },
+    {
+      "enunciado": "\"prevalecendo-se de superioridade hierárquica\"",
+      "gatilho": "prevalecendo-se",
+      "abre": "**Assédio sexual**, art. 216-A, crime próprio."
+    },
+    {
+      "enunciado": "\"conduta abusiva reiterada que degrada o ambiente de trabalho\"",
+      "gatilho": "reiterada",
+      "abre": "**Assédio moral.**"
+    }
   ],
   "questoes": [
     {
@@ -126,7 +154,13 @@
     {
       "id": "lai-q4",
       "enunciado": "O acesso a informação pessoal relativa à intimidade, à vida privada, à honra e à imagem é restrito, independentemente de classificação, pelo prazo máximo de",
-      "alternativas": ["25 anos.", "50 anos.", "75 anos.", "100 anos.", "prazo indeterminado."],
+      "alternativas": [
+        "25 anos.",
+        "50 anos.",
+        "75 anos.",
+        "100 anos.",
+        "prazo indeterminado."
+      ],
       "correta": 3,
       "explicacao": "**100 anos**, a contar da data de produção. É o único prazo de três dígitos da lei, o que facilita lembrar e facilita a banca cobrar.",
       "card": "c2"
@@ -204,7 +238,13 @@
     {
       "id": "lai-q10",
       "enunciado": "A penalidade aplicável pela Comissão de Ética, nos termos do Decreto 1.171/1994, é",
-      "alternativas": ["advertência.", "suspensão.", "censura.", "multa.", "demissão."],
+      "alternativas": [
+        "advertência.",
+        "suspensão.",
+        "censura.",
+        "multa.",
+        "demissão."
+      ],
       "correta": 2,
       "explicacao": "**Censura**, e só. Advertência, suspensão e demissão são penalidades disciplinares da Lei 8.112, aplicadas em outro rito.",
       "card": "c5"
@@ -237,5 +277,64 @@
       "explicacao": "**Resolução CNJ 351/2020.** A 396/2021 é de segurança cibernética e cai no bloco de específicas, então convém não trocar os números.",
       "card": "c4"
     }
-  ]
+  ],
+  "video": {
+    "url": "https://firebasestorage.googleapis.com/v0/b/agama-tec.appspot.com/o/estudos%2Ftrf3%2Faulas%2Faula18-lai.mp4?alt=media&token=adfc86c1-6c13-4268-b88f-69145ca9a1dc",
+    "poster": "https://firebasestorage.googleapis.com/v0/b/agama-tec.appspot.com/o/estudos%2Ftrf3%2Faulas%2Faula18-lai.jpg?alt=media&token=adfc86c1-6c13-4268-b88f-69145ca9a1dc",
+    "duracao": "35 min",
+    "capitulos": [
+      {
+        "titulo": "LAI, conduta, integridade e assédio",
+        "t": 0
+      },
+      {
+        "titulo": "Publicidade é o preceito geral",
+        "t": 108
+      },
+      {
+        "titulo": "Não se pergunta o motivo",
+        "t": 146
+      },
+      {
+        "titulo": "Vinte mais dez",
+        "t": 231
+      },
+      {
+        "titulo": "Vinte e cinco, quinze, cinco",
+        "t": 286
+      },
+      {
+        "titulo": "O que nunca é sigiloso, e os cem anos",
+        "t": 370
+      },
+      {
+        "titulo": "Cinco palavras",
+        "t": 594
+      },
+      {
+        "titulo": "Os quatro eixos da integridade",
+        "t": 1100
+      },
+      {
+        "titulo": "Quem é alta administração",
+        "t": 1265
+      },
+      {
+        "titulo": "Três objetos, não um",
+        "t": 1398
+      },
+      {
+        "titulo": "Contínuo, reiterado e sem exigir intenção",
+        "t": 1502
+      },
+      {
+        "titulo": "Não exige reiteração",
+        "t": 1687
+      },
+      {
+        "titulo": "Os pontos que pagam",
+        "t": 1959
+      }
+    ]
+  }
 }

@@ -101,6 +101,13 @@ def duracao_do_audio(caminho):
 
 def inicios(aula, duracao):
     roteiro = pathlib.Path(aula["roteiro"]).read_text(encoding="utf-8")
+    trecho = aula.get("trecho")
+    if trecho:
+        comeco = roteiro.index(trecho["de"]) if trecho.get("de") else 0
+        fim = (
+            roteiro.index(trecho["ate"]) if trecho.get("ate") else len(roteiro)
+        )
+        roteiro = roteiro[comeco:fim]
     total = len(roteiro)
     tempos = []
     for slide in aula["slides"]:

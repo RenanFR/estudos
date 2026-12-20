@@ -1,0 +1,155 @@
+{
+  "cabecalho": "Aula 22, direitos humanos e acessibilidade",
+  "roteiro": "/Users/renanrodrigues/Documents/Carreira/Estudo-TRF3/aulas/Aula22_roteiro.txt",
+  "audio": "/Users/renanrodrigues/Documents/Carreira/Estudo-TRF3/aulas/Aula22_Direitos_Humanos_e_Acessibilidade.mp3",
+  "saida": "/Users/renanrodrigues/Documents/Carreira/Estudo-TRF3/aulas/Aula22_Direitos.mp4",
+  "slides": [
+    {
+      "capa": true,
+      "titulo": "Direitos humanos e acessibilidade",
+      "nota": "Conhecimentos gerais, peso 1."
+    },
+    {
+      "marca": "A distinção que abre o bloco",
+      "rotulo": "A distinção de abertura",
+      "titulo": "Humanos e fundamentais não são sinônimos",
+      "linhas": [
+        "**Direitos humanos**: plano **internacional**, com pretensão universal",
+        "**Direitos fundamentais**: os mesmos direitos **positivados na Constituição**",
+        "É o mesmo conteúdo em dois endereços normativos",
+        "A questão mais frequente do bloco"
+      ]
+    },
+    {
+      "marca": "As gerações, ou dimensões, de direitos.",
+      "rotulo": "Dimensões",
+      "titulo": "Liberdade, igualdade, fraternidade",
+      "linhas": [
+        "**1ª**: civis e políticos, valor **liberdade**, exigem abstenção do Estado",
+        "**2ª**: sociais, econômicos e culturais, valor **igualdade**, exigem prestação",
+        "**3ª**: solidariedade, titularidade **difusa**, como o meio ambiente",
+        "Classificação de **Karel Vasak**, e a doutrina prefere **dimensões** a gerações"
+      ]
+    },
+    {
+      "marca": "As características dos direitos fundamentais",
+      "rotulo": "Características",
+      "titulo": "Nenhum direito é absoluto",
+      "linhas": [
+        "Historicidade, universalidade, inalienabilidade, imprescritibilidade, irrenunciabilidade",
+        "**Relatividade**: nenhum direito fundamental é absoluto",
+        "A exceção apontada pela doutrina é a **proibição da tortura**",
+        "**Aplicabilidade imediata**, pelo artigo 5º, parágrafo 1º"
+      ]
+    },
+    {
+      "marca": "Fato um: foi adotada em dez de dezembro",
+      "rotulo": "DUDH",
+      "titulo": "Quatro fatos, e só isso",
+      "linhas": [
+        "**10 de dezembro de 1948**, Assembleia Geral da ONU, em Paris",
+        "**30 artigos**",
+        "**Não é tratado**: é resolução, sem força vinculante formal",
+        "Com os dois Pactos de 1966, forma a **Carta Internacional dos Direitos Humanos**"
+      ]
+    },
+    {
+      "marca": "E o que faz esse decreto ser a questão mais garantida",
+      "rotulo": "Decreto 6.949/2009",
+      "titulo": "O primeiro com status de emenda",
+      "linhas": [
+        "Promulga a **Convenção sobre os Direitos das Pessoas com Deficiência**",
+        "Aprovada pelo rito do artigo 5º, § 3º: **status de emenda constitucional**",
+        "Foi o **primeiro e por muito tempo o único** tratado com esse status",
+        "É o fato mais cobrado de direitos humanos em concurso brasileiro"
+      ]
+    },
+    {
+      "marca": "Agora o conceito que a Convenção introduziu",
+      "rotulo": "Modelo social",
+      "titulo": "A deficiência está na interação",
+      "linhas": [
+        "**Modelo médico**: a deficiência está na pessoa, e se trata a pessoa",
+        "**Modelo social**: resulta da **interação entre impedimentos e barreiras**",
+        "No modelo médico a cadeira resolve. No social, a escada é o problema",
+        "É a frase que a lei brasileira copiou"
+      ]
+    },
+    {
+      "marca": "E três conceitos da Convenção que caem pelo nome.",
+      "rotulo": "Dois conceitos",
+      "titulo": "Desenho universal e adaptação razoável",
+      "linhas": [
+        "**Desenho universal**: antes e **para todos**, sem necessidade de adaptação",
+        "**Adaptação razoável**: depois e **para um caso**, sem ônus desproporcional",
+        "**Recusar adaptação razoável é discriminação**, expressamente"
+      ]
+    },
+    {
+      "marca": "O artigo segundo traz a definição de pessoa com deficiência",
+      "rotulo": "LBI, Lei 13.146/2015",
+      "titulo": "A definição, elemento por elemento",
+      "linhas": [
+        "**Impedimento de longo prazo**, o que exclui condição temporária",
+        "Natureza **física, mental, intelectual ou sensorial**",
+        "Em **interação com uma ou mais barreiras**",
+        "Que obstrui a participação **em igualdade de condições** com as demais pessoas"
+      ]
+    },
+    {
+      "marca": "Barreiras, e agora o item mais cobrado de toda a lei.",
+      "rotulo": "As seis barreiras",
+      "titulo": "O item mais cobrado da LBI",
+      "linhas": [
+        "**Urbanísticas, arquitetônicas, nos transportes**",
+        "**Nas comunicações e na informação, atitudinais e tecnológicas**",
+        "**Atitudinais** são as únicas sem natureza física, e as mais perguntadas",
+        "Acessibilidade alcança **sistemas e tecnologias de informação**"
+      ]
+    },
+    {
+      "marca": "Ponto um: a mudança no regime das incapacidades.",
+      "rotulo": "Cinco pontos da LBI",
+      "titulo": "Capacidade, educação e reservas",
+      "linhas": [
+        "A deficiência **não afeta a plena capacidade civil**",
+        "Criou a **tomada de decisão apoiada**, com ao menos duas pessoas idôneas",
+        "**Vedada cobrança adicional** em matrícula e mensalidade",
+        "Estacionamento: **2%** das vagas. Reserva de cargos pelo artigo 37, VIII"
+      ]
+    },
+    {
+      "marca": "Lei dez mil e quarenta e oito, de dois mil: atendimento prioritário.",
+      "rotulo": "As demais normas",
+      "titulo": "Uma linha para cada",
+      "linhas": [
+        "**10.048/2000**: atendimento prioritário. **10.098/2000**: normas de acessibilidade",
+        "**Decreto 5.296/2004** regulamenta as duas",
+        "**Lei 7.853/1989** e **Decreto 3.298/1999**, que ainda falam em **pessoa portadora**",
+        "**Lei 11.126/2005**: cão-guia"
+      ]
+    },
+    {
+      "marca": "Sexto e último bloco: Resolução CNJ quatrocentos e um",
+      "rotulo": "Resolução CNJ 401/2021",
+      "titulo": "A norma da sua casa",
+      "linhas": [
+        "**Unidade ou comissão permanente** de acessibilidade e inclusão em cada órgão",
+        "**Plano de acessibilidade**, com diagnóstico e metas",
+        "**Acessibilidade digital** dos sistemas e sítios do Judiciário",
+        "Leitor de tela, contraste, navegação por teclado: é literalmente o seu trabalho"
+      ]
+    },
+    {
+      "marca": "Fechando, o que levar desta última caminhada.",
+      "rotulo": "O que levar",
+      "titulo": "Os pontos que pagam",
+      "linhas": [
+        "Humanos é internacional, fundamentais é constitucional",
+        "DUDH: 1948, 30 artigos, não é tratado",
+        "Decreto 6.949: **status de emenda constitucional**",
+        "Seis barreiras, com destaque para as **atitudinais**"
+      ]
+    }
+  ]
+}

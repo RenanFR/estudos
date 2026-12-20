@@ -1,0 +1,154 @@
+{
+  "cabecalho": "Aula 05, planejamento e medição",
+  "roteiro": "/Users/renanrodrigues/Documents/Carreira/Estudo-TRF3/aulas/Aula05_roteiro.txt",
+  "audio": "/Users/renanrodrigues/Documents/Carreira/Estudo-TRF3/aulas/Aula05_PETI_PDTI_BSC_KGI_OKR.mp3",
+  "saida": "/Users/renanrodrigues/Documents/Carreira/Estudo-TRF3/aulas/Aula05_Planejamento.mp4",
+  "slides": [
+    {
+      "capa": true,
+      "titulo": "PEI, PETI, PDTI, BSC, KGI e OKR",
+      "nota": "Conhecimentos específicos, peso 2. Abre o bloco de governança."
+    },
+    {
+      "marca": "Agora a definição formal, com as palavras que a prova usa.",
+      "rotulo": "A distinção que cai em todas as aulas",
+      "titulo": "Governança decide, gestão executa",
+      "linhas": [
+        "**Governança**: avalia, dirige e monitora. Define direção e responsabilidade",
+        "**Gestão**: planeja, constrói, executa e monitora dentro da direção dada",
+        "Governança nasceu de **desconfiança**, não de boas intenções",
+        "Sarbanes-Oxley, de 2002, transformou o assunto em obrigação"
+      ]
+    },
+    {
+      "marca": "São sete perguntas e sete aulas.",
+      "rotulo": "O mapa do bloco",
+      "titulo": "Sete perguntas, sete frameworks",
+      "linhas": [
+        "Para onde a casa vai: **planejamento e medição**",
+        "Quem decide e como provo controle: **COBIT**. Como entrego serviço: **ITIL**",
+        "Entrega com começo, meio e fim: **projetos**. O que pode dar errado: **riscos**",
+        "Como o Estado compra: **contratações**. O processo é confiável: **qualidade**"
+      ]
+    },
+    {
+      "marca": "No Judiciário, a estratégia de tecnologia tem norma própria.",
+      "rotulo": "Por que é obrigatório",
+      "titulo": "A cadeia no Judiciário",
+      "linhas": [
+        "Estratégia Nacional do Poder Judiciário, com os macrodesafios",
+        "**ENTIC-JUD**, a estratégia nacional de TIC do Judiciário",
+        "Depois o planejamento do tribunal e o plano de TI dele",
+        "Quem cobra: **Tribunal de Contas da União** e **CNJ**"
+      ]
+    },
+    {
+      "marca": "Primeiro instrumento: a hierarquia de planejamento.",
+      "rotulo": "PEI, PETI e PDTI",
+      "titulo": "Três andares, e o par que mais cai",
+      "linhas": [
+        "**PEI**: institucional e estratégico, o plano da organização inteira",
+        "**PETI**: estratégico de tecnologia, de quatro a cinco anos",
+        "**PDTI**: tático e operacional, com ações, prazos e orçamento",
+        "Regra mecânica: **PETI é o rumo, PDTI é a lista**"
+      ]
+    },
+    {
+      "marca": "O mandato de presidente de tribunal é de dois anos.",
+      "rotulo": "A piada estrutural",
+      "titulo": "Plano de cinco anos, mandato de dois",
+      "linhas": [
+        "O plano é cumprido no papel e revisado a cada troca de gestão",
+        "Toda contratação de TI precisa estar prevista no PDTI",
+        "O que não entrou no plano não se compra no ano",
+        "É a razão número um de órgão público ficar preso em tecnologia velha"
+      ]
+    },
+    {
+      "marca": "Segundo instrumento, e esse é o mais cobrado do bloco inteiro: o BSC.",
+      "rotulo": "BSC",
+      "titulo": "Kaplan e Norton, quatro perspectivas",
+      "linhas": [
+        "**Financeira**: como somos vistos pelos acionistas",
+        "**Cliente**: como o cliente nos vê",
+        "**Processos internos**: em que precisamos ser excelentes",
+        "**Aprendizado e crescimento**: como continuamos a melhorar"
+      ]
+    },
+    {
+      "marca": "Agora a causalidade, que é a verdadeira inteligência do modelo",
+      "rotulo": "Causalidade",
+      "titulo": "A cadeia sobe de baixo para cima",
+      "linhas": [
+        "**Aprendizado, processos, cliente, financeiro**, nessa ordem",
+        "O **mapa estratégico** é o desenho de uma página dessa relação de causa e efeito",
+        "Serve para mostrar causa e efeito, não para listar indicador"
+      ]
+    },
+    {
+      "marca": "Agora o problema do BSC no setor público",
+      "rotulo": "BSC no setor público",
+      "titulo": "O cidadão sobe e o dinheiro desce",
+      "linhas": [
+        "Tribunal não tem acionista nem lucro, então a financeira sai do topo",
+        "No topo entra a perspectiva da **sociedade, do cidadão ou do usuário**",
+        "O orçamento vira **meio**, e meio fica embaixo",
+        "É a pergunta mais provável sobre BSC em prova de concurso"
+      ]
+    },
+    {
+      "marca": "Terceiro instrumento, curto e rendoso: KGI e KPI.",
+      "rotulo": "KGI e KPI",
+      "titulo": "O G é de meta, o P é de processo",
+      "linhas": [
+        "**KGI**: mede se o resultado foi alcançado. É depois, é **lagging**",
+        "**KPI**: mede como o processo está indo. É durante, é **leading**",
+        "O par **vem do COBIT**, e isso é pedido de forma direta"
+      ]
+    },
+    {
+      "marca": "Objectives and Key Results, Objetivos e Resultados-Chave.",
+      "rotulo": "OKR",
+      "titulo": "Intel e Google, Andy Grove e John Doerr",
+      "linhas": [
+        "Nasceu na **Intel** com Andy Grove, chegou ao mundo pelo **Google** com John Doerr",
+        "**Objetivo** qualitativo, inspirador e sem número",
+        "**Resultados-chave** quantitativos, de três a cinco, com número e prazo",
+        "A banca gosta de dizer que nasceu no Google. Não nasceu"
+      ]
+    },
+    {
+      "marca": "E agora as cinco características do OKR que a banca cobra",
+      "rotulo": "As cinco características",
+      "titulo": "O que separa OKR de BSC",
+      "linhas": [
+        "**Ciclo curto**: trimestral, com acompanhamento semanal. BSC é anual",
+        "**Ambicioso por desenho**: atingir 60% a 70% já é bom",
+        "**Não vinculado a remuneração**, consequência direta da meta ambiciosa",
+        "**Transparência** dentro da organização e **construção mista**, de cima e das equipes"
+      ]
+    },
+    {
+      "marca": "Agora, a parte que vale a aula.",
+      "rotulo": "Por que não pega no Estado",
+      "titulo": "Incompatibilidade estrutural, não desconhecimento",
+      "linhas": [
+        "Meta não batida em órgão público vira apontamento de auditoria",
+        "O incentivo racional é a meta conservadora, o oposto do OKR",
+        "E a remuneração pública é fixa, então o desacoplamento perde efeito",
+        "Frase para o estudo de caso: instrumento de gestão não é neutro ao ambiente"
+      ]
+    },
+    {
+      "marca": "Fechando, o que levar dessa caminhada.",
+      "rotulo": "O que levar",
+      "titulo": "Os pontos que pagam",
+      "linhas": [
+        "PEI, PETI, PDTI: **rumo contra lista**",
+        "BSC: quatro perspectivas, causa de baixo para cima, **cidadão no topo no setor público**",
+        "KGI é resultado, KPI é processo, e os dois vêm do COBIT",
+        "OKR: trimestral, ambicioso, sem bônus, transparente e misto"
+      ]
+    }
+  ]
+}

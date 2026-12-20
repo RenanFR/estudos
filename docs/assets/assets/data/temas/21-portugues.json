@@ -74,12 +74,36 @@
     }
   ],
   "gatilhos": [
-    { "enunciado": "\"haviam muitas pessoas\"", "gatilho": "haviam", "abre": "**Errado.** Haver de existir é impessoal: *havia*." },
-    { "enunciado": "\"implicar em\"", "gatilho": "em", "abre": "No sentido de acarretar, **sem preposição**." },
-    { "enunciado": "\"assistir o jogo\"", "gatilho": "o jogo", "abre": "No sentido de ver, pede **ao**." },
-    { "enunciado": "\"conquanto\"", "gatilho": "conquanto", "abre": "Significa **embora**, relação de concessão." },
-    { "enunciado": "crase antes de verbo", "gatilho": "antes de verbo", "abre": "**Nunca.** Verbo não aceita artigo." },
-    { "enunciado": "\"mais de um servidor compareceram\"", "gatilho": "mais de um", "abre": "**Singular**: compareceu." }
+    {
+      "enunciado": "\"haviam muitas pessoas\"",
+      "gatilho": "haviam",
+      "abre": "**Errado.** Haver de existir é impessoal: *havia*."
+    },
+    {
+      "enunciado": "\"implicar em\"",
+      "gatilho": "em",
+      "abre": "No sentido de acarretar, **sem preposição**."
+    },
+    {
+      "enunciado": "\"assistir o jogo\"",
+      "gatilho": "o jogo",
+      "abre": "No sentido de ver, pede **ao**."
+    },
+    {
+      "enunciado": "\"conquanto\"",
+      "gatilho": "conquanto",
+      "abre": "Significa **embora**, relação de concessão."
+    },
+    {
+      "enunciado": "crase antes de verbo",
+      "gatilho": "antes de verbo",
+      "abre": "**Nunca.** Verbo não aceita artigo."
+    },
+    {
+      "enunciado": "\"mais de um servidor compareceram\"",
+      "gatilho": "mais de um",
+      "abre": "**Singular**: compareceu."
+    }
   ],
   "questoes": [
     {
@@ -169,7 +193,13 @@
     {
       "id": "por-q7",
       "enunciado": "No período \"Conquanto o prazo fosse exíguo, a equipe concluiu o trabalho\", o termo destacado estabelece relação de",
-      "alternativas": ["causa.", "conclusão.", "concessão.", "condição.", "proporção."],
+      "alternativas": [
+        "causa.",
+        "conclusão.",
+        "concessão.",
+        "condição.",
+        "proporção."
+      ],
       "correta": 2,
       "explicacao": "**Conquanto equivale a embora.** Soa a \"quanto\" e por isso é lida como proporção, que é exatamente a confusão que a banca explora.",
       "card": "c5"
@@ -233,10 +263,83 @@
     {
       "id": "por-q12",
       "enunciado": "No período \"A sessão foi adiada, porquanto não houve quórum\", o conectivo destacado exprime",
-      "alternativas": ["conclusão.", "explicação ou causa.", "oposição.", "concessão.", "finalidade."],
+      "alternativas": [
+        "conclusão.",
+        "explicação ou causa.",
+        "oposição.",
+        "concessão.",
+        "finalidade."
+      ],
       "correta": 1,
       "explicacao": "**Porquanto equivale a porque.** Troque pela palavra simples e a relação fica evidente: é a razão do adiamento, não o resultado dele.",
       "card": "c5"
     }
-  ]
+  ],
+  "video": {
+    "url": "https://firebasestorage.googleapis.com/v0/b/agama-tec.appspot.com/o/estudos%2Ftrf3%2Faulas%2Faula20-portugues.mp4?alt=media&token=a6b87651-4dea-4603-817c-b0770c6e44fe",
+    "poster": "https://firebasestorage.googleapis.com/v0/b/agama-tec.appspot.com/o/estudos%2Ftrf3%2Faulas%2Faula20-portugues.jpg?alt=media&token=a6b87651-4dea-4603-817c-b0770c6e44fe",
+    "duracao": "29 min",
+    "capitulos": [
+      {
+        "titulo": "Português e argumentação",
+        "t": 0
+      },
+      {
+        "titulo": "O teste do masculino",
+        "t": 97
+      },
+      {
+        "titulo": "Sete casos",
+        "t": 184
+      },
+      {
+        "titulo": "Não separa sujeito do predicado",
+        "t": 293
+      },
+      {
+        "titulo": "Restritiva e explicativa",
+        "t": 368
+      },
+      {
+        "titulo": "O par mais cobrado",
+        "t": 533
+      },
+      {
+        "titulo": "O que concorda e o que não concorda",
+        "t": 625
+      },
+      {
+        "titulo": "Os verbos que mudam com a preposição",
+        "t": 692
+      },
+      {
+        "titulo": "As seis atrativas e a mesóclise",
+        "t": 812
+      },
+      {
+        "titulo": "O valor é o que a banca troca",
+        "t": 932
+      },
+      {
+        "titulo": "Duas pegadinhas finas",
+        "t": 977
+      },
+      {
+        "titulo": "O teste da parassíntese",
+        "t": 1107
+      },
+      {
+        "titulo": "A terceira edição, de 2018",
+        "t": 1270
+      },
+      {
+        "titulo": "As que mais aparecem",
+        "t": 1448
+      },
+      {
+        "titulo": "Os pontos que pagam",
+        "t": 1616
+      }
+    ]
+  }
 }

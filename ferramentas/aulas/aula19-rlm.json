@@ -1,0 +1,144 @@
+{
+  "cabecalho": "Aula 19, raciocínio lógico-matemático",
+  "roteiro": "/Users/renanrodrigues/Documents/Carreira/Estudo-TRF3/aulas/Aula19_roteiro.txt",
+  "audio": "/Users/renanrodrigues/Documents/Carreira/Estudo-TRF3/aulas/Aula19_Raciocinio_Logico_Matematico.mp3",
+  "saida": "/Users/renanrodrigues/Documents/Carreira/Estudo-TRF3/aulas/Aula19_RLM.mp4",
+  "slides": [
+    {
+      "capa": true,
+      "titulo": "Raciocínio lógico-matemático",
+      "nota": "Conhecimentos gerais, peso 1."
+    },
+    {
+      "marca": "Os conectivos.",
+      "rotulo": "Conectivos",
+      "titulo": "Quando cada um é verdadeiro",
+      "linhas": [
+        "**E**: só é verdadeiro com as **duas verdadeiras**. O e é exigente",
+        "**OU**: só é falso com as **duas falsas**. O ou é generoso",
+        "**OU exclusivo**: verdadeiro quando as partes **divergem**",
+        "**Bicondicional**: verdadeiro quando as partes **têm o mesmo valor**"
+      ]
+    },
+    {
+      "marca": "A condicional se P então Q é falsa em um único caso",
+      "rotulo": "Condicional",
+      "titulo": "Um único caso de falsidade",
+      "linhas": [
+        "Falsa **apenas** quando o antecedente é **verdadeiro** e o consequente é **falso**",
+        "Antecedente falso deixa a condicional verdadeira, venha o que vier",
+        "Esse caso único é a chave de metade das questões de lógica",
+        "Linhas da tabela: **2 elevado ao número de proposições simples**"
+      ]
+    },
+    {
+      "marca": "Primeira equivalência, e a mais usada de todas",
+      "rotulo": "Equivalências",
+      "titulo": "As duas da condicional",
+      "linhas": [
+        "**Se P então Q** equivale a **não P ou Q**: nega o primeiro, troca por ou",
+        "**Contrapositiva**: se não Q então não P. Inverte a ordem e nega as duas",
+        "Só inverter, sem negar, **não é equivalente**",
+        "**Negação** de se P então Q é **P e não Q**: mantém, troca por e, nega"
+      ]
+    },
+    {
+      "marca": "Quarta: as leis de De Morgan",
+      "rotulo": "De Morgan",
+      "titulo": "Nega tudo e inverte o conectivo",
+      "linhas": [
+        "Negação de **P e Q** é **não P ou não Q**",
+        "Negação de **P ou Q** é **não P e não Q**",
+        "Procedimento único: nega as duas partes e troca e por ou, ou por e"
+      ]
+    },
+    {
+      "marca": "E as negações, que é o que cai.",
+      "rotulo": "Quantificadores",
+      "titulo": "A negação de todo não é nenhum",
+      "linhas": [
+        "Negação de **todo A é B**: **algum A não é B**",
+        "Negação de **nenhum A é B**: **algum A é B**",
+        "Negação de **algum A é B**: **nenhum A é B**",
+        "Universal nega com particular, e a qualidade sempre troca"
+      ]
+    },
+    {
+      "marca": "As quatro formas válidas",
+      "rotulo": "Argumentos válidos",
+      "titulo": "As quatro formas",
+      "linhas": [
+        "**Modus ponens**: se P então Q; P; logo Q",
+        "**Modus tollens**: se P então Q; não Q; logo não P",
+        "**Silogismo hipotético**: transitividade da condicional",
+        "**Silogismo disjuntivo**: P ou Q; não P; logo Q"
+      ]
+    },
+    {
+      "marca": "E agora as duas falácias formais",
+      "rotulo": "Falácias formais",
+      "titulo": "Os dois erros que a banca arma",
+      "linhas": [
+        "**Negar o antecedente**: se P então Q; não P; logo não Q. **Inválido**",
+        "**Afirmar o consequente**: se P então Q; Q; logo P. **Inválido**",
+        "A condicional não diz que P é a única causa de Q",
+        "Afirmar o antecedente e negar o consequente: válidos. O contrário: falácia"
+      ]
+    },
+    {
+      "marca": "Essas questões não têm teoria. Têm método.",
+      "rotulo": "Associação",
+      "titulo": "Quatro passos, e a tática",
+      "linhas": [
+        "**Monte a tabela**. Não resolva de cabeça",
+        "**Converta as pistas**, começando pelas negativas",
+        "**Propague**: um sim marca não na linha e na coluna inteiras",
+        "Verdade e mentira: **hipótese e contradição**. E deixe essas questões para o fim"
+      ]
+    },
+    {
+      "marca": "Sequências numéricas.",
+      "rotulo": "Sequências",
+      "titulo": "Primeiro as diferenças, depois a razão",
+      "linhas": [
+        "Diferenças constantes: **progressão aritmética**",
+        "Senão, calcule a razão: **progressão geométrica**",
+        "Letras: converta pela posição no alfabeto, atento ao **alfabeto de 26**",
+        "Orientação espacial: giro, reflexão, dobra e planificação"
+      ]
+    },
+    {
+      "marca": "E o procedimento que resolve tudo com elegância",
+      "rotulo": "Porcentagem",
+      "titulo": "Trabalhe com fator multiplicativo",
+      "linhas": [
+        "Aumento de 10% é multiplicar por **1,1**. Desconto de 20% é **0,8**",
+        "Acréscimos e descontos sucessivos se resolvem por **multiplicação**",
+        "Aumento seguido de desconto igual **não volta ao original**",
+        "Descontos sucessivos **não se somam**"
+      ]
+    },
+    {
+      "marca": "Armadilha três: a base da porcentagem.",
+      "rotulo": "As armadilhas",
+      "titulo": "A base e o ponto percentual",
+      "linhas": [
+        "De 40 para 50 é **25%**, porque a base é 40",
+        "De 50 para 40 é **20%**, porque a base é 50",
+        "**Ponto percentual não é por cento**",
+        "De 10% para 15% são 5 pontos percentuais, e **50%** de aumento"
+      ]
+    },
+    {
+      "marca": "Fechando, o que levar dessa caminhada",
+      "rotulo": "O que levar",
+      "titulo": "As regras que pagam",
+      "linhas": [
+        "A condicional só é falsa com V no antecedente e F no consequente",
+        "Nega o primeiro e troca por ou. Contrapositiva inverte e nega",
+        "A negação de todo é algum não. De Morgan nega tudo e inverte",
+        "Fator multiplicativo em tudo, e atenção à base"
+      ]
+    }
+  ]
+}

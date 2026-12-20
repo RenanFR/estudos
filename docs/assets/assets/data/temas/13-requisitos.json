@@ -68,13 +68,41 @@
     }
   ],
   "gatilhos": [
-    { "enunciado": "\"construímos o produto certo\"", "gatilho": "produto certo", "abre": "**Validação.** Construir certo é **verificação**." },
-    { "enunciado": "\"o sistema deve responder em até 2 segundos\"", "gatilho": "em até", "abre": "**Requisito não funcional**, de desempenho." },
-    { "enunciado": "\"fluxo entre duas piscinas distintas\"", "gatilho": "entre piscinas", "abre": "Só **fluxo de mensagem**, nunca de sequência." },
-    { "enunciado": "\"apenas um dos caminhos será seguido\"", "gatilho": "apenas um", "abre": "**Gateway exclusivo.**" },
-    { "enunciado": "\"comportamento opcional, executado sob condição\"", "gatilho": "opcional", "abre": "**Extend.** Obrigatório é **include**." },
-    { "enunciado": "\"a parte não existe sem o todo\"", "gatilho": "não existe sem", "abre": "**Composição**, losango preenchido." },
-    { "enunciado": "\"ordem temporal das mensagens trocadas\"", "gatilho": "ordem temporal", "abre": "Diagrama de **sequência**." }
+    {
+      "enunciado": "\"construímos o produto certo\"",
+      "gatilho": "produto certo",
+      "abre": "**Validação.** Construir certo é **verificação**."
+    },
+    {
+      "enunciado": "\"o sistema deve responder em até 2 segundos\"",
+      "gatilho": "em até",
+      "abre": "**Requisito não funcional**, de desempenho."
+    },
+    {
+      "enunciado": "\"fluxo entre duas piscinas distintas\"",
+      "gatilho": "entre piscinas",
+      "abre": "Só **fluxo de mensagem**, nunca de sequência."
+    },
+    {
+      "enunciado": "\"apenas um dos caminhos será seguido\"",
+      "gatilho": "apenas um",
+      "abre": "**Gateway exclusivo.**"
+    },
+    {
+      "enunciado": "\"comportamento opcional, executado sob condição\"",
+      "gatilho": "opcional",
+      "abre": "**Extend.** Obrigatório é **include**."
+    },
+    {
+      "enunciado": "\"a parte não existe sem o todo\"",
+      "gatilho": "não existe sem",
+      "abre": "**Composição**, losango preenchido."
+    },
+    {
+      "enunciado": "\"ordem temporal das mensagens trocadas\"",
+      "gatilho": "ordem temporal",
+      "abre": "Diagrama de **sequência**."
+    }
   ],
   "questoes": [
     {
@@ -122,7 +150,13 @@
     {
       "id": "req-q4",
       "enunciado": "O gateway BPMN que permite a ativação simultânea de todos os caminhos de saída é o",
-      "alternativas": ["exclusivo.", "inclusivo.", "paralelo.", "baseado em eventos.", "complexo."],
+      "alternativas": [
+        "exclusivo.",
+        "inclusivo.",
+        "paralelo.",
+        "baseado em eventos.",
+        "complexo."
+      ],
       "correta": 2,
       "explicacao": "**Paralelo ativa todos.** O inclusivo ativa um ou mais conforme as condições, e o exclusivo escolhe exatamente um.",
       "card": "c3"
@@ -130,7 +164,13 @@
     {
       "id": "req-q5",
       "enunciado": "Em UML, o relacionamento entre casos de uso que representa comportamento opcional, executado apenas sob determinada condição, é",
-      "alternativas": ["include.", "extend.", "generalização.", "associação.", "dependência."],
+      "alternativas": [
+        "include.",
+        "extend.",
+        "generalização.",
+        "associação.",
+        "dependência."
+      ],
       "correta": 1,
       "explicacao": "**Extend é o opcional.** O include é obrigatório e sempre executa, e a seta aponta em sentidos diferentes nos dois casos, o que também costuma ser cobrado.",
       "card": "c4"
@@ -138,7 +178,13 @@
     {
       "id": "req-q6",
       "enunciado": "O relacionamento UML representado por losango preenchido, no qual as partes não existem independentemente do todo, denomina-se",
-      "alternativas": ["agregação.", "composição.", "generalização.", "realização.", "dependência."],
+      "alternativas": [
+        "agregação.",
+        "composição.",
+        "generalização.",
+        "realização.",
+        "dependência."
+      ],
       "correta": 1,
       "explicacao": "**Composição: o todo morre, a parte morre junto.** A agregação é o losango vazio, em que a parte continua existindo sozinha.",
       "card": "c4"
@@ -146,7 +192,13 @@
     {
       "id": "req-q7",
       "enunciado": "O diagrama UML adequado para representar a ordem temporal das mensagens trocadas entre objetos durante a execução de um cenário é o de",
-      "alternativas": ["classes.", "componentes.", "sequência.", "implantação.", "pacotes."],
+      "alternativas": [
+        "classes.",
+        "componentes.",
+        "sequência.",
+        "implantação.",
+        "pacotes."
+      ],
       "correta": 2,
       "explicacao": "**Sequência**, com as linhas de vida e a ordem de cima para baixo. O de comunicação mostra as mesmas trocas, mas com ênfase nos vínculos entre os objetos.",
       "card": "c4"
@@ -196,7 +248,13 @@
     {
       "id": "req-q11",
       "enunciado": "Em BPMN, a subdivisão interna de uma piscina, utilizada para distinguir papéis ou setores responsáveis pelas atividades, é",
-      "alternativas": ["o pool secundário.", "a raia.", "o grupo.", "a anotação de texto.", "o artefato de dados."],
+      "alternativas": [
+        "o pool secundário.",
+        "a raia.",
+        "o grupo.",
+        "a anotação de texto.",
+        "o artefato de dados."
+      ],
       "correta": 1,
       "explicacao": "**Raia.** Piscina é o participante; raia é quem, dentro dele, executa cada atividade.",
       "card": "c3"
@@ -215,5 +273,68 @@
       "explicacao": "**Conformidade legal entra como não funcional**, por ser restrição imposta de fora. Essa é a classificação que mais pega quem raciocina só pelo verbo da frase.",
       "card": "c2"
     }
-  ]
+  ],
+  "video": {
+    "url": "https://firebasestorage.googleapis.com/v0/b/agama-tec.appspot.com/o/estudos%2Ftrf3%2Faulas%2Faula12-requisitos.mp4?alt=media&token=ddce4d01-585e-4b2c-a940-d66bcc807be0",
+    "poster": "https://firebasestorage.googleapis.com/v0/b/agama-tec.appspot.com/o/estudos%2Ftrf3%2Faulas%2Faula12-requisitos.jpg?alt=media&token=ddce4d01-585e-4b2c-a940-d66bcc807be0",
+    "duracao": "20 min",
+    "capitulos": [
+      {
+        "titulo": "Requisitos, BPMN e UML",
+        "t": 0
+      },
+      {
+        "titulo": "Funcional, não funcional e de domínio",
+        "t": 28
+      },
+      {
+        "titulo": "Verificação e validação",
+        "t": 102
+      },
+      {
+        "titulo": "Elicitação, rastreabilidade e os dois problemas",
+        "t": 140
+      },
+      {
+        "titulo": "Do OMG, e o nome mudou",
+        "t": 335
+      },
+      {
+        "titulo": "Eventos, atividades e gateways",
+        "t": 399
+      },
+      {
+        "titulo": "Cinco, e a pegadinha favorita",
+        "t": 502
+      },
+      {
+        "titulo": "A pergunta número um de BPMN",
+        "t": 576
+      },
+      {
+        "titulo": "Catorze diagramas, sete e sete",
+        "t": 699
+      },
+      {
+        "titulo": "Inclusão e extensão",
+        "t": 776
+      },
+      {
+        "titulo": "Preenchido é forte",
+        "t": 869
+      },
+      {
+        "titulo": "O tempo corre de cima para baixo",
+        "t": 953
+      },
+      {
+        "titulo": "Decisão contra bifurcação",
+        "t": 1049
+      },
+      {
+        "titulo": "Os pontos que pagam",
+        "t": 1101
+      }
+    ]
+  }
 }

@@ -1,0 +1,175 @@
+{
+  "cabecalho": "Aula 07, ITIL 4 e o Sistema de Valor de Serviço",
+  "roteiro": "/Users/renanrodrigues/Documents/Carreira/Estudo-TRF3/aulas/Aula07_roteiro.txt",
+  "audio": "/Users/renanrodrigues/Documents/Carreira/Estudo-TRF3/aulas/Aula07_ITIL_v4_e_Sistema_de_Valor_de_Servico.mp3",
+  "saida": "/Users/renanrodrigues/Documents/Carreira/Estudo-TRF3/aulas/Aula07_ITIL.mp4",
+  "slides": [
+    {
+      "capa": true,
+      "titulo": "ITIL 4 e o Sistema de Valor de Serviço",
+      "nota": "Conhecimentos específicos, peso 2. Trinta e cinco minutos."
+    },
+    {
+      "marca": "ITIL significa Information Technology Infrastructure Library",
+      "rotulo": "Origem e dono",
+      "titulo": "Nasceu no governo britânico",
+      "linhas": [
+        "Information Technology Infrastructure Library",
+        "Reino Unido, fim dos anos oitenta, agência **CCTA**",
+        "A banca pergunta origem e dono de forma direta"
+      ]
+    },
+    {
+      "marca": "A versão três, de dois mil e sete",
+      "rotulo": "v3 contra v4",
+      "titulo": "De ciclo de vida para sistema de valor",
+      "linhas": [
+        "**v3**: cinco estágios de ciclo de vida e **26 processos**",
+        "**v4**: Sistema de Valor de Serviço, **34 práticas**",
+        "Processo virou prática, e estágio virou cadeia de valor"
+      ]
+    },
+    {
+      "marca": "Serviço, na definição do ITIL quatro, é um meio de habilitar a cocriação de valor.",
+      "rotulo": "Conceito central",
+      "titulo": "Valor é cocriado, não entregue",
+      "linhas": [
+        "O tribunal entrega o peticionamento. Sem adoção, nenhum valor existe",
+        "**Disponibilidade não é valor**, é pré-requisito de valor",
+        "**Saída** é o que o serviço produz. **Resultado** é a mudança na vida de alguém",
+        "Saída é coisa, resultado é mudança"
+      ]
+    },
+    {
+      "marca": "E o par mais cobrado de todos: utilidade e garantia.",
+      "rotulo": "O par mais cobrado",
+      "titulo": "Utilidade e garantia",
+      "linhas": [
+        "**Utilidade**: adequação ao **propósito**. O que o serviço faz. Binária, decidida no desenho",
+        "**Garantia**: adequação ao **uso**. O quão bem ele faz. Gradual, decidida na operação",
+        "Garantia se desdobra em **disponibilidade, capacidade, segurança e continuidade**",
+        "Sem as duas não há valor. O gatilho está na palavra do enunciado"
+      ]
+    },
+    {
+      "marca": "Quarto, as quatro dimensões do gerenciamento de serviços.",
+      "rotulo": "As quatro dimensões",
+      "titulo": "Serviço não é só tecnologia",
+      "linhas": [
+        "**Organizações e pessoas**: estrutura, papéis, cultura, competência",
+        "**Informação e tecnologia**, apenas uma das quatro",
+        "**Parceiros e fornecedores** e **fluxos de valor e processos**",
+        "Cercadas por fatores externos: o acrônimo **PESTLE**"
+      ]
+    },
+    {
+      "marca": "Antes da lista, a ideia.",
+      "rotulo": "SVS",
+      "titulo": "Entra oportunidade e demanda, sai valor",
+      "linhas": [
+        "**Oportunidade** nasce dentro, sem ninguém pedir. **Demanda** chega de fora, já formulada",
+        "Cinco componentes: **princípios, governança, cadeia de valor, práticas e melhoria contínua**",
+        "É aqui que o ITIL aperta a mão do COBIT, no componente de governança",
+        "A banca pergunta exatamente a entrada e a saída"
+      ]
+    },
+    {
+      "marca": "Sexto, os sete princípios orientadores.",
+      "rotulo": "Os sete princípios",
+      "titulo": "A lista mais cobrada do ITIL 4",
+      "linhas": [
+        "Foque no valor. **Comece onde você está**. Progrida iterativamente com feedback",
+        "Colabore e promova visibilidade. Pense e trabalhe de forma holística",
+        "Mantenha simples e prático. **Otimize e automatize**",
+        "A ordem do sétimo é deliberada: **otimizar vem antes de automatizar**"
+      ]
+    },
+    {
+      "marca": "Sétimo, a Cadeia de Valor de Serviço.",
+      "rotulo": "Cadeia de valor",
+      "titulo": "Seis atividades",
+      "linhas": [
+        "**Planejar, melhorar, engajar, desenhar e transicionar, obter e construir, entregar e suportar**",
+        "A frase que carrega as seis: planejei, melhorei, engatei, desenrolei, obtive, entreguei",
+        "Engajar é a porta de entrada"
+      ]
+    },
+    {
+      "marca": "Decore a divisão, que é questão pronta.",
+      "rotulo": "As 34 práticas",
+      "titulo": "Catorze, dezessete, três",
+      "linhas": [
+        "**14 gerais**: as que uma padaria também tem",
+        "**17 de serviço**: só existem porque alguém presta serviço continuado",
+        "**3 técnicas**: implantação, infraestrutura e plataforma, desenvolvimento de software",
+        "Açougue, atendimento, máquina. A soma recupera o número esquecido"
+      ]
+    },
+    {
+      "marca": "Incidente é uma interrupção não planejada de um serviço",
+      "rotulo": "Incidente e problema",
+      "titulo": "A questão mais frequente do ITIL",
+      "linhas": [
+        "**Incidente** é interrupção **não planejada**: é o efeito e corre contra o relógio",
+        "**Problema** é a **causa** de um ou mais incidentes",
+        "**Solução de contorno** reduz o impacto sem resolver a causa",
+        "**Erro conhecido** é o problema analisado, com causa identificada e sem correção definitiva"
+      ]
+    },
+    {
+      "marca": "Terceira prática: habilitação de mudanças.",
+      "rotulo": "Mudanças",
+      "titulo": "Três tipos, e o nome mudou",
+      "linhas": [
+        "Na v3 era gerenciamento de mudanças, na v4 é **habilitação de mudanças**",
+        "**Padrão**: pré-autorizada, baixo risco, repetível",
+        "**Normal**: precisa de avaliação e aprovação. **Emergencial**: correndo",
+        "A palavra-gatilho da padrão é **pré-autorizada**"
+      ]
+    },
+    {
+      "marca": "Quarta e quinta práticas: gerenciamento de ativos de tecnologia",
+      "rotulo": "Ativos e configuração",
+      "titulo": "Quanto custa contra do que depende",
+      "linhas": [
+        "**Ativo** tem valor financeiro: custo, contrato, garantia, licença, ciclo de vida",
+        "**Item de configuração** importa pelo **relacionamento** com os outros",
+        "Ativo responde quanto custa e de quem é. Configuração responde do que depende e o que quebra",
+        "O banco dos itens e das relações é o **CMDB**"
+      ]
+    },
+    {
+      "marca": "Associadas a ela, três siglas que vêm da versão três",
+      "rotulo": "Central de serviços",
+      "titulo": "SLA, OLA e UC",
+      "linhas": [
+        "Central de serviços é o **ponto único de contato** com os usuários",
+        "**SLA**: com o cliente. **OLA**: interno, com outra área",
+        "**UC**: contrato de apoio, com o fornecedor externo",
+        "Decore pela contraparte: quem te paga, o colega da sala do lado, o fornecedor"
+      ]
+    },
+    {
+      "marca": "Nono e último, o modelo de melhoria contínua",
+      "rotulo": "Melhoria contínua",
+      "titulo": "Sete passos em forma de pergunta",
+      "linhas": [
+        "Qual é a visão? Onde estamos agora? Onde queremos estar?",
+        "Como chegamos lá? Execute a ação. Chegamos lá?",
+        "**Como mantemos o impulso?**",
+        "O segundo passo é o princípio dois aplicado: comece onde você está"
+      ]
+    },
+    {
+      "marca": "Fechando, o que levar dessa caminhada.",
+      "rotulo": "O que levar",
+      "titulo": "Os pontos que pagam",
+      "linhas": [
+        "Valor é **cocriado**. Utilidade é propósito, garantia é uso",
+        "SVS: oportunidade e demanda entram, valor sai, cinco componentes",
+        "Seis atividades da cadeia, 34 práticas em 14, 17 e 3",
+        "Incidente é efeito, problema é causa, mudança padrão é pré-autorizada"
+      ]
+    }
+  ]
+}

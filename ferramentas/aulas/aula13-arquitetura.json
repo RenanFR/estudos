@@ -1,0 +1,155 @@
+{
+  "cabecalho": "Aula 13, arquitetura, SOLID, REST e nuvem",
+  "roteiro": "/Users/renanrodrigues/Documents/Carreira/Estudo-TRF3/aulas/Aula13_roteiro.txt",
+  "audio": "/Users/renanrodrigues/Documents/Carreira/Estudo-TRF3/aulas/Aula13_Arquitetura_SOLID_Clean_REST_Patterns_Nuvem.mp3",
+  "saida": "/Users/renanrodrigues/Documents/Carreira/Estudo-TRF3/aulas/Aula13_Arquitetura.mp4",
+  "slides": [
+    {
+      "capa": true,
+      "titulo": "SOLID, microsserviços, REST e nuvem",
+      "nota": "Conhecimentos específicos, peso 2."
+    },
+    {
+      "marca": "S de Single Responsibility Principle",
+      "rotulo": "SOLID",
+      "titulo": "Cinco princípios, do Uncle Bob",
+      "linhas": [
+        "**S**: uma classe, **uma única razão para mudar**",
+        "**O**: aberta para extensão, **fechada para modificação**",
+        "**L**: a subclasse substitui a superclasse sem quebrar o programa",
+        "**I**: ninguém depende de método que não usa. **D**: dependa de abstração"
+      ]
+    },
+    {
+      "marca": "E a pegadinha de nomenclatura que cai muito",
+      "rotulo": "A pegadinha do D",
+      "titulo": "Inversão não é injeção",
+      "linhas": [
+        "**Inversão de dependência** é o princípio",
+        "**Injeção de dependência** é uma técnica de implementação",
+        "A banca troca os dois de propósito"
+      ]
+    },
+    {
+      "marca": "A comparação, que é a resposta de prova.",
+      "rotulo": "SOA e microsserviços",
+      "titulo": "Cinco eixos de comparação",
+      "linhas": [
+        "**Granularidade**: SOA grosso, microsserviço fino",
+        "**Comunicação**: SOA concentra no **ESB**. Microsserviço: pontas inteligentes, canos burros",
+        "**Dados**: SOA compartilha banco. Microsserviço é **dono do próprio dado**",
+        "**Implantação** independente e **governança descentralizada**"
+      ]
+    },
+    {
+      "marca": "Terceiro, Clean Architecture",
+      "rotulo": "Clean Architecture",
+      "titulo": "A regra da dependência",
+      "linhas": [
+        "De dentro para fora: **entidades, casos de uso, adaptadores, frameworks**",
+        "**As dependências apontam sempre para dentro**",
+        "Banco, framework e interface são detalhes trocáveis",
+        "Parentes: **Hexagonal (portas e adaptadores)** e **Cebola**"
+      ]
+    },
+    {
+      "marca": "REST é Representational State Transfer.",
+      "rotulo": "REST",
+      "titulo": "Roy Fielding, 2000",
+      "linhas": [
+        "**Não é protocolo, é estilo arquitetural**, e não exige HTTP",
+        "Seis restrições: cliente-servidor, **stateless**, cacheável",
+        "Interface uniforme, sistema em camadas",
+        "E a **opcional**: código sob demanda"
+      ]
+    },
+    {
+      "marca": "Terceira coisa: o Modelo de Maturidade de Richardson",
+      "rotulo": "Richardson",
+      "titulo": "Quatro níveis, de zero a três",
+      "linhas": [
+        "**0**: um endpoint só, o pântano de XML sobre HTTP",
+        "**1**: recursos. **2**: verbos HTTP e códigos de status",
+        "**3**: **HATEOAS**, com links na resposta",
+        "Quase nenhuma API de produção chega ao nível três"
+      ]
+    },
+    {
+      "marca": "Método seguro é o que não altera o estado do servidor.",
+      "rotulo": "Métodos HTTP",
+      "titulo": "Seguro e idempotente",
+      "linhas": [
+        "**Seguros**: GET, HEAD, OPTIONS e TRACE",
+        "**Idempotentes**: os seguros mais PUT e DELETE",
+        "**POST não é idempotente**. PATCH também não, por definição",
+        "PUT substitui o recurso inteiro. POST cria um novo a cada chamada"
+      ]
+    },
+    {
+      "marca": "Decore a aritmética, porque é a pergunta mais fácil",
+      "rotulo": "GoF",
+      "titulo": "Vinte e três padrões: 5, 7 e 11",
+      "linhas": [
+        "**5 criacionais**: Factory Method, Abstract Factory, Builder, Prototype, Singleton",
+        "**7 estruturais**: Adapter, Bridge, Composite, Decorator, Facade, Flyweight, Proxy",
+        "**11 comportamentais**: Strategy, Observer, Command, Iterator e companhia",
+        "Com a contagem você recupera a categoria por eliminação"
+      ]
+    },
+    {
+      "marca": "E guarde a distinção entre os três que confundem",
+      "rotulo": "Os três que confundem",
+      "titulo": "Adapter, Decorator e Proxy",
+      "linhas": [
+        "**Adapter converte** a interface. É o padrão da integração com legado",
+        "**Decorator acrescenta** comportamento mantendo a interface",
+        "**Proxy controla o acesso** mantendo a interface",
+        "Siglas vizinhas: **DRY, KISS e YAGNI**"
+      ]
+    },
+    {
+      "marca": "As cinco características essenciais",
+      "rotulo": "Nuvem, NIST SP 800-145",
+      "titulo": "Cinco características essenciais",
+      "linhas": [
+        "Autoatendimento sob demanda, amplo acesso à rede",
+        "**Agrupamento de recursos**, elasticidade rápida",
+        "**Serviço medido**, que é o que permite cobrar por uso",
+        "A definição canônica é do NIST e é citada em edital"
+      ]
+    },
+    {
+      "marca": "Os três modelos de serviço",
+      "rotulo": "IaaS, PaaS, SaaS",
+      "titulo": "A escada da responsabilidade",
+      "linhas": [
+        "**IaaS**: você administra o **sistema operacional** para cima",
+        "**PaaS**: você administra a **aplicação** e os dados",
+        "**SaaS**: você administra apenas **configuração e dados**",
+        "Depois vieram **CaaS** e **FaaS**, o serverless"
+      ]
+    },
+    {
+      "marca": "Os quatro modelos de implantação",
+      "rotulo": "Implantação",
+      "titulo": "Privada, comunitária, pública e híbrida",
+      "linhas": [
+        "**Comunitária**: compartilhada por organizações com interesse comum",
+        "É a menos conhecida e por isso a mais perguntada, e é o modelo da **PDPJ**",
+        "Responsabilidade compartilhada: o provedor responde pela segurança **da** nuvem",
+        "O cliente responde pela segurança **na** nuvem"
+      ]
+    },
+    {
+      "marca": "Fechando, o que levar dessa caminhada.",
+      "rotulo": "O que levar",
+      "titulo": "Os pontos que pagam",
+      "linhas": [
+        "SOLID com a correspondência letra a letra, e inversão não é injeção",
+        "Microsserviço é dono do próprio dado, SOA tem ESB",
+        "REST: 6 restrições, HATEOAS é nível 3, PUT idempotente e POST não",
+        "GoF 5, 7 e 11. Nuvem: 5 características, 3 serviços, 4 implantações"
+      ]
+    }
+  ]
+}

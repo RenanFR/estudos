@@ -303,5 +303,64 @@
       "card": "c4"
     }
   ],
-  "diagrama": "lgpd.svg"
+  "diagrama": "lgpd.svg",
+  "video": {
+    "url": "https://firebasestorage.googleapis.com/v0/b/agama-tec.appspot.com/o/estudos%2Ftrf3%2Faulas%2Faula04-lgpd.mp4?alt=media&token=1a34f604-4ae9-4ea9-95fd-2ce2e2342f7f",
+    "poster": "https://firebasestorage.googleapis.com/v0/b/agama-tec.appspot.com/o/estudos%2Ftrf3%2Faulas%2Faula04-lgpd.jpg?alt=media&token=1a34f604-4ae9-4ea9-95fd-2ce2e2342f7f",
+    "duracao": "30 min",
+    "capitulos": [
+      {
+        "titulo": "LGPD no setor público",
+        "t": 0
+      },
+      {
+        "titulo": "Onde a lei não entra",
+        "t": 154
+      },
+      {
+        "titulo": "Identificável já basta",
+        "t": 367
+      },
+      {
+        "titulo": "Controlador, operador, encarregado",
+        "t": 496
+      },
+      {
+        "titulo": "Dez princípios em três grupos",
+        "t": 550
+      },
+      {
+        "titulo": "A LGPD não é a lei do consentimento",
+        "t": 667
+      },
+      {
+        "titulo": "Nove direitos: saber, consertar, mexer",
+        "t": 868
+      },
+      {
+        "titulo": "O tripé do poder público",
+        "t": 1014
+      },
+      {
+        "titulo": "A regra é a vedação",
+        "t": 1088
+      },
+      {
+        "titulo": "Registro, relatório de impacto e encarregado",
+        "t": 1222
+      },
+      {
+        "titulo": "As sanções, e os números da multa",
+        "t": 1396
+      },
+      {
+        "titulo": "O poder público não leva multa",
+        "t": 1449
+      },
+      {
+        "titulo": "Os pontos que pagam",
+        "t": 1621
+      }
+    ]
+  }
 }

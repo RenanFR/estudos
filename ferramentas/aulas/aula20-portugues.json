@@ -1,0 +1,167 @@
+{
+  "cabecalho": "Aula 20, português e argumentação",
+  "roteiro": "/Users/renanrodrigues/Documents/Carreira/Estudo-TRF3/aulas/Aula20_roteiro.txt",
+  "audio": "/Users/renanrodrigues/Documents/Carreira/Estudo-TRF3/aulas/Aula20_Portugues_e_Argumentacao.mp3",
+  "saida": "/Users/renanrodrigues/Documents/Carreira/Estudo-TRF3/aulas/Aula20_Portugues.mp4",
+  "slides": [
+    {
+      "capa": true,
+      "titulo": "Português e argumentação",
+      "nota": "Conhecimentos gerais, peso 1."
+    },
+    {
+      "marca": "E o teste que resolve noventa por cento dos casos",
+      "rotulo": "Crase",
+      "titulo": "O teste do masculino",
+      "linhas": [
+        "Troque a palavra feminina por uma masculina equivalente",
+        "Apareceu **ao**, tem crase. Apareceu **o**, não tem",
+        "Refiro-me **à** proposta, porque refiro-me **ao** projeto",
+        "Comprei **a** casa, porque comprei **o** apartamento"
+      ]
+    },
+    {
+      "marca": "Os casos em que a crase não ocorre, decore os sete.",
+      "rotulo": "Quando não tem crase",
+      "titulo": "Sete casos",
+      "linhas": [
+        "Antes de **verbo** e antes de palavra **masculina**, salvo à moda de",
+        "Antes de **pronome pessoal e de tratamento**",
+        "Antes de **plural com o a no singular**, e de cidade sem determinante",
+        "Em expressões repetidas: cara a cara, dia a dia"
+      ]
+    },
+    {
+      "marca": "A regra número um, que é a mais importante e a mais violada",
+      "rotulo": "Vírgula",
+      "titulo": "Não separa sujeito do predicado",
+      "linhas": [
+        "Sujeito longo induz a vírgula pela respiração. A gramática não trabalha com fôlego",
+        "Isola **aposto**, **vocativo** e **adjunto adverbial deslocado**",
+        "Separa coordenadas, salvo e, ou e nem com o mesmo sujeito",
+        "E isola a **subordinada adverbial** quando ela vem antes da principal"
+      ]
+    },
+    {
+      "marca": "Oração adjetiva restritiva: sem vírgula",
+      "rotulo": "A distinção de ouro",
+      "titulo": "Restritiva e explicativa",
+      "linhas": [
+        "**Restritiva, sem vírgula**: só parte do conjunto. Os servidores que chegaram atrasados",
+        "**Explicativa, com vírgula**: a totalidade. Os servidores, que chegaram atrasados,",
+        "Duas vírgulas mudam o sentido da frase inteira",
+        "É o tipo de questão que a Vunesp adora"
+      ]
+    },
+    {
+      "marca": "Haver, no sentido de existir, é impessoal",
+      "rotulo": "Concordância verbal",
+      "titulo": "O par mais cobrado",
+      "linhas": [
+        "**Haver** no sentido de existir é **impessoal**: sempre singular. Houve muitas pessoas",
+        "**Existir** tem sujeito e **concorda**: existiam muitas pessoas",
+        "**Fazer** indicando tempo decorrido é impessoal: faz dez anos",
+        "**Um dos que** pede plural. **Mais de um** pede singular"
+      ]
+    },
+    {
+      "marca": "Anexo, incluso, obrigado e mesmo são adjetivos",
+      "rotulo": "Concordância nominal",
+      "titulo": "O que concorda e o que não concorda",
+      "linhas": [
+        "**Anexo, incluso, obrigado e mesmo** concordam. **Em anexo** é invariável",
+        "**É proibido** e **é permitido** ficam no masculino **sem artigo** antes do substantivo",
+        "**Bastante** e **meio**: concordam como adjetivo, invariáveis como advérbio",
+        "**Todo processo** é qualquer. **Todo o processo** é o inteiro"
+      ]
+    },
+    {
+      "marca": "Assistir: no sentido de ver, exige preposição a.",
+      "rotulo": "Regência",
+      "titulo": "Os verbos que mudam com a preposição",
+      "linhas": [
+        "**Assistir** a (ver), **visar** a (ter por objetivo), **aspirar** a (desejar)",
+        "**Implicar** é direto: a medida implica mudança",
+        "**Chegar e ir** pedem **a**, não em. Cheguei a São Paulo",
+        "**Esquecer** sem pronome é direto. Com pronome, pede de"
+      ]
+    },
+    {
+      "marca": "As palavras atrativas, que obrigam a próclise.",
+      "rotulo": "Colocação pronominal",
+      "titulo": "As seis atrativas e a mesóclise",
+      "linhas": [
+        "Negativas, advérbios, pronomes relativos e indefinidos",
+        "Conjunções subordinativas, frases exclamativas e **em mais gerúndio**",
+        "**Futuro sem palavra atrativa pede mesóclise**: far-se-á",
+        "Nunca começar período com pronome oblíquo átono"
+      ]
+    },
+    {
+      "marca": "Agora os conectivos por valor semântico",
+      "rotulo": "Conectivos",
+      "titulo": "O valor é o que a banca troca",
+      "linhas": [
+        "**Oposição**: mas, porém, contudo, todavia, no entanto",
+        "**Causa**: porque, já que, uma vez que, visto que",
+        "**Conclusão**: logo, portanto, por conseguinte",
+        "**Pois antes do verbo é causa. Depois do verbo é conclusão**"
+      ]
+    },
+    {
+      "marca": "Concessão: embora, ainda que",
+      "rotulo": "Concessão e proporção",
+      "titulo": "Duas pegadinhas finas",
+      "linhas": [
+        "**Concessão** admite o fato e nega o efeito esperado dele",
+        "**À medida que** é proporção. **Na medida em que** é causa",
+        "**Anáfora** retoma o que já foi dito. **Catáfora** antecipa",
+        "Coesão é ligação formal, coerência é ligação de sentido"
+      ]
+    },
+    {
+      "marca": "Derivação prefixal, só prefixo.",
+      "rotulo": "Formação de palavras",
+      "titulo": "O teste da parassíntese",
+      "linhas": [
+        "**Prefixal e sufixal**: tirando um dos dois, ainda sobra palavra",
+        "**Parassintética**: tirando qualquer um, **não sobra palavra**",
+        "**Regressiva** forma substantivo a partir do verbo: combate, de combater",
+        "Só verbo **transitivo direto** admite voz passiva"
+      ]
+    },
+    {
+      "marca": "A referência é o Manual de Redação da Presidência da República",
+      "rotulo": "Redação oficial",
+      "titulo": "A terceira edição, de 2018",
+      "linhas": [
+        "**Padrão ofício unificado**: ofício, aviso e memorando viraram um só",
+        "**Abolidos Digníssimo e Ilustríssimo**. O padrão é Senhor ou Senhora",
+        "**Respeitosamente** para hierarquia superior. **Atenciosamente** para iguais e inferiores",
+        "Vossa Excelência concorda com o verbo na **terceira pessoa**"
+      ]
+    },
+    {
+      "marca": "Ataque pessoal, em latim ad hominem",
+      "rotulo": "Falácias",
+      "titulo": "As que mais aparecem",
+      "linhas": [
+        "**Ad hominem** ataca quem fala. **Ad populum** apela à maioria",
+        "**Apelo à tradição**: sempre foi feito assim",
+        "**Falso dilema**, **espantalho** e **generalização apressada**",
+        "**Petição de princípio**: usa a conclusão como premissa"
+      ]
+    },
+    {
+      "marca": "Fechando, o que levar dessa caminhada.",
+      "rotulo": "O que levar",
+      "titulo": "Os pontos que pagam",
+      "linhas": [
+        "Crase: teste do masculino. Vírgula não separa sujeito do predicado",
+        "Restritiva sem vírgula, explicativa com vírgula",
+        "Haver é singular, existir concorda. Pois antes é causa, depois é conclusão",
+        "Padrão ofício unificado, sem Digníssimo, com Respeitosamente ou Atenciosamente"
+      ]
+    }
+  ]
+}

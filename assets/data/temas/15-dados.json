@@ -76,13 +76,41 @@
     }
   ],
   "gatilhos": [
-    { "enunciado": "\"dependência parcial da chave composta\"", "gatilho": "parcial", "abre": "Viola a **2FN**." },
-    { "enunciado": "\"dependência transitiva\"", "gatilho": "transitiva", "abre": "Viola a **3FN**." },
-    { "enunciado": "\"leitura de dados ainda não confirmados\"", "gatilho": "não confirmados", "abre": "**Leitura suja**, barrada a partir do read committed." },
-    { "enunciado": "\"filtra o resultado de funções de agregação\"", "gatilho": "agregação", "abre": "**HAVING.** O WHERE filtra antes de agrupar." },
-    { "enunciado": "\"remove todas as linhas sem permitir cláusula de condição\"", "gatilho": "sem condição", "abre": "**TRUNCATE**, que é DDL." },
-    { "enunciado": "\"dimensões normalizadas em múltiplas tabelas\"", "gatilho": "normalizadas", "abre": "**Floco de neve.** Estrela mantém a dimensão desnormalizada." },
-    { "enunciado": "\"consistência, disponibilidade e tolerância a partição\"", "gatilho": "as três", "abre": "**Teorema CAP.** Na partição, escolhe-se entre C e A." }
+    {
+      "enunciado": "\"dependência parcial da chave composta\"",
+      "gatilho": "parcial",
+      "abre": "Viola a **2FN**."
+    },
+    {
+      "enunciado": "\"dependência transitiva\"",
+      "gatilho": "transitiva",
+      "abre": "Viola a **3FN**."
+    },
+    {
+      "enunciado": "\"leitura de dados ainda não confirmados\"",
+      "gatilho": "não confirmados",
+      "abre": "**Leitura suja**, barrada a partir do read committed."
+    },
+    {
+      "enunciado": "\"filtra o resultado de funções de agregação\"",
+      "gatilho": "agregação",
+      "abre": "**HAVING.** O WHERE filtra antes de agrupar."
+    },
+    {
+      "enunciado": "\"remove todas as linhas sem permitir cláusula de condição\"",
+      "gatilho": "sem condição",
+      "abre": "**TRUNCATE**, que é DDL."
+    },
+    {
+      "enunciado": "\"dimensões normalizadas em múltiplas tabelas\"",
+      "gatilho": "normalizadas",
+      "abre": "**Floco de neve.** Estrela mantém a dimensão desnormalizada."
+    },
+    {
+      "enunciado": "\"consistência, disponibilidade e tolerância a partição\"",
+      "gatilho": "as três",
+      "abre": "**Teorema CAP.** Na partição, escolhe-se entre C e A."
+    }
   ],
   "questoes": [
     {
@@ -116,7 +144,13 @@
     {
       "id": "dad-q3",
       "enunciado": "Em SQL, a cláusula adequada para filtrar grupos resultantes de uma agregação é",
-      "alternativas": ["WHERE.", "HAVING.", "GROUP BY.", "ORDER BY.", "DISTINCT."],
+      "alternativas": [
+        "WHERE.",
+        "HAVING.",
+        "GROUP BY.",
+        "ORDER BY.",
+        "DISTINCT."
+      ],
       "correta": 1,
       "explicacao": "**WHERE antes de agrupar, HAVING depois.** Tentar usar função de agregação no WHERE gera erro justamente porque, naquele momento, os grupos ainda não existem.",
       "card": "c3"
@@ -152,7 +186,13 @@
     {
       "id": "dad-q6",
       "enunciado": "No modelo dimensional, o esquema em que as tabelas de dimensão são normalizadas em várias tabelas relacionadas denomina-se",
-      "alternativas": ["estrela.", "floco de neve.", "constelação de fatos.", "entidade-relacionamento.", "chave-valor."],
+      "alternativas": [
+        "estrela.",
+        "floco de neve.",
+        "constelação de fatos.",
+        "entidade-relacionamento.",
+        "chave-valor."
+      ],
       "correta": 1,
       "explicacao": "**Floco de neve.** Ele economiza armazenamento e redundância ao custo de mais junções, o que normalmente piora o tempo de consulta analítica.",
       "card": "c4"
@@ -230,10 +270,87 @@
     {
       "id": "dad-q12",
       "enunciado": "Em um ambiente analítico, a tabela que armazena as métricas quantitativas e as chaves estrangeiras para as demais tabelas denomina-se",
-      "alternativas": ["dimensão.", "fato.", "staging.", "view materializada.", "índice bitmap."],
+      "alternativas": [
+        "dimensão.",
+        "fato.",
+        "staging.",
+        "view materializada.",
+        "índice bitmap."
+      ],
       "correta": 1,
       "explicacao": "**Fato guarda a medida; dimensão guarda o contexto.** A pergunta analítica é sempre a mesma estrutura: uma métrica do fato, recortada por atributos das dimensões.",
       "card": "c4"
     }
-  ]
+  ],
+  "video": {
+    "url": "https://firebasestorage.googleapis.com/v0/b/agama-tec.appspot.com/o/estudos%2Ftrf3%2Faulas%2Faula14-dados.mp4?alt=media&token=2e5c7488-8c37-4e7b-9dbf-1625a247c7a6",
+    "poster": "https://firebasestorage.googleapis.com/v0/b/agama-tec.appspot.com/o/estudos%2Ftrf3%2Faulas%2Faula14-dados.jpg?alt=media&token=2e5c7488-8c37-4e7b-9dbf-1625a247c7a6",
+    "duracao": "30 min",
+    "capitulos": [
+      {
+        "titulo": "Banco de dados e engenharia de dados",
+        "t": 0
+      },
+      {
+        "titulo": "Codd, 1970, e as chaves",
+        "t": 74
+      },
+      {
+        "titulo": "Transparência é a resposta de prova",
+        "t": 146
+      },
+      {
+        "titulo": "Peter Chen, 1976",
+        "t": 213
+      },
+      {
+        "titulo": "As três anomalias",
+        "t": 366
+      },
+      {
+        "titulo": "1FN, 2FN e 3FN",
+        "t": 409
+      },
+      {
+        "titulo": "Mais forte que a terceira",
+        "t": 537
+      },
+      {
+        "titulo": "ACID",
+        "t": 641
+      },
+      {
+        "titulo": "Os três problemas e os quatro níveis",
+        "t": 686
+      },
+      {
+        "titulo": "DDL, DML, DCL e TCL",
+        "t": 878
+      },
+      {
+        "titulo": "JOIN, WHERE e HAVING",
+        "t": 954
+      },
+      {
+        "titulo": "Agrega sem colapsar as linhas",
+        "t": 1163
+      },
+      {
+        "titulo": "As quatro características de Inmon",
+        "t": 1299
+      },
+      {
+        "titulo": "Fato, dimensão e os três esquemas",
+        "t": 1410
+      },
+      {
+        "titulo": "Onde a transformação acontece",
+        "t": 1534
+      },
+      {
+        "titulo": "Os pontos que pagam",
+        "t": 1646
+      }
+    ]
+  }
 }

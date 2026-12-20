@@ -1,0 +1,166 @@
+{
+  "cabecalho": "Aula 17, ética e as leis do servidor",
+  "roteiro": "/Users/renanrodrigues/Documents/Carreira/Estudo-TRF3/aulas/Aula17_roteiro.txt",
+  "audio": "/Users/renanrodrigues/Documents/Carreira/Estudo-TRF3/aulas/Aula17_Etica_Leis_8112_8429_12846_9784.mp3",
+  "saida": "/Users/renanrodrigues/Documents/Carreira/Estudo-TRF3/aulas/Aula17_Etica.mp4",
+  "slides": [
+    {
+      "capa": true,
+      "titulo": "Leis 8.112, 8.429, 12.846 e 9.784",
+      "nota": "Conhecimentos gerais, peso 1."
+    },
+    {
+      "marca": "Os deveres, artigo cento e dezesseis.",
+      "rotulo": "Lei 8.112, artigo 116",
+      "titulo": "Doze deveres, em quatro ideias",
+      "linhas": [
+        "**Dedicação**: zelo, lealdade, observar as normas, ser assíduo e pontual",
+        "**Obediência com limite**: cumprir ordens, **exceto as manifestamente ilegais**",
+        "**Atendimento**: presteza ao público e às requisições para defesa da Fazenda",
+        "**Denúncia**: levar irregularidade à autoridade é **dever, não faculdade**"
+      ]
+    },
+    {
+      "marca": "Agora pare, porque os dois incisos seguintes",
+      "rotulo": "Artigo 117",
+      "titulo": "A proibição que atinge a sua vida",
+      "linhas": [
+        "Proibido **participar de gerência ou administração** de sociedade privada",
+        "A exceção: pode ser **acionista, cotista ou comanditário**",
+        "Ou seja, pode ter participação e receber lucro, e não pode administrar",
+        "Proibido também manter parente até 2º grau sob chefia imediata em cargo de confiança"
+      ]
+    },
+    {
+      "marca": "E o artigo cento e dezoito, a acumulação.",
+      "rotulo": "Artigo 118",
+      "titulo": "A regra é a vedação",
+      "linhas": [
+        "Exceções: **dois cargos de professor**",
+        "**Um de professor com outro técnico ou científico**",
+        "**Dois privativos de profissionais de saúde** com profissão regulamentada",
+        "Sempre com **compatibilidade de horários**"
+      ]
+    },
+    {
+      "marca": "As penalidades, artigo cento e vinte e sete.",
+      "rotulo": "Penalidades",
+      "titulo": "Seis, na ordem",
+      "linhas": [
+        "Advertência, suspensão, demissão",
+        "Cassação de aposentadoria, destituição de cargo em comissão e de função comissionada",
+        "**Advertência**: incisos I a VIII e XIX do artigo 117",
+        "**Suspensão**: reincidência e as demais proibições que não geram demissão"
+      ]
+    },
+    {
+      "marca": "E agora dois números que são o par mais cobrado",
+      "rotulo": "O par de ouro",
+      "titulo": "Trinta e sessenta",
+      "linhas": [
+        "**Abandono de cargo**: mais de **30 dias consecutivos**",
+        "**Inassiduidade habitual**: **60 dias interpolados** em 12 meses",
+        "Trinta seguidos é abandono. Sessenta espalhados é inassiduidade",
+        "A banca troca os números e troca as palavras"
+      ]
+    },
+    {
+      "marca": "Prescrição, artigo cento e quarenta e dois.",
+      "rotulo": "Prescrição e processo",
+      "titulo": "Cinco anos, dois anos, 180 dias",
+      "linhas": [
+        "**5 anos** para demissão, cassação e destituição. **2 anos** para suspensão. **180 dias** para advertência",
+        "Conta da data em que o fato se tornou conhecido",
+        "**Sindicância**: 30 dias, prorrogável por igual período",
+        "**PAD**: comissão de **três servidores estáveis**, **60 dias prorrogáveis por 60**"
+      ]
+    },
+    {
+      "marca": "Comece pela estrutura.",
+      "rotulo": "Lei 8.429",
+      "titulo": "Três categorias, em gravidade decrescente",
+      "linhas": [
+        "**Artigo 9º**: enriquecimento ilícito",
+        "**Artigo 10**: prejuízo ao erário",
+        "**Artigo 11**: atenta contra os princípios",
+        "Cada uma tem sanções próprias no artigo 12"
+      ]
+    },
+    {
+      "marca": "Agora as mudanças da Lei quatorze mil duzentos e trinta",
+      "rotulo": "A reforma de 2021",
+      "titulo": "Cinco mudanças",
+      "linhas": [
+        "**Exige dolo em todas as modalidades**: a culposa do artigo 10 acabou",
+        "O rol do artigo 11 passou a ser **taxativo**",
+        "**Prescrição de oito anos**",
+        "**Legitimidade exclusiva do Ministério Público** e **acordo de não persecução civil**"
+      ]
+    },
+    {
+      "marca": "E a primeira coisa a decorar, que é a característica definidora da lei",
+      "rotulo": "Lei 12.846",
+      "titulo": "Responsabilidade objetiva da empresa",
+      "linhas": [
+        "**Objetiva**: independe de culpa ou dolo da pessoa jurídica",
+        "Fecha a porta de escape do funcionário desonesto agindo por conta própria",
+        "Já a responsabilização de dirigentes é **subjetiva**, na medida da culpabilidade",
+        "Multa de **0,1% a 20% do faturamento bruto** do último exercício"
+      ]
+    },
+    {
+      "marca": "Dois institutos finais, e os dois caem.",
+      "rotulo": "Leniência e integridade",
+      "titulo": "Colaboração e compliance",
+      "linhas": [
+        "**Acordo de leniência**: a empresa colabora e identifica os demais envolvidos",
+        "**Programa de integridade** é **atenuante**, nunca excludente de responsabilidade",
+        "Cadastros: **CEIS** e **CNEP**"
+      ]
+    },
+    {
+      "marca": "O artigo primeiro diz que a lei estabelece normas básicas",
+      "rotulo": "Lei 9.784",
+      "titulo": "Alcança o Judiciário quando ele administra",
+      "linhas": [
+        "Aplica-se aos **três Poderes**, quando no desempenho de função administrativa",
+        "No tribunal, concurso, licitação e PAD caem nessa moldura",
+        "São **onze princípios** no artigo 2º",
+        "É a questão mais provável desta lei num concurso de tribunal"
+      ]
+    },
+    {
+      "marca": "Os prazos, que são o que mais cai.",
+      "rotulo": "Prazos",
+      "titulo": "Trinta, cinco, três e dez",
+      "linhas": [
+        "**30 dias** para a administração decidir, prorrogáveis por igual período",
+        "**5 dias** para atos do interessado. **3 dias úteis** de antecedência na intimação",
+        "**10 dias** para recurso, decidido em 30, e no máximo **três instâncias**",
+        "O recurso **não tem efeito suspensivo** em regra"
+      ]
+    },
+    {
+      "marca": "Artigo cinquenta e três: a administração deve anular",
+      "rotulo": "Anulação e revogação",
+      "titulo": "Anula por ilegalidade, revoga por conveniência",
+      "linhas": [
+        "A administração **deve anular** ato com vício de legalidade",
+        "E **pode revogar** por conveniência e oportunidade",
+        "O direito de anular ato favorável **decai em cinco anos**",
+        "Processo com sanção pode ser **revisto a qualquer tempo**, sem agravar a pena"
+      ]
+    },
+    {
+      "marca": "Fechando, o que levar dessa caminhada.",
+      "rotulo": "O que levar",
+      "titulo": "Os pontos que pagam",
+      "linhas": [
+        "Pode ser cotista, não pode administrar. 30 seguidos, 60 espalhados",
+        "Improbidade: dolo em tudo, rol taxativo, 8 anos, MP exclusivo",
+        "Anticorrupção: objetiva para a empresa, 0,1% a 20%",
+        "9.784: 30 dias para decidir, 10 para recurso, 3 instâncias"
+      ]
+    }
+  ]
+}

@@ -1,0 +1,167 @@
+{
+  "cabecalho": "Aula 16, transformação digital, IA e segurança",
+  "roteiro": "/Users/renanrodrigues/Documents/Carreira/Estudo-TRF3/aulas/Aula16_roteiro.txt",
+  "audio": "/Users/renanrodrigues/Documents/Carreira/Estudo-TRF3/aulas/Aula16_Transformacao_Digital_IA_e_Seguranca.mp3",
+  "saida": "/Users/renanrodrigues/Documents/Carreira/Estudo-TRF3/aulas/Aula16_Transformacao.mp4",
+  "slides": [
+    {
+      "capa": true,
+      "titulo": "Transformação digital, IA e segurança",
+      "nota": "Conhecimentos específicos, peso 2."
+    },
+    {
+      "marca": "As iniciativas que vale saber nomear",
+      "rotulo": "Justiça 4.0",
+      "titulo": "As iniciativas do programa",
+      "linhas": [
+        "**Juízo 100% Digital** e **Balcão Virtual**",
+        "**Núcleos de Justiça 4.0**, desterritorializados",
+        "**Diário de Justiça Eletrônico Nacional** e **Domicílio Judicial Eletrônico**",
+        "**PDPJ** e a plataforma **Sinapses**, dos modelos de IA do CNJ"
+      ]
+    },
+    {
+      "marca": "Os tipos de aprendizado, decore os três principais.",
+      "rotulo": "Aprendizado de máquina",
+      "titulo": "Supervisionado, não supervisionado e por reforço",
+      "linhas": [
+        "**Supervisionado**: dado rotulado. Classificação e regressão",
+        "**Não supervisionado**: sem rótulo. Agrupamento, associação, redução de dimensionalidade",
+        "**Por reforço**: tentativa e erro, com recompensa e punição",
+        "Intermediários: **semissupervisionado** e **autossupervisionado**"
+      ]
+    },
+    {
+      "marca": "Sobreajuste, em inglês overfitting",
+      "rotulo": "Avaliação",
+      "titulo": "Sobreajuste, subajuste e as métricas",
+      "linhas": [
+        "**Sobreajuste**: ótimo no treino, ruim em dado novo. **Subajuste**: ruim nos dois",
+        "**Precisão**: quando ele diz sim, acerta? **Revocação**: encontra todos os positivos?",
+        "**F1** é a média harmônica entre as duas",
+        "**Acurácia engana em dado desbalanceado**"
+      ]
+    },
+    {
+      "marca": "As duas formas de especializar um modelo",
+      "rotulo": "IA generativa",
+      "titulo": "Ajuste fino contra RAG",
+      "linhas": [
+        "**Ajuste fino altera o modelo**, mexendo nos pesos. Caro e envelhece",
+        "**RAG altera o contexto**: recupera o trecho e manda junto com a pergunta",
+        "**Alucinação** é conteúdo fluente, plausível e falso",
+        "Prompt: zero-shot, few-shot e cadeia de pensamento"
+      ]
+    },
+    {
+      "marca": "Qual é a diferença entre RPA e integração por API?",
+      "rotulo": "RPA",
+      "titulo": "Solução de contorno automatizada",
+      "linhas": [
+        "RPA replica a interação humana com a tela do sistema",
+        "A integração conversa por um **contrato projetado para isso**",
+        "RPA é adotado porque **não exige alterar o legado**",
+        "Em linguagem de ITIL, ele não trata a causa"
+      ]
+    },
+    {
+      "marca": "Criptografia simétrica.",
+      "rotulo": "Criptografia",
+      "titulo": "Simétrica e assimétrica",
+      "linhas": [
+        "**Simétrica**: uma chave só, rápida, boa para volume. O problema é **distribuir a chave**",
+        "**Assimétrica**: par de chaves, lenta, resolve a distribuição",
+        "Pública cifra e privada decifra: **sigilo**",
+        "Privada cifra e pública decifra: **autenticidade**"
+      ]
+    },
+    {
+      "marca": "Propriedades do hash, decore as quatro",
+      "rotulo": "Hash",
+      "titulo": "A pegadinha mais comum da matéria",
+      "linhas": [
+        "**Unidirecional**, saída de **tamanho fixo**, **efeito avalanche**, resistente a colisão",
+        "**Hash não é criptografia**: criptografia é reversível com a chave, resumo não é",
+        "**Sal** faz senhas iguais produzirem resumos diferentes",
+        "**HMAC** junta resumo e chave para autenticar a mensagem"
+      ]
+    },
+    {
+      "marca": "O mecanismo, em três passos.",
+      "rotulo": "Assinatura digital",
+      "titulo": "Assina-se o resumo, não o documento",
+      "linhas": [
+        "Calcula o resumo, **cifra com a chave privada**, e isso é a assinatura",
+        "O destinatário decifra com a pública e compara os resumos",
+        "Assina-se o resumo por **desempenho**: a assimétrica é lenta",
+        "Garante autenticidade, integridade e não repúdio"
+      ]
+    },
+    {
+      "marca": "A solução é um terceiro de confiança.",
+      "rotulo": "Certificado digital",
+      "titulo": "X.509 e a ICP-Brasil",
+      "linhas": [
+        "O certificado vincula identidade e chave pública, assinado por uma **Autoridade Certificadora**",
+        "Formato padrão: **X.509**",
+        "**ICP-Brasil**, da Medida Provisória **2.200-2, de 2001**",
+        "**A1 e S1 em arquivo. A3 e S3 em hardware**, e por isso mais seguros"
+      ]
+    },
+    {
+      "marca": "A lista, da primeira à décima.",
+      "rotulo": "OWASP Top 10",
+      "titulo": "A lista de 2021",
+      "linhas": [
+        "A1 **controle de acesso quebrado**, A2 falhas criptográficas, A3 **injeção**",
+        "A4 projeto inseguro, A5 configuração incorreta, A6 componentes vulneráveis",
+        "A7 identificação e autenticação, A8 integridade, A9 registro e monitoramento",
+        "A10 **SSRF**. Em 2017 injeção era o 1º lugar, e caiu para 3º em 2021"
+      ]
+    },
+    {
+      "marca": "Guarde a diferença entre XSS e CSRF",
+      "rotulo": "XSS e CSRF",
+      "titulo": "O par mais confundido",
+      "linhas": [
+        "**XSS**: o atacante executa **código no navegador** da vítima",
+        "**CSRF**: o atacante faz o navegador da vítima **enviar requisição** autenticada",
+        "Injeção caiu porque a ferramenta resolveu: consulta parametrizada e ORM",
+        "O que depende de decisão humana permanece no topo"
+      ]
+    },
+    {
+      "marca": "Comece pela distinção fundamental",
+      "rotulo": "OAuth e OIDC",
+      "titulo": "Autorização contra autenticação",
+      "linhas": [
+        "**OAuth 2 é autorização**, da RFC 6749. Não é protocolo de autenticação",
+        "Quatro papéis: dono do recurso, cliente, servidor de autorização, servidor de recurso",
+        "**OIDC é autenticação**, camada sobre o OAuth, com **token de identidade** em JWT",
+        "Fluxos depreciados: **implícito** e **senha do dono do recurso**"
+      ]
+    },
+    {
+      "marca": "SAML dois ponto zero.",
+      "rotulo": "SAML e JWT",
+      "titulo": "O velho corporativo e o token moderno",
+      "linhas": [
+        "**SAML 2.0**, da OASIS, de 2005, em **XML**, com IdP e SP",
+        "OIDC é **JSON**, leve e domina aplicação móvel e web moderna",
+        "**JWT**: cabeçalho, carga e assinatura, em base64url",
+        "**O JWT padrão é assinado, não cifrado**: a carga é legível"
+      ]
+    },
+    {
+      "marca": "Fechando, o que levar dessa caminhada.",
+      "rotulo": "O que levar",
+      "titulo": "Os pontos que pagam",
+      "linhas": [
+        "Precisão é quando diz sim, revocação é encontrar todos",
+        "Ajuste fino altera o modelo, RAG altera o contexto",
+        "Hash não é criptografia. Assina-se o resumo com a chave privada",
+        "OAuth autoriza, OIDC autentica, JWT é assinado e não cifrado"
+      ]
+    }
+  ]
+}

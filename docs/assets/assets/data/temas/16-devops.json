@@ -280,5 +280,72 @@
       "card": "c2"
     }
   ],
-  "diagrama": "devops.svg"
+  "diagrama": "devops.svg",
+  "video": {
+    "url": "https://firebasestorage.googleapis.com/v0/b/agama-tec.appspot.com/o/estudos%2Ftrf3%2Faulas%2Faula15-devops.mp4?alt=media&token=707e8814-035a-4a3b-a2c7-59ff12b7dd9e",
+    "poster": "https://firebasestorage.googleapis.com/v0/b/agama-tec.appspot.com/o/estudos%2Ftrf3%2Faulas%2Faula15-devops.jpg?alt=media&token=707e8814-035a-4a3b-a2c7-59ff12b7dd9e",
+    "duracao": "23 min",
+    "capitulos": [
+      {
+        "titulo": "DevOps, DevSecOps e testes",
+        "t": 0
+      },
+      {
+        "titulo": "CALMS e os Três Caminhos",
+        "t": 72
+      },
+      {
+        "titulo": "As quatro métricas",
+        "t": 116
+      },
+      {
+        "titulo": "Shift left e as quatro siglas",
+        "t": 201
+      },
+      {
+        "titulo": "Declarativo, idempotência e desvio",
+        "t": 331
+      },
+      {
+        "titulo": "Quatro estratégias",
+        "t": 417
+      },
+      {
+        "titulo": "A fronteira que mais cai",
+        "t": 516
+      },
+      {
+        "titulo": "Azul-verde, canário e interruptor",
+        "t": 568
+      },
+      {
+        "titulo": "Imagem, contêiner e máquina virtual",
+        "t": 629
+      },
+      {
+        "titulo": "Os objetos que caem",
+        "t": 699
+      },
+      {
+        "titulo": "Erro, defeito e falha",
+        "t": 794
+      },
+      {
+        "titulo": "Estrutural contra funcional",
+        "t": 886
+      },
+      {
+        "titulo": "Estático, dinâmico, carga e estresse",
+        "t": 1045
+      },
+      {
+        "titulo": "Vermelho, verde, refatorar",
+        "t": 1123
+      },
+      {
+        "titulo": "Os pontos que pagam",
+        "t": 1256
+      }
+    ]
+  }
 }

@@ -1,0 +1,156 @@
+{
+  "cabecalho": "Aula 08, PMBOK 7 e métodos ágeis",
+  "roteiro": "/Users/renanrodrigues/Documents/Carreira/Estudo-TRF3/aulas/Aula08_roteiro.txt",
+  "audio": "/Users/renanrodrigues/Documents/Carreira/Estudo-TRF3/aulas/Aula08_PMBOK_7_e_Metodologias_Ageis.mp3",
+  "saida": "/Users/renanrodrigues/Documents/Carreira/Estudo-TRF3/aulas/Aula08_Projetos.mp4",
+  "slides": [
+    {
+      "capa": true,
+      "titulo": "PMBOK 7 e métodos ágeis",
+      "nota": "Conhecimentos específicos, peso 2. Trinta e um minutos."
+    },
+    {
+      "marca": "A sexta edição, de dois mil e dezessete, era um catálogo.",
+      "rotulo": "Sexta contra sétima",
+      "titulo": "De processos para princípios",
+      "linhas": [
+        "**6ª edição**: 5 grupos de processos, **10 áreas de conhecimento**, 49 processos",
+        "**7ª edição**: 12 princípios e 8 domínios de desempenho",
+        "A frase exata da banca: a sexta é baseada em **processos**, a sétima em **princípios**",
+        "Conhecimento é camisa dez, para não trocar os números"
+      ]
+    },
+    {
+      "marca": "Pense em três blocos de quatro.",
+      "rotulo": "Os doze princípios",
+      "titulo": "Gente, entrega e incerteza",
+      "linhas": [
+        "**Gente**: custódia, equipe, partes interessadas, liderança",
+        "**Entrega**: valor, qualidade, adaptabilidade e resiliência, mudança",
+        "**Incerteza**: pensamento sistêmico, complexidade, risco, tailoring",
+        "Quatro em cada bloco. Doze"
+      ]
+    },
+    {
+      "marca": "Um: partes interessadas. Dois: equipe.",
+      "rotulo": "Os oito domínios",
+      "titulo": "Onde o projeto precisa ter desempenho",
+      "linhas": [
+        "Partes interessadas, equipe, **abordagem e ciclo de vida**, planejamento",
+        "Trabalho do projeto, entrega, medição e **incerteza**",
+        "Substituíram as dez áreas de conhecimento",
+        "Incerteza agrupa risco, ambiguidade, complexidade e volatilidade"
+      ]
+    },
+    {
+      "marca": "Preditiva, também chamada cascata ou waterfall",
+      "rotulo": "Abordagens",
+      "titulo": "Preditiva, adaptativa e híbrida",
+      "linhas": [
+        "**Preditiva**: escopo definido no início, mudança cara. Requisito estável",
+        "**Adaptativa**: escopo evolui, ciclos curtos, mudança esperada e barata",
+        "**Híbrida**: preditiva onde é fixo, adaptativa onde é incerto",
+        "**Iterativo** é refinar a mesma coisa. **Incremental** é somar pedaço novo"
+      ]
+    },
+    {
+      "marca": "Sistema de entrega de valor.",
+      "rotulo": "Hierarquia",
+      "titulo": "Portfólio, programa, projeto",
+      "linhas": [
+        "**Portfólio** contém programas e projetos, e decide onde vai o dinheiro",
+        "**Programa** agrupa projetos relacionados entre si",
+        "A palavra que separa os dois é **sinergia**: no portfólio só compartilham o cofre",
+        "Modelos, métodos e artefatos: forma de pensar, forma de fazer, o que fica"
+      ]
+    },
+    {
+      "marca": "São três valores de base.",
+      "rotulo": "Valor agregado",
+      "titulo": "VP, VA e CR",
+      "linhas": [
+        "**Valor planejado**: quanto de trabalho estava previsto para a data",
+        "**Valor agregado**: quanto foi concluído, medido nos preços do plano",
+        "**Custo real**: quanto se gastou de fato",
+        "No exemplo: VP 100 mil, VA 80 mil, CR 110 mil"
+      ]
+    },
+    {
+      "marca": "Agora os dois índices, que são o que cai.",
+      "rotulo": "CPI e SPI",
+      "titulo": "Valor agregado sempre por cima",
+      "linhas": [
+        "**CPI** = valor agregado ÷ custo real. No exemplo, 0,73",
+        "**SPI** = valor agregado ÷ valor planejado. No exemplo, 0,80",
+        "Maior que 1 é bom, menor que 1 é ruim, igual a 1 está em dia",
+        "Custo embaixo dá custo, plano embaixo dá prazo"
+      ]
+    },
+    {
+      "marca": "Manifesto ágil, dois mil e um, dezessete signatários",
+      "rotulo": "Manifesto ágil",
+      "titulo": "Quatro valores, e a frase que todo mundo esquece",
+      "linhas": [
+        "Indivíduos e interações mais que processos e ferramentas",
+        "Software em funcionamento mais que documentação abrangente",
+        "Colaboração com o cliente mais que negociação de contrato, responder a mudanças mais que seguir um plano",
+        "**Ainda que haja valor nos itens à direita**, valorizamos mais os da esquerda"
+      ]
+    },
+    {
+      "marca": "Três responsabilidades, e repare na palavra",
+      "rotulo": "Scrum, guia de 2020",
+      "titulo": "Responsabilidades, não papéis",
+      "linhas": [
+        "**Product Owner, Scrum Master e Desenvolvedores**, num **Scrum Team único**",
+        "Cinco eventos: Sprint, Planejamento, Diária, Revisão e Retrospectiva",
+        "Três pilares: **transparência, inspeção e adaptação**",
+        "Saíram as três perguntas obrigatórias da diária"
+      ]
+    },
+    {
+      "marca": "Três artefatos, cada um com um compromisso associado",
+      "rotulo": "Artefatos e compromissos",
+      "titulo": "A pergunta favorita pós-2020",
+      "linhas": [
+        "**Backlog do Produto** → Meta do Produto",
+        "**Backlog da Sprint** → Meta da Sprint",
+        "**Incremento** → Definição de Pronto",
+        "É questão de associar coluna com coluna"
+      ]
+    },
+    {
+      "marca": "Kanban. Origem na Toyota",
+      "rotulo": "Kanban e Lean",
+      "titulo": "Sistema puxado, WIP e Lei de Little",
+      "linhas": [
+        "Trabalho é **puxado**, não empurrado. Limite de **WIP** é o coração do método",
+        "**Lei de Little**: tempo de atravessamento = WIP ÷ vazão",
+        "**Lead time** conta desde o pedido. **Cycle time** desde o início do trabalho",
+        "Lean: sete desperdícios, e **postergue o compromisso** é o mais subestimado"
+      ]
+    },
+    {
+      "marca": "Quatro respostas, e você precisa saber nomear as quatro.",
+      "rotulo": "Agilidade em escala",
+      "titulo": "SAFe, LeSS, Scrum at Scale e Spotify",
+      "linhas": [
+        "**SAFe**: o mais prescritivo, o mais usado em governo, acusado de cascata disfarçada",
+        "**LeSS**: o oposto, remove camadas em vez de acrescentar",
+        "**Scrum at Scale**: aplica o próprio Scrum recursivamente",
+        "**Spotify não é framework**: era a descrição de um momento, e a própria empresa já tinha mudado"
+      ]
+    },
+    {
+      "marca": "Fechando, o que levar dessa caminhada.",
+      "rotulo": "O que levar",
+      "titulo": "Os pontos que pagam",
+      "linhas": [
+        "Projeto é **temporário e exclusivo**. Operação é contínua e repetitiva",
+        "5, 10 e 49 na sexta. 12 princípios e 8 domínios na sétima",
+        "Valor agregado sempre por cima nas duas fórmulas",
+        "Scrum: 3 responsabilidades, 5 eventos, 3 artefatos com compromisso"
+      ]
+    }
+  ]
+}

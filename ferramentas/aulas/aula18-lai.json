@@ -1,0 +1,145 @@
+{
+  "cabecalho": "Aula 18, LAI, conduta, integridade e assédio",
+  "roteiro": "/Users/renanrodrigues/Documents/Carreira/Estudo-TRF3/aulas/Aula18_roteiro.txt",
+  "audio": "/Users/renanrodrigues/Documents/Carreira/Estudo-TRF3/aulas/Aula18_LAI_Conduta_Integridade_e_Assedio.mp3",
+  "saida": "/Users/renanrodrigues/Documents/Carreira/Estudo-TRF3/aulas/Aula18_LAI.mp4",
+  "slides": [
+    {
+      "capa": true,
+      "titulo": "LAI, conduta, integridade e assédio",
+      "nota": "Conhecimentos gerais, peso 1."
+    },
+    {
+      "marca": "Agora o princípio que organiza a lei inteira",
+      "rotulo": "Lei 12.527/2011",
+      "titulo": "Publicidade é o preceito geral",
+      "linhas": [
+        "**Publicidade como preceito geral e sigilo como exceção**",
+        "Antes o padrão era o sigilo, e o acesso é que precisava ser justificado",
+        "Alcança os três Poderes, em todos os entes, e as entidades sem fins lucrativos que recebem recurso público",
+        "Ou seja, alcança o seu futuro empregador integralmente"
+      ]
+    },
+    {
+      "marca": "O artigo décimo, parágrafo terceiro",
+      "rotulo": "Artigo 10, § 3º",
+      "titulo": "Não se pergunta o motivo",
+      "linhas": [
+        "**Vedada qualquer exigência sobre os motivos do pedido**",
+        "O órgão não pode exigir justificativa nem condicionar a resposta a ela",
+        "A banca escreve a alternativa contrária com naturalidade",
+        "**Transparência ativa** é por iniciativa do órgão. **Passiva** é em resposta a pedido"
+      ]
+    },
+    {
+      "marca": "Os prazos, que é o bloco numérico mais cobrado.",
+      "rotulo": "Prazos",
+      "titulo": "Vinte mais dez",
+      "linhas": [
+        "Informação disponível: acesso **imediato**",
+        "Senão, **20 dias**, prorrogáveis por **10**, com justificativa expressa",
+        "**10 dias** para recorrer, à autoridade hierarquicamente superior",
+        "O serviço é **gratuito**, salvo o custo de reprodução"
+      ]
+    },
+    {
+      "marca": "Agora a classificação do sigilo, artigo vinte e quatro.",
+      "rotulo": "Artigo 24",
+      "titulo": "Vinte e cinco, quinze, cinco",
+      "linhas": [
+        "**Ultrassecreto**: 25 anos. **Secreto**: 15. **Reservado**: 5",
+        "Quanto mais grave o sigilo, mais alta a autoridade que classifica",
+        "O ultrassecreto é o mais restrito também na competência",
+        "O prazo do ultrassecreto pode ser prorrogado uma única vez"
+      ]
+    },
+    {
+      "marca": "Agora o artigo vinte e um, que é o artigo moral da lei",
+      "rotulo": "Artigos 21 e 31",
+      "titulo": "O que nunca é sigiloso, e os cem anos",
+      "linhas": [
+        "Não se nega informação necessária à **tutela de direitos fundamentais**",
+        "**Violação de direitos humanos por agente público não pode ser sigilosa**",
+        "Informação pessoal: acesso restrito por **100 anos**, **independentemente de classificação**",
+        "O consentimento do titular dispensa a restrição"
+      ]
+    },
+    {
+      "marca": "Os princípios de conduta, artigo quarto.",
+      "rotulo": "Código de Conduta do CJF",
+      "titulo": "Cinco palavras",
+      "linhas": [
+        "**Integridade, lisura, transparência, respeito e moralidade**",
+        "Aplica-se a servidores e gestores, com **termo de compromisso**",
+        "Pegadinha: o código se dirige também a **estagiários e prestadores**",
+        "Cabe ao gestor aplicar os preceitos **como exemplo de conduta**"
+      ]
+    },
+    {
+      "marca": "Os quatro eixos, no parágrafo único do artigo segundo.",
+      "rotulo": "Resolução CNJ 410/2021",
+      "titulo": "Os quatro eixos da integridade",
+      "linhas": [
+        "**Comprometimento e apoio explícito da alta administração**",
+        "**Órgão gestor** responsável em cada tribunal",
+        "**Análise, avaliação e gestão dos riscos**",
+        "**Monitoramento permanente, aprimoramento contínuo e capacitação**"
+      ]
+    },
+    {
+      "marca": "As quatro definições, artigo quinto",
+      "rotulo": "Definições",
+      "titulo": "Quem é alta administração",
+      "linhas": [
+        "**Integridade pública**: adesão a valores que priorizam o interesse público",
+        "**Compliance**: controle interno, auditoria, incentivo à denúncia e apuração",
+        "**Alta administração**: presidentes, vice-presidentes, corregedores, ouvidores e assessores diretos",
+        "O primeiro limite do sistema é a **independência funcional da magistratura**"
+      ]
+    },
+    {
+      "marca": "Primeiro, o nome completo, porque a banca cobra o nome",
+      "rotulo": "Resolução CNJ 351/2020",
+      "titulo": "Três objetos, não um",
+      "linhas": [
+        "**Assédio moral, assédio sexual e discriminação**",
+        "Alcança todas as condutas no âmbito do Judiciário, **independentemente do vínculo jurídico**",
+        "Protege terceirizado, estagiário e prestador, não só servidor",
+        "E alcança **qualquer meio**, inclusive o ambiente virtual"
+      ]
+    },
+    {
+      "marca": "Assédio moral: processo contínuo e reiterado",
+      "rotulo": "Assédio moral",
+      "titulo": "Contínuo, reiterado e sem exigir intenção",
+      "linhas": [
+        "**Exige repetição**: episódio isolado de grosseria não é assédio moral",
+        "**Independentemente de intencionalidade**: configura-se mesmo sem a intenção de assediar",
+        "**Organizacional**: amparado por estratégia ou método gerencial, de estrutura contra grupo",
+        "Contraste com a improbidade, que passou a exigir dolo"
+      ]
+    },
+    {
+      "marca": "E a pegadinha mais importante de toda esta norma",
+      "rotulo": "Assédio sexual",
+      "titulo": "Não exige reiteração",
+      "linhas": [
+        "Conduta de conotação sexual **contra a vontade**, verbal, não verbal ou física",
+        "**Um único ato já configura**",
+        "Assédio moral exige reiteração, assédio sexual não exige",
+        "É infração disciplinar de **natureza grave** pela própria resolução"
+      ]
+    },
+    {
+      "marca": "Fechando, o que levar dessa caminhada.",
+      "rotulo": "O que levar",
+      "titulo": "Os pontos que pagam",
+      "linhas": [
+        "Não se pergunta o motivo. 20 mais 10, recurso em 10",
+        "25, 15 e 5 anos. Informação pessoal: 100 anos",
+        "Integridade, lisura, transparência, respeito, moralidade",
+        "Moral exige reiteração e dispensa intenção. Sexual dispensa reiteração"
+      ]
+    }
+  ]
+}

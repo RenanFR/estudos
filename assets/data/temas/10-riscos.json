@@ -281,5 +281,64 @@
       "card": "c1"
     }
   ],
-  "diagrama": "riscos.svg"
+  "diagrama": "riscos.svg",
+  "video": {
+    "url": "https://firebasestorage.googleapis.com/v0/b/agama-tec.appspot.com/o/estudos%2Ftrf3%2Faulas%2Faula09-riscos.mp4?alt=media&token=a58ac58a-1445-4cc4-a72b-af08ea2f7b95",
+    "poster": "https://firebasestorage.googleapis.com/v0/b/agama-tec.appspot.com/o/estudos%2Ftrf3%2Faulas%2Faula09-riscos.jpg?alt=media&token=a58ac58a-1445-4cc4-a72b-af08ea2f7b95",
+    "duracao": "30 min",
+    "capitulos": [
+      {
+        "titulo": "ISO 31000, 27005 e NIST 800-30",
+        "t": 0
+      },
+      {
+        "titulo": "Efeito da incerteza nos objetivos",
+        "t": 161
+      },
+      {
+        "titulo": "Ganho zero, perda ilimitada",
+        "t": 268
+      },
+      {
+        "titulo": "Três partes, em ordem de dependência",
+        "t": 406
+      },
+      {
+        "titulo": "Em volta da criação e proteção de valor",
+        "t": 467
+      },
+      {
+        "titulo": "Seis elementos, e dois são transversais",
+        "t": 633
+      },
+      {
+        "titulo": "Sete opções, quatro verbos clássicos",
+        "t": 768
+      },
+      {
+        "titulo": "Ou trata, ou aceita por escrito",
+        "t": 884
+      },
+      {
+        "titulo": "Inerente, residual, apetite e tolerância",
+        "t": 958
+      },
+      {
+        "titulo": "Quem faz o quê na família 27000",
+        "t": 1222
+      },
+      {
+        "titulo": "Ameaça, vulnerabilidade, ativo, impacto",
+        "t": 1269
+      },
+      {
+        "titulo": "Quatro passos",
+        "t": 1439
+      },
+      {
+        "titulo": "Os pontos que pagam",
+        "t": 1581
+      }
+    ]
+  }
 }
