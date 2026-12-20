@@ -96,6 +96,7 @@ def publicar(descricao, tipo, alvo, capitulos, nome):
 
 
 if __name__ == "__main__":
+    import cenas
     import gerar_video_aula
 
     descricao = json.loads(
@@ -106,7 +107,10 @@ if __name__ == "__main__":
     )
     nome = sys.argv[3]
     pasta = f"/private/tmp/claude-501/s/752776957142/scratchpad/video-{nome}"
-    capitulos = gerar_video_aula.gerar(descricao, pasta)
+    if descricao.get("cenas"):
+        capitulos = cenas.montar(descricao, pasta)
+    else:
+        capitulos = gerar_video_aula.gerar(descricao, pasta)
     capitulos = [
         {"titulo": item["titulo"], "t": item["segundos"]} for item in capitulos
     ]

@@ -1,0 +1,728 @@
+{
+  "nome": "aula01-pdpj",
+  "cabecalho": "Aula 01, PDPJ e Resolução 335",
+  "roteiro": "/Users/renanrodrigues/Documents/Carreira/Estudo-TRF3/aulas/Aula01_v2_roteiro.txt",
+  "audio": "/Users/renanrodrigues/Documents/Carreira/Estudo-TRF3/aulas/Aula01_v2_TRF3_e_PDPJ_tom_informal.mp3",
+  "saida": "/Users/renanrodrigues/Documents/Carreira/Estudo-TRF3/aulas/Aula01_PDPJ.mp4",
+  "cenas": [
+    {
+      "tipo": "capa",
+      "titulo": "PDPJ e a Resolução 335",
+      "nota": "Conhecimentos específicos, peso 2. Dezoito minutos."
+    },
+    {
+      "tipo": "piramide",
+      "marca": "Então, primeiro: o que é um TRF.",
+      "rotulo": "Onde você vai trabalhar",
+      "titulo": "A pirâmide da reclamação",
+      "elementos": [
+        {
+          "titulo": "1ª instância",
+          "texto": "o juiz federal decide pela primeira vez",
+          "marca": "No térreo ficam os juízes federais"
+        },
+        {
+          "titulo": "TRF, 2ª instância",
+          "texto": "três desembargadores reanalisam a mesma coisa",
+          "marca": "O recurso sobe um andar e cai no TRF"
+        },
+        {
+          "titulo": "STJ",
+          "texto": "em Brasília, se ainda não se conformar",
+          "marca": "sobe para Brasília, para o Superior Tribunal de Justiça"
+        },
+        {
+          "titulo": "STF",
+          "texto": "o caso extremo",
+          "marca": "e num caso extremo para o Supremo"
+        }
+      ]
+    },
+    {
+      "tipo": "destaque",
+      "marca": "quatro oportunidades de pagar advogado",
+      "rotulo": "O produto",
+      "titulo": "Quatro instâncias",
+      "elementos": [
+        {
+          "titulo": "__Quatro chances__ de discutir a mesma coisa",
+          "texto": "isso não é um bug, é o produto",
+          "marca": "Isso não é um bug, é o produto."
+        }
+      ]
+    },
+    {
+      "tipo": "cartoes",
+      "colunas": 3,
+      "marca": "E Justiça Federal julga o quê?",
+      "rotulo": "Competência",
+      "titulo": "Com quem se briga na Justiça Federal",
+      "elementos": [
+        {
+          "rotulo": "Regra",
+          "titulo": "Tudo em que o governo federal é parte",
+          "texto": "União, autarquias e empresas públicas",
+          "marca": "Tudo em que o próprio governo federal é parte."
+        },
+        {
+          "rotulo": "Na prática",
+          "titulo": "INSS, Receita, Caixa e FGTS, Banco Central",
+          "texto": "é onde se discute benefício, tributo e fundo",
+          "marca": "Traduzindo para a sua vida"
+        },
+        {
+          "rotulo": "O arranjo",
+          "titulo": "Quem julga é o próprio Estado",
+          "texto": "o Estado cobra, nega, e também decide a reclamação",
+          "marca": "Repare na beleza do arranjo."
+        }
+      ]
+    },
+    {
+      "tipo": "lista",
+      "marca": "O TRF três é a terceira dessas regiões.",
+      "rotulo": "TRF3",
+      "titulo": "São Paulo e Mato Grosso do Sul",
+      "elementos": [
+        {
+          "rotulo": "6",
+          "titulo": "O país é fatiado em seis regiões",
+          "marca": "O país é fatiado em seis."
+        },
+        {
+          "rotulo": "3ª",
+          "titulo": "Cobre São Paulo e Mato Grosso do Sul, com sede na capital paulista",
+          "marca": "A terceira cobre São Paulo e Mato Grosso do Sul"
+        },
+        {
+          "rotulo": "1º",
+          "titulo": "Maior volume tributário e previdenciário do país",
+          "texto": "a maior fila tentando reaver dinheiro",
+          "marca": "É a região que concentra o maior volume"
+        }
+      ]
+    },
+    {
+      "tipo": "organograma",
+      "marca": "Acima de todos eles tem um órgão chamado Conselho Nacional de Justiça",
+      "rotulo": "CNJ, 2004",
+      "titulo": "Administra e fiscaliza, não julga",
+      "elementos": [
+        {
+          "rotulo": "Conselho Nacional de Justiça",
+          "titulo": "Criado em 2004",
+          "marca": "o CNJ, criado em dois mil e quatro"
+        },
+        {
+          "titulo": "Não julga processo de ninguém",
+          "marca": "Ele não julga processo de ninguém."
+        },
+        {
+          "titulo": "Presidido pelo presidente do Supremo",
+          "texto": "autofiscalização",
+          "marca": "E o CNJ é presidido pelo presidente do Supremo."
+        },
+        {
+          "titulo": "Assina todas as resoluções",
+          "texto": "quando a prova disser Resolução CNJ, é esse pessoal",
+          "marca": "é o CNJ que assina todas as normas"
+        }
+      ]
+    },
+    {
+      "tipo": "lista",
+      "marca": "Agora, o seu cargo.",
+      "rotulo": "O cargo",
+      "titulo": "Analista Judiciário, Análise de Sistemas",
+      "elementos": [
+        {
+          "rotulo": "1",
+          "titulo": "Gestão, assessoramento, pesquisa e desenvolvimento",
+          "marca": "O edital descreve suas atribuições assim"
+        },
+        {
+          "rotulo": "2",
+          "titulo": "Engenharia e arquitetura de software, plataformas, processos e metodologias",
+          "marca": "envolvendo engenharia e arquitetura de software"
+        },
+        {
+          "rotulo": "R$",
+          "titulo": "16.040,87 iniciais, sem risco de demissão",
+          "marca": "só que para dezesseis mil e quarenta reais"
+        },
+        {
+          "rotulo": "!",
+          "titulo": "No Estado a arquitetura vem por decreto",
+          "texto": "você não decide se usa microsserviço, uma resolução decide",
+          "marca": "Sim, no Estado a arquitetura vem por decreto."
+        }
+      ]
+    },
+    {
+      "tipo": "cartoes",
+      "colunas": 3,
+      "marca": "O primeiro tema do seu plano é o bloco de Normativos",
+      "rotulo": "Por que esse bloco primeiro",
+      "titulo": "O melhor retorno por hora do edital",
+      "elementos": [
+        {
+          "rotulo": "Retorno",
+          "titulo": "Decoreba pura, cai sempre",
+          "texto": "e ninguém que vem do mercado sabe disso",
+          "marca": "É o primeiro porque é o melhor retorno por hora"
+        },
+        {
+          "rotulo": "Zero",
+          "titulo": "Aqui você parte do zero absoluto",
+          "texto": "por isso cada hora rende três vezes mais",
+          "marca": "Aqui você parte de zero absoluto"
+        },
+        {
+          "rotulo": "Peso 2",
+          "titulo": "Específicas valem 75% da nota",
+          "marca": "Lembrando que as específicas têm peso dois"
+        }
+      ]
+    },
+    {
+      "tipo": "lista",
+      "marca": "O bloco tem seis normas",
+      "rotulo": "O mapa antes dos detalhes",
+      "titulo": "As seis normas do bloco",
+      "elementos": [
+        {
+          "rotulo": "1",
+          "titulo": "LGPD aplicada ao setor público",
+          "marca": "Uma: a LGPD aplicada ao setor público."
+        },
+        {
+          "rotulo": "2",
+          "titulo": "Resolução 335/2020, cria a plataforma digital",
+          "marca": "Duas: a Resolução trezentos e trinta e cinco"
+        },
+        {
+          "rotulo": "3",
+          "titulo": "Resolução 522/2023, o MoReq Jus",
+          "marca": "Três: a Resolução quinhentos e vinte e dois"
+        },
+        {
+          "rotulo": "4 e 5",
+          "titulo": "Portarias 252 e 253, de 2020",
+          "marca": "Quatro e cinco: as Portarias"
+        },
+        {
+          "rotulo": "6",
+          "titulo": "Portaria 131, de 2021",
+          "marca": "Seis: a Portaria cento e trinta e um"
+        },
+        {
+          "rotulo": "Hoje",
+          "titulo": "A 335 e as três portarias",
+          "texto": "segurança cibernética e MoReq ficam para as próximas",
+          "marca": "Hoje a gente mata a trezentos e trinta e cinco"
+        }
+      ]
+    },
+    {
+      "tipo": "contraste",
+      "marca": "Por décadas, cada tribunal do Brasil construiu o próprio sistema",
+      "rotulo": "A comédia que motivou a norma",
+      "titulo": "De cada um com o seu para a loja única",
+      "elementos": [
+        {
+          "rotulo": "Antes",
+          "titulo": "Dezenas de sistemas, nenhum conversando",
+          "texto": "advogado aprendendo cinco interfaces, cada tribunal pagando fornecedor para fazer a mesma coisa",
+          "marca": "Resultado: dezenas de sistemas diferentes"
+        },
+        {
+          "rotulo": "2020",
+          "titulo": "Todo mundo na mesma loja de aplicativos",
+          "texto": "essa loja é a PDPJ",
+          "marca": "a partir de agora todo mundo usa a mesma loja de aplicativos"
+        }
+      ]
+    },
+    {
+      "tipo": "camadas",
+      "marca": "A ementa da resolução já é questão de prova.",
+      "rotulo": "Resolução CNJ 335/2020",
+      "titulo": "A ementa tem três partes",
+      "elementos": [
+        {
+          "titulo": "Institui política pública",
+          "texto": "governança e gestão do processo judicial eletrônico",
+          "marca": "Primeira: institui política pública"
+        },
+        {
+          "titulo": "Integra os tribunais",
+          "texto": "com a criação da PDPJ Brasil",
+          "marca": "Segunda: integra os tribunais do país"
+        },
+        {
+          "titulo": "Mantém o PJe como prioritário",
+          "texto": "a parte mais cobrada de todas",
+          "marca": "Terceira, e a mais cobrada de todas"
+        }
+      ]
+    },
+    {
+      "tipo": "destaque",
+      "marca": "Grave essa palavra na testa: prioritário.",
+      "rotulo": "A palavra da prova",
+      "titulo": "Prioritário",
+      "elementos": [
+        {
+          "titulo": "__Prioritário__",
+          "texto": "não é único, não é exclusivo, não é obrigatório",
+          "marca": "Não é único, não é exclusivo, não é obrigatório."
+        },
+        {
+          "titulo": "A banca troca por obrigatório",
+          "texto": "e metade dos candidatos cai",
+          "marca": "A banca troca prioritário por obrigatório"
+        }
+      ]
+    },
+    {
+      "tipo": "cartoes",
+      "colunas": 2,
+      "marca": "Artigo segundo, os quatro objetivos da plataforma.",
+      "rotulo": "Artigo 2º",
+      "titulo": "Os quatro objetivos",
+      "elementos": [
+        {
+          "rotulo": "1",
+          "titulo": "Integrar e consolidar os sistemas",
+          "texto": "num ambiente unificado",
+          "marca": "Um: integrar e consolidar"
+        },
+        {
+          "rotulo": "2",
+          "titulo": "Desenvolvimento comunitário",
+          "texto": "todo tribunal contribui com a melhor solução",
+          "marca": "Dois: implantar o conceito de desenvolvimento comunitário"
+        },
+        {
+          "rotulo": "3",
+          "titulo": "Padrões de desenvolvimento",
+          "texto": "arquitetura, experiência do usuário e operação",
+          "marca": "Três: estabelecer padrões"
+        },
+        {
+          "rotulo": "4",
+          "titulo": "Plataforma única em nuvem",
+          "texto": "aplicações, microsserviços e modelos de IA",
+          "marca": "Quatro: instituir plataforma única"
+        }
+      ]
+    },
+    {
+      "tipo": "cartoes",
+      "colunas": 2,
+      "marca": "Artigo terceiro, a natureza da plataforma",
+      "rotulo": "Artigo 3º",
+      "titulo": "Duas palavras para guardar",
+      "elementos": [
+        {
+          "titulo": "Modelo de convergência",
+          "marca": "A PDPJ funciona como modelo de convergência"
+        },
+        {
+          "titulo": "Repositório, um marketplace de soluções",
+          "texto": "está escrito marketplace numa resolução do CNJ",
+          "marca": "Sim, marketplace."
+        }
+      ]
+    },
+    {
+      "tipo": "chips",
+      "marca": "Artigo quarto, o coração técnico.",
+      "rotulo": "Artigo 4º",
+      "titulo": "Dezenove conceitos viraram norma jurídica",
+      "elementos": [
+        {
+          "titulo": "processo eletrônico em plataforma pública",
+          "marca": "processo eletrônico em plataforma pública"
+        },
+        {
+          "titulo": "desenvolvimento comunitário",
+          "marca": "comunitário, ampla cobertura"
+        },
+        {
+          "titulo": "ampla cobertura de testes",
+          "marca": "cobertura de testes, baixo"
+        },
+        {
+          "titulo": "baixo acoplamento",
+          "marca": "baixo acoplamento, alta coesão, modularização"
+        },
+        {
+          "titulo": "alta coesão",
+          "marca": "alta coesão, modularização"
+        },
+        {
+          "titulo": "modularização",
+          "marca": "modularização, microsserviços"
+        },
+        {
+          "titulo": "microsserviços",
+          "marca": "microsserviços, computação em nuvem"
+        },
+        {
+          "titulo": "computação em nuvem",
+          "marca": "nuvem, autenticação uniformizada"
+        },
+        {
+          "titulo": "autenticação uniformizada",
+          "marca": "autenticação uniformizada, interoperabilidade"
+        },
+        {
+          "titulo": "interoperabilidade",
+          "marca": "interoperabilidade, portabilidade"
+        },
+        {
+          "titulo": "portabilidade",
+          "marca": "portabilidade, mobilidade"
+        },
+        {
+          "titulo": "mobilidade",
+          "marca": "mobilidade, acessibilidade"
+        },
+        {
+          "titulo": "acessibilidade",
+          "marca": "acessibilidade, usabilidade"
+        },
+        {
+          "titulo": "usabilidade",
+          "marca": "usabilidade, segurança da informação"
+        },
+        {
+          "titulo": "segurança da informação",
+          "marca": "segurança da informação, adequação"
+        },
+        {
+          "titulo": "adequação a IA e aprendizado de máquina",
+          "marca": "adequação a aprendizado de máquina"
+        },
+        {
+          "titulo": "adequação à LGPD",
+          "marca": "adequação à LGPD, e utilização"
+        },
+        {
+          "titulo": "código aberto preferencial",
+          "marca": "utilização preferencial de tecnologias com código aberto."
+        }
+      ]
+    },
+    {
+      "tipo": "destaque",
+      "marca": "Agora a pegadinha. É utilização preferencial de código aberto.",
+      "rotulo": "A pegadinha",
+      "titulo": "Preferencial, não obrigatória",
+      "elementos": [
+        {
+          "titulo": "__Preferencial__",
+          "texto": "a banca troca uma palavra pela outra e a questão fica errada",
+          "marca": "Decore: código aberto é preferencial."
+        }
+      ]
+    },
+    {
+      "tipo": "lista",
+      "marca": "Artigo quinto, o mais cobrado da resolução inteira",
+      "rotulo": "Artigo 5º",
+      "titulo": "O único artigo com dente",
+      "elementos": [
+        {
+          "rotulo": "1",
+          "titulo": "Proibida a contratação de sistema privado que cause dependência tecnológica",
+          "marca": "fica proibida a contratação de qualquer novo sistema"
+        },
+        {
+          "rotulo": "2",
+          "titulo": "__Mesmo de forma não onerosa__",
+          "texto": "nem de graça, nem doado",
+          "marca": "A expressão de ouro é mesmo de forma não onerosa."
+        },
+        {
+          "rotulo": "3",
+          "titulo": "O golpe: o fornecedor doa e o tribunal fica refém do formato",
+          "marca": "fornecedor doa o sistema para o tribunal"
+        },
+        {
+          "rotulo": "4",
+          "titulo": "Dependência é ficar sem propriedade, sem código-fonte e sem documentação",
+          "marca": "O parágrafo primeiro define"
+        },
+        {
+          "rotulo": "5",
+          "titulo": "Pena: improbidade do ordenador de despesas e disciplinar para a TI",
+          "marca": "E qual a punição?"
+        }
+      ]
+    },
+    {
+      "tipo": "lista",
+      "marca": "Artigo décimo quarto, a nuvem.",
+      "rotulo": "Artigo 14",
+      "titulo": "Nuvem privada, com cinco condições",
+      "elementos": [
+        {
+          "rotulo": "1",
+          "titulo": "Datacenter em território nacional",
+          "marca": "Uma: armazenamento dos dados em datacenter"
+        },
+        {
+          "rotulo": "2",
+          "titulo": "Cumprimento da LGPD",
+          "marca": "Duas: cumprimento da LGPD."
+        },
+        {
+          "rotulo": "3",
+          "titulo": "Disponibilidade, escalabilidade, redundância e criptografia",
+          "marca": "Três: atendimento a requisitos"
+        },
+        {
+          "rotulo": "4",
+          "titulo": "Medir o uso dos recursos por cliente",
+          "marca": "Quatro: capacidade de medir"
+        },
+        {
+          "rotulo": "5",
+          "titulo": "Conformidade com as normas da Presidência do CNJ",
+          "marca": "Cinco: conformidade com as normas"
+        },
+        {
+          "rotulo": "!",
+          "titulo": "A que mais cai é a primeira",
+          "texto": "datacenter em território nacional",
+          "marca": "A que mais cai é a primeira"
+        }
+      ]
+    },
+    {
+      "tipo": "cartoes",
+      "colunas": 2,
+      "marca": "Artigo décimo quinto, o PJe.",
+      "rotulo": "Artigo 15",
+      "titulo": "O PJe capitaneia, e o custo é rateado",
+      "elementos": [
+        {
+          "titulo": "Mantido e aprimorado, capitaneando a plataforma",
+          "texto": "pelo avançado estágio de desenvolvimento",
+          "marca": "será mantido e aprimorado, capitaneando"
+        },
+        {
+          "titulo": "A justificativa é custo afundado",
+          "texto": "mantém porque já gastou muito",
+          "marca": "chama-se falácia do custo afundado"
+        },
+        {
+          "titulo": "Nuvem nacional",
+          "texto": "centraliza bases, documentos e aplicações",
+          "marca": "a ideia de nuvem nacional"
+        },
+        {
+          "titulo": "Custo rateado por volumetria",
+          "texto": "quem gera mais processo paga mais nuvem",
+          "marca": "serão rateados proporcionalmente"
+        }
+      ]
+    },
+    {
+      "tipo": "tempo",
+      "marca": "Três artigos finais, uma linha cada.",
+      "rotulo": "Artigos finais",
+      "titulo": "Uma linha cada",
+      "elementos": [
+        {
+          "rotulo": "22",
+          "titulo": "Revoga dispositivos da Resolução 185/2013",
+          "marca": "Vigésimo segundo: revoga dispositivos"
+        },
+        {
+          "rotulo": "23",
+          "titulo": "Não se aplica a solução fora do processo judicial eletrônico",
+          "marca": "Vigésimo terceiro: a resolução não se aplica"
+        },
+        {
+          "rotulo": "24",
+          "titulo": "Corregedorias fiscalizam o cumprimento",
+          "marca": "Vigésimo quarto: as corregedorias"
+        }
+      ]
+    },
+    {
+      "tipo": "lista",
+      "marca": "O artigo quarto dela institui a Rede de Governança",
+      "rotulo": "Portaria 252/2020",
+      "titulo": "Rede de Governança, cinco integrantes",
+      "elementos": [
+        {
+          "rotulo": "1",
+          "titulo": "Comissão Permanente de TI e Infraestrutura do CNJ",
+          "marca": "Um: a Comissão Permanente de Tecnologia"
+        },
+        {
+          "rotulo": "2",
+          "titulo": "Comitê Gestor Nacional da plataforma",
+          "marca": "Dois: o Comitê Gestor Nacional da plataforma."
+        },
+        {
+          "rotulo": "3",
+          "titulo": "Comitês Gestores dos Tribunais",
+          "marca": "Três: os Comitês Gestores dos Tribunais."
+        },
+        {
+          "rotulo": "4",
+          "titulo": "Gerência Executiva da plataforma",
+          "marca": "Quatro: a Gerência Executiva"
+        },
+        {
+          "rotulo": "5",
+          "titulo": "Grupos de Trabalho",
+          "marca": "Cinco: os Grupos de Trabalho."
+        },
+        {
+          "rotulo": "!",
+          "titulo": "Quem coordena é a Comissão Permanente",
+          "texto": "não o Comitê Gestor",
+          "marca": "E quem coordena a rede toda"
+        }
+      ]
+    },
+    {
+      "tipo": "organograma",
+      "marca": "O Comitê Gestor Nacional. Quem senta lá",
+      "rotulo": "Comitê Gestor Nacional",
+      "titulo": "Quem senta na mesa",
+      "elementos": [
+        {
+          "rotulo": "Preside",
+          "titulo": "Um Conselheiro do CNJ",
+          "marca": "é presidido por um Conselheiro do CNJ"
+        },
+        {
+          "titulo": "Dois juízes auxiliares da Presidência",
+          "texto": "como gerentes executivos",
+          "marca": "dois juízes auxiliares da Presidência"
+        },
+        {
+          "titulo": "Justiça Estadual, Federal, Militar, do Trabalho e Eleitoral",
+          "marca": "Tem representantes da Justiça Estadual"
+        },
+        {
+          "titulo": "Procuradoria-Geral da República",
+          "texto": "indicado pelo CNMP",
+          "marca": "um representante da Procuradoria-Geral da República"
+        },
+        {
+          "titulo": "OAB tem cadeira",
+          "texto": "surpreende, e por isso cai",
+          "marca": "indicado pelo Conselho Federal da Ordem"
+        }
+      ]
+    },
+    {
+      "tipo": "contraste",
+      "marca": "E a Gerência Executiva mantém dois Grupos Nacionais",
+      "rotulo": "Os dois grupos nacionais",
+      "titulo": "Quem conserta e quem pede",
+      "elementos": [
+        {
+          "rotulo": "Conserta",
+          "titulo": "Gerenciamento, Desenvolvimento e Sustentação",
+          "texto": "presidido pelo Diretor de Divisão do PJe: corrige erro, zela pelo padrão de arquitetura e capacita multiplicador",
+          "marca": "O primeiro é o Grupo Nacional de Gerenciamento"
+        },
+        {
+          "rotulo": "Pede",
+          "titulo": "Requisitos de Negócio",
+          "texto": "presidido por Juiz Auxiliar da Presidência: avalia demanda de evolução e sugere prioridade",
+          "marca": "O segundo é o Grupo Nacional de Requisitos de Negócio"
+        },
+        {
+          "rotulo": "Mnemônico",
+          "titulo": "Quem pede manda em quem conserta",
+          "texto": "técnico chefia o que conserta, juiz chefia o que pede",
+          "marca": "A regra mnemônica"
+        }
+      ]
+    },
+    {
+      "tipo": "cartoes",
+      "colunas": 2,
+      "marca": "Duas portarias que faltam",
+      "rotulo": "Portarias 253 e 131",
+      "titulo": "Dessas o edital quer só a ementa",
+      "elementos": [
+        {
+          "rotulo": "253/2020",
+          "titulo": "Diretrizes técnicas de desenvolvimento",
+          "texto": "módulos e serviços da plataforma",
+          "marca": "A Portaria duzentos e cinquenta e três, de dois mil e vinte, estabelece"
+        },
+        {
+          "rotulo": "Par fácil",
+          "titulo": "252 governa, 253 codifica",
+          "marca": "Par fácil: duzentos e cinquenta e dois governa"
+        },
+        {
+          "rotulo": "131/2021",
+          "titulo": "Grupo Revisor de Código-Fonte",
+          "texto": "da plataforma e do PJe",
+          "marca": "E a Portaria cento e trinta e um, de dois mil e vinte e um, institui"
+        },
+        {
+          "rotulo": "A imagem",
+          "titulo": "O pull request precisou de uma portaria",
+          "marca": "o pull request precisou de uma portaria"
+        }
+      ]
+    },
+    {
+      "tipo": "lista",
+      "marca": "Fechando, o que levar dessa caminhada.",
+      "rotulo": "Fechamento",
+      "titulo": "O que levar da caminhada",
+      "elementos": [
+        {
+          "rotulo": "1",
+          "titulo": "TRF é a segunda instância, e o 3 é São Paulo e Mato Grosso do Sul",
+          "marca": "TRF é a segunda instância da Justiça Federal"
+        },
+        {
+          "rotulo": "2",
+          "titulo": "CNJ administra e fiscaliza, não julga, e assina as resoluções",
+          "marca": "CNJ administra e fiscaliza, não julga"
+        },
+        {
+          "rotulo": "3",
+          "titulo": "A 335 cria a PDPJ e mantém o PJe prioritário, nunca obrigatório",
+          "marca": "Resolução trezentos e trinta e cinco cria a PDPJ"
+        },
+        {
+          "rotulo": "4",
+          "titulo": "Artigo 4º: dezenove conceitos, com código aberto preferencial",
+          "marca": "Artigo quarto, dezenove conceitos"
+        },
+        {
+          "rotulo": "5",
+          "titulo": "Artigo 5º: dependência tecnológica, mesmo de graça, sob pena de improbidade",
+          "marca": "Artigo quinto, proibida a contratação"
+        },
+        {
+          "rotulo": "6",
+          "titulo": "Artigo 14 datacenter no Brasil, artigo 15 rateio por volumetria",
+          "marca": "Artigo décimo quarto, nuvem com datacenter"
+        },
+        {
+          "rotulo": "7",
+          "titulo": "252 governança, 253 técnica, 131 revisor de código",
+          "marca": "Portaria duzentos e cinquenta e dois, Rede de Governança"
+        }
+      ]
+    }
+  ]
+}

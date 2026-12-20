@@ -281,8 +281,8 @@
     }
   ],
   "video": {
-    "url": "https://firebasestorage.googleapis.com/v0/b/agama-tec.appspot.com/o/estudos%2Ftrf3%2Faulas%2Faula01-pdpj.mp4?alt=media&token=e4955821-6054-413f-bac4-780be78b4b73",
-    "poster": "https://firebasestorage.googleapis.com/v0/b/agama-tec.appspot.com/o/estudos%2Ftrf3%2Faulas%2Faula01-pdpj.jpg?alt=media&token=e4955821-6054-413f-bac4-780be78b4b73",
+    "url": "https://firebasestorage.googleapis.com/v0/b/agama-tec.appspot.com/o/estudos%2Ftrf3%2Faulas%2Faula01-pdpj.mp4?alt=media&token=e0aeb5a9-045b-4fcd-9139-12891c393638",
+    "poster": "https://firebasestorage.googleapis.com/v0/b/agama-tec.appspot.com/o/estudos%2Ftrf3%2Faulas%2Faula01-pdpj.jpg?alt=media&token=e0aeb5a9-045b-4fcd-9139-12891c393638",
     "duracao": "19 min",
     "capitulos": [
       {
@@ -290,44 +290,100 @@
         "t": 0
       },
       {
-        "titulo": "TRF é a segunda instância da Justiça Federal",
+        "titulo": "A pirâmide da reclamação",
         "t": 16
       },
       {
-        "titulo": "A ementa tem três partes",
-        "t": 334
+        "titulo": "Quatro instâncias",
+        "t": 50
       },
       {
-        "titulo": "Os quatro objetivos da plataforma",
+        "titulo": "Com quem se briga na Justiça Federal",
+        "t": 57
+      },
+      {
+        "titulo": "São Paulo e Mato Grosso do Sul",
+        "t": 86
+      },
+      {
+        "titulo": "Administra e fiscaliza, não julga",
+        "t": 110
+      },
+      {
+        "titulo": "Analista Judiciário, Análise de Sistemas",
+        "t": 143
+      },
+      {
+        "titulo": "O melhor retorno por hora do edital",
+        "t": 200
+      },
+      {
+        "titulo": "As seis normas do bloco",
+        "t": 228
+      },
+      {
+        "titulo": "De cada um com o seu para a loja única",
+        "t": 290
+      },
+      {
+        "titulo": "A ementa tem três partes",
+        "t": 333
+      },
+      {
+        "titulo": "Prioritário",
+        "t": 357
+      },
+      {
+        "titulo": "Os quatro objetivos",
         "t": 392
       },
       {
+        "titulo": "Duas palavras para guardar",
+        "t": 446
+      },
+      {
         "titulo": "Dezenove conceitos viraram norma jurídica",
-        "t": 469
+        "t": 470
+      },
+      {
+        "titulo": "Preferencial, não obrigatória",
+        "t": 534
       },
       {
         "titulo": "O único artigo com dente",
         "t": 546
       },
       {
-        "titulo": "Nuvem com cinco condições",
-        "t": 638
+        "titulo": "Nuvem privada, com cinco condições",
+        "t": 639
       },
       {
-        "titulo": "A Rede de Governança, cinco integrantes",
+        "titulo": "O PJe capitaneia, e o custo é rateado",
+        "t": 691
+      },
+      {
+        "titulo": "Uma linha cada",
+        "t": 737
+      },
+      {
+        "titulo": "Rede de Governança, cinco integrantes",
         "t": 783
       },
       {
-        "titulo": "Quem senta no Comitê Gestor Nacional",
+        "titulo": "Quem senta na mesa",
         "t": 859
       },
       {
-        "titulo": "252 governa, 253 codifica, 131 revisa",
+        "titulo": "Quem conserta e quem pede",
+        "t": 948
+      },
+      {
+        "titulo": "Dessas o edital quer só a ementa",
         "t": 994
       },
       {
-        "titulo": "Os pontos que pagam",
-        "t": 1043
+        "titulo": "O que levar da caminhada",
+        "t": 1044
       }
     ]
   }
