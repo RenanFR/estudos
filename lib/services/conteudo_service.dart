@@ -5,10 +5,15 @@ import 'package:flutter/services.dart';
 import '../models/caso.dart';
 import '../models/conteudo.dart';
 import '../models/entrevista.dart';
+import '../models/modulo.dart';
 
 class ConteudoService {
   List<Concurso> concursos = <Concurso>[];
   List<Entrevista> entrevistas = <Entrevista>[];
+  List<ModuloDeTrabalho> modulos = <ModuloDeTrabalho>[];
+
+  final Map<String, ConteudoDeModulo> _conteudoPorModulo =
+      <String, ConteudoDeModulo>{};
 
   Future<void> carregar() async {
     final Map<String, dynamic> indice =
@@ -73,6 +78,13 @@ class ConteudoService {
       );
     }
 
+    modulos = (indice['trabalho'] as List<dynamic>? ?? <dynamic>[])
+        .map(
+          (dynamic item) =>
+              ModuloDeTrabalho.deJson(item as Map<String, dynamic>),
+        )
+        .toList();
+
     concursos = concursosCarregados;
     entrevistas = entrevistasCarregadas;
   }
@@ -94,7 +106,31 @@ class ConteudoService {
   List<Tema> get todosOsTemas => <Tema>[
     ...concursos.expand((Concurso concurso) => concurso.temas),
     ...entrevistas.expand((Entrevista entrevista) => entrevista.temas),
+    ..._conteudoPorModulo.values.expand(
+      (ConteudoDeModulo modulo) => modulo.temas,
+    ),
   ];
+
+  void guardarConteudoDoModulo(String moduloId, ConteudoDeModulo conteudo) {
+    _conteudoPorModulo[moduloId] = conteudo;
+  }
+
+  ConteudoDeModulo? conteudoDoModulo(String moduloId) =>
+      _conteudoPorModulo[moduloId];
+
+  List<Tema> temasDoModulo(String moduloId) =>
+      _conteudoPorModulo[moduloId]?.temas ?? const <Tema>[];
+
+  void esquecerModulos() {
+    _conteudoPorModulo.clear();
+  }
+
+  ModuloDeTrabalho? moduloPorId(String id) {
+    for (final ModuloDeTrabalho modulo in modulos) {
+      if (modulo.id == id) return modulo;
+    }
+    return null;
+  }
 
   Caso? casoPorId(String id) {
     for (final Concurso concurso in concursos) {

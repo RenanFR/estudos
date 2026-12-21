@@ -10,6 +10,7 @@ import 'services/conteudo_service.dart';
 import 'services/configuracao_service.dart';
 import 'services/correcao_service.dart';
 import 'services/progresso_service.dart';
+import 'services/sessao_service.dart';
 import 'theme/app_colors.dart';
 
 Future<void> main() async {
@@ -31,6 +32,9 @@ Future<void> main() async {
         Provider<ConfiguracaoService>.value(value: configuracao),
         Provider<CorrecaoService>.value(value: CorrecaoService(configuracao)),
         ChangeNotifierProvider<ProgressoService>.value(value: progresso),
+        ChangeNotifierProvider<SessaoService>(
+          create: (_) => SessaoService(),
+        ),
       ],
       child: const AplicativoDeEstudos(),
     ),

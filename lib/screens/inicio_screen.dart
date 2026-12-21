@@ -3,6 +3,7 @@ import 'package:provider/provider.dart';
 
 import '../models/conteudo.dart';
 import '../models/entrevista.dart';
+import '../models/modulo.dart';
 import '../services/conteudo_service.dart';
 import '../services/progresso_service.dart';
 import '../theme/app_colors.dart';
@@ -10,6 +11,7 @@ import '../widgets/cartoes.dart';
 import 'configuracao_screen.dart';
 import 'concurso_screen.dart';
 import 'entrevista_screen.dart';
+import 'trabalho_screen.dart';
 
 class InicioScreen extends StatelessWidget {
   const InicioScreen({super.key});
@@ -80,9 +82,31 @@ class InicioScreen extends StatelessWidget {
                 ),
               ),
             ),
+            if (conteudo.modulos.isNotEmpty) ...<Widget>[
+              const _TituloDeBloco(
+                titulo: 'Modo trabalho',
+                nota: 'contexto das contas em que estou alocado',
+              ),
+              ...conteudo.modulos.asMap().entries.map(
+                (MapEntry<int, ModuloDeTrabalho> entrada) => LinhaDeLista(
+                  marcador: '${entrada.key + 1}',
+                  titulo: entrada.value.titulo,
+                  subtitulo: entrada.value.subtitulo,
+                  direita: entrada.value.restrito ? 'restrito' : 'aberto',
+                  corDaDireita: entrada.value.restrito
+                      ? AppColors.textoFraco
+                      : null,
+                  aoTocar: () => Navigator.of(context).push(
+                    MaterialPageRoute<void>(
+                      builder: (_) => const TrabalhoScreen(),
+                    ),
+                  ),
+                ),
+              ),
+            ],
             const SizedBox(height: 24),
             const Text(
-              'O progresso fica neste aparelho, sem conta e sem servidor.',
+              'O progresso fica neste aparelho. Só o modo trabalho usa conta e servidor.',
               style: TextStyle(fontSize: 13, color: AppColors.textoFraco),
             ),
             const SizedBox(height: 10),

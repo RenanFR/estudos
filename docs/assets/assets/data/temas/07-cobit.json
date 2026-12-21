@@ -7,7 +7,7 @@
   "aula": "Aula 06",
   "analogia": {
     "titulo": "Ele avisou, botou, deu e mediu.",
-    "texto": "Os cinco domínios na ordem: **EDM** avisou, ou seja, governa. **APO** botou no papel, planeja. **BAI** botou para fazer, constrói. **DSS** deu, opera. **MEA** mediu. E os números vêm pela camisa do time: **EDM 5** o volante que manda, **APO 14** o Cruyff que planejava o jogo antes de a bola rolar, **BAI 11** o time inteiro em campo construindo, **DSS 6** o lateral que corre os noventa minutos, **MEA 4** o zagueiro que só confere e corta. Somando: **40 objetivos**. Se esquecer um número, recupera pela soma."
+    "texto": "Os cinco domínios na ordem: **EDM** avisou, ou seja, governa. **APO** botou no papel, planeja. **BAI** botou para fazer, constrói. **DSS** deu, opera. **MEA** mediu. Os números não vêm de analogia nenhuma, vêm da soma: **5 + 14 + 11 + 6 + 4 = 40**. O desenho ajuda a lembrar: sobe de 5 para 14, que é o maior porque APO é onde cabe arquitetura, fornecedor, orçamento, risco e segurança, e depois desce, 11, 6, 4. Se esquecer um número, tire os outros de 40. Esquecendo o EDM, os outros quatro somam **35**."
   },
   "cards": [
     {
@@ -16,12 +16,12 @@
       "rotulo": "Os domínios",
       "titulo": "5, 14, 11, 6, 4 e o total 40",
       "itens": [
-        "**EDM**, Evaluate, Direct and Monitor: **5 objetivos**. É o único domínio de **governança**.",
-        "**APO**, Align, Plan and Organise: **14**.",
-        "**BAI**, Build, Acquire and Implement: **11**.",
-        "**DSS**, Deliver, Service and Support: **6**.",
-        "**MEA**, Monitor, Evaluate and Assess: **4**.",
-        "Os quatro últimos formam a **gestão**. A separação governança e gestão é o coração do modelo."
+        "**EDM**, de *Evaluate, Direct and Monitor*: Avaliar, Dirigir e Monitorar. **5 objetivos**, e é o único domínio de **governança**. Garante o modelo de governança, a entrega de benefícios, a otimização de risco e de recursos e o engajamento das partes interessadas. No OND é você dono decidindo se o produto continua, fixando quais números valem e cobrando resultado. Dirige e não executa.",
+        "**APO**, de *Align, Plan and Organise*: Alinhar, Planejar e Organizar. **14 objetivos**, o maior domínio, porque é onde cabe estratégia, arquitetura corporativa, portfólio, orçamento e custo, fornecedor, qualidade, risco, segurança e dados. No OND é escolher Flutter e Spring, fechar com a Sakura como consolidadora, orçar a infra e escrever o protocolo antifraude depois do golpe.",
+        "**BAI**, de *Build, Acquire and Implement*: Construir, Adquirir e Implementar. **11 objetivos**: levantar requisito, construir a solução, gerenciar mudança, aceitar e fazer a transição, cuidar de ativos e de configuração. No OND é a importação do extrato do cartão e o passaporte do viajante, do requisito até a versão subir na loja.",
+        "**DSS**, de *Deliver, Service and Support*: Entregar, Serviço e Suporte. **6 objetivos**: operações, solicitações de serviço e incidentes, problemas, continuidade, serviços de segurança e controles dos processos de negócio. No OND é o app no ar, os três jobs diários e o dia em que a chave da OpenAI ficou sem crédito e o OND vAI parou em produção.",
+        "**MEA**, de *Monitor, Evaluate and Assess*: Monitorar, Avaliar e Analisar. **4 objetivos**: desempenho e conformidade, sistema de controle interno, conformidade com requisitos externos e garantia independente. No OND são os painéis do Datadog e o dia em que se descobriu que as regras do Firestore estavam abertas para qualquer um.",
+        "Os quatro últimos formam a **gestão**, e a separação entre governança e gestão é o coração do modelo. A confusão mais cobrada é entre DSS e MEA: **DSS opera, MEA audita**, e quem audita não conserta. Quem levanta o serviço de madrugada é DSS; quem descobre que ele estava aberto para o mundo é MEA."
       ]
     },
     {

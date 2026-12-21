@@ -65,5 +65,14 @@
         "17-observabilidade.json"
       ]
     }
+  ],
+  "trabalho": [
+    {
+      "id": "conta-atual",
+      "titulo": "Conta atual",
+      "subtitulo": "cliente, time, stack e combinados",
+      "restrito": true,
+      "modulo": "conta-atual"
+    }
   ]
 }
