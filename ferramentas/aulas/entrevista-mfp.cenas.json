@@ -1,8 +1,8 @@
 {
   "nome": "entrevista-mfp",
   "cabecalho": "Preparação, MyFitnessPal via X-Team",
-  "roteiro": "/Users/renanrodrigues/Documents/Pessoal/Planejamento_2027/roteiro_audio_myfitnesspal_3240.txt",
-  "audio": "/Users/renanrodrigues/Documents/Pessoal/Planejamento_2027/preparacao_myfitnesspal_3240.mp3",
+  "roteiro": "/Users/renanrodrigues/Documents/Pessoal/Planejamento_2027/roteiro_audio_myfitnesspal_completo.txt",
+  "audio": "/Users/renanrodrigues/Documents/Pessoal/Planejamento_2027/preparacao_myfitnesspal_3240_completo.mp3",
   "saida": "/Users/renanrodrigues/Documents/Pessoal/Planejamento_2027/preparacao_myfitnesspal_3240.mp4",
   "cenas": [
     {
@@ -1840,6 +1840,391 @@
           "segundos": 1881.9,
           "titulo": "Sair da call com data marcada da segunda etapa",
           "texto": "e com o formato dela escrito. Nada mais"
+        }
+      ]
+    },
+    {
+      "tipo": "destaque",
+      "segundos": 1890.43,
+      "titulo": "Os bastidores da venda",
+      "elementos": [
+        {
+          "segundos": 1890.43,
+          "titulo": "Isso muda a conversa com o **hiring manager**",
+          "texto": "ele trabalha dentro de uma empresa de portfólio e sabe o que isso é"
+        },
+        {
+          "segundos": 1911.19,
+          "titulo": "Se você souber também, a conversa muda de registro"
+        }
+      ]
+    },
+    {
+      "tipo": "lista",
+      "segundos": 1918.63,
+      "titulo": "O que é um fundo de private equity, sem jargão",
+      "elementos": [
+        {
+          "segundos": 1918.63,
+          "titulo": "Uma gestora levanta um fundo com dinheiro de terceiros",
+          "rotulo": "1"
+        },
+        {
+          "segundos": 1925.47,
+          "titulo": "Fundos de pensão, fundações, seguradoras e family offices",
+          "texto": "no jargão eles são os limited partners",
+          "rotulo": "2"
+        },
+        {
+          "segundos": 1939.19,
+          "titulo": "O dinheiro é emprestado com prazo, não é doado",
+          "rotulo": "3"
+        },
+        {
+          "segundos": 1946.35,
+          "titulo": "Vida de dez anos: cinco comprando, o resto vendendo",
+          "rotulo": "4"
+        }
+      ]
+    },
+    {
+      "tipo": "fala",
+      "segundos": 1952.79,
+      "titulo": "Ela é uma inquilina com data para sair",
+      "desenho": "ampulheta",
+      "rotulo": "O que isso quer dizer",
+      "elementos": [
+        {
+          "segundos": 1952.79,
+          "titulo": "A gestora não é dona no sentido que a gente usa a palavra"
+        }
+      ]
+    },
+    {
+      "tipo": "tempo",
+      "segundos": 1959.35,
+      "titulo": "O relógio da posse",
+      "elementos": [
+        {
+          "segundos": 1959.35,
+          "titulo": "Under Armour anuncia a venda",
+          "rotulo": "30/10/2020"
+        },
+        {
+          "segundos": 1966.79,
+          "titulo": "Negócio fechado",
+          "rotulo": "18/12/2020"
+        },
+        {
+          "segundos": 1975.35,
+          "titulo": "Ainda listada no portfólio",
+          "rotulo": "dez/2026"
+        },
+        {
+          "segundos": 1982.47,
+          "titulo": "Fim da janela, não começo",
+          "rotulo": "6 anos"
+        }
+      ]
+    },
+    {
+      "tipo": "lista",
+      "segundos": 1989.87,
+      "titulo": "Por que o tempo aperta tanto",
+      "elementos": [
+        {
+          "segundos": 1989.87,
+          "titulo": "O IRR é anualizado, então o calendário conta contra",
+          "rotulo": "1"
+        },
+        {
+          "segundos": 2003.51,
+          "titulo": "Segurar mais tempo derruba o IRR mesmo com o valor subindo",
+          "rotulo": "2"
+        },
+        {
+          "segundos": 2010.75,
+          "titulo": "Dinheiro de verdade de volta na conta",
+          "rotulo": "3"
+        },
+        {
+          "segundos": 2017.91,
+          "titulo": "Precisa devolver capital para levantar o próximo fundo",
+          "texto": "gestora que não distribui não capta",
+          "rotulo": "4"
+        }
+      ]
+    },
+    {
+      "tipo": "lista",
+      "segundos": 2024.67,
+      "titulo": "O que se sabe do processo",
+      "elementos": [
+        {
+          "segundos": 2024.67,
+          "titulo": "Abril de 2026, Reuters citando quatro fontes",
+          "texto": "a Francisco Partners estava explorando a venda",
+          "rotulo": "1"
+        },
+        {
+          "segundos": 2033.75,
+          "titulo": "JPMorgan tocando o processo",
+          "rotulo": "2"
+        },
+        {
+          "segundos": 2041.11,
+          "titulo": "Avaliação mirada acima de um bilhão de dólares",
+          "rotulo": "3"
+        },
+        {
+          "segundos": 2047.11,
+          "titulo": "Agosto, nova cobertura da mesma exploração",
+          "rotulo": "4"
+        }
+      ]
+    },
+    {
+      "tipo": "destaque",
+      "segundos": 2053.35,
+      "titulo": "Explorar uma venda não é ter vendido",
+      "elementos": [
+        {
+          "segundos": 2053.35,
+          "titulo": "Guarde a __diferença__",
+          "texto": "não há acordo assinado nem comprador conhecido"
+        }
+      ]
+    },
+    {
+      "tipo": "cartoes",
+      "segundos": 2059.51,
+      "titulo": "A conta que amarra tudo",
+      "colunas": 2,
+      "elementos": [
+        {
+          "segundos": 2059.51,
+          "titulo": "Preço é lucro operacional vezes um múltiplo",
+          "texto": "é assim que uma empresa dessas é precificada"
+        },
+        {
+          "segundos": 2073.27,
+          "titulo": "Perto de 150 milhões de EBITDA por ano",
+          "texto": "é o que a reportagem diz, com fonte não identificada"
+        },
+        {
+          "segundos": 2081.51,
+          "titulo": "Alvo de 1 bilhão dá múltiplo de 6,7 vezes",
+          "texto": "aritmética correta sobre dados incertos"
+        },
+        {
+          "segundos": 2088.75,
+          "titulo": "Múltiplo de aplicativo maduro de registro",
+          "texto": "não de plataforma de saúde com inteligência artificial"
+        }
+      ]
+    },
+    {
+      "tipo": "contraste",
+      "segundos": 2095.31,
+      "titulo": "Só existem dois jeitos de aumentar o preço",
+      "elementos": [
+        {
+          "segundos": 2095.31,
+          "titulo": "Aumentar o lucro",
+          "texto": "crescer receita ou cortar custo, que é o caminho duro"
+        },
+        {
+          "segundos": 2102.23,
+          "titulo": "Aumentar o múltiplo",
+          "texto": "convencer o comprador a pagar mais vezes o mesmo lucro"
+        }
+      ]
+    },
+    {
+      "tipo": "destaque",
+      "segundos": 2108.71,
+      "titulo": "Reclassificar a empresa",
+      "elementos": [
+        {
+          "segundos": 2108.71,
+          "titulo": "De contar caloria para **saúde com IA**",
+          "texto": "a segunda categoria vale mais vezes o mesmo lucro"
+        },
+        {
+          "segundos": 2115.39,
+          "titulo": "Cal AI e AI Coach são essa tentativa",
+          "texto": "não é capricho de produto, é a tese de valor"
+        }
+      ]
+    },
+    {
+      "tipo": "cartoes",
+      "segundos": 2121.71,
+      "titulo": "Os entes envolvidos",
+      "colunas": 3,
+      "elementos": [
+        {
+          "segundos": 2121.71,
+          "titulo": "Under Armour",
+          "texto": "vendedora em 2020, empresa aberta na bolsa de Nova York"
+        },
+        {
+          "segundos": 2127.91,
+          "titulo": "Francisco Partners",
+          "texto": "dona atual, gestora de private equity de tecnologia"
+        },
+        {
+          "segundos": 2136.03,
+          "titulo": "JPMorgan",
+          "texto": "assessora a venda, trabalha para o vendedor e não para você"
+        },
+        {
+          "segundos": 2144.07,
+          "titulo": "Cal AI",
+          "texto": "a aquisição de 2026 que sustenta a história nova"
+        },
+        {
+          "segundos": 2152.55,
+          "titulo": "Os limited partners",
+          "texto": "você nunca vai ver, mas são quem espera o dinheiro"
+        }
+      ]
+    },
+    {
+      "tipo": "lista",
+      "segundos": 2159.31,
+      "titulo": "Os caminhos de saída possíveis",
+      "elementos": [
+        {
+          "segundos": 2159.31,
+          "titulo": "Venda para comprador estratégico",
+          "texto": "outra empresa do setor",
+          "rotulo": "1"
+        },
+        {
+          "segundos": 2165.91,
+          "titulo": "Venda para outro fundo",
+          "texto": "no jargão, secondary buyout",
+          "rotulo": "2"
+        },
+        {
+          "segundos": 2172.59,
+          "titulo": "Fundo de continuação",
+          "texto": "a gestora vende para si mesma num veículo novo",
+          "rotulo": "3"
+        },
+        {
+          "segundos": 2179.07,
+          "titulo": "Abertura de capital",
+          "texto": "para esse tamanho e crescimento, o menos provável",
+          "rotulo": "4"
+        }
+      ]
+    },
+    {
+      "tipo": "fala",
+      "segundos": 2190.87,
+      "titulo": "Agora a parte que importa de verdade",
+      "desenho": "moeda",
+      "rotulo": "Traduzindo para você",
+      "elementos": [
+        {
+          "segundos": 2190.87,
+          "titulo": "Custo de inferência não é detalhe de engenharia, é o denominador do preço"
+        },
+        {
+          "segundos": 2204.11,
+          "titulo": "Cada dólar por chamada sai direto do EBITDA, que é o número multiplicado"
+        }
+      ]
+    },
+    {
+      "tipo": "lista",
+      "segundos": 2211.03,
+      "titulo": "Por que custo por chamada vira preço",
+      "elementos": [
+        {
+          "segundos": 2211.03,
+          "titulo": "Com 280 milhões de membros, cada turno pesa",
+          "texto": "a funcionalidade destrói o valor que deveria sustentar",
+          "rotulo": "1"
+        },
+        {
+          "segundos": 2226.13,
+          "titulo": "A frase é sua, não é decorada",
+          "texto": "quase nenhum candidato de engenharia diz isso",
+          "rotulo": "2"
+        },
+        {
+          "segundos": 2238.71,
+          "titulo": "Mesmo problema, outra escala",
+          "texto": "no OND, três jobs diários pagam modelo, voz e armazenamento antes de entregar valor",
+          "rotulo": "3"
+        }
+      ]
+    },
+    {
+      "tipo": "contraste",
+      "segundos": 2245.35,
+      "titulo": "O que move o múltiplo",
+      "elementos": [
+        {
+          "segundos": 2245.35,
+          "titulo": "Impressiona na demonstração",
+          "texto": "e some do uso em duas semanas, então não move o múltiplo"
+        },
+        {
+          "segundos": 2257.19,
+          "titulo": "Vira hábito",
+          "texto": "receita que o comprador acredita que vai continuar existindo"
+        }
+      ]
+    },
+    {
+      "tipo": "placa",
+      "segundos": 2270.75,
+      "titulo": "Três cortes obrigatórios",
+      "elementos": [
+        {
+          "segundos": 2270.75,
+          "titulo": "Não banque o banqueiro",
+          "texto": "uma frase no momento certo vale mais que um parágrafo"
+        },
+        {
+          "segundos": 2278.51,
+          "titulo": "Você é o engenheiro que entende o contexto",
+          "texto": "não o candidato que opina sobre valuation"
+        },
+        {
+          "segundos": 2291.75,
+          "titulo": "Não cite o EBITDA como fato confirmado",
+          "texto": "é reportagem com fonte não identificada, diga que saiu na imprensa"
+        },
+        {
+          "segundos": 2306.67,
+          "titulo": "Não diga que sabe da venda como quem tem fonte",
+          "texto": "se aparecer, aparece pelo lado do produto"
+        }
+      ]
+    },
+    {
+      "tipo": "fala",
+      "segundos": 2319.47,
+      "titulo": "O resumo do bloco",
+      "desenho": "bussola",
+      "rotulo": "Leve isso",
+      "elementos": [
+        {
+          "segundos": 2319.47,
+          "titulo": "Não é empresa de tecnologia estável, é portfólio no fim da janela"
+        },
+        {
+          "segundos": 2334.11,
+          "titulo": "Custo por chamada e retenção são o que mais pesa no preço"
+        },
+        {
+          "segundos": 2340.83,
+          "titulo": "Você não é o contractor que escreve backend, é quem sabe o que provar"
         }
       ]
     }

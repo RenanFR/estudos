@@ -534,9 +534,9 @@
     "Tudo isso vai para o tracker no mesmo dia, enquanto está fresco."
   ],
   "aula": {
-    "url": "https://firebasestorage.googleapis.com/v0/b/agama-tec.appspot.com/o/estudos%2Fentrevistas%2Fentrevista-mfp.mp4?alt=media&token=75dda8dc-d53e-43f3-af12-3b99637a3292",
-    "poster": "https://firebasestorage.googleapis.com/v0/b/agama-tec.appspot.com/o/estudos%2Fentrevistas%2Fentrevista-mfp.jpg?alt=media&token=75dda8dc-d53e-43f3-af12-3b99637a3292",
-    "duracao": "32 min",
+    "url": "https://firebasestorage.googleapis.com/v0/b/agama-tec.appspot.com/o/estudos%2Fentrevistas%2Fentrevista-mfp.mp4?alt=media&token=7250e8d7-4a3b-480d-b806-f2b4357e2ddf",
+    "poster": "https://firebasestorage.googleapis.com/v0/b/agama-tec.appspot.com/o/estudos%2Fentrevistas%2Fentrevista-mfp.jpg?alt=media&token=7250e8d7-4a3b-480d-b806-f2b4357e2ddf",
+    "duracao": "39 min",
     "capitulos": [
       {
         "titulo": "MyFitnessPal via X-Team, vaga 3240",
@@ -845,6 +845,74 @@
       {
         "titulo": "Um só, e nada além disso",
         "t": 1882
+      },
+      {
+        "titulo": "Os bastidores da venda",
+        "t": 1890
+      },
+      {
+        "titulo": "O que é um fundo de private equity, sem jargão",
+        "t": 1919
+      },
+      {
+        "titulo": "Ela é uma inquilina com data para sair",
+        "t": 1953
+      },
+      {
+        "titulo": "O relógio da posse",
+        "t": 1959
+      },
+      {
+        "titulo": "Por que o tempo aperta tanto",
+        "t": 1990
+      },
+      {
+        "titulo": "O que se sabe do processo",
+        "t": 2025
+      },
+      {
+        "titulo": "Explorar uma venda não é ter vendido",
+        "t": 2053
+      },
+      {
+        "titulo": "A conta que amarra tudo",
+        "t": 2060
+      },
+      {
+        "titulo": "Só existem dois jeitos de aumentar o preço",
+        "t": 2095
+      },
+      {
+        "titulo": "Reclassificar a empresa",
+        "t": 2109
+      },
+      {
+        "titulo": "Os entes envolvidos",
+        "t": 2122
+      },
+      {
+        "titulo": "Os caminhos de saída possíveis",
+        "t": 2159
+      },
+      {
+        "titulo": "Agora a parte que importa de verdade",
+        "t": 2191
+      },
+      {
+        "titulo": "Por que custo por chamada vira preço",
+        "t": 2211
+      },
+      {
+        "titulo": "O que move o múltiplo",
+        "t": 2245
+      },
+      {
+        "titulo": "Três cortes obrigatórios",
+        "t": 2271
+      },
+      {
+        "titulo": "O resumo do bloco",
+        "t": 2319
       }
     ]
   }
