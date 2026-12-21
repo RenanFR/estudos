@@ -303,8 +303,8 @@
   ],
   "diagrama": "itil.svg",
   "video": {
-    "url": "https://firebasestorage.googleapis.com/v0/b/agama-tec.appspot.com/o/estudos%2Ftrf3%2Faulas%2Faula07-itil.mp4?alt=media&token=4cffa9ff-6de6-4b9e-b2d1-b897faeb3833",
-    "poster": "https://firebasestorage.googleapis.com/v0/b/agama-tec.appspot.com/o/estudos%2Ftrf3%2Faulas%2Faula07-itil.jpg?alt=media&token=4cffa9ff-6de6-4b9e-b2d1-b897faeb3833",
+    "url": "https://firebasestorage.googleapis.com/v0/b/agama-tec.appspot.com/o/estudos%2Ftrf3%2Faulas%2Faula07-itil.mp4?alt=media&token=c2a33344-03a3-4513-bdfd-cb6ce2a2848b",
+    "poster": "https://firebasestorage.googleapis.com/v0/b/agama-tec.appspot.com/o/estudos%2Ftrf3%2Faulas%2Faula07-itil.jpg?alt=media&token=c2a33344-03a3-4513-bdfd-cb6ce2a2848b",
     "duracao": "35 min",
     "capitulos": [
       {
@@ -312,64 +312,312 @@
         "t": 0
       },
       {
-        "titulo": "Nasceu no governo britânico",
-        "t": 155
+        "titulo": "O buraco que o COBIT deixou",
+        "t": 20
       },
       {
-        "titulo": "De ciclo de vida para sistema de valor",
-        "t": 245
+        "titulo": "O par que aparece com frequência",
+        "t": 44
       },
       {
-        "titulo": "Valor é cocriado, não entregue",
-        "t": 334
+        "titulo": "A área se organiza por tecnologia",
+        "t": 54
+      },
+      {
+        "titulo": "Todos os indicadores verdes e ninguém peticionando",
+        "t": 87
+      },
+      {
+        "titulo": "Serviço é a coisa que o usuário usa",
+        "t": 112
+      },
+      {
+        "titulo": "Por aquilo que o usuário usa",
+        "t": 134
+      },
+      {
+        "titulo": "O nome, o país e a agência",
+        "t": 151
+      },
+      {
+        "titulo": "O framework mais usado do mundo foi escrito pelo Estado",
+        "t": 169
+      },
+      {
+        "titulo": "Duas maneiras de o Estado tratar boa prática",
+        "t": 199
+      },
+      {
+        "titulo": "De quem é hoje, e desde quando",
+        "t": 230
+      },
+      {
+        "titulo": "Cobrada diretamente, e fácil de ganhar",
+        "t": 239
+      },
+      {
+        "titulo": "O que a versão quatro jogou fora",
+        "t": 249
+      },
+      {
+        "titulo": "Sequencial não convive com entrega contínua",
+        "t": 284
+      },
+      {
+        "titulo": "A troca de versão que a banca faz",
+        "t": 311
+      },
+      {
+        "titulo": "Quem cria o valor",
+        "t": 348
+      },
+      {
+        "titulo": "Você não entrega valor, você habilita valor",
+        "t": 361
+      },
+      {
+        "titulo": "Sistema no ar e ninguém usando",
+        "t": 380
+      },
+      {
+        "titulo": "Saída é coisa, resultado é mudança na vida de alguém",
+        "t": 413
       },
       {
         "titulo": "Utilidade e garantia",
         "t": 433
       },
       {
-        "titulo": "Serviço não é só tecnologia",
-        "t": 549
+        "titulo": "Em que a garantia se desdobra",
+        "t": 448
       },
       {
-        "titulo": "Entra oportunidade e demanda, sai valor",
+        "titulo": "São perguntas de momentos diferentes",
+        "t": 468
+      },
+      {
+        "titulo": "O enunciado já entrega a resposta",
+        "t": 491
+      },
+      {
+        "titulo": "Quando o serviço não entrega valor nenhum",
+        "t": 506
+      },
+      {
+        "titulo": "Isso é garantia, e a utilidade",
+        "t": 535
+      },
+      {
+        "titulo": "Elas existem para dizer que serviço não é só tecnologia",
+        "t": 548
+      },
+      {
+        "titulo": "Os fatores externos que cercam as quatro",
+        "t": 583
+      },
+      {
+        "titulo": "As três dimensões que o tribunal alcança",
+        "t": 597
+      },
+      {
+        "titulo": "A única dimensão que ele não mexe é a primeira",
+        "t": 625
+      },
+      {
+        "titulo": "Por que injetar tecnologia ali rende tão pouco",
+        "t": 657
+      },
+      {
+        "titulo": "O Sistema de Valor de Serviço",
+        "t": 668
+      },
+      {
+        "titulo": "A caixa que contém todas as outras",
         "t": 683
       },
       {
+        "titulo": "Oportunidade e demanda não são a mesma coisa",
+        "t": 703
+      },
+      {
+        "titulo": "O que existe entre a entrada e a saída",
+        "t": 735
+      },
+      {
         "titulo": "A lista mais cobrada do ITIL 4",
-        "t": 785
+        "t": 784
       },
       {
-        "titulo": "Seis atividades",
-        "t": 998
+        "titulo": "Por que começar do zero é irresistível",
+        "t": 818
       },
       {
-        "titulo": "Catorze, dezessete, três",
+        "titulo": "Por que o princípio dois não sobrevive num tribunal",
+        "t": 845
+      },
+      {
+        "titulo": "Os cinco princípios que faltam",
+        "t": 878
+      },
+      {
+        "titulo": "Otimizar vem antes de automatizar",
+        "t": 916
+      },
+      {
+        "titulo": "Diante de um problema de processo",
+        "t": 944
+      },
+      {
+        "titulo": "O problema com contrato de manutenção",
+        "t": 975
+      },
+      {
+        "titulo": "O motor operacional, em seis atividades",
+        "t": 997
+      },
+      {
+        "titulo": "A frase que carrega as seis na ordem",
+        "t": 1015
+      },
+      {
+        "titulo": "O que separa a cadeia dos cinco estágios",
+        "t": 1023
+      },
+      {
+        "titulo": "Uma ligação atravessando a cadeia",
+        "t": 1079
+      },
+      {
+        "titulo": "Quando o incidente vira problema",
+        "t": 1122
+      },
+      {
+        "titulo": "Como a correção sobe",
+        "t": 1147
+      },
+      {
+        "titulo": "A pergunta que separa quem apaga incêndio",
+        "t": 1176
+      },
+      {
+        "titulo": "Atravessou tudo fora da ordem da lista",
+        "t": 1194
+      },
+      {
+        "titulo": "A divisão em três grupos",
         "t": 1227
       },
       {
-        "titulo": "A questão mais frequente do ITIL",
-        "t": 1386
+        "titulo": "O que separa geral, serviço e técnica",
+        "t": 1243
       },
       {
-        "titulo": "Três tipos, e o nome mudou",
-        "t": 1545
+        "titulo": "Açougue, atendimento, máquina",
+        "t": 1311
       },
       {
-        "titulo": "Quanto custa contra do que depende",
-        "t": 1636
+        "titulo": "A pergunta mais fácil de fazer",
+        "t": 1328
+      },
+      {
+        "titulo": "Desenvolver software é uma das trinta e quatro",
+        "t": 1343
+      },
+      {
+        "titulo": "Incidente e problema",
+        "t": 1387
+      },
+      {
+        "titulo": "O mesmo episódio em momentos diferentes",
+        "t": 1431
+      },
+      {
+        "titulo": "É ela que vem no enunciado",
+        "t": 1472
+      },
+      {
+        "titulo": "A solução de contorno promovida a permanente",
+        "t": 1502
+      },
+      {
+        "titulo": "Insubstituível, não por talento",
+        "t": 1531
+      },
+      {
+        "titulo": "Gerenciar virou habilitar, e foi de propósito",
+        "t": 1547
+      },
+      {
+        "titulo": "Padrão, normal e emergencial",
+        "t": 1577
+      },
+      {
+        "titulo": "Como o deploy de rotina é classificado",
+        "t": 1608
+      },
+      {
+        "titulo": "O par que confunde muita gente",
+        "t": 1639
+      },
+      {
+        "titulo": "Onde a configuração mora",
+        "t": 1684
+      },
+      {
+        "titulo": "O eterno fracasso da tecnologia corporativa",
+        "t": 1703
+      },
+      {
+        "titulo": "Central de serviços e nível de serviço",
+        "t": 1739
       },
       {
         "titulo": "SLA, OLA e UC",
-        "t": 1757
+        "t": 1760
+      },
+      {
+        "titulo": "O SLA não pode ser melhor do que o que o sustenta",
+        "t": 1792
       },
       {
         "titulo": "Sete passos em forma de pergunta",
-        "t": 1801
+        "t": 1804
       },
       {
-        "titulo": "Os pontos que pagam",
-        "t": 1845
+        "titulo": "A taxa de mortalidade da melhoria",
+        "t": 1820
+      },
+      {
+        "titulo": "Tese, origem e ruptura",
+        "t": 1848
+      },
+      {
+        "titulo": "Conceitos, dimensões e SVS",
+        "t": 1885
+      },
+      {
+        "titulo": "Cadeia, práticas e os termos de operação",
+        "t": 1936
+      },
+      {
+        "titulo": "Meio de habilitar a cocriação de valor é serviço",
+        "t": 1992
+      },
+      {
+        "titulo": "Causa, ou causa potencial, de incidentes é problema",
+        "t": 2020
+      },
+      {
+        "titulo": "Ponto único de contato é a central de serviços",
+        "t": 2041
+      },
+      {
+        "titulo": "Acordo firmado com o cliente é o SLA",
+        "t": 2076
+      },
+      {
+        "titulo": "Gerenciamento de projetos",
+        "t": 2090
       }
     ]
   }

@@ -1,0 +1,1508 @@
+{
+  "nome": "aula20-portugues",
+  "cabecalho": "Aula 20, português e argumentação",
+  "roteiro": "/Users/renanrodrigues/Documents/Carreira/Estudo-TRF3/aulas/Aula20_roteiro.txt",
+  "audio": "/Users/renanrodrigues/Documents/Carreira/Estudo-TRF3/aulas/Aula20_Portugues_e_Argumentacao.mp3",
+  "saida": "/Users/renanrodrigues/Documents/Carreira/Estudo-TRF3/aulas/Aula20_Portugues.mp4",
+  "cenas": [
+    {
+      "tipo": "capa",
+      "titulo": "Português e argumentação",
+      "nota": "Conhecimentos gerais, peso 1. Vinte e nove minutos de manual."
+    },
+    {
+      "tipo": "cartoes",
+      "colunas": 3,
+      "marca": "Antes, a leitura estratégica.",
+      "rotulo": "O que a Vunesp cobra",
+      "titulo": "As quatro frentes, mais a argumentação",
+      "elementos": [
+        {
+          "rotulo": "Maior parte",
+          "titulo": "Interpretação de texto",
+          "texto": "é o pedaço mais pesado da prova",
+          "marca": "interpretação de texto, que é a maior parte"
+        },
+        {
+          "rotulo": "Regra fechada",
+          "titulo": "Gramática de uso",
+          "texto": "crase, pontuação, concordância, regência e colocação de pronome",
+          "marca": "a gramática de uso, que é crase"
+        },
+        {
+          "rotulo": "Favorito da banca",
+          "titulo": "Reescrita, redação oficial e argumentação",
+          "texto": "a reescrita é o formato preferido, e a argumentação o edital enfiou aqui dentro",
+          "marca": "a reescrita de frases, que é o formato favorito da banca"
+        }
+      ]
+    },
+    {
+      "tipo": "fala",
+      "desenho": "pessoa_cansada",
+      "marca": "E a observação mais útil que eu tenho sobre essa banca",
+      "rotulo": "O vício da banca",
+      "titulo": "Equivalência de estrutura",
+      "elementos": [
+        {
+          "titulo": "A Vunesp reescreve a frase e pergunta se o sentido mudou",
+          "texto": "é o mesmo exercício, prova após prova",
+          "marca": "a Vunesp ama questão de equivalência de estrutura"
+        },
+        {
+          "titulo": "Então ela testa conectivo, concordância e regência de uma vez",
+          "texto": "é nisso que vale investir hora de estudo",
+          "marca": "Então é nisso que vale investir."
+        }
+      ]
+    },
+    {
+      "tipo": "contraste",
+      "marca": "Primeiro bloco: crase.",
+      "rotulo": "Crase",
+      "titulo": "Precisam existir as duas coisas",
+      "elementos": [
+        {
+          "rotulo": "Preposição a",
+          "titulo": "Exigida por um verbo ou por um nome",
+          "texto": "quem se refere, se refere a alguma coisa",
+          "marca": "A crase é a fusão da preposição a com o artigo"
+        },
+        {
+          "rotulo": "Artigo a",
+          "titulo": "Exigido pelo substantivo feminino",
+          "texto": "faltou uma das duas, não tem crase, e acabou a discussão",
+          "marca": "um artigo a exigido pelo substantivo feminino"
+        }
+      ]
+    },
+    {
+      "tipo": "fluxo",
+      "marca": "E o teste que resolve noventa por cento dos casos",
+      "rotulo": "O teste do masculino",
+      "titulo": "Resolve noventa por cento",
+      "elementos": [
+        {
+          "titulo": "Troque por uma masculina",
+          "texto": "a palavra feminina vira uma equivalente no masculino",
+          "marca": "troque a palavra feminina por uma masculina equivalente"
+        },
+        {
+          "titulo": "Apareceu **ao**, tem crase",
+          "texto": "refiro-me ao projeto, então refiro-me à proposta",
+          "marca": "Se aparecer ao, tem crase."
+        },
+        {
+          "titulo": "Apareceu só **o**, não tem",
+          "texto": "comprei o bilhete, então comprei a passagem",
+          "marca": "Se aparecer apenas o ou a, não tem."
+        }
+      ]
+    },
+    {
+      "tipo": "meme",
+      "formato": "recusa_aceita",
+      "marca": "Exemplo: eu me refiro à proposta.",
+      "rotulo": "O teste rodando",
+      "titulo": "Duas frases, dois resultados",
+      "elementos": [
+        {
+          "reacao": "aceita",
+          "titulo": "Refiro-me à proposta",
+          "texto": "trocou para ao projeto, apareceu o ao, então tem crase",
+          "marca": "Trocando por masculino: eu me refiro ao projeto."
+        },
+        {
+          "reacao": "recusa",
+          "titulo": "Comprei a passagem",
+          "texto": "trocou para o bilhete, apareceu só o, então não tem crase",
+          "marca": "Agora: eu comprei a passagem."
+        }
+      ]
+    },
+    {
+      "tipo": "lista",
+      "marca": "Os casos em que a crase ocorre, decore os cinco.",
+      "rotulo": "Crase ocorre",
+      "titulo": "Os cinco casos em que ela entra",
+      "elementos": [
+        {
+          "rotulo": "1",
+          "titulo": "Substantivo feminino determinado, com preposição",
+          "texto": "voltei à cidade",
+          "marca": "Um: antes de substantivo feminino determinado"
+        },
+        {
+          "rotulo": "2",
+          "titulo": "Locuções femininas. À procura de, às pressas, à medida que",
+          "texto": "à tarde e à noite têm crase, mas de manhã não tem, porque vem com de",
+          "marca": "Dois: em locuções prepositivas"
+        },
+        {
+          "rotulo": "3 e 4",
+          "titulo": "Àquele, àquela, àquilo, e a qual quando o verbo exige a",
+          "texto": "refiro-me àquele processo. Esta é a norma à qual me refiro",
+          "marca": "Três: antes dos pronomes demonstrativos"
+        },
+        {
+          "rotulo": "5",
+          "titulo": "À moda de, a única crase diante de palavra masculina",
+          "texto": "bife à milanesa, gol à Pelé, e é justamente por isso que é pergunta certeira",
+          "marca": "Cinco: na expressão à moda de"
+        }
+      ]
+    },
+    {
+      "tipo": "lista",
+      "marca": "Os casos em que a crase não ocorre, decore os sete.",
+      "rotulo": "Crase não ocorre",
+      "titulo": "Onde ela não entra",
+      "elementos": [
+        {
+          "rotulo": "1 e 2",
+          "titulo": "Antes de verbo e de palavra masculina, salvo o à moda de",
+          "texto": "ele começou a estudar",
+          "marca": "Um: antes de verbo."
+        },
+        {
+          "rotulo": "3",
+          "titulo": "Pronome pessoal, de tratamento e indefinido",
+          "texto": "mas senhora, senhorita e madame aceitam artigo, e aí a crase volta",
+          "marca": "Três: antes de pronome pessoal"
+        },
+        {
+          "rotulo": "4",
+          "titulo": "Plural com o a no singular",
+          "texto": "referiu-se a decisões anteriores. Com o a no plural, haveria crase",
+          "marca": "Quatro: antes de palavra no plural"
+        },
+        {
+          "rotulo": "5",
+          "titulo": "Cidade sem determinante",
+          "texto": "vou a Roma, mas vou à Roma dos Césares, porque aí ela vem determinada",
+          "marca": "Cinco: antes de nome de cidade sem determinante"
+        },
+        {
+          "rotulo": "6",
+          "titulo": "Casa e terra sem determinante",
+          "texto": "voltei a casa, mas voltei à casa de meus pais. O marinheiro desceu a terra",
+          "marca": "Seis: antes de casa, no sentido do próprio lar"
+        }
+      ]
+    },
+    {
+      "tipo": "placa",
+      "marca": "Sete: nas expressões com palavras repetidas",
+      "rotulo": "Questões prontas",
+      "titulo": "Os pares que valem decorar inteiros",
+      "elementos": [
+        {
+          "titulo": "Palavra repetida não tem crase. Cara a cara, dia a dia",
+          "marca": "cara a cara, gota a gota, dia a dia, frente a frente"
+        },
+        {
+          "titulo": "De segunda a sexta, sem crase, nada está determinado",
+          "marca": "De segunda a sexta: sem crase"
+        },
+        {
+          "titulo": "Da segunda à sexta, com crase, porque o de virou da",
+          "marca": "Da segunda à sexta: com crase"
+        },
+        {
+          "titulo": "A distância de dez metros tem crase, ficou a distância não",
+          "marca": "E a distância: com crase quando determinada"
+        }
+      ]
+    },
+    {
+      "tipo": "destaque",
+      "marca": "A regra número um, que é a mais importante e a mais violada",
+      "rotulo": "Pontuação",
+      "titulo": "A regra mais importante e a mais violada",
+      "elementos": [
+        {
+          "titulo": "__Nunca__ entre sujeito e verbo",
+          "texto": "e nunca entre o verbo e o complemento dele",
+          "marca": "a vírgula não separa o sujeito do predicado"
+        },
+        {
+          "titulo": "Sujeito longo pede fôlego",
+          "texto": "e a gramática não trabalha com fôlego, não importa o tamanho",
+          "marca": "sujeitos longos induzem a vírgula pela respiração"
+        }
+      ]
+    },
+    {
+      "tipo": "lista",
+      "marca": "Os casos em que a vírgula é obrigatória ou correta, decore seis.",
+      "rotulo": "Vírgula correta",
+      "titulo": "Os seis casos",
+      "elementos": [
+        {
+          "rotulo": "1 e 2",
+          "titulo": "Isola o aposto e o vocativo",
+          "texto": "o presidente, desembargador federal, decidiu. Senhor juiz, requeiro",
+          "marca": "Um: para isolar o aposto"
+        },
+        {
+          "rotulo": "3",
+          "titulo": "Isola o adjunto adverbial deslocado, ainda mais se for longo",
+          "texto": "na sessão de ontem, o plenário decidiu",
+          "marca": "Três: para isolar o adjunto adverbial deslocado"
+        },
+        {
+          "rotulo": "4 e 5",
+          "titulo": "Separa coordenadas e isola a adverbial anteposta",
+          "texto": "fora as unidas por e, ou e nem com o mesmo sujeito",
+          "marca": "Quatro: para separar orações coordenadas"
+        },
+        {
+          "rotulo": "6",
+          "titulo": "Isola a adjetiva explicativa, e esse é o que mais cai",
+          "marca": "Seis, e esse é o que mais cai"
+        }
+      ]
+    },
+    {
+      "tipo": "contraste",
+      "marca": "E aqui está a distinção de ouro.",
+      "rotulo": "Adjetiva",
+      "titulo": "Restritiva contra explicativa",
+      "elementos": [
+        {
+          "rotulo": "Sem vírgula, restritiva",
+          "titulo": "Os servidores que chegaram atrasados foram advertidos",
+          "texto": "apenas alguns chegaram atrasados, e só esses foram advertidos",
+          "marca": "Oração adjetiva restritiva: sem vírgula"
+        },
+        {
+          "rotulo": "Com vírgula, explicativa",
+          "titulo": "Os servidores, que chegaram atrasados, foram advertidos",
+          "texto": "todos chegaram atrasados e todos foram advertidos",
+          "marca": "Oração adjetiva explicativa: com vírgula"
+        }
+      ]
+    },
+    {
+      "tipo": "fala",
+      "desenho": "pessoa_suando",
+      "marca": "Decore esse par, porque a mudança de sentido produzida por duas vírgulas",
+      "rotulo": "Por que isso cai",
+      "titulo": "Duas vírgulas mudam quem está no conjunto",
+      "elementos": [
+        {
+          "titulo": "Duas vírgulas transformam alguns em todos",
+          "texto": "é o tipo de questão que essa banca adora",
+          "marca": "é o tipo de questão que a Vunesp adora"
+        },
+        {
+          "titulo": "E é só isso que separa a resposta certa da errada",
+          "texto": "a diferença entre dizer alguns e dizer todos",
+          "marca": "é a diferença entre dizer que alguns e dizer que todos"
+        }
+      ]
+    },
+    {
+      "tipo": "lista",
+      "marca": "E mais três sinais com regra curta.",
+      "rotulo": "Os outros sinais",
+      "titulo": "Ponto e vírgula, dois-pontos e travessão",
+      "elementos": [
+        {
+          "rotulo": "Ponto e vírgula",
+          "titulo": "Separa orações longas que já têm vírgula",
+          "texto": "e separa inciso, que é o que você vê nas resoluções que estudamos",
+          "marca": "O ponto e vírgula separa orações longas"
+        },
+        {
+          "rotulo": "Dois-pontos",
+          "titulo": "Introduzem enumeração, citação ou explicação",
+          "texto": "é o sinal que anuncia o que vem logo depois",
+          "marca": "Os dois-pontos introduzem enumeração"
+        },
+        {
+          "rotulo": "Travessão",
+          "titulo": "Isola como a vírgula dupla, e marca a fala no diálogo",
+          "texto": "mesma função do parêntese, com outro desenho",
+          "marca": "E o travessão isola, como a vírgula dupla ou o parêntese"
+        }
+      ]
+    },
+    {
+      "tipo": "lista",
+      "marca": "Terceiro bloco: concordância verbal.",
+      "rotulo": "Concordância verbal",
+      "titulo": "Os quatro primeiros casos",
+      "elementos": [
+        {
+          "rotulo": "1",
+          "titulo": "Sujeito composto antes do verbo pede plural",
+          "texto": "o juiz e o promotor chegaram",
+          "marca": "Um: sujeito composto antes do verbo pede plural."
+        },
+        {
+          "rotulo": "2",
+          "titulo": "Depois do verbo, as duas formas valem",
+          "texto": "chegaram o juiz e o promotor, ou chegou o juiz e o promotor",
+          "marca": "Dois: sujeito composto depois do verbo"
+        },
+        {
+          "rotulo": "3",
+          "titulo": "Coletivo no singular pede verbo no singular",
+          "texto": "a multidão gritou. Com de mais plural, aceita as duas",
+          "marca": "Três: coletivo no singular pede verbo no singular."
+        },
+        {
+          "rotulo": "4",
+          "titulo": "Partitiva seguida de plural aceita as duas",
+          "texto": "a maioria dos candidatos desistiu, ou desistiram",
+          "marca": "Quatro: expressão partitiva"
+        }
+      ]
+    },
+    {
+      "tipo": "placa",
+      "marca": "Cinco, e esse é questão clássica",
+      "rotulo": "Clássicos de prova",
+      "titulo": "Um dos que, e mais de um",
+      "elementos": [
+        {
+          "titulo": "Um dos que pede plural. Ele foi um dos que passaram",
+          "marca": "um dos que pede verbo no plural"
+        },
+        {
+          "titulo": "Um dos que passou é incorreto pela norma que a banca segue",
+          "marca": "A forma com singular, um dos que passou"
+        },
+        {
+          "titulo": "Mais de um pede singular, salvo com reciprocidade",
+          "marca": "Seis: mais de um pede singular."
+        }
+      ]
+    },
+    {
+      "tipo": "lista",
+      "marca": "Sete: porcentagem.",
+      "rotulo": "Porcentagem",
+      "titulo": "Com quem o verbo concorda",
+      "elementos": [
+        {
+          "rotulo": "Em regra",
+          "titulo": "Com o número que acompanha a porcentagem",
+          "texto": "vinte por cento dos servidores faltaram",
+          "marca": "O verbo concorda com o número que acompanha a porcentagem"
+        },
+        {
+          "rotulo": "Também",
+          "titulo": "Pode concordar com a própria porcentagem",
+          "texto": "vinte por cento dos servidores faltou, e com um por cento vai o singular",
+          "marca": "Mas pode concordar com a porcentagem"
+        },
+        {
+          "rotulo": "Sozinha",
+          "titulo": "E se a porcentagem vier sozinha, concorda com ela",
+          "texto": "sem o substantivo ao lado, sobra só o número",
+          "marca": "E se a porcentagem vier sozinha, concorda com ela."
+        }
+      ]
+    },
+    {
+      "tipo": "meme",
+      "formato": "recusa_aceita",
+      "marca": "Oito, e esse é o par mais cobrado de toda a concordância",
+      "rotulo": "Verbos impessoais",
+      "titulo": "Haver e existir na mesma frase",
+      "elementos": [
+        {
+          "reacao": "aceita",
+          "titulo": "Houve muitas pessoas na sessão",
+          "texto": "haver no sentido de existir é impessoal, e fica no singular sempre",
+          "marca": "Haver, no sentido de existir, é impessoal"
+        },
+        {
+          "reacao": "recusa",
+          "titulo": "Haviam muitas pessoas",
+          "texto": "errado, e é o que a banca mais oferece de bandeja",
+          "marca": "Haviam muitas pessoas está errado."
+        },
+        {
+          "reacao": "aceita",
+          "titulo": "Existiam muitas pessoas",
+          "texto": "existir tem sujeito, concorda, e vai para o plural",
+          "marca": "Existiam muitas pessoas."
+        }
+      ]
+    },
+    {
+      "tipo": "placa",
+      "marca": "Fazer, indicando tempo decorrido, também é impessoal.",
+      "rotulo": "Tempo decorrido",
+      "titulo": "Fazer e haver marcando tempo",
+      "elementos": [
+        {
+          "titulo": "Faz dez anos que ele é servidor",
+          "marca": "Faz dez anos que ele é servidor."
+        },
+        {
+          "titulo": "Fazem dez anos está errado",
+          "marca": "Fazem dez anos está errado."
+        },
+        {
+          "titulo": "Há dez anos, haver de tempo também fica no singular",
+          "marca": "E o mesmo vale para haver indicando tempo"
+        }
+      ]
+    },
+    {
+      "tipo": "contraste",
+      "marca": "Quando o verbo é transitivo direto",
+      "rotulo": "A partícula se",
+      "titulo": "Apassivadora ou indeterminação",
+      "elementos": [
+        {
+          "rotulo": "Verbo transitivo direto",
+          "titulo": "Passiva sintética, e o verbo concorda",
+          "texto": "vendem-se casas, alugam-se salas, fizeram-se os reparos",
+          "marca": "o se é partícula apassivadora"
+        },
+        {
+          "rotulo": "Indireto, intransitivo, ligação",
+          "titulo": "Indeterminação do sujeito, singular obrigatório",
+          "texto": "precisa-se de servidores, trata-se de processos antigos, vive-se bem aqui",
+          "marca": "o se é índice de indeterminação do sujeito"
+        }
+      ]
+    },
+    {
+      "tipo": "fluxo",
+      "marca": "O teste prático: tente passar para a voz passiva analítica",
+      "rotulo": "O teste do se",
+      "titulo": "Tente a passiva com o verbo ser",
+      "elementos": [
+        {
+          "titulo": "Casas são vendidas funciona",
+          "texto": "é passiva sintética, então concorda",
+          "marca": "Casas são vendidas funciona"
+        },
+        {
+          "titulo": "São precisados não funciona",
+          "texto": "é indeterminação, então fica no singular",
+          "marca": "De servidores são precisados não funciona"
+        }
+      ]
+    },
+    {
+      "tipo": "cartoes",
+      "colunas": 2,
+      "marca": "Quarto bloco: concordância nominal.",
+      "rotulo": "Concordância nominal",
+      "titulo": "Os casos que caem",
+      "elementos": [
+        {
+          "titulo": "Anexo, incluso, obrigado e mesmo concordam",
+          "texto": "seguem anexas as certidões. Mas em anexo é locução adverbial e não varia",
+          "marca": "Anexo, incluso, obrigado e mesmo são adjetivos e concordam."
+        },
+        {
+          "titulo": "É proibido entrada, é proibida a entrada",
+          "texto": "quem decide é o artigo, e isso é questão certa na prova",
+          "marca": "É proibido e é permitido: sem artigo"
+        },
+        {
+          "titulo": "Menos, pseudo e salvo não variam",
+          "texto": "menos pessoas, nunca menas",
+          "marca": "Menos, pseudo e salvo são invariáveis."
+        },
+        {
+          "titulo": "Bastante e meio variam pela função",
+          "texto": "havia bastantes motivos, mas ela estudou bastante. Meia hora, e ela está meio cansada",
+          "marca": "Bastante: como adjetivo, concorda"
+        }
+      ]
+    },
+    {
+      "tipo": "destaque",
+      "marca": "Todo e todos: todo processo significa qualquer processo",
+      "rotulo": "O artigo muda tudo",
+      "titulo": "Todo processo e todo o processo",
+      "elementos": [
+        {
+          "titulo": "Todo processo é **qualquer** processo",
+          "texto": "sem artigo, vale para cada um deles",
+          "marca": "todo o processo significa o processo inteiro"
+        },
+        {
+          "titulo": "Todo o processo é o processo __inteiro__",
+          "texto": "o artigo muda o sentido, e a banca cobra isso",
+          "marca": "A presença do artigo muda o sentido"
+        }
+      ]
+    },
+    {
+      "tipo": "lista",
+      "marca": "Quinto bloco: regência.",
+      "rotulo": "Regência",
+      "titulo": "Assistir, visar e aspirar",
+      "elementos": [
+        {
+          "rotulo": "assistir",
+          "titulo": "Ver pede a, ajudar é direto",
+          "texto": "assisti à sessão. O médico assistiu o paciente. E assiste ao servidor o direito",
+          "marca": "Assistir: no sentido de ver, exige preposição a."
+        },
+        {
+          "rotulo": "visar",
+          "titulo": "Ter como objetivo pede a. A norma visa à padronização",
+          "texto": "pôr visto e mirar são diretos. O chefe visou o documento",
+          "marca": "Visar: no sentido de ter como objetivo, exige a."
+        },
+        {
+          "rotulo": "aspirar",
+          "titulo": "Desejar pede a. Aspiro ao cargo",
+          "texto": "inalar é direto. E com a preposição a, use a ele, nunca aspiro-lhe",
+          "marca": "Aspirar: no sentido de desejar, exige a."
+        }
+      ]
+    },
+    {
+      "tipo": "meme",
+      "formato": "dois_botoes",
+      "marca": "Implicar: no sentido de acarretar, é direto, sem preposição.",
+      "rotulo": "O botão que todo mundo erra",
+      "titulo": "Implicar, com ou sem o em",
+      "elementos": [
+        {
+          "desenho": "mao_aceita",
+          "titulo": "A medida implica mudança",
+          "texto": "sem preposição, é a forma que a norma aceita",
+          "marca": "A medida implica mudança de processo."
+        },
+        {
+          "desenho": "mao_recusa",
+          "titulo": "A medida implica em mudança",
+          "texto": "implicar em é erro pela norma que a banca adota",
+          "marca": "Implicar em, nesse sentido, é considerado erro"
+        },
+        {
+          "titulo": "Todo mundo fala implicar em, e é por isso que ela cobra",
+          "marca": "porque é um dos erros mais comuns e por isso mais cobrados"
+        }
+      ]
+    },
+    {
+      "tipo": "lista",
+      "marca": "Obedecer e desobedecer: exigem a.",
+      "rotulo": "Regência, o resto da lista",
+      "titulo": "Mais cinco verbos de decorar",
+      "elementos": [
+        {
+          "rotulo": "obedecer",
+          "titulo": "Obedeço às normas, e desobedeço às normas",
+          "marca": "Obedeço às normas."
+        },
+        {
+          "rotulo": "preferir",
+          "titulo": "Prefiro café a chá, e nada de prefiro mais do que",
+          "texto": "preferir já contém a ideia de mais, então o reforço é redundante",
+          "marca": "Preferir: exige a, e não admite reforço."
+        },
+        {
+          "rotulo": "chegar",
+          "titulo": "Cheguei a São Paulo, e namora ela, não com ela",
+          "texto": "cheguei em São Paulo é coloquial e é cobrado como erro",
+          "marca": "Namorar: é direto."
+        },
+        {
+          "rotulo": "lembrar",
+          "titulo": "Esqueci o nome, mas esqueci-me do nome",
+          "texto": "sem pronome são diretos, com pronome exigem de",
+          "marca": "Esquecer e lembrar: sem pronome, são diretos."
+        }
+      ]
+    },
+    {
+      "tipo": "cartoes",
+      "colunas": 3,
+      "marca": "Sexto bloco: colocação pronominal.",
+      "rotulo": "Colocação pronominal",
+      "titulo": "Três posições para o mesmo pronome",
+      "elementos": [
+        {
+          "rotulo": "Próclise",
+          "titulo": "Antes do verbo",
+          "texto": "não me parece correto",
+          "marca": "Próclise é o pronome antes do verbo."
+        },
+        {
+          "rotulo": "Mesóclise",
+          "titulo": "No meio do verbo",
+          "texto": "dar-lhe-ei a resposta",
+          "marca": "Mesóclise é no meio do verbo."
+        },
+        {
+          "rotulo": "Ênclise",
+          "titulo": "Depois do verbo, e é o padrão",
+          "texto": "parece-me correto. Me parece correto é coloquial",
+          "marca": "Ênclise é depois do verbo."
+        }
+      ]
+    },
+    {
+      "tipo": "lista",
+      "marca": "As palavras atrativas, que obrigam a próclise.",
+      "rotulo": "Palavras atrativas",
+      "titulo": "As seis categorias que puxam o pronome",
+      "elementos": [
+        {
+          "rotulo": "1",
+          "titulo": "Negativas. Não, nunca, jamais, nada, ninguém, nem",
+          "texto": "não me parece correto",
+          "marca": "Um: palavras de sentido negativo."
+        },
+        {
+          "rotulo": "2",
+          "titulo": "Advérbios. Aqui, ainda, sempre, talvez, agora",
+          "texto": "e se vier vírgula depois do advérbio, a atração desaparece",
+          "marca": "Dois: advérbios."
+        },
+        {
+          "rotulo": "3",
+          "titulo": "Relativos, indefinidos e demonstrativos",
+          "texto": "a norma que se aplica. Alguém me disse. Isso me preocupa",
+          "marca": "Três: pronomes relativos, indefinidos e demonstrativos."
+        },
+        {
+          "rotulo": "4 a 6",
+          "titulo": "Subordinativas, exclamativas e em mais gerúndio",
+          "texto": "quando se decidir o caso. Deus o abençoe. Em se tratando de prazo",
+          "marca": "Quatro: conjunções subordinativas."
+        }
+      ]
+    },
+    {
+      "tipo": "destaque",
+      "marca": "E a mesóclise, que é a única regra de ouro desta parte",
+      "rotulo": "Regra de ouro",
+      "titulo": "Futuro sem atração pede mesóclise",
+      "elementos": [
+        {
+          "titulo": "__Dar-lhe-ei__ a resposta",
+          "texto": "futuro do presente ou do pretérito, sem palavra atrativa",
+          "marca": "Dar-lhe-ei a resposta."
+        },
+        {
+          "titulo": "Com atrativa, volta para a **próclise**",
+          "texto": "não lhe darei a resposta",
+          "marca": "E com palavra atrativa, volta para a próclise"
+        }
+      ]
+    },
+    {
+      "tipo": "fala",
+      "desenho": "pessoa_dormindo",
+      "marca": "É um dos poucos lugares em que a gramática brasileira formal",
+      "rotulo": "Por que isso cai",
+      "titulo": "A construção que ninguém usa falando",
+      "elementos": [
+        {
+          "titulo": "Ninguém diz far-se-ia, e é exatamente por isso que cai",
+          "texto": "a prova adora o que a língua falada já aposentou",
+          "marca": "exige uma construção que ninguém usa falando"
+        },
+        {
+          "titulo": "E ênclise com particípio não existe",
+          "texto": "tinha-me dito está certo, tinha dito-me está errado",
+          "marca": "não se usa ênclise com verbo no particípio"
+        }
+      ]
+    },
+    {
+      "tipo": "contraste",
+      "marca": "Sétimo bloco: coesão, coerência e o valor dos conectivos.",
+      "rotulo": "Coesão e coerência",
+      "titulo": "Superfície e sentido",
+      "elementos": [
+        {
+          "rotulo": "Coesão",
+          "titulo": "Ligação formal, por conectivo e retomada",
+          "texto": "é da superfície do texto, do encaixe das peças",
+          "marca": "Coesão é a ligação formal entre as partes do texto"
+        },
+        {
+          "rotulo": "Coerência",
+          "titulo": "Ligação de sentido, e não contradição",
+          "texto": "dá para ser coeso e incoerente, com conectivo perfeito ligando frases que se contradizem",
+          "marca": "Coerência é a ligação de sentido"
+        }
+      ]
+    },
+    {
+      "tipo": "vinheta",
+      "marca": "E os mecanismos de retomada: anáfora",
+      "rotulo": "Retomada",
+      "titulo": "Anáfora e catáfora",
+      "legenda": "Uma olha por cima do ombro, a outra espia o que ainda vem",
+      "elementos": [
+        {
+          "desenho": "olho",
+          "titulo": "Anáfora",
+          "texto": "retoma algo que já foi dito, olha para trás",
+          "marca": "quando o termo retoma algo já dito"
+        },
+        {
+          "desenho": "lupa",
+          "titulo": "Catáfora",
+          "texto": "antecipa o que ainda vem, olha para frente",
+          "marca": "e catáfora, quando antecipa algo que vem depois"
+        }
+      ]
+    },
+    {
+      "tipo": "lista",
+      "marca": "Agora os conectivos por valor semântico, que é o que a Vunesp cobra.",
+      "rotulo": "Conectivos por valor",
+      "titulo": "Os cinco primeiros grupos",
+      "elementos": [
+        {
+          "titulo": "E, também, além disso, outrossim, não só mas também",
+          "marca": "Adição: e, também, além disso",
+          "rotulo": "adição"
+        },
+        {
+          "titulo": "Mas, porém, contudo, todavia, entretanto, no entanto",
+          "marca": "Oposição ou contraste: mas, porém",
+          "rotulo": "oposição"
+        },
+        {
+          "titulo": "Porque, porquanto, já que, uma vez que, visto que",
+          "marca": "Causa: porque, porquanto, já que",
+          "rotulo": "causa"
+        },
+        {
+          "titulo": "De modo que, de forma que, tanto que, tão que",
+          "marca": "Consequência: de modo que, de forma que",
+          "rotulo": "consequência"
+        },
+        {
+          "titulo": "Logo, portanto, por conseguinte, então, assim",
+          "marca": "Conclusão: logo, portanto, por conseguinte",
+          "rotulo": "conclusão"
+        }
+      ]
+    },
+    {
+      "tipo": "placa",
+      "marca": "Repare nesse detalhe do pois",
+      "rotulo": "Pegadinha fina",
+      "titulo": "O pois troca de valor conforme a posição",
+      "elementos": [
+        {
+          "titulo": "Antes do verbo é causa. Não foi, pois estava doente",
+          "marca": "porque é pegadinha fina da Vunesp"
+        },
+        {
+          "titulo": "Depois do verbo, entre vírgulas, é conclusão",
+          "marca": "e pois depois do verbo, deslocado e entre vírgulas, é conclusão"
+        },
+        {
+          "titulo": "Estava doente, não foi, pois, à sessão",
+          "marca": "Estava doente, não foi, pois, à sessão, é conclusão."
+        }
+      ]
+    },
+    {
+      "tipo": "lista",
+      "marca": "Concessão: embora, ainda que, mesmo que, conquanto",
+      "rotulo": "Conectivos, segunda metade",
+      "titulo": "Concessão, condição, finalidade, proporção e tempo",
+      "elementos": [
+        {
+          "rotulo": "concessão",
+          "titulo": "Admite o fato contrário e mantém a principal",
+          "texto": "embora chovesse, saiu. E conquanto é a palavra que mais cai e menos se usa",
+          "marca": "ela admite um fato contrário e mantém a afirmação principal"
+        },
+        {
+          "rotulo": "condição",
+          "titulo": "Se, caso, contanto que, desde que, salvo se, a menos que",
+          "texto": "e finalidade é para que, a fim de que, com o propósito de",
+          "marca": "Condição: se, caso, contanto que"
+        },
+        {
+          "rotulo": "proporção",
+          "titulo": "À medida que, com crase e sem em",
+          "texto": "na medida em que existe, mas com valor de causa. E ao passo que também contrasta",
+          "marca": "a forma correta é à medida que, com crase e sem o em"
+        },
+        {
+          "rotulo": "tempo",
+          "titulo": "Quando, enquanto, antes que, mal",
+          "texto": "e explicação é ou seja, isto é, a saber, em outras palavras",
+          "marca": "Tempo: quando, enquanto, antes que"
+        }
+      ]
+    },
+    {
+      "tipo": "meme",
+      "formato": "recusa_aceita",
+      "marca": "A questão típica da Vunesp: ela troca um conectivo por outro",
+      "rotulo": "A questão típica",
+      "titulo": "Trocou o conectivo, mudou o sentido",
+      "elementos": [
+        {
+          "reacao": "recusa",
+          "titulo": "Embora virou porque",
+          "texto": "concessão virou causa, e o sentido se alterou",
+          "marca": "Trocar embora por porque muda concessão por causa"
+        },
+        {
+          "reacao": "aceita",
+          "titulo": "Embora virou ainda que",
+          "texto": "mesmo grupo semântico, então o sentido se mantém",
+          "marca": "Trocar embora por ainda que mantém."
+        }
+      ]
+    },
+    {
+      "tipo": "lista",
+      "marca": "Oitavo bloco: outros tópicos de gramática",
+      "rotulo": "Vozes do verbo",
+      "titulo": "Quem pratica e quem sofre",
+      "elementos": [
+        {
+          "rotulo": "Ativa",
+          "titulo": "O sujeito pratica a ação",
+          "marca": "Ativa, quando o sujeito pratica.",
+          "texto": "o tribunal julgou o processo, e quem julga é o sujeito"
+        },
+        {
+          "rotulo": "Passiva",
+          "titulo": "O sujeito sofre. Analítica com ser, sintética com se",
+          "marca": "Passiva, quando o sujeito sofre a ação",
+          "texto": "analítica com o verbo ser mais particípio, sintética com a partícula se"
+        },
+        {
+          "rotulo": "Reflexiva",
+          "titulo": "O sujeito pratica e sofre ao mesmo tempo",
+          "marca": "Reflexiva, quando o sujeito pratica e sofre.",
+          "texto": "o sujeito faz e recebe a ação na mesma frase"
+        }
+      ]
+    },
+    {
+      "tipo": "fluxo",
+      "marca": "E o procedimento de transformação, que é questão certa",
+      "rotulo": "Transformação",
+      "titulo": "Da ativa para a passiva",
+      "elementos": [
+        {
+          "titulo": "Objeto direto vira sujeito",
+          "texto": "o tribunal julgou o processo",
+          "marca": "o objeto direto da ativa se torna sujeito da passiva"
+        },
+        {
+          "titulo": "Sujeito vira agente, com por",
+          "texto": "o processo foi julgado pelo tribunal",
+          "marca": "o sujeito da ativa se torna agente da passiva"
+        },
+        {
+          "titulo": "Só transitivo direto vira passiva",
+          "texto": "intransitivo e indireto não admitem",
+          "marca": "E a pegadinha: só verbo transitivo direto admite voz passiva."
+        }
+      ]
+    },
+    {
+      "tipo": "contraste",
+      "marca": "Processos de formação de palavras.",
+      "rotulo": "Formação de palavras",
+      "titulo": "Prefixal e sufixal contra parassíntese",
+      "elementos": [
+        {
+          "rotulo": "Prefixal e sufixal",
+          "titulo": "Tire um dos dois e ainda sobra palavra",
+          "texto": "infelizmente: tirou o in, sobra felizmente. Tirou o mente, sobra infeliz",
+          "marca": "Derivação prefixal e sufixal, quando os dois existem"
+        },
+        {
+          "rotulo": "Parassíntese",
+          "titulo": "Tire um dos dois e não sobra nada",
+          "texto": "entristecer: sem o en não existe tristecer, sem o ecer não existe entriste",
+          "marca": "Derivação parassintética, quando prefixo e sufixo são acrescentados"
+        }
+      ]
+    },
+    {
+      "tipo": "cartoes",
+      "colunas": 3,
+      "marca": "Mais: derivação regressiva",
+      "rotulo": "Mais formação",
+      "titulo": "Regressiva, imprópria e as duas composições",
+      "elementos": [
+        {
+          "titulo": "Regressiva tira a terminação do verbo",
+          "texto": "o combate, a partir de combater",
+          "marca": "que forma substantivo a partir de verbo tirando a terminação"
+        },
+        {
+          "titulo": "Imprópria muda a classe sem mudar a forma",
+          "texto": "o jantar, verbo virando substantivo",
+          "marca": "Derivação imprópria, que é a mudança de classe gramatical"
+        },
+        {
+          "titulo": "Justaposição mantém, aglutinação perde",
+          "texto": "guarda-chuva mantém. Planalto perde, de plano mais alto",
+          "marca": "Composição por justaposição, em que os elementos mantêm a forma"
+        }
+      ]
+    },
+    {
+      "tipo": "lista",
+      "marca": "Figuras de linguagem. As que caem, com uma frase cada.",
+      "rotulo": "Figuras de linguagem",
+      "titulo": "As que caem, aos pares",
+      "elementos": [
+        {
+          "titulo": "Comparação implícita. Metonímia é troca por proximidade",
+          "marca": "Metáfora é comparação implícita.",
+          "rotulo": "metáfora"
+        },
+        {
+          "titulo": "Metáfora já cristalizada, como braço da cadeira",
+          "marca": "Catacrese é a metáfora já cristalizada",
+          "rotulo": "catacrese"
+        },
+        {
+          "titulo": "Ideias opostas. Paradoxo é a contradição em si mesma",
+          "marca": "Antítese é a aproximação de ideias opostas.",
+          "rotulo": "antítese"
+        },
+        {
+          "titulo": "Dizer o contrário. Hipérbole exagera, eufemismo suaviza",
+          "marca": "Ironia é dizer o contrário do que se quer.",
+          "rotulo": "ironia"
+        },
+        {
+          "titulo": "Vida ao inanimado. Sinestesia mistura sentidos, como som áspero",
+          "marca": "Prosopopeia é atribuir vida ao inanimado.",
+          "rotulo": "prosopopeia"
+        },
+        {
+          "titulo": "Redundância. Anacoluto é o termo solto no início da frase",
+          "marca": "Pleonasmo é redundância, viciosa quando desnecessária",
+          "rotulo": "pleonasmo"
+        },
+        {
+          "titulo": "Elipse do que já foi dito. Anáfora repete no início",
+          "marca": "Zeugma é a elipse de um termo já mencionado.",
+          "rotulo": "zeugma"
+        }
+      ]
+    },
+    {
+      "tipo": "lista",
+      "marca": "Denotação é o sentido literal, de dicionário.",
+      "rotulo": "Sentido e discurso",
+      "titulo": "Denotação, conotação e os três discursos",
+      "elementos": [
+        {
+          "rotulo": "Sentido",
+          "titulo": "Literal de dicionário, e figurado do contexto",
+          "texto": "denotação é o que está no verbete, conotação é o que o contexto construiu",
+          "marca": "Conotação é o sentido figurado, construído no contexto."
+        },
+        {
+          "rotulo": "Direto",
+          "titulo": "Fala reproduzida, com travessão ou aspas",
+          "texto": "mais o verbo de elocução, disse, perguntou, respondeu",
+          "marca": "Discurso direto é a fala reproduzida com travessão ou aspas"
+        },
+        {
+          "rotulo": "Indireto",
+          "titulo": "Fala incorporada à narração, e a livre sem marca",
+          "texto": "no indireto livre a voz do personagem invade a narração",
+          "marca": "Indireto é a fala incorporada à narração"
+        }
+      ]
+    },
+    {
+      "tipo": "lista",
+      "marca": "Intertextualidade: paráfrase mantém o sentido",
+      "rotulo": "Intertextualidade",
+      "titulo": "Cinco modos de usar outro texto",
+      "elementos": [
+        {
+          "rotulo": "paráfrase",
+          "titulo": "Mantém o sentido, com outras palavras",
+          "marca": "paráfrase mantém o sentido com outras palavras"
+        },
+        {
+          "rotulo": "paródia",
+          "titulo": "Subverte o sentido do original",
+          "marca": "paródia subverte o sentido do original"
+        },
+        {
+          "rotulo": "citação",
+          "titulo": "Reproduz com crédito, e a alusão só faz referência indireta",
+          "marca": "citação reproduz com crédito"
+        },
+        {
+          "rotulo": "epígrafe",
+          "titulo": "Citação logo na abertura do texto",
+          "marca": "epígrafe é a citação no início do texto"
+        }
+      ]
+    },
+    {
+      "tipo": "placa",
+      "marca": "A referência é o Manual de Redação da Presidência da República",
+      "rotulo": "Redação oficial",
+      "titulo": "As três mudanças da terceira edição",
+      "elementos": [
+        {
+          "titulo": "O padrão ofício foi unificado. Hoje é só ofício",
+          "marca": "o padrão ofício foi unificado"
+        },
+        {
+          "titulo": "Aviso e memorando foram extintos",
+          "marca": "A terceira edição extinguiu o aviso e o memorando"
+        },
+        {
+          "titulo": "Digníssimo e Ilustríssimo foram abolidos",
+          "marca": "foram abolidos os tratamentos Digníssimo e Ilustríssimo"
+        },
+        {
+          "titulo": "O padrão virou Senhor ou Senhora, mais o cargo",
+          "marca": "O tratamento padrão é simplesmente Senhor ou Senhora"
+        }
+      ]
+    },
+    {
+      "tipo": "contraste",
+      "marca": "Terceira: o fecho.",
+      "rotulo": "O fecho",
+      "titulo": "Respeitosamente e Atenciosamente",
+      "elementos": [
+        {
+          "rotulo": "Respeitosamente",
+          "titulo": "Para hierarquia superior",
+          "texto": "inclusive para o Presidente da República",
+          "marca": "Respeitosamente para autoridades de hierarquia superior"
+        },
+        {
+          "rotulo": "Atenciosamente",
+          "titulo": "Para mesma hierarquia ou inferior",
+          "texto": "é a questão mais fácil e mais frequente da redação oficial",
+          "marca": "Atenciosamente para autoridades de mesma hierarquia"
+        }
+      ]
+    },
+    {
+      "tipo": "placa",
+      "marca": "Os pronomes de tratamento, com a regra de concordância que cai",
+      "rotulo": "Pronomes de tratamento",
+      "titulo": "Terceira pessoa, e o adjetivo pelo sexo",
+      "elementos": [
+        {
+          "titulo": "Vossa Excelência está certo, e está certa se for mulher",
+          "marca": "Vossa Excelência está certo, se for homem"
+        },
+        {
+          "titulo": "Use seu e sua, nunca teu e tua",
+          "marca": "E usa-se seu e sua, não teu e tua."
+        },
+        {
+          "titulo": "Excelência para juiz, Magnificência para reitor",
+          "marca": "E Vossa Excelência se usa para autoridades do Executivo"
+        }
+      ]
+    },
+    {
+      "tipo": "vinheta",
+      "marca": "E atenção à distinção de ouro: Vossa é para falar com a pessoa",
+      "rotulo": "Distinção de ouro",
+      "titulo": "Vossa e Sua",
+      "legenda": "Vossa é com ele na frente, Sua é quando ele já saiu da sala",
+      "elementos": [
+        {
+          "desenho": "megafone",
+          "titulo": "Vossa Excelência decidiu",
+          "texto": "você está falando com o juiz",
+          "marca": "Vossa Excelência decidiu, dirigindo-se ao juiz."
+        },
+        {
+          "desenho": "multidao",
+          "titulo": "Sua Excelência decidiu",
+          "texto": "você está falando dele para um terceiro",
+          "marca": "Sua Excelência decidiu, falando dele a um terceiro."
+        }
+      ]
+    },
+    {
+      "tipo": "lista",
+      "marca": "As qualidades exigidas do texto oficial, decore a lista",
+      "rotulo": "Texto oficial",
+      "titulo": "As dez qualidades exigidas",
+      "elementos": [
+        {
+          "titulo": "Clareza e precisão",
+          "marca": "clareza, precisão",
+          "rotulo": "1 e 2"
+        },
+        {
+          "titulo": "Objetividade e concisão",
+          "marca": "objetividade, concisão",
+          "rotulo": "3 e 4"
+        },
+        {
+          "titulo": "Coesão e coerência",
+          "marca": "coesão, coerência, impessoalidade",
+          "rotulo": "5 e 6"
+        },
+        {
+          "titulo": "Impessoalidade e formalidade",
+          "marca": "impessoalidade, formalidade",
+          "rotulo": "7 e 8"
+        },
+        {
+          "titulo": "Padronização e uso da norma padrão da língua",
+          "marca": "padronização e uso da norma padrão",
+          "rotulo": "9 e 10"
+        }
+      ]
+    },
+    {
+      "tipo": "destaque",
+      "marca": "E duas notas de forma: a data é escrita com o dia em algarismo",
+      "rotulo": "Notas de forma",
+      "titulo": "Data e vocativo",
+      "elementos": [
+        {
+          "titulo": "Mês em __minúscula__ e por extenso",
+          "texto": "dia em algarismo e ano com quatro dígitos, sem ponto",
+          "marca": "o mês em letra minúscula e por extenso"
+        },
+        {
+          "titulo": "Vocativo pede **vírgula**",
+          "texto": "nunca dois-pontos",
+          "marca": "E o vocativo é seguido de vírgula, não de dois-pontos."
+        }
+      ]
+    },
+    {
+      "tipo": "fluxo",
+      "marca": "Décimo e último bloco: raciocínio analítico",
+      "rotulo": "Argumentação",
+      "titulo": "Tese, argumento e evidência",
+      "elementos": [
+        {
+          "titulo": "Tese, o que se defende",
+          "texto": "a afirmação que você aceitou sustentar",
+          "marca": "a tese, que é o que se defende"
+        },
+        {
+          "titulo": "Argumentos, as razões",
+          "texto": "por que a tese se sustenta",
+          "marca": "os argumentos, que são as razões"
+        },
+        {
+          "titulo": "Evidências, os dados",
+          "texto": "o que sustenta cada razão",
+          "marca": "as evidências, que são os dados"
+        }
+      ]
+    },
+    {
+      "tipo": "lista",
+      "marca": "Os tipos de argumento legítimos, decore cinco",
+      "rotulo": "Argumentos legítimos",
+      "titulo": "Os cinco tipos que valem",
+      "elementos": [
+        {
+          "rotulo": "autoridade",
+          "titulo": "Invoca especialista reconhecido na área",
+          "marca": "argumento de autoridade, que invoca especialista reconhecido"
+        },
+        {
+          "rotulo": "exemplo",
+          "titulo": "Ilustra com caso concreto",
+          "marca": "argumento de exemplo, que ilustra com caso concreto"
+        },
+        {
+          "rotulo": "analogia",
+          "titulo": "Compara situações semelhantes",
+          "marca": "argumento por analogia, que compara situações semelhantes"
+        },
+        {
+          "rotulo": "causa",
+          "titulo": "Liga causa e efeito, ou sustenta com dado estatístico",
+          "marca": "argumento de causa e efeito"
+        }
+      ]
+    },
+    {
+      "tipo": "vinheta",
+      "marca": "E agora as falácias, que é o que o seu edital nomeia",
+      "rotulo": "Falácias, primeira leva",
+      "titulo": "Quatro apelos clássicos",
+      "legenda": "Quatro jeitos de não responder à pergunta que foi feita",
+      "elementos": [
+        {
+          "desenho": "martelo",
+          "titulo": "Ataque pessoal",
+          "texto": "ataca quem falou, e não o que foi dito",
+          "marca": "Ataque pessoal, em latim ad hominem"
+        },
+        {
+          "desenho": "coroa",
+          "titulo": "Autoridade indevida",
+          "texto": "chama a celebridade que não entende do tema",
+          "marca": "Apelo à autoridade indevida: invocar autoridade"
+        },
+        {
+          "desenho": "pessoa_cansada",
+          "titulo": "Apelo à emoção",
+          "texto": "troca razão por piedade ou por medo",
+          "marca": "Apelo à emoção, que inclui o apelo à piedade"
+        },
+        {
+          "desenho": "multidao",
+          "titulo": "Apelo à popularidade",
+          "texto": "é verdade porque muita gente acredita",
+          "marca": "Apelo à popularidade, em latim ad populum"
+        }
+      ]
+    },
+    {
+      "tipo": "lista",
+      "marca": "Apelo à tradição: afirmar que algo é correto",
+      "rotulo": "Falácias, segunda leva",
+      "titulo": "Mais seis para a lista",
+      "elementos": [
+        {
+          "rotulo": "tradição",
+          "titulo": "A falácia nativa do setor público",
+          "texto": "o procedimento existe porque sempre existiu",
+          "marca": "E essa merece destaque, porque é a falácia nativa do setor público"
+        },
+        {
+          "rotulo": "dilema",
+          "titulo": "Falso dilema e espantalho",
+          "texto": "duas alternativas como se fossem as únicas, ou distorcer a posição do outro",
+          "marca": "Falso dilema, ou falsa dicotomia"
+        },
+        {
+          "rotulo": "generalização",
+          "titulo": "Regra geral tirada de pouquíssimos casos",
+          "marca": "Generalização apressada: concluir uma regra geral"
+        },
+        {
+          "rotulo": "círculo",
+          "titulo": "Petição de princípio e correlação como causa",
+          "texto": "usar a conclusão como premissa, ou dizer que veio antes, logo causou",
+          "marca": "Petição de princípio, em latim petitio principii"
+        }
+      ]
+    },
+    {
+      "tipo": "meme",
+      "formato": "tudo_bem",
+      "marca": "E eu vou acrescentar uma décima primeira",
+      "rotulo": "A décima primeira",
+      "titulo": "A falácia do custo afundado",
+      "elementos": [
+        {
+          "titulo": "Já investimos muito para parar agora",
+          "marca": "É o argumento de que se deve continuar investindo"
+        },
+        {
+          "titulo": "O artigo 15 manda manter e aprimorar o PJe",
+          "marca": "que manda manter e aprimorar o PJe"
+        },
+        {
+          "titulo": "Pelo avançado estágio de desenvolvimento",
+          "marca": "por causa do seu avançado estágio de desenvolvimento"
+        },
+        {
+          "remate": true,
+          "titulo": "Custo afundado em forma de artigo normativo",
+          "marca": "Aquilo é custo afundado em forma de artigo normativo."
+        }
+      ]
+    },
+    {
+      "tipo": "lista",
+      "marca": "argumento eficiente é o que o leitor consegue reconstruir",
+      "rotulo": "Comunicação eficiente",
+      "titulo": "O argumento que o leitor consegue remontar",
+      "elementos": [
+        {
+          "titulo": "A tese vem explícita",
+          "texto": "ninguém precisa adivinhar o que você defende",
+          "marca": "a tese vem explícita"
+        },
+        {
+          "titulo": "As razões vêm separadas e ordenadas",
+          "texto": "uma por vez, na ordem em que sustentam a tese",
+          "marca": "as razões vêm separadas e ordenadas"
+        },
+        {
+          "titulo": "A evidência vem junto da razão que sustenta",
+          "texto": "e a objeção previsível já vem respondida, antes que perguntem",
+          "marca": "as evidências vêm junto da razão que sustentam"
+        }
+      ]
+    },
+    {
+      "tipo": "cartoes",
+      "colunas": 3,
+      "marca": "Isso é, aliás, exatamente o critério do estudo de caso",
+      "rotulo": "Por que isso importa",
+      "titulo": "O item 9.38 do edital",
+      "elementos": [
+        {
+          "rotulo": "O que avaliam",
+          "titulo": "Proposta precisa, com clareza, coerência e objetividade",
+          "texto": "mais organização, análise, síntese, correção gramatical e fundamentação",
+          "marca": "O item nove ponto trinta e oito do edital diz"
+        },
+        {
+          "rotulo": "A conta",
+          "titulo": "**Seis dos nove** critérios são de argumentação",
+          "texto": "e não de conteúdo técnico",
+          "marca": "Repare que seis dos nove critérios são de argumentação"
+        },
+        {
+          "rotulo": "O peso",
+          "titulo": "Cinco pontos, e só corrige os __cem primeiros__",
+          "texto": "então este bloco é preparação direta da discursiva",
+          "marca": "que vale cinco pontos e que só é corrigida"
+        }
+      ]
+    },
+    {
+      "tipo": "lista",
+      "marca": "Fechando, o que levar dessa caminhada.",
+      "rotulo": "Fechamento",
+      "titulo": "O que levar da caminhada",
+      "elementos": [
+        {
+          "rotulo": "crase",
+          "titulo": "Teste do masculino. Nunca antes de verbo nem de plural",
+          "marca": "Crase: faça o teste do masculino"
+        },
+        {
+          "rotulo": "vírgula",
+          "titulo": "Nunca separa sujeito de predicado",
+          "texto": "com vírgula é explicativa e fala de todos, sem vírgula é restritiva",
+          "marca": "Vírgula nunca separa sujeito de predicado."
+        },
+        {
+          "rotulo": "verbal",
+          "titulo": "Haver é singular, existir concorda",
+          "texto": "um dos que pede plural, mais de um pede singular",
+          "marca": "Haver no sentido de existir é impessoal"
+        },
+        {
+          "rotulo": "regência",
+          "titulo": "É proibida a entrada, e assisti à sessão",
+          "texto": "visar à padronização, aspirar ao cargo, implicar sem preposição",
+          "marca": "É proibido entrada sem artigo"
+        }
+      ]
+    },
+    {
+      "tipo": "lista",
+      "marca": "Próclise com palavra atrativa, ênclise como padrão",
+      "rotulo": "Fechamento",
+      "titulo": "E o resto da bagagem",
+      "elementos": [
+        {
+          "rotulo": "pronome",
+          "titulo": "Nunca comece período com oblíquo átono",
+          "marca": "Nunca comece período com oblíquo átono."
+        },
+        {
+          "rotulo": "coesão",
+          "titulo": "Coesão é superfície, coerência é sentido",
+          "texto": "conquanto é concessão, porquanto é causa, à medida que é proporção",
+          "marca": "Coesão é superfície, coerência é sentido."
+        },
+        {
+          "rotulo": "morfologia",
+          "titulo": "Parassíntese tira um e não sobra palavra",
+          "texto": "aglutinação perde elemento fonético, justaposição não perde",
+          "marca": "Parassíntese é prefixo e sufixo simultâneos"
+        },
+        {
+          "rotulo": "oficial",
+          "titulo": "Só ofício, e o fecho vai pelo degrau da hierarquia",
+          "texto": "tratamento concorda na terceira pessoa. Vossa para falar com, Sua para falar sobre",
+          "marca": "Redação oficial: terceira edição de dois mil e dezoito"
+        }
+      ]
+    },
+    {
+      "tipo": "lista",
+      "marca": "Falácias: ataque pessoal",
+      "rotulo": "Fechamento",
+      "titulo": "As onze falácias da lista",
+      "elementos": [
+        {
+          "titulo": "Ataque pessoal",
+          "marca": "ataque pessoal, autoridade indevida",
+          "rotulo": "1"
+        },
+        {
+          "titulo": "Autoridade indevida",
+          "marca": "autoridade indevida, apelo à emoção",
+          "rotulo": "2"
+        },
+        {
+          "titulo": "Apelo à emoção e apelo à popularidade",
+          "marca": "apelo à emoção, apelo à popularidade",
+          "rotulo": "3 e 4"
+        },
+        {
+          "titulo": "Apelo à tradição e falso dilema",
+          "marca": "apelo à tradição, falso dilema",
+          "rotulo": "5 e 6"
+        },
+        {
+          "titulo": "Espantalho e generalização apressada",
+          "marca": "espantalho, generalização apressada",
+          "rotulo": "7 e 8"
+        },
+        {
+          "titulo": "Petição de princípio",
+          "marca": "petição de princípio, correlação como causa",
+          "rotulo": "9"
+        },
+        {
+          "titulo": "Correlação como causa e custo afundado",
+          "marca": "e custo afundado.",
+          "rotulo": "10 e 11"
+        }
+      ]
+    },
+    {
+      "tipo": "fala",
+      "desenho": "mapa",
+      "marca": "Faltam duas caminhadas.",
+      "rotulo": "O que vem",
+      "titulo": "Faltam duas caminhadas",
+      "elementos": [
+        {
+          "titulo": "Sustentabilidade é o bloco mais barato das gerais",
+          "texto": "conteúdo pequeno, poucas questões, varredura rápida",
+          "marca": "sustentabilidade e meio ambiente, que é o bloco mais barato"
+        },
+        {
+          "titulo": "Direitos humanos é o oposto, e vem com recomendação",
+          "texto": "uma que você não vai ouvir em curso nenhum",
+          "marca": "e sobre o qual eu vou te dar uma recomendação estratégica"
+        }
+      ]
+    }
+  ]
+}

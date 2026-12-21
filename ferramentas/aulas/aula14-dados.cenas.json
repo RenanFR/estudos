@@ -1,0 +1,1399 @@
+{
+  "nome": "aula14-dados",
+  "cabecalho": "Aula 14, banco de dados e engenharia de dados",
+  "roteiro": "/Users/renanrodrigues/Documents/Carreira/Estudo-TRF3/aulas/Aula14_roteiro.txt",
+  "audio": "/Users/renanrodrigues/Documents/Carreira/Estudo-TRF3/aulas/Aula14_Banco_de_Dados_e_Engenharia_de_Dados.mp3",
+  "saida": "/Users/renanrodrigues/Documents/Carreira/Estudo-TRF3/aulas/Aula14_Dados.mp4",
+  "cenas": [
+    {
+      "tipo": "capa",
+      "titulo": "Banco de dados e engenharia de dados",
+      "nota": "Conhecimentos específicos, peso 2. Trinta minutos."
+    },
+    {
+      "tipo": "fala",
+      "desenho": "sapo_panela",
+      "marca": "Aviso desde já: essa aula parece a mais fácil do seu edital",
+      "rotulo": "O aviso",
+      "titulo": "Parece a mais fácil e é a mais traiçoeira",
+      "elementos": [
+        {
+          "titulo": "Você sabe fazer tudo isso, o que falta é o nome acadêmico do que você faz",
+          "marca": "O que você não sabe é o nome acadêmico do que você faz."
+        },
+        {
+          "titulo": "Aqui a sua experiência atrapalha, porque o instinto não conhece a nomenclatura",
+          "marca": "porque você vai responder por instinto e o instinto não conhece a nomenclatura"
+        }
+      ]
+    },
+    {
+      "tipo": "cartoes",
+      "colunas": 2,
+      "marca": "Relacional. Proposto por Edgar Frank Codd",
+      "rotulo": "Modelo relacional",
+      "titulo": "Codd, 1970, e o vocabulário formal",
+      "elementos": [
+        {
+          "titulo": "Edgar Frank Codd, na IBM, em 1970",
+          "texto": "no artigo A Relational Model of Data for Large Shared Data Banks",
+          "marca": "no artigo A Relational Model of Data"
+        },
+        {
+          "titulo": "A base é matemática: relações são conjuntos de tuplas",
+          "texto": "e a banca usa tupla e relação onde você usa linha e tabela",
+          "marca": "os dados são organizados em relações, que são conjuntos de tuplas"
+        },
+        {
+          "titulo": "Tabela é relação, linha é tupla, coluna é atributo",
+          "texto": "esse é o vocabulário que aparece na prova",
+          "marca": "Tabela é relação, linha é tupla, coluna é atributo"
+        },
+        {
+          "titulo": "E o domínio é o conjunto de valores possíveis da coluna",
+          "texto": "quando a questão falar em domínio, é disso que está falando",
+          "marca": "o conjunto de valores possíveis de uma coluna é o domínio"
+        }
+      ]
+    },
+    {
+      "tipo": "lista",
+      "marca": "As chaves, que caem sempre.",
+      "rotulo": "Chaves",
+      "titulo": "Seis nomes para a mesma ideia de identificar",
+      "elementos": [
+        {
+          "rotulo": "Super",
+          "titulo": "Superchave: qualquer conjunto que identifica unicamente uma tupla",
+          "marca": "Superchave é qualquer conjunto de atributos que identifica"
+        },
+        {
+          "rotulo": "Cand",
+          "titulo": "Candidata: superchave mínima, da qual não dá para tirar atributo",
+          "marca": "Chave candidata é uma superchave mínima"
+        },
+        {
+          "rotulo": "PK",
+          "titulo": "Primária é a candidata escolhida, alternativa é a que não foi",
+          "marca": "Chave primária é a chave candidata escolhida."
+        },
+        {
+          "rotulo": "FK",
+          "titulo": "Estrangeira referencia a chave primária de outra relação",
+          "marca": "Chave estrangeira é o atributo que referencia"
+        },
+        {
+          "rotulo": "Comp",
+          "titulo": "Composta é a formada por mais de um atributo",
+          "texto": "guarde essa, porque a segunda forma normal depende dela",
+          "marca": "Chave composta é a formada por mais de um atributo."
+        }
+      ]
+    },
+    {
+      "tipo": "cartoes",
+      "colunas": 2,
+      "marca": "E as regras de integridade, que também caem.",
+      "rotulo": "Integridade",
+      "titulo": "Quatro integridades, e a banca cobra o nome",
+      "elementos": [
+        {
+          "titulo": "De entidade: a chave primária não pode ser nula",
+          "texto": "sem chave não existe linha identificável",
+          "marca": "Integridade de entidade: a chave primária não pode ser nula."
+        },
+        {
+          "titulo": "Referencial: a chave estrangeira existe lá ou é nula",
+          "texto": "o valor tem que existir na tabela referenciada",
+          "marca": "o valor de uma chave estrangeira deve existir na tabela referenciada"
+        },
+        {
+          "titulo": "De domínio: o valor pertence ao domínio da coluna",
+          "texto": "tipo, faixa e formato",
+          "marca": "Integridade de domínio: o valor deve pertencer ao domínio"
+        },
+        {
+          "titulo": "E a definida pelo usuário",
+          "texto": "são as demais regras de negócio, que ninguém mais cobre",
+          "marca": "E integridade definida pelo usuário"
+        }
+      ]
+    },
+    {
+      "tipo": "lista",
+      "marca": "Banco de dados distribuído.",
+      "rotulo": "Distribuído",
+      "titulo": "Espalhado em vários nós, e um só por fora",
+      "elementos": [
+        {
+          "titulo": "Dados espalhados, usuário vendo um só banco",
+          "texto": "vários nós ligados por rede, apresentados como se fossem um",
+          "marca": "É o banco cujos dados estão fisicamente espalhados em vários nós",
+          "rotulo": "O que é"
+        },
+        {
+          "titulo": "Fragmentação divide, replicação copia",
+          "texto": "são as duas técnicas, e não são a mesma coisa",
+          "marca": "fragmentação, que divide os dados, e replicação, que copia",
+          "rotulo": "Técnicas"
+        },
+        {
+          "titulo": "Horizontal por linha, vertical por coluna, ou mista",
+          "texto": "a horizontal também se chama particionamento",
+          "marca": "A fragmentação pode ser horizontal, por linha",
+          "rotulo": "Formas"
+        }
+      ]
+    },
+    {
+      "tipo": "lista",
+      "marca": "E os princípios de transparência, que são a resposta de prova",
+      "rotulo": "Transparências",
+      "titulo": "Três coisas que o usuário não precisa saber",
+      "elementos": [
+        {
+          "titulo": "De localização",
+          "texto": "não precisa saber onde o dado está",
+          "marca": "transparência de localização, o usuário não precisa saber onde",
+          "rotulo": "Local"
+        },
+        {
+          "titulo": "De fragmentação",
+          "texto": "não precisa saber como está dividido",
+          "marca": "transparência de fragmentação, não precisa saber como está dividido",
+          "rotulo": "Frag"
+        },
+        {
+          "titulo": "De replicação",
+          "texto": "não precisa saber quantas cópias existem",
+          "marca": "transparência de replicação, não precisa saber quantas cópias",
+          "rotulo": "Repl"
+        }
+      ]
+    },
+    {
+      "tipo": "fala",
+      "desenho": "pessoa_dormindo",
+      "marca": "Banco de dados orientado a objetos.",
+      "rotulo": "Orientado a objetos",
+      "titulo": "A tecnologia que sobrevive em edital",
+      "elementos": [
+        {
+          "titulo": "Guarda objeto direto, com identidade, herança, encapsulamento e polimorfismo",
+          "marca": "Armazena objetos diretamente, com identidade, herança"
+        },
+        {
+          "titulo": "Nos anos noventa previram que ele substituiria o relacional, e não substituiu",
+          "marca": "previu-se que o banco orientado a objetos substituiria o relacional"
+        },
+        {
+          "titulo": "Venceu o objeto-relacional e o mapeamento em biblioteca, o Hibernate e o JPA",
+          "marca": "que é o que você usa com Hibernate e JPA"
+        }
+      ]
+    },
+    {
+      "tipo": "fluxo",
+      "marca": "Proposto por Peter Chen, em mil novecentos e setenta e seis.",
+      "rotulo": "Modelo entidade relacionamento",
+      "titulo": "Peter Chen, 1976, e três níveis",
+      "elementos": [
+        {
+          "titulo": "Conceitual",
+          "texto": "independente de tecnologia, feito com o usuário",
+          "marca": "Modelo conceitual: independente de tecnologia"
+        },
+        {
+          "titulo": "Lógico",
+          "texto": "tabelas, chaves e normalização, ainda sem fornecedor",
+          "marca": "Modelo lógico: já considera o tipo de banco"
+        },
+        {
+          "titulo": "Físico",
+          "texto": "tipo de dado, índice, particionamento e tablespace",
+          "marca": "Modelo físico: considera o banco específico"
+        }
+      ]
+    },
+    {
+      "tipo": "lista",
+      "marca": "Os elementos. Entidade, representada por retângulo.",
+      "rotulo": "Elementos do MER",
+      "titulo": "Quem é retângulo e quem é losango",
+      "elementos": [
+        {
+          "rotulo": "Fraca",
+          "titulo": "Entidade fraca não tem identificação própria",
+          "texto": "depende de outra entidade, e é retângulo duplo",
+          "marca": "Entidade fraca é a que não tem identificação própria"
+        },
+        {
+          "rotulo": "Rel",
+          "titulo": "Relacionamento é losango",
+          "texto": "é o que liga as entidades no diagrama",
+          "marca": "Relacionamento, representado por losango"
+        },
+        {
+          "rotulo": "Duplo",
+          "titulo": "Relacionamento identificador de entidade fraca é losango duplo",
+          "texto": "retângulo duplo e losango duplo andam juntos",
+          "marca": "e relacionamento identificador de entidade fraca é losango duplo"
+        }
+      ]
+    },
+    {
+      "tipo": "lista",
+      "marca": "Atributos, e aqui é onde a banca ganha dinheiro",
+      "rotulo": "Atributos",
+      "titulo": "A classificação que a banca adora",
+      "elementos": [
+        {
+          "rotulo": "Simples",
+          "titulo": "Simples é indivisível, composto é decomponível",
+          "texto": "endereço é o exemplo clássico de composto",
+          "marca": "Atributo simples é indivisível."
+        },
+        {
+          "rotulo": "Valor",
+          "titulo": "Monovalorado tem um valor, multivalorado tem vários",
+          "texto": "multivalorado é o que a primeira forma normal proíbe",
+          "marca": "Atributo monovalorado tem um valor por instância."
+        },
+        {
+          "rotulo": "Deriv",
+          "titulo": "Derivado é calculado a partir de outros",
+          "texto": "desenhado com elipse tracejada, como a idade a partir da data",
+          "marca": "Atributo derivado é calculado a partir de outros"
+        },
+        {
+          "rotulo": "Chave",
+          "titulo": "Chave é o identificador, e vem sublinhado",
+          "marca": "Atributo chave é o identificador, sublinhado."
+        },
+        {
+          "rotulo": "Rel",
+          "titulo": "De relacionamento é o que pertence à associação",
+          "texto": "e não a nenhuma das entidades ligadas por ela",
+          "marca": "E atributo de relacionamento é o que pertence à associação"
+        }
+      ]
+    },
+    {
+      "tipo": "lista",
+      "marca": "Cardinalidade. Um para um, um para muitos, muitos para muitos.",
+      "rotulo": "Cardinalidade",
+      "titulo": "Máxima, mínima e participação",
+      "elementos": [
+        {
+          "rotulo": "Máxima",
+          "titulo": "Um para um, um para muitos, muitos para muitos",
+          "texto": "é a cardinalidade máxima, a que todo mundo lembra",
+          "marca": "Um para um, um para muitos, muitos para muitos."
+        },
+        {
+          "rotulo": "Mínima",
+          "titulo": "A mínima diz se a participação é obrigatória",
+          "texto": "valor um para obrigatória, valor zero para opcional",
+          "marca": "a mínima indica se a participação é obrigatória"
+        },
+        {
+          "rotulo": "Nomes",
+          "titulo": "Total é obrigatória, parcial é opcional",
+          "texto": "são os nomes que a questão usa",
+          "marca": "Participação total é obrigatória, participação parcial é opcional."
+        }
+      ]
+    },
+    {
+      "tipo": "placa",
+      "marca": "E a regra de transformação que cai",
+      "rotulo": "Transformação de modelo",
+      "titulo": "Muitos para muitos vira tabela própria",
+      "elementos": [
+        {
+          "titulo": "No lógico, o muitos para muitos vira tabela associativa",
+          "texto": "com as chaves estrangeiras das duas entidades",
+          "marca": "numa tabela associativa própria, com as chaves estrangeiras"
+        },
+        {
+          "titulo": "É a pergunta mais frequente sobre transformação de modelo",
+          "texto": "se a questão falar em transformar, provavelmente é isso",
+          "marca": "porque ela é a pergunta mais frequente sobre transformação de modelo"
+        }
+      ]
+    },
+    {
+      "tipo": "contraste",
+      "marca": "Generalização e especialização, que é a herança no modelo.",
+      "rotulo": "Especialização",
+      "titulo": "Dois pares que a banca cruza",
+      "elementos": [
+        {
+          "rotulo": "Total ou parcial",
+          "titulo": "Total quando toda instância cai em alguma especializada",
+          "texto": "parcial quando pode não pertencer a nenhuma",
+          "marca": "a especialização pode ser total, quando toda instância"
+        },
+        {
+          "rotulo": "Exclusiva ou sobreposta",
+          "titulo": "Sobreposta quando cabe em mais de uma ao mesmo tempo",
+          "texto": "e exclusiva quando só cabe em uma",
+          "marca": "E pode ser exclusiva ou sobreposta"
+        }
+      ]
+    },
+    {
+      "tipo": "meme",
+      "formato": "tudo_bem",
+      "desenho": "pessoa_sentada",
+      "marca": "Comece pelo problema. Tabela mal projetada, com dado repetido",
+      "rotulo": "Por que normalizar",
+      "titulo": "As três anomalias da tabela mal projetada",
+      "elementos": [
+        {
+          "titulo": "Inserção: não dá para inserir um dado sem inventar outro",
+          "marca": "Anomalia de inserção: você não consegue inserir um dado"
+        },
+        {
+          "titulo": "Atualização: muda em muitos lugares e esquece um",
+          "marca": "Anomalia de atualização: você precisa alterar o mesmo valor"
+        },
+        {
+          "titulo": "Exclusão: apaga a linha e perde o que não tinha a ver",
+          "marca": "Anomalia de exclusão: você apaga uma linha"
+        },
+        {
+          "remate": true,
+          "titulo": "As três são a justificativa que a banca pede",
+          "marca": "porque elas são a justificativa que a banca pede"
+        }
+      ]
+    },
+    {
+      "tipo": "destaque",
+      "marca": "E o conceito que sustenta tudo: dependência funcional.",
+      "rotulo": "Dependência funcional",
+      "titulo": "A determina B",
+      "elementos": [
+        {
+          "titulo": "Para cada valor de A existe __um__ valor de B",
+          "texto": "escreve-se A seta B, e lê-se A determina B",
+          "marca": "para cada valor de A, existe exactamente um valor de B"
+        },
+        {
+          "titulo": "O lado esquerdo é o determinante",
+          "texto": "guarde esse nome, porque a Boyce Codd é definida por ele",
+          "marca": "O lado esquerdo chama-se determinante."
+        }
+      ]
+    },
+    {
+      "tipo": "lista",
+      "marca": "Primeira forma normal. A relação está na primeira forma normal",
+      "rotulo": "1FN",
+      "titulo": "Nenhuma célula guarda lista",
+      "elementos": [
+        {
+          "rotulo": "Formal",
+          "titulo": "Todo atributo tem valor atômico, sem grupo repetitivo",
+          "marca": "e não existem grupos repetitivos nem atributos multivalorados"
+        },
+        {
+          "rotulo": "Erro 1",
+          "titulo": "Coluna telefones com três números separados por vírgula",
+          "texto": "isso é célula guardando lista, e viola a primeira forma normal",
+          "marca": "Se você tem uma coluna telefones com três números separados por vírgula"
+        },
+        {
+          "rotulo": "Erro 2",
+          "titulo": "Colunas telefone um, telefone dois e telefone três",
+          "texto": "isso é grupo repetitivo, e viola do mesmo jeito",
+          "marca": "Se você tem colunas telefone um, telefone dois e telefone três"
+        }
+      ]
+    },
+    {
+      "tipo": "placa",
+      "marca": "Segunda forma normal. A relação está na segunda forma normal",
+      "rotulo": "2FN",
+      "titulo": "A segunda forma normal só existe com chave composta",
+      "elementos": [
+        {
+          "titulo": "Todo atributo não-chave depende da chave inteira",
+          "texto": "ou seja, não existe dependência parcial",
+          "marca": "Ou seja, não existe dependência parcial."
+        },
+        {
+          "titulo": "Com chave de um atributo só não existe dependência parcial",
+          "texto": "então a relação já está automaticamente na segunda forma normal",
+          "marca": "a segunda forma normal só tem efeito quando a chave primária é composta"
+        },
+        {
+          "titulo": "Primeira forma normal com chave simples já está na segunda",
+          "texto": "essa frase é questão clássica, decore do jeito que está",
+          "marca": "toda relação na primeira forma normal com chave primária simples"
+        }
+      ]
+    },
+    {
+      "tipo": "fluxo",
+      "marca": "Exemplo da violação: numa tabela de item de pedido",
+      "rotulo": "Exemplo da 2FN",
+      "titulo": "O nome do produto na tabela errada",
+      "elementos": [
+        {
+          "titulo": "Chave: pedido e produto",
+          "texto": "número do pedido mais código do produto",
+          "marca": "com chave composta por número do pedido e código do produto"
+        },
+        {
+          "titulo": "Guardou o nome do produto",
+          "texto": "o nome depende só do código, que é metade da chave",
+          "marca": "o nome depende apenas do código do produto, que é metade da chave"
+        },
+        {
+          "titulo": "Dependência parcial",
+          "texto": "violação da segunda forma normal",
+          "marca": "Dependência parcial, violação da segunda forma normal."
+        }
+      ]
+    },
+    {
+      "tipo": "lista",
+      "marca": "Terceira forma normal. A relação está na terceira forma normal",
+      "rotulo": "3FN",
+      "titulo": "Nada de atributo comum mandando em atributo comum",
+      "elementos": [
+        {
+          "titulo": "Nenhum atributo não-chave depende de outro não-chave",
+          "texto": "ou seja, não existe dependência transitiva",
+          "marca": "Ou seja, não existe dependência transitiva.",
+          "rotulo": "Regra"
+        },
+        {
+          "titulo": "Quem depende de atributo comum tem que sair",
+          "texto": "se não depende da chave, não é dali que o atributo deve viver",
+          "marca": "atributo que depende de outro atributo comum, e não da chave, tem que sair",
+          "rotulo": "Efeito"
+        },
+        {
+          "titulo": "Nome do departamento numa tabela de funcionário",
+          "texto": "depende do código do departamento, e vai para a tabela de departamento",
+          "marca": "o nome do departamento depende do código do departamento",
+          "rotulo": "Exemplo"
+        }
+      ]
+    },
+    {
+      "tipo": "contraste",
+      "marca": "Forma normal de Boyce Codd, a FNBC, também escrita BCNF.",
+      "rotulo": "Boyce Codd",
+      "titulo": "Boyce Codd, a definição",
+      "elementos": [
+        {
+          "rotulo": "Definição",
+          "titulo": "Em toda dependência funcional, o determinante é superchave",
+          "texto": "todo lado esquerdo tem que ser capaz de identificar a linha inteira",
+          "marca": "o determinante é uma superchave"
+        },
+        {
+          "rotulo": "Em bom português",
+          "titulo": "Todo lado esquerdo identifica a linha inteira",
+          "texto": "se o determinante não dá para identificar a linha, a relação não está em Boyce Codd",
+          "marca": "Tradução: todo lado esquerdo de toda dependência funcional"
+        }
+      ]
+    },
+    {
+      "tipo": "contraste",
+      "marca": "E a relação entre terceira forma normal e Boyce Codd",
+      "rotulo": "A questão que separa candidato",
+      "titulo": "Boyce Codd é mais forte que a terceira",
+      "elementos": [
+        {
+          "rotulo": "A direção",
+          "titulo": "Toda em Boyce Codd está na terceira, e não o contrário",
+          "texto": "e a implicação vale só nesse sentido, a terceira não garante Boyce Codd",
+          "marca": "A forma normal de Boyce Codd é mais rigorosa que a terceira."
+        },
+        {
+          "rotulo": "O caso único",
+          "titulo": "Só difere com duas chaves candidatas que se sobrepõem",
+          "texto": "com uma chave candidata só, estar na terceira já implica estar em Boyce Codd",
+          "marca": "E a diferença só aparece num caso específico"
+        }
+      ]
+    },
+    {
+      "tipo": "placa",
+      "marca": "Decore a hierarquia e a direção da implicação",
+      "rotulo": "Hierarquia",
+      "titulo": "Boyce Codd é mais forte",
+      "elementos": [
+        {
+          "titulo": "A terceira forma normal não garante Boyce Codd",
+          "texto": "a implicação só vale num sentido, e a banca inverte",
+          "marca": "e a terceira forma normal não garante Boyce Codd"
+        },
+        {
+          "titulo": "Existem a quarta e a quinta forma normal",
+          "texto": "multivalorada e de junção, raras em prova, mas citadas em alternativa",
+          "marca": "existem a quarta forma normal, que trata de dependência multivalorada"
+        }
+      ]
+    },
+    {
+      "tipo": "contraste",
+      "marca": "E a contraparte, porque a banca gosta de cobrar",
+      "rotulo": "Desnormalização",
+      "titulo": "Normalizar nem sempre é o certo",
+      "elementos": [
+        {
+          "rotulo": "Desnormaliza",
+          "titulo": "Redundância de propósito, para desempenho de leitura",
+          "texto": "menos junção na consulta, normal em banco analítico e em cache",
+          "marca": "desnormalização é a introdução deliberada de redundância"
+        },
+        {
+          "rotulo": "Normaliza",
+          "titulo": "Normaliza para integridade, desnormaliza para desempenho",
+          "texto": "essa é a formulação que a banca cobra",
+          "marca": "normaliza-se para integridade"
+        }
+      ]
+    },
+    {
+      "tipo": "cartoes",
+      "colunas": 2,
+      "marca": "ACID, quatro letras, decore cada uma com a definição exata.",
+      "rotulo": "Transações",
+      "titulo": "ACID, uma definição exata para cada letra",
+      "elementos": [
+        {
+          "titulo": "Atomicidade: a transação é indivisível",
+          "texto": "ou todas as operações são efetivadas, ou nenhuma é",
+          "marca": "Atomicidade: a transação é indivisível."
+        },
+        {
+          "titulo": "Consistência: de um estado válido a outro estado válido",
+          "texto": "respeitando todas as regras de integridade",
+          "marca": "Consistência: a transação leva o banco de um estado válido"
+        },
+        {
+          "titulo": "Isolamento: concorrentes não interferem umas nas outras",
+          "texto": "o resultado é como se tivessem executado em sequência",
+          "marca": "Isolamento: transações concorrentes não interferem"
+        },
+        {
+          "titulo": "Durabilidade: efetivou, persiste",
+          "texto": "mesmo diante de falha de energia ou queda do sistema",
+          "marca": "Durabilidade: uma vez efetivada, a transação persiste"
+        }
+      ]
+    },
+    {
+      "tipo": "lista",
+      "marca": "Agora os problemas de concorrência, que são três",
+      "rotulo": "Concorrência",
+      "titulo": "Três problemas, e os nomes em inglês caem",
+      "elementos": [
+        {
+          "titulo": "Leitura suja, dirty read",
+          "texto": "leu o que a outra alterou e não efetivou, e se ela desfizer você leu fantasia",
+          "marca": "Leitura suja, em inglês dirty read",
+          "rotulo": "Suja"
+        },
+        {
+          "titulo": "Não repetível, non-repeatable read",
+          "texto": "leu o mesmo registro duas vezes e veio valor diferente",
+          "marca": "Leitura não repetível, em inglês non-repeatable read",
+          "rotulo": "Não rep"
+        },
+        {
+          "titulo": "Fantasma, phantom read",
+          "texto": "rodou a mesma consulta duas vezes e apareceram linhas novas",
+          "marca": "Leitura fantasma, em inglês phantom read",
+          "rotulo": "Fantasma"
+        }
+      ]
+    },
+    {
+      "tipo": "placa",
+      "marca": "Decore a diferença entre não repetível e fantasma",
+      "rotulo": "A confusão clássica",
+      "titulo": "Mesmo registro ou conjunto diferente?",
+      "elementos": [
+        {
+          "titulo": "Não repetível é o mesmo registro com valor diferente",
+          "texto": "alguém alterou e efetivou no meio",
+          "marca": "não repetível é o mesmo registro com valor diferente"
+        },
+        {
+          "titulo": "Fantasma é um conjunto diferente de registros",
+          "texto": "alguém inseriu e efetivou no meio",
+          "marca": "fantasma é um conjunto diferente de registros"
+        }
+      ]
+    },
+    {
+      "tipo": "camadas",
+      "marca": "E agora os quatro níveis de isolamento do padrão SQL",
+      "rotulo": "Isolamento",
+      "titulo": "Cada nível corta um problema a mais",
+      "elementos": [
+        {
+          "titulo": "Read uncommitted",
+          "texto": "permite os três, e praticamente não se usa",
+          "marca": "Leitura não efetivada, read uncommitted: permite os três problemas."
+        },
+        {
+          "titulo": "Read committed",
+          "texto": "impede leitura suja, e é o padrão da maioria, incluindo o PostgreSQL",
+          "marca": "Leitura efetivada, read committed: impede leitura suja."
+        },
+        {
+          "titulo": "Repeatable read",
+          "texto": "impede suja e não repetível, e permite fantasma na definição do padrão",
+          "marca": "Leitura repetível, repeatable read: impede leitura suja e leitura não repetível."
+        },
+        {
+          "titulo": "Serializable",
+          "texto": "impede os três, e é o mais forte e o mais custoso",
+          "marca": "Serializável, serializable: impede os três."
+        }
+      ]
+    },
+    {
+      "tipo": "cartoes",
+      "marca": "Controle de concorrência, duas famílias.",
+      "rotulo": "Controle de concorrência",
+      "titulo": "Bloquear antes ou verificar depois",
+      "elementos": [
+        {
+          "rotulo": "Pessimista",
+          "titulo": "Tranca o recurso antes de usar",
+          "texto": "bloqueio em duas fases, com expansão e encolhimento, e o risco é o impasse",
+          "marca": "Pessimista, baseada em bloqueio"
+        },
+        {
+          "rotulo": "Duas fases",
+          "titulo": "Expansão só adquire, encolhimento só libera",
+          "texto": "é o protocolo clássico do bloqueio em duas fases, o two-phase locking",
+          "marca": "O protocolo clássico é o bloqueio em duas fases"
+        },
+        {
+          "rotulo": "O risco",
+          "titulo": "Impasse, o deadlock",
+          "texto": "duas transações esperando uma pela outra para sempre",
+          "marca": "E o risco do bloqueio é o impasse"
+        },
+        {
+          "rotulo": "Otimista",
+          "titulo": "Trabalha sem bloquear e confere ao efetivar",
+          "texto": "é o MVCC do PostgreSQL, em que leitura não bloqueia escrita, e o risco é refazer",
+          "marca": "Otimista, baseada em versão ou em marca de tempo"
+        }
+      ],
+      "colunas": 2
+    },
+    {
+      "tipo": "vinheta",
+      "marca": "Decore o par: pessimista bloqueia antes e arrisca impasse",
+      "rotulo": "CAP e BASE",
+      "titulo": "O teorema que define banco distribuído",
+      "legenda": "Particionamento é fato da vida, então a escolha real é entre consistência e disponibilidade",
+      "elementos": [
+        {
+          "desenho": "balanca",
+          "titulo": "Teorema CAP, de Eric Brewer",
+          "texto": "consistência, disponibilidade e tolerância a particionamento",
+          "marca": "E guarde o teorema CAP"
+        },
+        {
+          "desenho": "corrente",
+          "titulo": "Os três ao mesmo tempo não dá",
+          "texto": "e como a rede falha sozinha, sobra escolher entre dois",
+          "marca": "você não pode ter simultaneamente consistência, disponibilidade"
+        },
+        {
+          "desenho": "nuvem",
+          "titulo": "BASE, o oposto de ACID",
+          "texto": "basicamente disponível, estado leve e eventualmente consistente",
+          "marca": "E a sigla oposta a ACID"
+        }
+      ]
+    },
+    {
+      "tipo": "cartoes",
+      "colunas": 2,
+      "marca": "Quinto, SQL. Comece pela classificação dos comandos",
+      "rotulo": "SQL",
+      "titulo": "Quatro famílias de comando",
+      "elementos": [
+        {
+          "titulo": "DDL define: CREATE, ALTER, DROP e TRUNCATE",
+          "texto": "linguagem de definição de dados",
+          "marca": "DDL, Data Definition Language"
+        },
+        {
+          "titulo": "DML manipula: INSERT, UPDATE e DELETE",
+          "texto": "linguagem de manipulação de dados",
+          "marca": "DML, Data Manipulation Language"
+        },
+        {
+          "titulo": "DCL permite: GRANT e REVOKE",
+          "texto": "linguagem de controle de dados",
+          "marca": "DCL, Data Control Language"
+        },
+        {
+          "titulo": "TCL transaciona: COMMIT, ROLLBACK e SAVEPOINT",
+          "texto": "linguagem de controle de transação",
+          "marca": "TCL, Transaction Control Language"
+        }
+      ]
+    },
+    {
+      "tipo": "placa",
+      "marca": "E duas pegadinhas que a banca usa sempre.",
+      "rotulo": "Pegadinhas de SQL",
+      "titulo": "TRUNCATE e SELECT, as duas armadilhas",
+      "elementos": [
+        {
+          "titulo": "TRUNCATE é DDL, não é DML",
+          "texto": "desaloca páginas, não dispara gatilho de linha e normalmente não volta com ROLLBACK",
+          "marca": "Primeira: TRUNCATE é DDL, não DML."
+        },
+        {
+          "titulo": "DELETE apaga linha por linha, é DML e é transacional",
+          "texto": "dispara gatilho, e dá para desfazer",
+          "marca": "DELETE apaga linha por linha, é DML, dispara gatilho e é transacional."
+        },
+        {
+          "titulo": "Se a alternativa citar DQL, o SELECT é DQL",
+          "texto": "se não citar DQL e oferecer DML, o SELECT é DML. Leia as alternativas antes",
+          "marca": "Se a alternativa citar DQL, o SELECT é DQL."
+        }
+      ]
+    },
+    {
+      "tipo": "lista",
+      "marca": "Sexto, consultas. Junções primeiro.",
+      "rotulo": "Junções",
+      "titulo": "Sete junções, e a diferença está no que sobra",
+      "elementos": [
+        {
+          "rotulo": "INNER",
+          "titulo": "Só as linhas com correspondência nas duas tabelas",
+          "marca": "Junção interna, INNER JOIN"
+        },
+        {
+          "rotulo": "LEFT",
+          "titulo": "Tudo da esquerda, e nulo onde não houver correspondência",
+          "marca": "Junção externa à esquerda, LEFT OUTER JOIN"
+        },
+        {
+          "rotulo": "RIGHT",
+          "titulo": "O espelho da anterior",
+          "marca": "Junção externa à direita, RIGHT OUTER JOIN: o espelho da anterior."
+        },
+        {
+          "rotulo": "FULL",
+          "titulo": "Tudo das duas, com nulo onde faltar",
+          "marca": "Junção externa completa, FULL OUTER JOIN"
+        },
+        {
+          "rotulo": "CROSS",
+          "titulo": "Produto cartesiano: mil por mil dá um milhão",
+          "texto": "é o que você obtém sem querer quando esquece a condição de junção",
+          "marca": "Produto cartesiano, CROSS JOIN"
+        },
+        {
+          "rotulo": "SELF",
+          "titulo": "A tabela se junta a si mesma, com apelidos",
+          "texto": "é como se resolve funcionário e chefe na mesma tabela",
+          "marca": "Autojunção, SELF JOIN"
+        },
+        {
+          "rotulo": "NATURAL",
+          "titulo": "Junta sozinha pelas colunas de mesmo nome, e é má prática",
+          "texto": "o resultado muda em silêncio quando alguém acrescenta coluna homônima",
+          "marca": "Junção natural, NATURAL JOIN"
+        }
+      ]
+    },
+    {
+      "tipo": "lista",
+      "marca": "Subconsultas. Três classificações que caem.",
+      "rotulo": "Subconsultas",
+      "titulo": "Três classificações, e uma importa mais",
+      "elementos": [
+        {
+          "titulo": "Por retorno: escalar, de linha, de tabela",
+          "texto": "escalar devolve um valor único",
+          "marca": "Por formato de retorno: escalar",
+          "rotulo": "Retorno"
+        },
+        {
+          "titulo": "Por posição: no SELECT, no FROM ou no WHERE",
+          "texto": "no FROM ela se chama tabela derivada",
+          "marca": "Por posição: na cláusula SELECT, na FROM",
+          "rotulo": "Posição"
+        },
+        {
+          "titulo": "Correlacionada roda uma vez por linha da externa",
+          "texto": "a não correlacionada roda uma vez só, e por isso é muito mais barata",
+          "marca": "Subconsulta correlacionada referencia uma coluna da consulta externa",
+          "rotulo": "Correl"
+        }
+      ]
+    },
+    {
+      "tipo": "placa",
+      "marca": "Os operadores associados: IN, EXISTS, ANY ou SOME, e ALL.",
+      "rotulo": "A pegadinha do nulo",
+      "titulo": "NOT IN com nulo não retorna nada",
+      "elementos": [
+        {
+          "titulo": "Subconsulta com um nulo faz o NOT IN devolver zero linha",
+          "texto": "comparação com nulo dá desconhecido, e desconhecido não satisfaz filtro",
+          "marca": "NOT IN com uma subconsulta que retorna algum valor nulo"
+        },
+        {
+          "titulo": "Com EXISTS isso não acontece",
+          "texto": "é pegadinha de prova e é bug real de produção",
+          "marca": "Com EXISTS isso não acontece."
+        }
+      ]
+    },
+    {
+      "tipo": "lista",
+      "marca": "Funções de agregação: COUNT, SUM, AVG, MIN e MAX.",
+      "rotulo": "Agregação e nulo",
+      "titulo": "Agregação ignora nulo, menos uma",
+      "elementos": [
+        {
+          "titulo": "Todas ignoram nulo, exceto COUNT asterisco",
+          "texto": "COUNT asterisco conta linhas, COUNT de coluna conta o que não é nulo",
+          "marca": "Todas as funções de agregação ignoram nulos, exceto COUNT asterisco.",
+          "rotulo": "Nulo"
+        },
+        {
+          "titulo": "AVG não é SUM dividido por COUNT asterisco",
+          "texto": "quando existe nulo, as duas contas dão resultados diferentes",
+          "marca": "o que significa que AVG não é igual a SUM dividido por COUNT asterisco",
+          "rotulo": "Média"
+        },
+        {
+          "titulo": "WHERE filtra linha antes, HAVING filtra grupo depois",
+          "texto": "por isso não dá para usar função de agregação no WHERE",
+          "marca": "WHERE filtra linhas antes do agrupamento",
+          "rotulo": "Filtro"
+        }
+      ]
+    },
+    {
+      "tipo": "fluxo",
+      "marca": "E vale decorar a ordem lógica de execução de uma consulta",
+      "rotulo": "Ordem lógica",
+      "titulo": "A ordem que explica todas as regras",
+      "elementos": [
+        {
+          "titulo": "FROM, WHERE",
+          "texto": "primeiro a origem, depois o filtro de linha",
+          "marca": "FROM, depois WHERE"
+        },
+        {
+          "titulo": "GROUP BY, HAVING",
+          "texto": "agrupa e depois filtra o grupo",
+          "marca": "depois GROUP BY, depois HAVING"
+        },
+        {
+          "titulo": "SELECT, janela, ORDER BY",
+          "texto": "e por último LIMIT",
+          "marca": "depois SELECT, depois as funções de janela"
+        },
+        {
+          "titulo": "Apelido do SELECT não vai no WHERE",
+          "texto": "o SELECT é avaliado quase no fim",
+          "marca": "Repare que SELECT é avaliado quase no fim"
+        }
+      ]
+    },
+    {
+      "tipo": "destaque",
+      "marca": "Sétimo, funções de janela.",
+      "rotulo": "Funções de janela",
+      "titulo": "Agrega sem colapsar a linha",
+      "elementos": [
+        {
+          "titulo": "O GROUP BY reduz muitas linhas a uma",
+          "texto": "a função de janela mantém todas e acrescenta a coluna calculada",
+          "marca": "função de janela calcula um valor agregado sem colapsar as linhas"
+        },
+        {
+          "titulo": "A sintaxe é a cláusula __OVER__",
+          "texto": "PARTITION BY define os grupos, ORDER BY define a ordem",
+          "marca": "A sintaxe é a cláusula OVER"
+        }
+      ]
+    },
+    {
+      "tipo": "lista",
+      "marca": "Funções de numeração e ranqueamento.",
+      "rotulo": "As funções",
+      "titulo": "Numeração, deslocamento e posição",
+      "elementos": [
+        {
+          "rotulo": "ROW",
+          "titulo": "ROW_NUMBER dá número sequencial único, sem empate",
+          "marca": "ROW_NUMBER atribui um número sequencial único, sem empate."
+        },
+        {
+          "rotulo": "RANK",
+          "titulo": "RANK empata e deixa lacuna, DENSE_RANK empata e não deixa",
+          "texto": "e NTILE divide em um número de faixas",
+          "marca": "RANK atribui a mesma posição a valores empatados"
+        },
+        {
+          "rotulo": "1,1,3",
+          "titulo": "Com dois empatados, RANK dá um, um e três; DENSE_RANK dá um, um e dois",
+          "texto": "RANK deixa buraco, DENSE_RANK não deixa",
+          "marca": "RANK dá um, um e três"
+        },
+        {
+          "rotulo": "LAG",
+          "titulo": "LAG olha a linha anterior, LEAD olha a posterior",
+          "texto": "é assim que se calcula variação entre períodos sem autojunção",
+          "marca": "LAG acessa o valor de uma linha anterior"
+        },
+        {
+          "rotulo": "OVER",
+          "titulo": "FIRST_VALUE, LAST_VALUE, e as agregações com OVER",
+          "texto": "é como se calcula total acumulado e média móvel",
+          "marca": "FIRST_VALUE e LAST_VALUE retornam o primeiro e o último valor"
+        }
+      ]
+    },
+    {
+      "tipo": "lista",
+      "marca": "Big Data. A caracterização clássica é pelos Vs.",
+      "rotulo": "Big Data",
+      "titulo": "Três Vs na origem, cinco na cobrança",
+      "elementos": [
+        {
+          "rotulo": "3 Vs",
+          "titulo": "Os três originais são de Doug Laney, da Gartner",
+          "texto": "volume, velocidade e variedade",
+          "marca": "Originalmente três, formulados por Doug Laney"
+        },
+        {
+          "rotulo": "5 Vs",
+          "titulo": "Depois vieram veracidade e valor",
+          "texto": "a formulação mais cobrada hoje é a de cinco",
+          "marca": "Depois acrescentaram veracidade e valor"
+        },
+        {
+          "rotulo": "10 Vs",
+          "titulo": "Algumas fontes chegam a dez, e não é o que cai",
+          "texto": "decore que a origem são três e a cobrança são cinco",
+          "marca": "Algumas fontes chegam a dez."
+        }
+      ]
+    },
+    {
+      "tipo": "fala",
+      "desenho": "lixeira",
+      "marca": "E guarde a veracidade com ironia",
+      "rotulo": "O quarto V",
+      "titulo": "Veracidade entrou depois porque ninguém checava",
+      "elementos": [
+        {
+          "titulo": "Volume, velocidade e variedade são propriedades técnicas do dado",
+          "marca": "Volume, velocidade e variedade são propriedades técnicas do dado."
+        },
+        {
+          "titulo": "Lixo em escala continua sendo lixo, só mais caro",
+          "marca": "Lixo em escala continua sendo lixo, só mais caro."
+        }
+      ]
+    },
+    {
+      "tipo": "cartoes",
+      "marca": "Data Warehouse. A definição canônica é de Bill Inmon",
+      "rotulo": "Data Warehouse",
+      "titulo": "As quatro características de Inmon",
+      "elementos": [
+        {
+          "titulo": "Orientado a assunto",
+          "texto": "organizado por tema de negócio e não por aplicação",
+          "marca": "Orientado a assunto, porque é organizado por tema de negócio"
+        },
+        {
+          "titulo": "Integrado",
+          "texto": "consolida fontes diversas com padronização de nome, formato e unidade",
+          "marca": "Integrado, porque consolida dados de fontes diversas"
+        },
+        {
+          "titulo": "Não volátil",
+          "texto": "depois de carregado o dado não é alterado nem apagado, só acrescentado",
+          "marca": "Não volátil, porque o dado não é alterado nem apagado"
+        },
+        {
+          "titulo": "Variante no tempo",
+          "texto": "guarda o histórico, e não apenas o estado atual",
+          "marca": "E variante no tempo, porque guarda o histórico"
+        }
+      ],
+      "colunas": 2
+    },
+    {
+      "tipo": "contraste",
+      "marca": "E as duas escolas, que caem como comparação.",
+      "rotulo": "Inmon e Kimball",
+      "titulo": "De cima para baixo ou de baixo para cima",
+      "elementos": [
+        {
+          "rotulo": "Inmon",
+          "titulo": "De cima para baixo, e normalizado",
+          "texto": "primeiro o warehouse corporativo, e dele derivam os data marts",
+          "marca": "Inmon propõe de cima para baixo"
+        },
+        {
+          "rotulo": "Kimball",
+          "titulo": "De baixo para cima, e dimensional",
+          "texto": "data marts por processo de negócio, integrados por dimensões conformadas",
+          "marca": "Kimball propõe de baixo para cima"
+        }
+      ]
+    },
+    {
+      "tipo": "contraste",
+      "marca": "Modelagem dimensional, que é de Kimball.",
+      "rotulo": "Fato e dimensão",
+      "titulo": "O que você soma e o que você filtra",
+      "elementos": [
+        {
+          "rotulo": "Fato",
+          "titulo": "Medidas numéricas e as chaves das dimensões",
+          "texto": "valor da venda é fato, e fato é o que você soma",
+          "marca": "Tabela de fato, que guarda as medidas numéricas"
+        },
+        {
+          "rotulo": "Dimensão",
+          "titulo": "Atributos descritivos pelos quais se analisa o fato",
+          "texto": "data, produto, cliente e região são dimensões, e dimensão é como você filtra",
+          "marca": "fato é o que você soma, dimensão é como você filtra e agrupa"
+        }
+      ]
+    },
+    {
+      "tipo": "destaque",
+      "marca": "Granularidade é o nível de detalhe de uma linha da tabela de fato",
+      "rotulo": "Granularidade",
+      "titulo": "A primeira decisão do projeto dimensional",
+      "elementos": [
+        {
+          "titulo": "Fina permite qualquer análise e custa armazenamento",
+          "texto": "grossa economiza e impede a análise que ninguém previu",
+          "marca": "Granularidade fina permite qualquer análise"
+        },
+        {
+          "titulo": "Definir a granularidade vem antes de tudo",
+          "texto": "é a decisão mais importante do projeto, e a banca pergunta isso",
+          "marca": "Decore que a definição da granularidade é a primeira decisão do projeto."
+        }
+      ]
+    },
+    {
+      "tipo": "lista",
+      "marca": "Os esquemas, três, decore os três.",
+      "rotulo": "Esquemas",
+      "titulo": "Estrela, floco de neve e constelação",
+      "elementos": [
+        {
+          "titulo": "Estrela: fato no centro, dimensões desnormalizadas",
+          "texto": "cada dimensão é uma tabela só, e é o mais usado por ser rápido de consultar",
+          "marca": "Esquema estrela: uma tabela de fato no centro",
+          "rotulo": "Estrela"
+        },
+        {
+          "titulo": "Floco de neve: dimensões normalizadas em subtabelas",
+          "texto": "economiza espaço, aumenta junção e piora o desempenho",
+          "marca": "Esquema floco de neve: as dimensões são normalizadas",
+          "rotulo": "Floco"
+        },
+        {
+          "titulo": "Constelação: vários fatos compartilhando dimensões",
+          "texto": "as dimensões compartilhadas são as dimensões conformadas",
+          "marca": "Esquema constelação de fatos, também chamado galáxia",
+          "rotulo": "Const"
+        }
+      ]
+    },
+    {
+      "tipo": "placa",
+      "marca": "Decore a diferença entre estrela e floco de neve pela normalização",
+      "rotulo": "Medidas e esquemas",
+      "titulo": "Estrela é desnormalizada, floco é normalizada",
+      "elementos": [
+        {
+          "titulo": "Aditiva soma em qualquer dimensão",
+          "texto": "é a medida de fato mais comum",
+          "marca": "aditiva, que pode ser somada em qualquer dimensão"
+        },
+        {
+          "titulo": "Semi-aditiva não soma no tempo, como saldo",
+          "texto": "e a não aditiva não soma de jeito nenhum, como percentual e razão",
+          "marca": "semi-aditiva, que pode ser somada em algumas e não no tempo"
+        }
+      ]
+    },
+    {
+      "tipo": "lista",
+      "marca": "E as dimensões de mudança lenta, em inglês Slowly Changing Dimensions",
+      "rotulo": "Dimensão de mudança lenta",
+      "titulo": "Três tipos, e o dois é o que preserva histórico",
+      "elementos": [
+        {
+          "rotulo": "1",
+          "titulo": "Sobrescreve o valor antigo e perde o histórico",
+          "marca": "Tipo um: sobrescreve o valor antigo, perdendo o histórico."
+        },
+        {
+          "rotulo": "2",
+          "titulo": "Cria linha nova de versão e preserva o histórico",
+          "texto": "com data de início, data de fim e marca de linha corrente",
+          "marca": "Tipo dois: cria uma nova linha de versão"
+        },
+        {
+          "rotulo": "3",
+          "titulo": "Cria coluna adicional com o valor anterior",
+          "texto": "o tipo dois é o mais usado e o mais perguntado",
+          "marca": "Tipo três: cria uma coluna adicional com o valor anterior."
+        }
+      ]
+    },
+    {
+      "tipo": "contraste",
+      "marca": "OLTP versus OLAP, que é comparação pronta.",
+      "rotulo": "OLTP e OLAP",
+      "titulo": "Transacional contra analítico",
+      "elementos": [
+        {
+          "rotulo": "OLTP",
+          "titulo": "Muitas transações curtas, muita escrita, dado atual",
+          "texto": "modelo normalizado, otimizado para inserir e atualizar",
+          "marca": "OLTP é processamento transacional em linha"
+        },
+        {
+          "rotulo": "OLAP",
+          "titulo": "Poucas consultas longas, leitura, dado histórico",
+          "texto": "modelo dimensional, otimizado para agregar",
+          "marca": "OLAP é processamento analítico em linha"
+        }
+      ]
+    },
+    {
+      "tipo": "lista",
+      "marca": "E as operações OLAP, que caem como lista",
+      "rotulo": "Operações OLAP",
+      "titulo": "Cinco verbos de análise",
+      "elementos": [
+        {
+          "titulo": "drill down, descer no detalhe",
+          "marca": "drill down, descer no nível de detalhe",
+          "rotulo": "Drill"
+        },
+        {
+          "titulo": "roll up, subir e agregar",
+          "marca": "roll up, subir e agregar",
+          "rotulo": "Roll"
+        },
+        {
+          "titulo": "slice, fixar uma dimensão",
+          "marca": "slice, fixar um valor de uma dimensão",
+          "rotulo": "Slice"
+        },
+        {
+          "titulo": "dice, faixas em várias",
+          "marca": "dice, selecionar faixas em várias dimensões",
+          "rotulo": "Dice"
+        },
+        {
+          "titulo": "pivot, girar os eixos",
+          "marca": "e pivot, girar os eixos da análise",
+          "rotulo": "Pivot"
+        }
+      ]
+    },
+    {
+      "tipo": "contraste",
+      "marca": "Nono e último, ETL e ELT.",
+      "rotulo": "ETL e ELT",
+      "titulo": "Transformar antes ou transformar depois",
+      "elementos": [
+        {
+          "rotulo": "ETL",
+          "titulo": "Extrai, transforma na área de estágio e carrega tratado",
+          "texto": "fazia sentido quando o banco de destino era caro e lento",
+          "marca": "ETL é extrair, transformar e carregar."
+        },
+        {
+          "rotulo": "ELT",
+          "titulo": "Extrai, carrega bruto e transforma lá dentro",
+          "texto": "usa o processamento do próprio armazém, elástico e barato na nuvem",
+          "marca": "ELT é extrair, carregar e transformar."
+        }
+      ]
+    },
+    {
+      "tipo": "destaque",
+      "marca": "A diferença essencial, decore",
+      "rotulo": "A fronteira",
+      "titulo": "Antes e fora, ou depois e dentro",
+      "elementos": [
+        {
+          "titulo": "No ELT o dado bruto fica preservado no destino",
+          "texto": "transformação errada se refaz sem voltar à origem",
+          "marca": "o dado bruto fica preservado no destino"
+        }
+      ]
+    },
+    {
+      "tipo": "lista",
+      "marca": "E três conceitos de arquitetura de dados que vale nomear.",
+      "rotulo": "Arquitetura de dados",
+      "titulo": "Lake, lakehouse e mesh",
+      "elementos": [
+        {
+          "titulo": "Data lake: dado bruto em formato nativo",
+          "texto": "estruturado e não estruturado, com esquema aplicado na leitura",
+          "marca": "Data lake é o repositório de dado bruto em formato nativo",
+          "rotulo": "Lake"
+        },
+        {
+          "titulo": "Lakehouse: o barato do lago com as garantias do armazém",
+          "texto": "armazenamento barato, transação e desempenho de consulta",
+          "marca": "Data lakehouse é a combinação do armazenamento barato",
+          "rotulo": "House"
+        },
+        {
+          "titulo": "Data mesh: dado como produto, com dono por domínio",
+          "texto": "em vez de um time central de dados cuidando de tudo",
+          "marca": "E data mesh é a abordagem organizacional",
+          "rotulo": "Mesh"
+        }
+      ]
+    },
+    {
+      "tipo": "fala",
+      "desenho": "balde_furado",
+      "marca": "Guarde o pântano de dados, em inglês data swamp",
+      "rotulo": "Pântano de dados",
+      "titulo": "O destino de todo data lake sem governança",
+      "elementos": [
+        {
+          "titulo": "Arquivos que ninguém sabe o que são, de onde vieram, nem se podem ser usados",
+          "marca": "um repositório imenso de arquivos que ninguém sabe o que são"
+        },
+        {
+          "titulo": "É o que acontece quando se compra infraestrutura e não se constrói governança",
+          "marca": "Isso é exatamente o que acontece quando a infraestrutura é comprada"
+        }
+      ]
+    },
+    {
+      "tipo": "lista",
+      "marca": "Relacional é de Codd, mil novecentos e setenta.",
+      "rotulo": "Fechamento",
+      "titulo": "O que levar desta caminhada",
+      "elementos": [
+        {
+          "rotulo": "MER",
+          "titulo": "Peter Chen, 1976, e conceitual, lógico e físico nessa ordem",
+          "marca": "Entidade relacionamento é de Peter Chen"
+        },
+        {
+          "rotulo": "FN",
+          "titulo": "Atributo atômico, sem parcial, sem transitiva",
+          "texto": "e a segunda forma normal só importa quando a chave é composta",
+          "marca": "Normalização. Primeira: atributo atômico, sem grupo repetitivo."
+        },
+        {
+          "rotulo": "BCNF",
+          "titulo": "Em Boyce Codd todo determinante é superchave",
+          "marca": "Boyce Codd: todo determinante é superchave"
+        },
+        {
+          "rotulo": "ACID",
+          "titulo": "Atomicidade, consistência, isolamento e durabilidade",
+          "texto": "e os problemas são leitura suja, não repetível e fantasma",
+          "marca": "ACID: atomicidade, consistência, isolamento, durabilidade."
+        },
+        {
+          "rotulo": "Nível",
+          "titulo": "Cada nível de isolamento corta um problema a mais",
+          "marca": "Níveis: read uncommitted permite tudo"
+        }
+      ]
+    },
+    {
+      "tipo": "lista",
+      "marca": "SQL: DDL cria, DML manipula, DCL permite, TCL transaciona.",
+      "rotulo": "Fechamento",
+      "titulo": "E o resto do que a prova cobra",
+      "elementos": [
+        {
+          "rotulo": "DDL",
+          "titulo": "TRUNCATE é DDL, DELETE é DML",
+          "marca": "TRUNCATE é DDL, DELETE é DML"
+        },
+        {
+          "rotulo": "JOIN",
+          "titulo": "Interna, esquerda, direita, completa, cartesiana, auto e natural",
+          "texto": "e a subconsulta correlacionada é avaliada uma vez por linha",
+          "marca": "Junções internas, externas à esquerda"
+        },
+        {
+          "rotulo": "NULL",
+          "titulo": "NOT IN com nulo não retorna nada",
+          "marca": "NOT IN com nulo não retorna nada"
+        },
+        {
+          "rotulo": "Janela",
+          "titulo": "Não colapsa linha, RANK deixa lacuna e DENSE_RANK não deixa",
+          "marca": "Funções de janela não colapsam linha."
+        },
+        {
+          "rotulo": "BI",
+          "titulo": "Três Vs de Doug Laney, cinco na formulação atual",
+          "marca": "Big Data: três Vs originais de Doug Laney"
+        },
+        {
+          "rotulo": "DW",
+          "titulo": "Inmon de cima para baixo, Kimball de baixo para cima",
+          "texto": "e o esquema estrela é desnormalizado, o floco de neve é normalizado",
+          "marca": "Estrela é desnormalizada, floco de neve é normalizada, constelação c"
+        },
+        {
+          "rotulo": "ETL",
+          "titulo": "ETL transforma antes e fora, ELT transforma depois e dentro",
+          "marca": "ETL transforma antes e fora, ELT transforma depois e dentro."
+        }
+      ]
+    },
+    {
+      "tipo": "fala",
+      "desenho": "foguete",
+      "marca": "Na próxima, DevOps, DevSecOps e testes de software.",
+      "rotulo": "Próxima aula",
+      "titulo": "DevOps, DevSecOps e testes de software",
+      "elementos": [
+        {
+          "titulo": "É a sua aula mais confortável de todas",
+          "marca": "É a sua aula mais curta e mais confortável"
+        }
+      ]
+    }
+  ]
+}

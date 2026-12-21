@@ -282,69 +282,197 @@
   ],
   "diagrama": "devops.svg",
   "video": {
-    "url": "https://firebasestorage.googleapis.com/v0/b/agama-tec.appspot.com/o/estudos%2Ftrf3%2Faulas%2Faula15-devops.mp4?alt=media&token=707e8814-035a-4a3b-a2c7-59ff12b7dd9e",
-    "poster": "https://firebasestorage.googleapis.com/v0/b/agama-tec.appspot.com/o/estudos%2Ftrf3%2Faulas%2Faula15-devops.jpg?alt=media&token=707e8814-035a-4a3b-a2c7-59ff12b7dd9e",
+    "url": "https://firebasestorage.googleapis.com/v0/b/agama-tec.appspot.com/o/estudos%2Ftrf3%2Faulas%2Faula15-devops.mp4?alt=media&token=792887d0-4c28-4d01-bf25-93453ade94f3",
+    "poster": "https://firebasestorage.googleapis.com/v0/b/agama-tec.appspot.com/o/estudos%2Ftrf3%2Faulas%2Faula15-devops.jpg?alt=media&token=792887d0-4c28-4d01-bf25-93453ade94f3",
     "duracao": "23 min",
     "capitulos": [
       {
-        "titulo": "DevOps, DevSecOps e testes",
+        "titulo": "DevOps, DevSecOps e testes de software",
         "t": 0
       },
       {
-        "titulo": "CALMS e os Três Caminhos",
+        "titulo": "Sua aula mais confortável",
+        "t": 10
+      },
+      {
+        "titulo": "Patrick Debois e 2009, decore os dois",
+        "t": 20
+      },
+      {
+        "titulo": "Duas áreas medidas por metas opostas",
+        "t": 37
+      },
+      {
+        "titulo": "Cinco pilares, e a ordem importa",
         "t": 72
       },
       {
-        "titulo": "As quatro métricas",
-        "t": 116
+        "titulo": "Fluxo, feedback, aprendizado",
+        "t": 93
       },
       {
-        "titulo": "Shift left e as quatro siglas",
-        "t": 201
+        "titulo": "As quatro que mais caem desta aula",
+        "t": 114
       },
       {
-        "titulo": "Declarativo, idempotência e desvio",
-        "t": 331
+        "titulo": "Velocidade e estabilidade não são opostas",
+        "t": 148
       },
       {
-        "titulo": "Quatro estratégias",
-        "t": 417
+        "titulo": "Lento não é prudente, lento é instável",
+        "t": 184
       },
       {
-        "titulo": "A fronteira que mais cai",
-        "t": 516
+        "titulo": "Deslocar para a esquerda",
+        "t": 196
       },
       {
-        "titulo": "Azul-verde, canário e interruptor",
-        "t": 568
+        "titulo": "Quatro siglas, e a banca cobra o que cada uma faz",
+        "t": 234
       },
       {
-        "titulo": "Imagem, contêiner e máquina virtual",
-        "t": 629
+        "titulo": "Três varreduras e o STRIDE",
+        "t": 288
       },
       {
-        "titulo": "Os objetos que caem",
-        "t": 699
+        "titulo": "A definição, do jeito que a banca escreve",
+        "t": 320
       },
       {
-        "titulo": "Erro, defeito e falha",
-        "t": 794
+        "titulo": "Estado desejado ou passos a executar",
+        "t": 333
       },
       {
-        "titulo": "Estrutural contra funcional",
-        "t": 886
+        "titulo": "Aplicar de novo tem que dar no mesmo",
+        "t": 352
       },
       {
-        "titulo": "Estático, dinâmico, carga e estresse",
-        "t": 1045
+        "titulo": "Linus Torvalds, 2005, e distribuído",
+        "t": 395
+      },
+      {
+        "titulo": "O autor do Git Flow desaconselhou o Git Flow",
+        "t": 422
+      },
+      {
+        "titulo": "Do mais simples ao de maior desempenho",
+        "t": 444
+      },
+      {
+        "titulo": "Nunca faça rebase de histórico publicado",
+        "t": 482
+      },
+      {
+        "titulo": "Três práticas que a sigla embaralha",
+        "t": 517
+      },
+      {
+        "titulo": "Entrega tem portão manual, implantação não tem",
+        "t": 556
+      },
+      {
+        "titulo": "Quatro formas de colocar no ar",
+        "t": 571
+      },
+      {
+        "titulo": "Implantar deixa de significar liberar",
+        "t": 605
+      },
+      {
+        "titulo": "Imagem é o molde, contêiner é a instância",
+        "t": 632
+      },
+      {
+        "titulo": "O que cada um virtualiza",
+        "t": 662
+      },
+      {
+        "titulo": "Leveza contra isolamento",
+        "t": 688
+      },
+      {
+        "titulo": "Os objetos, cada um numa frase",
+        "t": 702
+      },
+      {
+        "titulo": "Plano de controle e nós de trabalho",
+        "t": 772
+      },
+      {
+        "titulo": "Erro, defeito, falha, nessa ordem",
+        "t": 796
+      },
+      {
+        "titulo": "Defeito pode existir sem nunca causar falha",
+        "t": 817
+      },
+      {
+        "titulo": "Unitário na base, aceitação no topo",
+        "t": 830
+      },
+      {
+        "titulo": "A pirâmide de Cohn e o cone de sorvete",
+        "t": 857
+      },
+      {
+        "titulo": "Os critérios de cobertura, em ordem de rigor",
+        "t": 892
+      },
+      {
+        "titulo": "Por que decisão é mais forte que comando",
+        "t": 925
+      },
+      {
+        "titulo": "McCabe, 1976, e para que ela serve",
+        "t": 946
+      },
+      {
+        "titulo": "Cinco técnicas baseadas na especificação",
+        "t": 974
+      },
+      {
+        "titulo": "Revisão de código é teste estático",
+        "t": 1046
+      },
+      {
+        "titulo": "Os que caem, pelo nome",
+        "t": 1079
+      },
+      {
+        "titulo": "Dentro do esperado ou além dele",
+        "t": 1113
       },
       {
         "titulo": "Vermelho, verde, refatorar",
-        "t": 1123
+        "t": 1125
       },
       {
-        "titulo": "Os pontos que pagam",
-        "t": 1256
+        "titulo": "TDD é técnica de projeto, não de verificação",
+        "t": 1142
+      },
+      {
+        "titulo": "Dado, quando, então",
+        "t": 1171
+      },
+      {
+        "titulo": "Cinco, e quase ninguém sabe os cinco",
+        "t": 1195
+      },
+      {
+        "titulo": "Esboço verifica estado, simulado verifica comportamento",
+        "t": 1240
+      },
+      {
+        "titulo": "O que levar desta caminhada",
+        "t": 1260
+      },
+      {
+        "titulo": "E o que levar dos testes",
+        "t": 1342
+      },
+      {
+        "titulo": "Transformação digital, IA e segurança da informação",
+        "t": 1393
       }
     ]
   }

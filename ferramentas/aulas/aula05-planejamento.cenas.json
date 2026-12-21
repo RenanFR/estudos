@@ -1,0 +1,1515 @@
+{
+  "nome": "aula05-planejamento",
+  "cabecalho": "Aula 05, planejamento e medição",
+  "roteiro": "/Users/renanrodrigues/Documents/Carreira/Estudo-TRF3/aulas/Aula05_roteiro.txt",
+  "audio": "/Users/renanrodrigues/Documents/Carreira/Estudo-TRF3/aulas/Aula05_PETI_PDTI_BSC_KGI_OKR.mp3",
+  "saida": "/Users/renanrodrigues/Documents/Carreira/Estudo-TRF3/aulas/Aula05_Planejamento.mp4",
+  "cenas": [
+    {
+      "tipo": "capa",
+      "titulo": "PETI, PDTI, BSC, KGI e OKR",
+      "nota": "Abre o bloco de Governança e Gestão de TI, o maior em volume do seu plano. Trinta e três minutos."
+    },
+    {
+      "tipo": "destaque",
+      "marca": "Esta aula é mais longa que as outras de propósito",
+      "rotulo": "Por que esta é mais longa",
+      "titulo": "Ela carrega a moldura do bloco inteiro",
+      "elementos": [
+        {
+          "titulo": "O tema do dia é __planejamento e medição__",
+          "texto": "PETI, PDTI, BSC, KGI e OKR",
+          "marca": "O tema do dia é planejamento estratégico de tecnologia"
+        },
+        {
+          "titulo": "Sem ela, as sete aulas viram desfile de siglas",
+          "marca": "as próximas sete aulas são só um desfile de siglas"
+        }
+      ]
+    },
+    {
+      "tipo": "fala",
+      "desenho": "olho",
+      "marca": "Na Aula quatro você viu a LGPD.",
+      "rotulo": "O que sobrou da aula 4",
+      "titulo": "O que ficou de mais útil não foi a lista de artigos",
+      "elementos": [
+        {
+          "titulo": "O Estado escreveu a regra de um jogo em que ele é o maior jogador",
+          "texto": "e dá para apontar com o dedo onde ele se protegeu",
+          "marca": "o Estado escreveu a regra de um jogo em que ele é o maior jogador"
+        },
+        {
+          "titulo": "Guarde esse modo de leitura, o bloco que começa pede ele",
+          "marca": "Guarde esse modo de leitura, porque o bloco que começa agora pede exatamente ele."
+        },
+        {
+          "titulo": "Regra sobre quem cobra é sempre escrita com quem vai ser cobrado",
+          "marca": "é sempre escrita com a participação de quem vai ser cobrado"
+        }
+      ]
+    },
+    {
+      "tipo": "vinheta",
+      "marca": "Volte aos anos oitenta.",
+      "rotulo": "Anos 80",
+      "titulo": "Quando tecnologia era o CPD do subsolo",
+      "legenda": "Ninguém da diretoria entrava ali, e ninguém da diretoria era demitido por causa daquilo",
+      "elementos": [
+        {
+          "desenho": "servidor",
+          "titulo": "Uma sala no subsolo",
+          "texto": "ar condicionado barulhento, fita entrando e relatório saindo",
+          "marca": "o centro de processamento de dados"
+        },
+        {
+          "desenho": "pilha_de_papel",
+          "titulo": "Formulário contínuo",
+          "texto": "a entrega era papel impresso, não operação",
+          "marca": "relatórios impressos em formulário contínuo"
+        },
+        {
+          "desenho": "tomada",
+          "titulo": "Despesa de infraestrutura",
+          "texto": "no mesmo balde da conta de luz e da manutenção do elevador",
+          "marca": "Tecnologia era despesa de infraestrutura"
+        }
+      ]
+    },
+    {
+      "tipo": "fluxo",
+      "marca": "Nos anos noventa, três coisas aconteceram quase ao mesmo tempo",
+      "rotulo": "Anos 90",
+      "titulo": "As três coisas que explicam tudo o que veio depois",
+      "elementos": [
+        {
+          "titulo": "Saiu do subsolo",
+          "texto": "o computador foi para a mesa de todo mundo",
+          "marca": "o computador saiu do subsolo e foi para a mesa de todo mundo"
+        },
+        {
+          "titulo": "Virou a operação",
+          "texto": "a empresa não fica sem relatório, fica sem vender",
+          "marca": "o sistema deixou de produzir relatório e passou a ser a operação"
+        },
+        {
+          "titulo": "Virou despesa grande",
+          "texto": "virou uma das maiores despesas da casa",
+          "marca": "o orçamento de tecnologia deixou de ser linha de rodapé"
+        }
+      ]
+    },
+    {
+      "tipo": "fala",
+      "desenho": "megafone",
+      "marca": "como é que a gente sabe se está valendo a pena?",
+      "rotulo": "A pergunta que nasceu junto",
+      "titulo": "Estamos gastando uma fortuna nisso, como saber se está valendo a pena",
+      "elementos": [
+        {
+          "titulo": "Quem perguntava não sabia formular em termos técnicos",
+          "texto": "e quem respondia usava vocabulário que o perguntador não entendia",
+          "marca": "Porque quem perguntava não sabia formular a pergunta em termos técnicos"
+        },
+        {
+          "titulo": "O diretor financeiro perguntava se o investimento valeu",
+          "texto": "e ouvia que a disponibilidade do ambiente subiu para noventa e nove vírgula sete",
+          "marca": "O diretor financeiro perguntava se o investimento valeu"
+        },
+        {
+          "titulo": "Isso não é resposta, é outra língua",
+          "marca": "Isso não é resposta, é outra língua."
+        }
+      ]
+    },
+    {
+      "tipo": "destaque",
+      "marca": "Guarde esta frase, porque ela é a semente do bloco inteiro",
+      "rotulo": "A semente do bloco",
+      "titulo": "De onde veio governança de tecnologia",
+      "elementos": [
+        {
+          "titulo": "Nasceu de uma __falha de comunicação__",
+          "marca": "governança de tecnologia nasceu de uma falha de comunicação com muito dinheiro no meio",
+          "texto": "com muito dinheiro no meio"
+        }
+      ]
+    },
+    {
+      "tipo": "tempo",
+      "marca": "Agora o empurrão que transformou o assunto em obrigação.",
+      "rotulo": "O empurrão legal",
+      "titulo": "O escândalo que virou lei",
+      "elementos": [
+        {
+          "rotulo": "2001 e 2002",
+          "titulo": "Enron e WorldCom quebram",
+          "marca": "os escândalos da Enron e da WorldCom nos Estados Unidos"
+        },
+        {
+          "rotulo": "2002",
+          "titulo": "Lei Sarbanes-Oxley",
+          "marca": "A resposta legislativa foi a Lei Sarbanes-Oxley"
+        },
+        {
+          "rotulo": "A exigência",
+          "titulo": "Assinatura pessoal, com pena",
+          "marca": "assinassem pessoalmente a veracidade das demonstrações contábeis"
+        }
+      ]
+    },
+    {
+      "tipo": "lista",
+      "marca": "Pare e pense onde isso toca na tecnologia.",
+      "rotulo": "Onde isso toca a TI",
+      "titulo": "Por que a lei contábil caiu no colo da tecnologia",
+      "elementos": [
+        {
+          "rotulo": "1",
+          "titulo": "O número contábil não nasce numa planilha, sai de um sistema",
+          "marca": "Ele sai de um sistema."
+        },
+        {
+          "rotulo": "2",
+          "titulo": "Sistema não confiável derruba a assinatura do executivo",
+          "texto": "e é ele quem responde",
+          "marca": "a assinatura do executivo não vale nada"
+        },
+        {
+          "rotulo": "3",
+          "titulo": "Controle sobre sistema virou obrigação legal com pena no topo",
+          "marca": "virou obrigação legal com consequência penal para quem está no topo"
+        }
+      ]
+    },
+    {
+      "tipo": "destaque",
+      "marca": "A partir dali, o mercado de framework de governança",
+      "rotulo": "Por que o COBIT explodiu",
+      "titulo": "A ferramenta de auditoria virou indústria",
+      "elementos": [
+        {
+          "titulo": "Existia desde __1996__ como ferramenta de auditoria",
+          "texto": "e explodiu nos anos dois mil",
+          "marca": "que existia desde noventa e seis como ferramenta de auditoria"
+        },
+        {
+          "titulo": "Era exatamente o que a lei nova estava pedindo",
+          "texto": "um jeito de auditor não técnico verificar se existe controle",
+          "marca": "Ele era exatamente o que a lei nova estava pedindo"
+        }
+      ]
+    },
+    {
+      "tipo": "destaque",
+      "marca": "Agora a definição formal, com as palavras que a prova usa.",
+      "rotulo": "A definição que a prova usa",
+      "titulo": "O que é governança de tecnologia da informação",
+      "elementos": [
+        {
+          "titulo": "O sistema pelo qual a TI é __dirigida e controlada__",
+          "texto": "o uso atual e o futuro da tecnologia",
+          "marca": "o uso atual e futuro da tecnologia é dirigido e controlado"
+        },
+        {
+          "titulo": "Vem da ISO IEC 38500, e o COBIT adota a mesma ideia",
+          "marca": "Essa formulação vem da norma ISO IEC trinta e oito mil e quinhentos"
+        }
+      ]
+    },
+    {
+      "tipo": "contraste",
+      "marca": "Vale entender por que a norma precisou de dois verbos.",
+      "rotulo": "ISO IEC 38500",
+      "titulo": "Por que a norma precisou de dois verbos",
+      "elementos": [
+        {
+          "rotulo": "Dirigir",
+          "titulo": "Decidir para onde a tecnologia vai",
+          "texto": "que investimento tem prioridade, que risco a casa aceita e que padrão arquitetural vale",
+          "marca": "Dirigir é decidir para onde a tecnologia vai"
+        },
+        {
+          "rotulo": "Controlar",
+          "titulo": "Verificar depois se foi para onde se decidiu",
+          "texto": "entre dirigir e controlar está a execução, e execução não é governança, é gestão",
+          "marca": "Controlar é verificar depois se foi para onde se decidiu."
+        }
+      ]
+    },
+    {
+      "tipo": "placa",
+      "marca": "É por isso que essa norma, e o COBIT atrás dela",
+      "rotulo": "Por que a questão erra",
+      "titulo": "Governança e gestão em camadas separadas",
+      "elementos": [
+        {
+          "titulo": "Camadas separadas, com responsáveis diferentes",
+          "marca": "tratam governança e gestão como camadas separadas, com responsáveis diferentes"
+        },
+        {
+          "titulo": "Questão que põe a governança executando está errada",
+          "texto": "e está errada por essa razão, não por vocabulário",
+          "marca": "Uma questão que coloque a governança executando está errada"
+        }
+      ]
+    },
+    {
+      "tipo": "contraste",
+      "marca": "E guarde a distinção que vai aparecer em todas as sete aulas deste bloco",
+      "rotulo": "A questão mais cobrada do bloco",
+      "titulo": "Governança e gestão são camadas separadas",
+      "elementos": [
+        {
+          "rotulo": "Governança",
+          "titulo": "Decide a direção e cobra o resultado",
+          "texto": "é do conselho, da alta administração, do órgão colegiado máximo",
+          "marca": "Governança decide a direção e cobra o resultado."
+        },
+        {
+          "rotulo": "Gestão",
+          "titulo": "Planeja, constrói, opera e monitora",
+          "texto": "dentro da direção que recebeu, e é da direção executiva",
+          "marca": "Gestão planeja, constrói, opera e monitora dentro da direção que recebeu."
+        }
+      ]
+    },
+    {
+      "tipo": "vinheta",
+      "marca": "Um exemplo do seu mundo, que fixa na hora.",
+      "rotulo": "No OND",
+      "titulo": "A mesma divisão numa empresa de dois sócios",
+      "legenda": "Numa empresa de dois sócios não existe governança de verdade, porque quem dirige é quem executa",
+      "elementos": [
+        {
+          "desenho": "chefe",
+          "titulo": "Governança",
+          "texto": "decidir que a empresa vive de assinatura e não de venda avulsa",
+          "marca": "a empresa vai viver de assinatura e não de venda avulsa"
+        },
+        {
+          "desenho": "engrenagem",
+          "titulo": "Gestão",
+          "texto": "escolher provedor, desenhar paywall, definir preço, medir conversão",
+          "marca": "Agora alguém precisa escolher o provedor de pagamento"
+        }
+      ]
+    },
+    {
+      "tipo": "destaque",
+      "marca": "Segunda parte da moldura, e esta é a que organiza o bloco",
+      "rotulo": "Por que tantos frameworks",
+      "titulo": "Eles não competem, eles se encaixam",
+      "elementos": [
+        {
+          "titulo": "Cada framework responde __uma pergunta diferente__",
+          "marca": "Cada framework responde uma pergunta diferente."
+        },
+        {
+          "titulo": "A banca cobra o framework e a pergunta dele",
+          "texto": "sair daqui sabendo só o mapa já resolve boa parte das questões",
+          "marca": "justamente a associação entre o framework e a pergunta que ele responde"
+        }
+      ]
+    },
+    {
+      "tipo": "lista",
+      "marca": "São sete perguntas e sete aulas.",
+      "rotulo": "O mapa do bloco",
+      "titulo": "Sete perguntas, sete aulas",
+      "elementos": [
+        {
+          "rotulo": "Hoje",
+          "titulo": "Para onde a casa vai, e como saber que chegamos",
+          "texto": "planejamento e medição: PETI, PDTI, BSC, KGI, KPI e OKR",
+          "marca": "Pergunta um: para onde a casa vai"
+        },
+        {
+          "rotulo": "Aula 6",
+          "titulo": "Quem decide o quê, e como provo que existe controle",
+          "texto": "COBIT diz o que precisa existir e como verificar, nunca como fazer",
+          "marca": "Pergunta dois: quem decide o quê"
+        },
+        {
+          "rotulo": "Aula 7",
+          "titulo": "Como a casa entrega e sustenta serviço no dia a dia",
+          "texto": "ITIL, o como para o que do COBIT",
+          "marca": "Pergunta três: como a casa entrega e sustenta serviço"
+        },
+        {
+          "rotulo": "Aula 8",
+          "titulo": "Como toco uma entrega que tem começo, meio e fim",
+          "texto": "PMBOK, ágil, híbrido e agilidade em escala",
+          "marca": "Pergunta quatro: como eu toco uma entrega"
+        },
+        {
+          "rotulo": "Aula 9",
+          "titulo": "O que pode dar errado, e o que faço antes que dê",
+          "texto": "ISO 31000, ISO 27005 e NIST",
+          "marca": "Pergunta cinco: o que pode dar errado"
+        },
+        {
+          "rotulo": "Aula 10",
+          "titulo": "Como o Estado compra sem virar crime ou desperdício",
+          "texto": "Lei 14.133",
+          "marca": "Pergunta seis: como o Estado compra tecnologia"
+        },
+        {
+          "rotulo": "Aula 11",
+          "titulo": "O processo é confiável, ou é sorte e heroísmo",
+          "texto": "CMMI, MPS.BR e análise de pontos de função",
+          "marca": "Pergunta sete: o processo que a casa usa"
+        }
+      ]
+    },
+    {
+      "tipo": "destaque",
+      "marca": "Decore o mapa nessa forma de pergunta",
+      "rotulo": "Sete verbos",
+      "titulo": "O bloco inteiro em sete verbos",
+      "elementos": [
+        {
+          "titulo": "Sete verbos, sete aulas",
+          "texto": "planejar, controlar, operar, projetar, arriscar, comprar, medir",
+          "marca": "Planejar, controlar"
+        },
+        {
+          "titulo": "Decore em forma de pergunta, não de lista de siglas",
+          "marca": "Sete verbos, sete aulas."
+        }
+      ]
+    },
+    {
+      "tipo": "contraste",
+      "marca": "Terceira e última parte da moldura",
+      "rotulo": "Escolha ou exigência",
+      "titulo": "Por que um tribunal é obrigado a ter tudo isso",
+      "elementos": [
+        {
+          "rotulo": "No mercado",
+          "titulo": "Governança é escolha de gestão",
+          "texto": "o castigo é indireto: o investidor desconfia, o auditor ressalva, o cliente grande não contrata",
+          "marca": "No mercado, governança é escolha de gestão."
+        },
+        {
+          "rotulo": "No setor público",
+          "titulo": "Não é escolha, é exigência",
+          "texto": "e o castigo é direto e tem nome",
+          "marca": "No setor público não é escolha, é exigência"
+        }
+      ]
+    },
+    {
+      "tipo": "tempo",
+      "marca": "No Judiciário, a estratégia de tecnologia tem norma própria.",
+      "rotulo": "ENTIC JUD",
+      "titulo": "A norma de estratégia de TI do Judiciário",
+      "elementos": [
+        {
+          "rotulo": "O nome",
+          "titulo": "Estratégia Nacional de TIC",
+          "marca": "Estratégia Nacional de Tecnologia da Informação e Comunicação do Poder Judiciário"
+        },
+        {
+          "rotulo": "CNJ 370",
+          "titulo": "Resolução CNJ 370, de 2021",
+          "marca": "instituída pela Resolução CNJ trezentos e setenta"
+        },
+        {
+          "rotulo": "Já apareceu",
+          "titulo": "Já apareceu na aula dois",
+          "marca": "Você já encontrou essa norma na aula dois"
+        }
+      ]
+    },
+    {
+      "tipo": "fluxo",
+      "marca": "Então a cadeia, no seu caso concreto, fica assim",
+      "rotulo": "A cadeia de três",
+      "titulo": "Como se estrutura o planejamento de TI no Judiciário",
+      "elementos": [
+        {
+          "titulo": "Estratégia Nacional",
+          "texto": "do Poder Judiciário, com os macrodesafios, no topo",
+          "marca": "Estratégia Nacional do Poder Judiciário no topo"
+        },
+        {
+          "titulo": "ENTIC JUD",
+          "texto": "no meio, traduzindo aquilo para tecnologia",
+          "marca": "ENTIC JUD no meio traduzindo aquilo para tecnologia"
+        },
+        {
+          "titulo": "Plano diretor",
+          "texto": "de cada tribunal, com projeto, prazo e orçamento",
+          "marca": "e o plano diretor de cada tribunal embaixo"
+        }
+      ]
+    },
+    {
+      "tipo": "placa",
+      "marca": "E guarde quem cobra, porque é isso que torna a governança obrigatória de fato",
+      "rotulo": "Quem cobra",
+      "titulo": "Quatro instâncias podem pedir, ler e autuar",
+      "elementos": [
+        {
+          "titulo": "Tribunal de Contas da União e Conselho Nacional de Justiça",
+          "marca": "Tribunal de Contas da União, Conselho Nacional de Justiça"
+        },
+        {
+          "titulo": "Corregedoria e Ministério Público",
+          "texto": "quatro instâncias que leem o documento e autuam quem não cumpriu",
+          "marca": "corregedoria e Ministério Público. Quatro instâncias"
+        },
+        {
+          "titulo": "No mercado, plano mal feito custa dinheiro",
+          "marca": "No mercado, plano mal feito custa dinheiro."
+        },
+        {
+          "titulo": "No Estado, plano mal feito custa processo administrativo",
+          "marca": "No Estado, plano mal feito custa processo administrativo."
+        }
+      ]
+    },
+    {
+      "tipo": "fala",
+      "desenho": "pessoa_cansada",
+      "marca": "Um último aviso antes de entrar no conteúdo",
+      "rotulo": "O aviso sobre você",
+      "titulo": "Você faz esse trabalho há oito anos e nunca estudou o nome dele",
+      "elementos": [
+        {
+          "titulo": "Você monta roadmap, define indicador, prioriza backlog e mede entrega",
+          "texto": "o que faltou foi aprender como a consultoria batizou cada coisa",
+          "marca": "Você monta roadmap, define indicador, prioriza backlog"
+        },
+        {
+          "titulo": "A prova cobra o batismo, não a prática",
+          "marca": "A prova cobra o batismo, não a prática."
+        },
+        {
+          "titulo": "Quando pensar ué, isso eu faço todo dia, pare e grude o nome na prática",
+          "marca": "É parar e grudar o nome na prática que você já tem"
+        }
+      ]
+    },
+    {
+      "tipo": "destaque",
+      "marca": "Primeiro instrumento: a hierarquia de planejamento.",
+      "rotulo": "O problema antes do nome",
+      "titulo": "Entre a frase da presidência e a nota de empenho",
+      "elementos": [
+        {
+          "titulo": "Reduzir o tempo que o processo fica parado",
+          "texto": "decisão legítima, objetivo claro",
+          "marca": "vai reduzir o tempo que um processo passa parado"
+        },
+        {
+          "titulo": "Quem compra o quê, quando, com qual dinheiro",
+          "texto": "não dá para responder, e é por isso que existe hierarquia",
+          "marca": "quem compra o quê, quando, com qual dinheiro?"
+        }
+      ]
+    },
+    {
+      "tipo": "lista",
+      "marca": "essa distância é vencida em três degraus",
+      "rotulo": "Os três degraus",
+      "titulo": "Do plano da casa até a nota de empenho",
+      "elementos": [
+        {
+          "rotulo": "Andar de cima",
+          "titulo": "PEI, Planejamento Estratégico Institucional",
+          "texto": "a organização inteira, de quatro a cinco anos, e responde para onde essa casa vai",
+          "marca": "No andar de cima está o Planejamento Estratégico Institucional"
+        },
+        {
+          "rotulo": "No PEI",
+          "titulo": "Missão, visão, valores e objetivos estratégicos",
+          "texto": "missão é o porquê de existir, visão é onde se quer chegar, valores é o que não se negocia",
+          "marca": "Missão, que é o porquê de existir."
+        },
+        {
+          "rotulo": "Andar do meio",
+          "titulo": "PETI, Planejamento Estratégico de Tecnologia",
+          "texto": "existe para traduzir o plano da casa em plano de tecnologia",
+          "marca": "No andar do meio está o Planejamento Estratégico de Tecnologia da Informação"
+        },
+        {
+          "rotulo": "No PETI",
+          "titulo": "A palavra que governa é alinhamento",
+          "texto": "sem derivar do PEI, é lista de desejo da área técnica com capa bonita",
+          "marca": "A palavra que governa o PETI é alinhamento."
+        },
+        {
+          "rotulo": "Andar de baixo",
+          "titulo": "PDTI, ou PDTIC quando inclui comunicação",
+          "texto": "tático e operacional, dois anos, e o único dos três com nome, dono, prazo e valor",
+          "marca": "No andar de baixo está o Plano Diretor de Tecnologia da Informação"
+        },
+        {
+          "rotulo": "No PDTI",
+          "titulo": "Projetos, cronograma, orçamento, contratações e indicadores",
+          "marca": "Projetos, ações, cronograma, recursos humanos, orçamento"
+        }
+      ]
+    },
+    {
+      "tipo": "cartoes",
+      "colunas": 3,
+      "marca": "Decore a cadeia nessa ordem e com essas palavras",
+      "rotulo": "Como a banca troca",
+      "titulo": "O escopo e o prazo de cada degrau",
+      "elementos": [
+        {
+          "rotulo": "PEI",
+          "titulo": "Institucional e estratégico",
+          "marca": "PEI é institucional e estratégico"
+        },
+        {
+          "rotulo": "PETI",
+          "titulo": "De tecnologia e estratégico",
+          "marca": "PETI é de tecnologia e estratégico"
+        },
+        {
+          "rotulo": "PDTI",
+          "titulo": "De tecnologia e tático-operacional",
+          "texto": "a banca troca a ordem, o prazo e o escopo, e espera que você não note",
+          "marca": "PDTI é de tecnologia e tático-operacional"
+        }
+      ]
+    },
+    {
+      "tipo": "fala",
+      "desenho": "moeda",
+      "marca": "O par que mais cai é a diferença entre PETI e PDTI",
+      "rotulo": "A regra mecânica",
+      "titulo": "PETI é o rumo, PDTI é o cronograma",
+      "elementos": [
+        {
+          "titulo": "PETI promete, PDTI paga",
+          "texto": "o PETI diz que a casa vai para a nuvem",
+          "marca": "PETI promete, PDTI paga. PETI diz que a casa vai para a nuvem."
+        },
+        {
+          "titulo": "O PDTI diz qual contrato é assinado em que mês com que dinheiro",
+          "marca": "PDTI diz qual contrato é assinado em que mês com que dinheiro."
+        }
+      ]
+    },
+    {
+      "tipo": "placa",
+      "marca": "Se a questão atribuir orçamento e cronograma detalhado ao PETI",
+      "rotulo": "As duas trocas",
+      "titulo": "Como a questão vem errada",
+      "elementos": [
+        {
+          "titulo": "Orçamento e cronograma detalhado atribuídos ao PETI",
+          "marca": "está errada. Se atribuir definição de missão"
+        },
+        {
+          "titulo": "Missão e visão atribuídas ao PDTI",
+          "marca": "definição de missão e visão ao PDTI, também está"
+        }
+      ]
+    },
+    {
+      "tipo": "meme",
+      "formato": "dois_botoes",
+      "marca": "E agora uma piada estrutural que vale guardar",
+      "rotulo": "A conta do mandato",
+      "titulo": "Quem assina o plano e quem é cobrado por ele",
+      "elementos": [
+        {
+          "desenho": "calendario",
+          "titulo": "Mandato de presidente: dois anos",
+          "marca": "O mandato de presidente de tribunal é de dois anos."
+        },
+        {
+          "desenho": "mapa",
+          "titulo": "PETI: quatro a cinco anos",
+          "texto": "todo plano sobrevive a pelo menos duas presidências que não o escreveram",
+          "marca": "O PETI é de quatro a cinco. Faça a conta."
+        },
+        {
+          "titulo": "Quem assina não vai estar lá para ser cobrado",
+          "marca": "Quem assina o plano não vai estar lá para ser cobrado por ele."
+        }
+      ]
+    },
+    {
+      "tipo": "meme",
+      "formato": "tudo_bem",
+      "desenho": "pessoa_sentada",
+      "marca": "O resultado é previsível",
+      "rotulo": "O que acontece na prática",
+      "titulo": "O plano cumprido no papel",
+      "elementos": [
+        {
+          "titulo": "Revisado a cada troca de gestão",
+          "marca": "revisado a cada troca de gestão"
+        },
+        {
+          "titulo": "Só avança a parte que já tinha contrato assinado",
+          "marca": "é só a que já tinha contrato assinado"
+        },
+        {
+          "titulo": "Num tribunal, a conta nunca chega em quem decidiu",
+          "marca": "Num tribunal, a conta nunca chega em quem decidiu."
+        },
+        {
+          "remate": true,
+          "titulo": "O planejamento não tem custo de erro para quem planeja",
+          "marca": "o planejamento não tem custo de erro para quem planeja"
+        }
+      ]
+    },
+    {
+      "tipo": "placa",
+      "marca": "E repare onde isso te atinge, de forma bem concreta",
+      "rotulo": "O plano vira teto",
+      "titulo": "Se não está no plano, não compra",
+      "elementos": [
+        {
+          "titulo": "Toda contratação tem que estar prevista no plano diretor",
+          "marca": "Toda contratação de tecnologia precisa estar prevista no plano diretor."
+        },
+        {
+          "titulo": "Se não está no plano, não compra",
+          "texto": "o PDTI vira o documento que autoriza a sua vida profissional",
+          "marca": "Se não está no plano, não compra."
+        },
+        {
+          "titulo": "Ferramenta que ninguém previu dois anos antes não entra",
+          "marca": "você não vai poder contratar uma ferramenta que não foi prevista"
+        },
+        {
+          "titulo": "É a razão um de órgão público ficar com tecnologia velha",
+          "texto": "o plano nasce para dar direção e acaba virando teto",
+          "marca": "Essa é a razão número um pela qual órgão público fica preso em tecnologia velha."
+        }
+      ]
+    },
+    {
+      "tipo": "cartoes",
+      "colunas": 2,
+      "marca": "Segundo instrumento, e esse é o mais cobrado do bloco inteiro",
+      "rotulo": "BSC",
+      "titulo": "Balanced Scorecard, e a banca pergunta autoria",
+      "elementos": [
+        {
+          "rotulo": "Autores",
+          "titulo": "Robert Kaplan e David Norton",
+          "texto": "começo dos anos noventa, publicado na Harvard Business Review",
+          "marca": "criado por Robert Kaplan e David Norton"
+        },
+        {
+          "rotulo": "Decore",
+          "titulo": "Kaplan e Norton aparecem sempre juntos",
+          "marca": "e Kaplan e Norton sempre aparecem juntos"
+        }
+      ]
+    },
+    {
+      "tipo": "fala",
+      "desenho": "pessoa_cansada",
+      "marca": "Até os anos noventa, empresa se media por número financeiro",
+      "rotulo": "O defeito do número financeiro",
+      "titulo": "O defeito não é ser errado, é ser atrasado",
+      "elementos": [
+        {
+          "titulo": "Quando a receita cai, o estrago foi feito seis meses antes",
+          "texto": "quando a qualidade caiu, quando o cliente ficou insatisfeito, quando o bom funcionário saiu",
+          "marca": "Quando a receita cai, o estrago foi feito seis meses antes"
+        },
+        {
+          "titulo": "Medir só dinheiro é dirigir olhando pelo retrovisor",
+          "texto": "você enxerga com perfeição o lugar de onde já saiu",
+          "marca": "Medir só dinheiro é dirigir olhando pelo retrovisor"
+        }
+      ]
+    },
+    {
+      "tipo": "camadas",
+      "marca": "Então Kaplan e Norton propuseram equilibrar",
+      "rotulo": "As quatro perspectivas",
+      "titulo": "Quatro perspectivas no lugar de uma",
+      "elementos": [
+        {
+          "titulo": "Financeira",
+          "texto": "como nós somos vistos pelos acionistas",
+          "marca": "Perspectiva financeira: como nós somos vistos pelos acionistas."
+        },
+        {
+          "titulo": "Cliente",
+          "texto": "como o cliente nos vê",
+          "marca": "Perspectiva do cliente: como o cliente nos vê."
+        },
+        {
+          "titulo": "Processos internos",
+          "texto": "em que nós precisamos ser excelentes",
+          "marca": "Perspectiva dos processos internos"
+        },
+        {
+          "titulo": "Aprendizado e crescimento",
+          "texto": "pessoas, competência, cultura e sistemas de informação, e é onde mora a tecnologia",
+          "marca": "E perspectiva do aprendizado e crescimento"
+        }
+      ]
+    },
+    {
+      "tipo": "fluxo",
+      "marca": "Agora a causalidade, que é a verdadeira inteligência do modelo",
+      "rotulo": "A cadeia sobe",
+      "titulo": "Não são quatro caixas soltas, é causa e efeito",
+      "elementos": [
+        {
+          "titulo": "Investe em gente",
+          "texto": "pessoas e sistemas, e o aprendizado melhora",
+          "marca": "Se você investe em pessoas e em sistemas"
+        },
+        {
+          "titulo": "Processo melhora",
+          "texto": "o aprendizado melhor arruma o processo interno",
+          "marca": "Se o aprendizado melhora, os processos internos melhoram."
+        },
+        {
+          "titulo": "Cliente percebe",
+          "texto": "o processo arrumado chega no cliente",
+          "marca": "Se os processos melhoram, o cliente percebe."
+        },
+        {
+          "titulo": "Dinheiro aparece",
+          "texto": "e só então o resultado financeiro aparece",
+          "marca": "Se o cliente percebe, o resultado financeiro aparece."
+        }
+      ]
+    },
+    {
+      "tipo": "destaque",
+      "marca": "E guarda a ordem de baixo para cima com quatro palavras",
+      "rotulo": "O mnemônico da ordem",
+      "titulo": "A lista que a banca mais pede em ordem",
+      "elementos": [
+        {
+          "titulo": "__Aprende, processa, come, fatura__",
+          "texto": "aprendizado, processos internos, cliente, e dinheiro no topo",
+          "marca": "aprende, processa, come, fatura"
+        }
+      ]
+    },
+    {
+      "tipo": "rotulado",
+      "desenho": "mapa",
+      "marca": "A representação visual dessa cadeia chama mapa estratégico.",
+      "rotulo": "Mapa estratégico",
+      "titulo": "O que é um mapa estratégico de verdade",
+      "elementos": [
+        {
+          "titulo": "Uma página, bolinhas e faixas",
+          "texto": "cada objetivo é uma bolinha, distribuída em quatro faixas horizontais",
+          "marca": "cada objetivo é uma bolinha"
+        },
+        {
+          "titulo": "A seta é a parte importante",
+          "texto": "sem seta aquilo é um organograma de objetivos",
+          "marca": "A seta é a parte importante."
+        },
+        {
+          "titulo": "Com seta, vira hipótese testável",
+          "texto": "no ano seguinte dá para conferir se a seta existia mesmo",
+          "marca": "Com seta, vira hipótese testável"
+        },
+        {
+          "titulo": "É praticamente o enunciado da questão",
+          "texto": "mostra relação de causa e efeito entre objetivos, nas perspectivas",
+          "marca": "mapa estratégico serve para mostrar relação de causa e efeito"
+        }
+      ]
+    },
+    {
+      "tipo": "contraste",
+      "marca": "E guarde o par de indicadores que vem junto com o BSC",
+      "rotulo": "Lagging e leading",
+      "titulo": "Indicador de resultado e indicador de tendência",
+      "elementos": [
+        {
+          "rotulo": "Resultado, lagging",
+          "titulo": "Fica na ponta do efeito",
+          "texto": "quando ele se move a causa já aconteceu, e satisfação medida em pesquisa é disso",
+          "marca": "Indicador de resultado, em inglês lagging, mede o que já aconteceu."
+        },
+        {
+          "rotulo": "Tendência, leading",
+          "titulo": "Fica na ponta da causa",
+          "texto": "ainda dá tempo de corrigir, e hora de treinamento é disso",
+          "marca": "Indicador de tendência, em inglês leading"
+        }
+      ]
+    },
+    {
+      "tipo": "cartoes",
+      "colunas": 3,
+      "marca": "O que separa os dois é a posição deles na cadeia de causa e efeito",
+      "rotulo": "Por que o BSC pede os dois",
+      "titulo": "Um prova que funcionou, o outro deixa agir",
+      "elementos": [
+        {
+          "rotulo": "Ponta do efeito",
+          "titulo": "O indicador de resultado fica no fim da cadeia",
+          "texto": "quando ele se move, a causa já aconteceu",
+          "marca": "O indicador de resultado fica na ponta do efeito"
+        },
+        {
+          "rotulo": "Ponta da causa",
+          "titulo": "O de tendência se move antes do efeito aparecer",
+          "texto": "e por isso ainda dá tempo de corrigir",
+          "marca": "O indicador de tendência fica na ponta da causa"
+        },
+        {
+          "rotulo": "Resultado",
+          "titulo": "Prova que a estratégia funcionou",
+          "texto": "quando ele se move, a causa já aconteceu e não há mais o que fazer no ciclo",
+          "marca": "o de resultado prova que a estratégia funcionou"
+        },
+        {
+          "rotulo": "Tendência",
+          "titulo": "É o único que permite agir com o período aberto",
+          "marca": "o de tendência é o único que permite agir enquanto o período ainda está aberto"
+        },
+        {
+          "rotulo": "Exemplo",
+          "titulo": "Satisfação medida em pesquisa é resultado",
+          "texto": "quando a nota cai, a insatisfação já existe faz tempo",
+          "marca": "Satisfação do usuário medida em pesquisa é resultado"
+        },
+        {
+          "rotulo": "Exemplo",
+          "titulo": "Hora de treinamento é tendência",
+          "texto": "só resultado é retrovisor, só tendência é achismo",
+          "marca": "Número de horas de treinamento é tendência"
+        }
+      ]
+    },
+    {
+      "tipo": "meme",
+      "formato": "tudo_bem",
+      "desenho": "tribunal",
+      "marca": "Agora o problema do BSC no setor público",
+      "rotulo": "O absurdo do financeiro no topo",
+      "titulo": "Se o objetivo máximo for gastar menos",
+      "elementos": [
+        {
+          "titulo": "Tribunal não tem acionista, lucro nem receita",
+          "marca": "Tribunal não tem acionista, não tem lucro"
+        },
+        {
+          "titulo": "A melhor estratégia possível passa a ser não julgar nada",
+          "marca": "a melhor estratégia possível é não julgar nada"
+        },
+        {
+          "titulo": "Processo não julgado não custa perícia",
+          "marca": "porque processo não julgado não custa perícia"
+        },
+        {
+          "remate": true,
+          "titulo": "O tribunal perfeito seria o tribunal fechado",
+          "marca": "O tribunal perfeito seria o tribunal fechado."
+        }
+      ]
+    },
+    {
+      "tipo": "contraste",
+      "marca": "Então, no setor público, o BSC é reordenado.",
+      "rotulo": "A inversão",
+      "titulo": "A pergunta mais provável sobre BSC em concurso",
+      "elementos": [
+        {
+          "rotulo": "Sobe ao topo",
+          "titulo": "A perspectiva da sociedade, do cidadão ou do usuário",
+          "texto": "porque é ela que define o sucesso",
+          "marca": "A perspectiva da sociedade, do cidadão ou do usuário vai para o topo"
+        },
+        {
+          "rotulo": "Desce para a base",
+          "titulo": "A perspectiva financeira, junto com as habilitadoras",
+          "texto": "porque orçamento no setor público é meio, não é fim",
+          "marca": "E a perspectiva financeira desce para a base"
+        }
+      ]
+    },
+    {
+      "tipo": "destaque",
+      "marca": "Em cinco palavras",
+      "rotulo": "Em cinco palavras",
+      "titulo": "A inversão do BSC público",
+      "elementos": [
+        {
+          "titulo": "No tribunal, __o cidadão sobe e o dinheiro desce__",
+          "marca": "no tribunal, o cidadão sobe e o dinheiro desce"
+        }
+      ]
+    },
+    {
+      "tipo": "contraste",
+      "marca": "Terceiro instrumento, curto e rendoso: KGI e KPI.",
+      "rotulo": "KGI e KPI",
+      "titulo": "KGI mede depois, KPI mede durante",
+      "elementos": [
+        {
+          "rotulo": "KGI",
+          "titulo": "Key Goal Indicator, indicador de objetivo",
+          "texto": "G de goal, e objetivo só se verifica quando o prazo fecha, então é medido depois",
+          "marca": "KGI é Key Goal Indicator, indicador-chave de objetivo"
+        },
+        {
+          "rotulo": "KPI",
+          "titulo": "Key Performance Indicator, indicador de desempenho",
+          "texto": "P de performance, e desempenho acontece ao longo do caminho, então é medido durante",
+          "marca": "KPI é Key Performance Indicator, indicador-chave de desempenho."
+        }
+      ]
+    },
+    {
+      "tipo": "cartoes",
+      "colunas": 3,
+      "marca": "A letra do meio de cada sigla já resolve qual é qual",
+      "rotulo": "A letra do meio",
+      "titulo": "A sigla já entrega a resposta",
+      "elementos": [
+        {
+          "rotulo": "G de goal",
+          "titulo": "Objetivo só se verifica quando o prazo fecha",
+          "texto": "então o KGI é medido depois",
+          "marca": "O G do KGI é de goal, que é objetivo"
+        },
+        {
+          "rotulo": "P de performance",
+          "titulo": "Desempenho acontece ao longo do caminho",
+          "texto": "então o KPI é medido durante",
+          "marca": "O P do KPI é de performance, que é desempenho"
+        },
+        {
+          "rotulo": "Daí sai o resto",
+          "titulo": "KGI é de resultado, KPI é de desempenho",
+          "texto": "o mesmo par de categorias que você acabou de ver no BSC",
+          "marca": "o KGI é indicador de resultado e o KPI é indicador de desempenho"
+        }
+      ]
+    },
+    {
+      "tipo": "cartoes",
+      "colunas": 2,
+      "marca": "Um exemplo do seu mundo, para grudar.",
+      "rotulo": "No OND",
+      "titulo": "Os dois no mesmo objetivo",
+      "elementos": [
+        {
+          "rotulo": "KGI",
+          "titulo": "O tempo médio final de geração do roteiro",
+          "texto": "medido depois que o roteiro ficou pronto, e diz se você venceu",
+          "marca": "o KGI é o tempo médio final de geração"
+        },
+        {
+          "rotulo": "KPI",
+          "titulo": "A duração de cada etapa do pipeline",
+          "texto": "medida enquanto roda, e é o único dos dois em que ainda dá para agir",
+          "marca": "O KPI é a duração de cada etapa do pipeline"
+        }
+      ]
+    },
+    {
+      "tipo": "placa",
+      "marca": "Guarde a origem histórica, porque ela é pedida de forma direta",
+      "rotulo": "A origem",
+      "titulo": "De onde vem o par KGI e KPI",
+      "elementos": [
+        {
+          "titulo": "Vem do COBIT, nas versões até a 4.1",
+          "marca": "o par KGI e KPI vem do COBIT, nas versões até a quatro ponto um"
+        },
+        {
+          "titulo": "No COBIT 5 viraram medidas de resultado",
+          "texto": "mas se a questão associar KGI e KPI ao COBIT, está certa",
+          "marca": "esses nomes foram substituídos por medidas de resultado"
+        }
+      ]
+    },
+    {
+      "tipo": "cartoes",
+      "colunas": 3,
+      "marca": "Quarto e último instrumento, o mais moderno",
+      "rotulo": "OKR",
+      "titulo": "Objectives and Key Results, e a banca troca a ordem",
+      "elementos": [
+        {
+          "rotulo": "1970",
+          "titulo": "Nasceu na Intel, com Andy Grove",
+          "marca": "Nasceu na Intel, com Andy Grove"
+        },
+        {
+          "rotulo": "1999",
+          "titulo": "Chegou ao mundo pelo Google, com John Doerr",
+          "marca": "levado por John Doerr em mil novecentos e noventa e nove"
+        },
+        {
+          "rotulo": "Cuidado",
+          "titulo": "A banca gosta de dizer que nasceu no Google",
+          "marca": "A banca gosta de trocar a ordem e dizer que nasceu no Google."
+        }
+      ]
+    },
+    {
+      "tipo": "contraste",
+      "marca": "A estrutura é simples, e é a simplicidade que cai.",
+      "rotulo": "A estrutura",
+      "titulo": "Objetivo e resultados-chave",
+      "elementos": [
+        {
+          "rotulo": "Objetivo",
+          "titulo": "Qualitativo, inspirador, memorável e sem número",
+          "texto": "diz para onde se quer ir",
+          "marca": "O Objetivo é qualitativo, inspirador, memorável e sem número."
+        },
+        {
+          "rotulo": "Resultados-chave",
+          "titulo": "Quantitativos, de três a cinco, com número e prazo",
+          "texto": "dizem como você vai saber que chegou",
+          "marca": "Os Resultados-Chave são quantitativos, de três a cinco por objetivo"
+        }
+      ]
+    },
+    {
+      "tipo": "lista",
+      "marca": "porque é aqui que ele se separa de tudo que veio antes",
+      "rotulo": "As cinco características",
+      "titulo": "As duas primeiras, e a mais cobrada de todas",
+      "elementos": [
+        {
+          "rotulo": "1",
+          "titulo": "Ciclo curto, trimestral, com acompanhamento semanal",
+          "texto": "o BSC é anual, e essa diferença de cadência é a razão de existir do OKR",
+          "marca": "Primeira: ciclo curto."
+        },
+        {
+          "rotulo": "Por quê",
+          "titulo": "Feito para ambiente que muda rápido demais",
+          "texto": "para ser planejado com um ano de antecedência",
+          "marca": "Ele foi criado para ambiente que muda rápido demais para ser planejado"
+        },
+        {
+          "rotulo": "2",
+          "titulo": "Ambicioso por desenho, alvo de sessenta a setenta por cento",
+          "texto": "se bateu cem por cento, errou na definição, porque colocou meta fácil",
+          "marca": "OKR é ambicioso por desenho"
+        },
+        {
+          "rotulo": "A conta",
+          "titulo": "Se bateu cem por cento, colocou meta fácil",
+          "texto": "no OKR, a nota boa é dois terços",
+          "marca": "No OKR, a nota boa é dois terços."
+        }
+      ]
+    },
+    {
+      "tipo": "meme",
+      "formato": "recusa_aceita",
+      "marca": "Pensa assim e não erra mais",
+      "rotulo": "Chute de fora da área",
+      "titulo": "Qual placar é sucesso no OKR",
+      "elementos": [
+        {
+          "reacao": "recusa",
+          "titulo": "Cem por cento",
+          "texto": "é pênalti disfarçado, você estava chutando de dentro da pequena",
+          "marca": "OKR é chute de fora da área."
+        },
+        {
+          "reacao": "aceita",
+          "titulo": "Sessenta e cinco por cento",
+          "texto": "é gol de fora da área, e no OKR a nota boa é dois terços",
+          "marca": "Sessenta e cinco por cento é gol de fora da área."
+        }
+      ]
+    },
+    {
+      "tipo": "lista",
+      "marca": "OKR não deve estar vinculado a remuneração",
+      "rotulo": "As outras três",
+      "titulo": "As três características que fecham o método",
+      "elementos": [
+        {
+          "rotulo": "3",
+          "titulo": "Não vinculado a remuneração, bônus ou avaliação individual",
+          "marca": "a bônus ou a avaliação de desempenho individual"
+        },
+        {
+          "rotulo": "Por quê",
+          "titulo": "Se virar dinheiro no bolso, todo mundo escreve OKR fácil",
+          "texto": "e a ambição, que é o ponto inteiro do método, morre no primeiro trimestre",
+          "marca": "todo mundo passa a escrever OKR fácil"
+        },
+        {
+          "rotulo": "4",
+          "titulo": "Transparência, todo mundo vê o de todo mundo",
+          "texto": "inclusive o da diretoria",
+          "marca": "Quarta: transparência."
+        },
+        {
+          "rotulo": "5",
+          "titulo": "Construção mista, metade de cima e metade das equipes",
+          "texto": "não é cascata pura de cima para baixo",
+          "marca": "Quinta: construção mista."
+        }
+      ]
+    },
+    {
+      "tipo": "placa",
+      "marca": "Pergunte-se por que o OKR, que é o instrumento mais em moda do mercado",
+      "rotulo": "Meta de gaveta",
+      "titulo": "Por que o OKR não existe em tribunal",
+      "elementos": [
+        {
+          "titulo": "Não é desconhecimento, é incompatibilidade estrutural",
+          "marca": "É incompatibilidade estrutural"
+        },
+        {
+          "titulo": "O OKR pede meta que provavelmente não vai bater",
+          "texto": "e trata sessenta e cinco por cento como sucesso",
+          "marca": "O OKR pede que você estabeleça uma meta que provavelmente não vai bater"
+        },
+        {
+          "titulo": "Meta não cumprida no setor público não é aprendizado",
+          "texto": "é achado de auditoria, e alguém vai ter que explicar",
+          "marca": "Meta não cumprida, no setor público, não é aprendizado."
+        },
+        {
+          "titulo": "Então o gestor estabelece meta já praticamente cumprida",
+          "texto": "tem nome informal, e você vai ouvir dentro do órgão: meta de gaveta",
+          "marca": "estabelecer meta que já está praticamente cumprida"
+        }
+      ]
+    },
+    {
+      "tipo": "destaque",
+      "marca": "O segundo ponto é a desvinculação da remuneração.",
+      "rotulo": "A segunda incompatibilidade",
+      "titulo": "No Estado a desvinculação já vem pronta",
+      "elementos": [
+        {
+          "titulo": "A remuneração é fixada por lei e por tabela",
+          "texto": "já é desvinculada de desempenho, mas por regime jurídico",
+          "marca": "a remuneração é fixada por lei, por tabela, por nível e por tempo de serviço"
+        },
+        {
+          "titulo": "O OKR luta para desvincular, o Estado já nasce assim",
+          "texto": "sem ter decidido nada",
+          "marca": "O OKR precisa lutar para desvincular pagamento de resultado."
+        }
+      ]
+    },
+    {
+      "tipo": "lista",
+      "marca": "A conclusão honesta é esta",
+      "rotulo": "As três pressuposições",
+      "titulo": "O que cada instrumento pressupõe, e não existe no tribunal",
+      "elementos": [
+        {
+          "rotulo": "BSC",
+          "titulo": "Pressupõe que alguém seja cobrado pelo resultado",
+          "marca": "O BSC pressupõe que alguém seja cobrado pelo resultado."
+        },
+        {
+          "rotulo": "OKR",
+          "titulo": "Pressupõe que errar uma meta ambiciosa seja barato",
+          "marca": "O OKR pressupõe que errar uma meta ambiciosa seja barato."
+        },
+        {
+          "rotulo": "PETI",
+          "titulo": "Pressupõe que quem planta esteja presente na colheita",
+          "texto": "nenhuma das três coisas é verdade num tribunal",
+          "marca": "O PETI pressupõe que quem planta esteja presente na colheita."
+        }
+      ]
+    },
+    {
+      "tipo": "destaque",
+      "marca": "E guarde esta frase, porque ela é exatamente o tipo de fundamentação",
+      "rotulo": "Para o estudo de caso",
+      "titulo": "A frase que paga ponto em trinta linhas",
+      "elementos": [
+        {
+          "titulo": "Produz __conformidade documental__ e nada muda",
+          "texto": "sem mudança de resultado",
+          "marca": "a adoção de instrumento de governança sem alteração do sistema de incentivos"
+        }
+      ]
+    },
+    {
+      "tipo": "fluxo",
+      "marca": "Antes de fechar, vamos atravessar o exemplo inteiro",
+      "rotulo": "O exemplo inteiro",
+      "titulo": "Do macrodesafio até a nota de empenho",
+      "elementos": [
+        {
+          "titulo": "Estratégia Nacional",
+          "texto": "macrodesafio de agilidade na prestação jurisdicional",
+          "marca": "define um macrodesafio de agilidade na prestação jurisdicional"
+        },
+        {
+          "titulo": "PEI do tribunal",
+          "texto": "reduzir o tempo médio de tramitação",
+          "marca": "transforma aquilo num objetivo próprio: reduzir o tempo médio de tramitação"
+        },
+        {
+          "titulo": "PETI",
+          "texto": "automação de triagem e apoio à decisão",
+          "marca": "O tribunal escreve então o seu PETI"
+        },
+        {
+          "titulo": "PDTIC do biênio",
+          "texto": "contratar no segundo semestre, por tal valor",
+          "marca": "O PDTIC do biênio pega esse rumo e vira cronograma"
+        }
+      ]
+    },
+    {
+      "tipo": "fluxo",
+      "marca": "O mapa estratégico do tribunal desenha a hipótese",
+      "rotulo": "O mapa do tribunal",
+      "titulo": "A hipótese desenhada, com o cidadão no topo",
+      "elementos": [
+        {
+          "titulo": "Aprendizado",
+          "texto": "investir em capacitação e em sistema",
+          "marca": "investir em capacitação e em sistema, na faixa de aprendizado"
+        },
+        {
+          "titulo": "Processos internos",
+          "texto": "melhora o processo de triagem",
+          "marca": "melhora o processo de triagem, na faixa de processos internos"
+        },
+        {
+          "titulo": "Cidadão no topo",
+          "texto": "reduz o tempo de espera percebido",
+          "marca": "o que reduz o tempo de espera percebido, na faixa do cidadão"
+        }
+      ]
+    },
+    {
+      "tipo": "contraste",
+      "marca": "A medição fecha o ciclo.",
+      "rotulo": "A medição no exemplo",
+      "titulo": "Se a casa chegou, e se a casa vai chegar",
+      "elementos": [
+        {
+          "rotulo": "KGI, lagging",
+          "titulo": "Tempo médio de tramitação ao fim do ano",
+          "texto": "diz se a casa chegou",
+          "marca": "O KGI é o tempo médio de tramitação ao fim do ano"
+        },
+        {
+          "rotulo": "KPI, leading",
+          "titulo": "Petições classificadas por semana e fila na triagem",
+          "texto": "medidos durante, dizem se a casa vai chegar",
+          "marca": "O KPI é o percentual de petições classificadas automaticamente"
+        }
+      ]
+    },
+    {
+      "tipo": "cartoes",
+      "colunas": 2,
+      "marca": "Fechando, o que levar dessa caminhada.",
+      "rotulo": "Revisão",
+      "titulo": "Origem, e a divisão que mais cai",
+      "elementos": [
+        {
+          "rotulo": "Origem",
+          "titulo": "Virou obrigação legal com a Sarbanes-Oxley, de 2002",
+          "texto": "depois dos escândalos contábeis",
+          "marca": "e virou obrigação legal depois dos escândalos contábeis"
+        },
+        {
+          "rotulo": "Governança",
+          "titulo": "Dirige e controla, e é da alta administração",
+          "marca": "Governança dirige e controla, e é da alta administração."
+        },
+        {
+          "rotulo": "Gestão",
+          "titulo": "Planeja, constrói, opera e monitora",
+          "marca": "Gestão planeja, constrói, opera e monitora, e é da direção executiva.",
+          "texto": "e é da direção executiva"
+        },
+        {
+          "rotulo": "O mapa",
+          "titulo": "Planejar, controlar, operar, projetar",
+          "marca": "planejar, controlar, operar, projetar, arriscar, comprar e medir",
+          "texto": "arriscar, comprar e medir"
+        }
+      ]
+    },
+    {
+      "tipo": "cartoes",
+      "colunas": 2,
+      "marca": "A hierarquia de planejamento tem três degraus.",
+      "rotulo": "Revisão",
+      "titulo": "Planejamento e BSC, em quatro linhas",
+      "elementos": [
+        {
+          "rotulo": "Os degraus",
+          "titulo": "PEI institucional, PETI rumo, PDTI cronograma",
+          "texto": "e no Judiciário a estratégia de TI é a ENTIC JUD, da Resolução CNJ 370 de 2021",
+          "marca": "PETI, de tecnologia e estratégico, quatro a cinco anos, define rumo"
+        },
+        {
+          "rotulo": "BSC",
+          "titulo": "Kaplan e Norton, quatro perspectivas",
+          "texto": "financeira, cliente, processos internos, aprendizado e crescimento",
+          "marca": "BSC é de Kaplan e Norton."
+        },
+        {
+          "rotulo": "Mapa",
+          "titulo": "A causalidade sobe e é desenhada no mapa estratégico",
+          "texto": "indicador de resultado é lagging, de tendência é leading",
+          "marca": "A causalidade sobe de baixo para cima e é desenhada no mapa estratégico"
+        },
+        {
+          "rotulo": "No Estado",
+          "titulo": "Cidadão no topo e financeira na base",
+          "marca": "No setor público, cidadão no topo e financeira na base."
+        }
+      ]
+    },
+    {
+      "tipo": "cartoes",
+      "colunas": 2,
+      "marca": "KGI é indicador de objetivo, de resultado, e responde se chegamos.",
+      "rotulo": "Revisão",
+      "titulo": "Medição e OKR",
+      "elementos": [
+        {
+          "rotulo": "KPI",
+          "titulo": "Indicador de desempenho, de processo",
+          "texto": "responde se estamos indo bem, e vem do COBIT até a versão 4.1",
+          "marca": "KPI é indicador de desempenho, de processo"
+        },
+        {
+          "rotulo": "OKR",
+          "titulo": "Andy Grove na Intel e John Doerr no Google",
+          "marca": "OKR é de Andy Grove na Intel e de John Doerr no Google."
+        },
+        {
+          "rotulo": "Estrutura",
+          "titulo": "Objetivo qualitativo e de três a cinco resultados-chave",
+          "texto": "ciclo trimestral, alvo de sessenta a setenta por cento",
+          "marca": "Objetivo qualitativo, de três a cinco resultados-chave quantitativos"
+        },
+        {
+          "rotulo": "E mais",
+          "titulo": "Transparente e desvinculado de remuneração",
+          "marca": "desvinculado de remuneração, construído metade de cima e metade de baixo",
+          "texto": "metade de cima e metade de baixo"
+        }
+      ]
+    },
+    {
+      "tipo": "placa",
+      "marca": "Então eu vou te dar a frase chata e você responde antes de mim.",
+      "rotulo": "Treino, parte 1",
+      "titulo": "A prova não chega com piada, chega com a frase chata",
+      "elementos": [
+        {
+          "titulo": "Plano de longo prazo que define o rumo",
+          "texto": "PETI, porque PETI promete e PDTI paga",
+          "marca": "PETI. PETI promete, PDTI paga."
+        },
+        {
+          "titulo": "Plano com projeto, cronograma, orçamento e contratação",
+          "texto": "PDTI ou PDTIC, que dura o mesmo que o presidente do tribunal",
+          "marca": "PDTI, ou PDTIC. Dura o mesmo que o presidente do tribunal."
+        },
+        {
+          "titulo": "As quatro perspectivas do BSC, de baixo para cima",
+          "texto": "aprende, processa, come, fatura",
+          "marca": "Aprende, processa, come, fatura. Aprendizado, processos internos"
+        }
+      ]
+    },
+    {
+      "tipo": "placa",
+      "marca": "Se disser que no setor público a perspectiva financeira permanece no topo.",
+      "rotulo": "Treino, parte 2",
+      "titulo": "Continua respondendo antes de mim",
+      "elementos": [
+        {
+          "titulo": "O OKR deve ser vinculado à remuneração",
+          "texto": "errado, no tribunal o cidadão sobe e o dinheiro desce",
+          "marca": "Errado. No tribunal o cidadão sobe e o dinheiro desce."
+        },
+        {
+          "titulo": "Indicador que mede o que já aconteceu",
+          "texto": "lagging, indicador de resultado, mede efeito e só depois do fato",
+          "marca": "Lagging, indicador de resultado. Mede efeito, e só depois do fato."
+        },
+        {
+          "titulo": "Indicador que antecipa o desempenho futuro",
+          "texto": "leading, de tendência, mede causa e ainda dá para agir",
+          "marca": "Leading, indicador de tendência. Mede causa, e ainda dá para agir."
+        }
+      ]
+    },
+    {
+      "tipo": "placa",
+      "marca": "Se disser indicador-chave de objetivo.",
+      "rotulo": "Treino, parte 3",
+      "titulo": "Os indicadores e o alvo do OKR",
+      "elementos": [
+        {
+          "titulo": "Indicador-chave de objetivo",
+          "texto": "KGI, com G de goal, é depois e é resultado",
+          "marca": "KGI, com G de goal, de objetivo. É depois, é resultado."
+        },
+        {
+          "titulo": "O alvo de atingimento do OKR é cem por cento",
+          "texto": "errado, é de sessenta a setenta, chute de fora da área",
+          "marca": "Errado. É de sessenta a setenta. Chute de fora da área."
+        }
+      ]
+    },
+    {
+      "tipo": "placa",
+      "marca": "Se disser que o OKR deve ser vinculado à avaliação de desempenho",
+      "rotulo": "Treino, parte 4",
+      "titulo": "As duas últimas",
+      "elementos": [
+        {
+          "titulo": "O OKR deve ser vinculado à remuneração",
+          "texto": "errado, e é a pegadinha preferida: se virar dinheiro, todo mundo escreve meta fácil",
+          "marca": "Errado, e é a pegadinha preferida."
+        },
+        {
+          "titulo": "Estratégia nacional de tecnologia do Judiciário",
+          "texto": "ENTIC JUD, Resolução CNJ 370, de 2021",
+          "marca": "ENTIC JUD, Resolução CNJ trezentos e setenta, de dois mil e vinte e um."
+        }
+      ]
+    },
+    {
+      "tipo": "destaque",
+      "marca": "Na próxima caminhada, COBIT dois mil e dezenove",
+      "rotulo": "Próxima aula",
+      "titulo": "COBIT 2019, a pergunta dois do mapa",
+      "elementos": [
+        {
+          "titulo": "Quem decide o quê, e como provar que há controle",
+          "texto": "a norma mais extensa do bloco e a que a Vunesp mais cobra",
+          "marca": "quem decide o quê, e como se prova que existe controle"
+        },
+        {
+          "titulo": "É a única em que compensa decorar lista",
+          "texto": "porque a lista é literalmente a resposta",
+          "marca": "é a única em que compensa decorar lista"
+        }
+      ]
+    }
+  ]
+}

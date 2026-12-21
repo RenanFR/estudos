@@ -270,57 +270,157 @@
   ],
   "diagrama": "custodia.svg",
   "video": {
-    "url": "https://firebasestorage.googleapis.com/v0/b/agama-tec.appspot.com/o/estudos%2Ftrf3%2Faulas%2Faula02-custodia.mp4?alt=media&token=718444be-d071-4460-9425-2aa142bf072e",
-    "poster": "https://firebasestorage.googleapis.com/v0/b/agama-tec.appspot.com/o/estudos%2Ftrf3%2Faulas%2Faula02-custodia.jpg?alt=media&token=718444be-d071-4460-9425-2aa142bf072e",
+    "url": "https://firebasestorage.googleapis.com/v0/b/agama-tec.appspot.com/o/estudos%2Ftrf3%2Faulas%2Faula02-custodia.mp4?alt=media&token=af137adf-9519-4d45-95f4-e53f10a4b142",
+    "poster": "https://firebasestorage.googleapis.com/v0/b/agama-tec.appspot.com/o/estudos%2Ftrf3%2Faulas%2Faula02-custodia.jpg?alt=media&token=af137adf-9519-4d45-95f4-e53f10a4b142",
     "duracao": "14 min",
     "capitulos": [
       {
-        "titulo": "Portaria 162 e a cadeia de custódia",
+        "titulo": "Portaria 162 e os três protocolos",
         "t": 0
       },
       {
-        "titulo": "Oito anexos, e a contagem é questão pronta",
+        "titulo": "Três dias entre uma e outra",
+        "t": 5
+      },
+      {
+        "titulo": "Oito anexos, em três artigos",
         "t": 15
       },
       {
-        "titulo": "Cinco funções copiadas do NIST",
-        "t": 72
+        "titulo": "A única parte com velocidade",
+        "t": 52
       },
       {
-        "titulo": "Quatro fases, decoreba pura",
-        "t": 148
+        "titulo": "O protocolo de prevenção",
+        "t": 70
       },
       {
-        "titulo": "A equipe que recomenda e não manda",
-        "t": 155
+        "titulo": "O Estado funcionando quando funciona",
+        "t": 80
       },
       {
-        "titulo": "Quatro gatilhos, e qualquer um basta",
-        "t": 234
+        "titulo": "As cinco funções, em ordem cronológica",
+        "t": 114
       },
       {
-        "titulo": "Planejamento, execução e melhoria contínua",
-        "t": 271
+        "titulo": "Os que valem guardar",
+        "t": 131
       },
       {
-        "titulo": "Coleta, preservação e comunicação",
-        "t": 409
+        "titulo": "As quatro fases, em dois movimentos",
+        "t": 147
       },
       {
-        "titulo": "Sincronizar o relógio vem antes de tudo",
-        "t": 441
+        "titulo": "Os detalhes que caem",
+        "t": 154
       },
       {
-        "titulo": "O que registrar, e por quanto tempo",
-        "t": 483
+        "titulo": "Responsabilidade sem autoridade",
+        "t": 179
       },
       {
-        "titulo": "Coletar, preservar, lacrar",
-        "t": 522
+        "titulo": "Sete itens, no mínimo",
+        "t": 201
       },
       {
-        "titulo": "Os pontos que pagam",
-        "t": 620
+        "titulo": "Quando o incidente virou crise",
+        "t": 221
+      },
+      {
+        "titulo": "Quatro gatilhos, qualquer um basta",
+        "t": 233
+      },
+      {
+        "titulo": "Atenção da mídia é critério de crise",
+        "t": 253
+      },
+      {
+        "titulo": "Antes, durante e depois",
+        "t": 270
+      },
+      {
+        "titulo": "O que a norma manda fazer antes",
+        "t": 281
+      },
+      {
+        "titulo": "Sete áreas especialistas na mesa",
+        "t": 309
+      },
+      {
+        "titulo": "O requisito que está escrito na norma",
+        "t": 335
+      },
+      {
+        "titulo": "O que a planta baixa já decidiu",
+        "t": 368
+      },
+      {
+        "titulo": "Quem chefia e quando reúne",
+        "t": 387
+      },
+      {
+        "titulo": "Forense computacional em português de norma",
+        "t": 410
+      },
+      {
+        "titulo": "Coletar, preservar e comunicar",
+        "t": 424
+      },
+      {
+        "titulo": "O relógio vem antes de tudo",
+        "t": 442
+      },
+      {
+        "titulo": "Os três tipos de registro",
+        "t": 484
+      },
+      {
+        "titulo": "Guarda mínima dos registros",
+        "t": 512
+      },
+      {
+        "titulo": "O que a ETIR recolhe",
+        "t": 523
+      },
+      {
+        "titulo": "O hash do arquivo coletado",
+        "t": 555
+      },
+      {
+        "titulo": "Onde a sua profissão encosta na sala de audiência",
+        "t": 574
+      },
+      {
+        "titulo": "Voltar rápido contra preservar a prova",
+        "t": 606
+      },
+      {
+        "titulo": "A Resolução 396 em cinco linhas",
+        "t": 622
+      },
+      {
+        "titulo": "Comitês, centro nacional e a frase de ouro",
+        "t": 670
+      },
+      {
+        "titulo": "A portaria e os três protocolos",
+        "t": 721
+      },
+      {
+        "titulo": "A investigação forense",
+        "t": 764
+      },
+      {
+        "titulo": "Os dois artigos que mais pagam",
+        "t": 780
+      },
+      {
+        "titulo": "Você não está aprendendo segurança",
+        "t": 796
+      },
+      {
+        "titulo": "MoReq Jus, a Resolução 522",
+        "t": 823
       }
     ]
   }

@@ -275,8 +275,8 @@
     }
   ],
   "video": {
-    "url": "https://firebasestorage.googleapis.com/v0/b/agama-tec.appspot.com/o/estudos%2Ftrf3%2Faulas%2Faula12-requisitos.mp4?alt=media&token=ddce4d01-585e-4b2c-a940-d66bcc807be0",
-    "poster": "https://firebasestorage.googleapis.com/v0/b/agama-tec.appspot.com/o/estudos%2Ftrf3%2Faulas%2Faula12-requisitos.jpg?alt=media&token=ddce4d01-585e-4b2c-a940-d66bcc807be0",
+    "url": "https://firebasestorage.googleapis.com/v0/b/agama-tec.appspot.com/o/estudos%2Ftrf3%2Faulas%2Faula12-requisitos.mp4?alt=media&token=eb42b45e-45eb-4645-b4d0-b9afa9810947",
+    "poster": "https://firebasestorage.googleapis.com/v0/b/agama-tec.appspot.com/o/estudos%2Ftrf3%2Faulas%2Faula12-requisitos.jpg?alt=media&token=eb42b45e-45eb-4645-b4d0-b9afa9810947",
     "duracao": "20 min",
     "capitulos": [
       {
@@ -284,56 +284,156 @@
         "t": 0
       },
       {
-        "titulo": "Funcional, não funcional e de domínio",
+        "titulo": "Daqui para frente o trabalho é decorar nome e número",
+        "t": 7
+      },
+      {
+        "titulo": "As classificações que mais caem",
         "t": 28
       },
       {
+        "titulo": "Cinco atividades, e uma passa por cima das outras",
+        "t": 87
+      },
+      {
         "titulo": "Verificação e validação",
-        "t": 102
+        "t": 104
       },
       {
-        "titulo": "Elicitação, rastreabilidade e os dois problemas",
-        "t": 140
+        "titulo": "As técnicas que a banca pede de cor",
+        "t": 141
       },
       {
-        "titulo": "Do OMG, e o nome mudou",
-        "t": 335
+        "titulo": "Oito características, e uma delas decide tudo",
+        "t": 161
       },
       {
-        "titulo": "Eventos, atividades e gateways",
-        "t": 399
+        "titulo": "Para frente, para trás e a matriz",
+        "t": 189
       },
       {
-        "titulo": "Cinco, e a pegadinha favorita",
-        "t": 502
+        "titulo": "Scope creep e gold plating",
+        "t": 218
       },
       {
-        "titulo": "A pergunta número um de BPMN",
-        "t": 576
+        "titulo": "Como o requisito chega no serviço público",
+        "t": 245
       },
       {
-        "titulo": "Catorze diagramas, sete e sete",
+        "titulo": "Na empresa se negocia, na norma se cumpre",
+        "t": 273
+      },
+      {
+        "titulo": "O ciclo que vira retrabalho",
+        "t": 293
+      },
+      {
+        "titulo": "De onde vem o retrabalho em sistema público",
+        "t": 321
+      },
+      {
+        "titulo": "A sigla mudou de significado em 2011",
+        "t": 338
+      },
+      {
+        "titulo": "As cinco categorias de elemento",
+        "t": 390
+      },
+      {
+        "titulo": "Três posições, e a espessura da linha cai",
+        "t": 406
+      },
+      {
+        "titulo": "Dez tipos, e duas formas de se comportar",
+        "t": 425
+      },
+      {
+        "titulo": "Tarefa, subprocesso e os tipos de tarefa",
+        "t": 453
+      },
+      {
+        "titulo": "Tem sistema envolvido ou não tem?",
+        "t": 484
+      },
+      {
+        "titulo": "Os gateways que você reconhece de olho",
+        "t": 497
+      },
+      {
+        "titulo": "Paralelo não avalia condição nenhuma",
+        "t": 538
+      },
+      {
+        "titulo": "Três linhas, três desenhos diferentes",
+        "t": 552
+      },
+      {
+        "titulo": "Entre pools, só mensagem",
+        "t": 584
+      },
+      {
+        "titulo": "Ninguém manda na casa do outro",
+        "t": 597
+      },
+      {
+        "titulo": "Artefatos, dados e os tipos de diagrama",
+        "t": 644
+      },
+      {
+        "titulo": "Catorze diagramas, e a aritmética que cai",
         "t": 699
       },
       {
-        "titulo": "Inclusão e extensão",
+        "titulo": "A anatomia do diagrama",
+        "t": 750
+      },
+      {
+        "titulo": "Ator não é sinônimo de gente",
+        "t": 765
+      },
+      {
+        "titulo": "Inclusão é obrigatória, extensão é opcional",
         "t": 776
       },
       {
-        "titulo": "Preenchido é forte",
-        "t": 869
+        "titulo": "Para onde aponta a seta, afinal?",
+        "t": 817
+      },
+      {
+        "titulo": "Visibilidade e os seis relacionamentos",
+        "t": 857
+      },
+      {
+        "titulo": "O roteiro, os dias e o Coliseu",
+        "t": 915
       },
       {
         "titulo": "O tempo corre de cima para baixo",
-        "t": 953
+        "t": 954
       },
       {
-        "titulo": "Decisão contra bifurcação",
+        "titulo": "Cinco operadores no canto da caixa",
+        "t": 998
+      },
+      {
+        "titulo": "Os nós, e a mesma pegadinha do BPMN",
+        "t": 1020
+      },
+      {
+        "titulo": "Losango escolhe, barra paraleliza",
         "t": 1049
       },
       {
-        "titulo": "Os pontos que pagam",
-        "t": 1101
+        "titulo": "O que levar: requisitos e BPMN",
+        "t": 1103
+      },
+      {
+        "titulo": "O que levar: UML na prova",
+        "t": 1166
+      },
+      {
+        "titulo": "Arquitetura: SOLID, Clean, microsserviços, REST e nuvem",
+        "t": 1207
       }
     ]
   }

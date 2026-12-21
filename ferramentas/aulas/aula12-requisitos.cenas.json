@@ -1,0 +1,1029 @@
+{
+  "nome": "aula12-requisitos",
+  "cabecalho": "Aula 12, requisitos, BPMN e UML",
+  "roteiro": "/Users/renanrodrigues/Documents/Carreira/Estudo-TRF3/aulas/Aula12_roteiro.txt",
+  "audio": "/Users/renanrodrigues/Documents/Carreira/Estudo-TRF3/aulas/Aula12_Requisitos_BPMN_e_UML.mp3",
+  "saida": "/Users/renanrodrigues/Documents/Carreira/Estudo-TRF3/aulas/Aula12_Requisitos.mp4",
+  "cenas": [
+    {
+      "tipo": "capa",
+      "titulo": "Requisitos, BPMN e UML",
+      "nota": "Conhecimentos específicos, peso 2. Vinte minutos."
+    },
+    {
+      "tipo": "fala",
+      "desenho": "pessoa_cansada",
+      "marca": "A partir desta aula a natureza do estudo muda.",
+      "rotulo": "A virada da aula",
+      "titulo": "Daqui para frente o trabalho é decorar nome e número",
+      "elementos": [
+        {
+          "titulo": "É a parte chata, mas é a parte barata",
+          "marca": "É a parte chata, mas é a parte barata."
+        }
+      ]
+    },
+    {
+      "tipo": "cartoes",
+      "colunas": 2,
+      "marca": "Comece pela classificação, que é o que mais cai.",
+      "rotulo": "Engenharia de requisitos",
+      "titulo": "As classificações que mais caem",
+      "elementos": [
+        {
+          "titulo": "Funcional é o que o sistema faz",
+          "texto": "cadastrar, consultar, emitir, distribuir",
+          "marca": "Requisito funcional é o que o sistema faz."
+        },
+        {
+          "titulo": "Não funcional é como ele faz",
+          "texto": "desempenho, segurança, disponibilidade, usabilidade, portabilidade",
+          "marca": "Requisito não funcional é como o sistema faz"
+        },
+        {
+          "titulo": "De domínio vem da área, não do usuário",
+          "texto": "num tribunal é o prazo processual, que ninguém pediu e veio da lei",
+          "marca": "vinda do Sommerville: requisito de domínio"
+        },
+        {
+          "titulo": "De usuário e de sistema, o mesmo pedido em dois níveis",
+          "texto": "um em linguagem natural para o cliente ler, outro detalhado para o dev",
+          "marca": "requisito de usuário é escrito em linguagem natural"
+        }
+      ]
+    },
+    {
+      "tipo": "lista",
+      "marca": "As atividades da engenharia de requisitos, em ordem.",
+      "rotulo": "O processo",
+      "titulo": "Cinco atividades, e uma passa por cima das outras",
+      "elementos": [
+        {
+          "rotulo": "1",
+          "titulo": "Elicitação, também chamada levantamento",
+          "marca": "Elicitação, também chamada levantamento."
+        },
+        {
+          "rotulo": "2 e 3",
+          "titulo": "Análise e negociação, depois especificação e documentação",
+          "marca": "Análise e negociação."
+        },
+        {
+          "rotulo": "4 e 5",
+          "titulo": "Validação, e a gerência de requisitos por cima de tudo",
+          "texto": "a gerência é transversal e cuida de mudança e de rastreabilidade",
+          "marca": "Validação. E gerência de requisitos, que é transversal"
+        }
+      ]
+    },
+    {
+      "tipo": "lista",
+      "marca": "Agora o par de ouro, que cai em qualquer prova de qualquer banca",
+      "rotulo": "V e V",
+      "titulo": "Verificação e validação",
+      "elementos": [
+        {
+          "titulo": "Estamos construindo o produto corretamente?",
+          "texto": "verificação, e compara com o documento",
+          "marca": "Verificação pergunta se estamos construindo o produto corretamente.",
+          "rotulo": "Verif"
+        },
+        {
+          "titulo": "Estamos construindo o produto correto?",
+          "texto": "validação, e compara com a necessidade real",
+          "marca": "Validação pergunta se estamos construindo o produto correto.",
+          "rotulo": "Valid"
+        },
+        {
+          "titulo": "Dá para passar numa e falhar na outra",
+          "texto": "o sistema faz exatamente o que foi especificado, e aquilo era inútil",
+          "marca": "e isso é o pior resultado possível",
+          "rotulo": "A pegadinha"
+        }
+      ]
+    },
+    {
+      "tipo": "lista",
+      "marca": "Técnicas de elicitação, decore a lista porque é pedida",
+      "rotulo": "Elicitação",
+      "titulo": "As técnicas que a banca pede de cor",
+      "elementos": [
+        {
+          "titulo": "Entrevista e questionário",
+          "marca": "entrevista, estruturada ou não estruturada",
+          "rotulo": "Fala",
+          "texto": "entrevista e questionário com quem usa o sistema"
+        },
+        {
+          "titulo": "Workshop, o tal do JAD",
+          "marca": "Joint Application Design; brainstorming",
+          "rotulo": "Grupo",
+          "texto": "workshop conjunto, o JAD, com todos na mesma sala"
+        },
+        {
+          "titulo": "Brainstorming e observação",
+          "marca": "observação, que quando é aprofundada se chama etnografia",
+          "rotulo": "Ideia",
+          "texto": "brainstorming para gerar ideia, observação para ver o trabalho real"
+        },
+        {
+          "titulo": "Etnografia e documentos",
+          "marca": "análise de documentos; prototipação",
+          "rotulo": "Campo",
+          "texto": "etnografia no ambiente e análise dos documentos que já existem"
+        },
+        {
+          "titulo": "Protótipo, cenário, caso de uso",
+          "marca": "casos de uso; e histórias de usuário.",
+          "rotulo": "Modelo",
+          "texto": "protótipo, cenário e caso de uso para o usuário reagir a algo concreto"
+        }
+      ]
+    },
+    {
+      "tipo": "lista",
+      "marca": "Características de um bom requisito, que também cai em lista",
+      "rotulo": "Bom requisito",
+      "titulo": "Oito características, e uma delas decide tudo",
+      "elementos": [
+        {
+          "rotulo": "8",
+          "titulo": "Completo, consistente, não ambíguo, verificável, rastreável",
+          "texto": "e ainda necessário, viável e priorizado",
+          "marca": "completo, consistente, não ambíguo, verificável"
+        },
+        {
+          "rotulo": "1ª",
+          "titulo": "Verificável é a mais importante de todas",
+          "texto": "requisito que não se pode testar não se pode cobrar na entrega",
+          "marca": "A mais importante de todas é verificável"
+        },
+        {
+          "rotulo": "Sim",
+          "titulo": "Rápido é desejo, dois segundos no percentil 95 é requisito",
+          "texto": "o que não dá para medir não dá para cobrar de fornecedor nenhum",
+          "marca": "Se diz que a consulta deve responder em menos de dois segundos"
+        }
+      ]
+    },
+    {
+      "tipo": "fluxo",
+      "marca": "Rastreabilidade, que a banca cobra com os dois sentidos",
+      "rotulo": "Rastreabilidade",
+      "titulo": "Para frente, para trás e a matriz",
+      "elementos": [
+        {
+          "titulo": "Para frente, até o teste",
+          "texto": "liga o requisito ao que foi construído e testado",
+          "marca": "rastreabilidade para frente liga o requisito ao que foi construído"
+        },
+        {
+          "titulo": "Para trás, até a origem",
+          "texto": "necessidade, lei ou parte interessada",
+          "marca": "rastreabilidade para trás liga o requisito à sua origem"
+        },
+        {
+          "titulo": "A matriz de rastreabilidade",
+          "texto": "na Resolução 522 virou obrigação jurídica",
+          "marca": "E o instrumento é a matriz de rastreabilidade."
+        }
+      ]
+    },
+    {
+      "tipo": "vinheta",
+      "marca": "Dois problemas clássicos com nome em inglês",
+      "rotulo": "Os dois vícios",
+      "titulo": "Scope creep e gold plating",
+      "legenda": "Um cresce de pedido em pedido, o outro nasce de boa vontade",
+      "elementos": [
+        {
+          "desenho": "elefante",
+          "titulo": "Scope creep",
+          "texto": "o escopo dobra pedido a pedido, sem nenhuma decisão formal",
+          "marca": "Scope creep é o crescimento descontrolado do escopo"
+        },
+        {
+          "desenho": "coroa",
+          "titulo": "Gold plating",
+          "texto": "o dev entrega o que ninguém pediu porque achou legal",
+          "marca": "gold plating é o desenvolvedor acrescentando funcionalidade"
+        },
+        {
+          "desenho": "balanca",
+          "titulo": "A diferença é de autoria",
+          "texto": "scope creep vem do cliente, gold plating vem da equipe",
+          "marca": "Decore os dois e decore a diferença de autoria"
+        }
+      ]
+    },
+    {
+      "tipo": "meme",
+      "formato": "recusa_aceita",
+      "marca": "E uma observação sobre requisitos no seu futuro emprego",
+      "rotulo": "Requisito no tribunal",
+      "titulo": "Como o requisito chega no serviço público",
+      "elementos": [
+        {
+          "reacao": "recusa",
+          "titulo": "Entrevistar o usuário para descobrir o requisito",
+          "texto": "num tribunal, uma parte grande dos requisitos não é elicitada, ela já chega pronta",
+          "marca": "Num tribunal, uma parte grande dos requisitos não é elicitada."
+        },
+        {
+          "reacao": "aceita",
+          "titulo": "Ler a resolução que já decidiu tudo",
+          "texto": "redigida por quem não usa o sistema, não é técnico e não vai sentir a implementação",
+          "marca": "O requisito chega em forma de resolução, portaria ou lei"
+        }
+      ]
+    },
+    {
+      "tipo": "contraste",
+      "marca": "Isso tem uma consequência que ninguém te conta",
+      "rotulo": "Negociação",
+      "titulo": "Na empresa se negocia, na norma se cumpre",
+      "elementos": [
+        {
+          "rotulo": "Empresa",
+          "titulo": "Requisito inviável vira conversa com o cliente",
+          "texto": "se é caro, inviável ou contraditório, você leva o problema e negocia o escopo",
+          "marca": "Na Globant, se o requisito é inviável, caro ou contraditório"
+        },
+        {
+          "rotulo": "Resolução",
+          "titulo": "Diante de uma resolução não existe negociação",
+          "texto": "existe cumprimento, porque a norma não aceita contraproposta técnica",
+          "marca": "Diante de uma resolução, não existe negociação, existe cumprimento."
+        }
+      ]
+    },
+    {
+      "tipo": "fluxo",
+      "marca": "E existe um segundo problema, que é o da validação.",
+      "rotulo": "Validação",
+      "titulo": "O ciclo que vira retrabalho",
+      "elementos": [
+        {
+          "titulo": "A norma define",
+          "texto": "o magistrado validaria, mas é caro de agendar",
+          "marca": "Quem poderia validar o requisito de verdade é o magistrado"
+        },
+        {
+          "titulo": "A TI implementa",
+          "texto": "sem nunca ter falado com quem vai usar",
+          "marca": "a norma define, a TI implementa"
+        },
+        {
+          "titulo": "O usuário acha o erro",
+          "texto": "validação em produção, sem o validador",
+          "marca": "É validação em produção por falta de acesso ao validador."
+        }
+      ]
+    },
+    {
+      "tipo": "fala",
+      "desenho": "pessoa_suando",
+      "marca": "Guarde esse diagnóstico, porque ele é a origem concreta",
+      "rotulo": "O diagnóstico",
+      "titulo": "De onde vem o retrabalho em sistema público",
+      "elementos": [
+        {
+          "titulo": "A elicitação normativa substitui a elicitação com o usuário",
+          "marca": "a elicitação normativa substitui a elicitação com o usuário"
+        },
+        {
+          "titulo": "E a conta aparece como retrabalho depois da implantação",
+          "marca": "o custo disso aparece como retrabalho após a implantação"
+        }
+      ]
+    },
+    {
+      "tipo": "fluxo",
+      "marca": "Comece pelo nome, porque é pegadinha.",
+      "rotulo": "BPMN, do OMG",
+      "titulo": "A sigla mudou de significado em 2011",
+      "elementos": [
+        {
+          "titulo": "Versão 1, só notação",
+          "texto": "Business Process Modeling Notation",
+          "marca": "a sigla significava Business Process Modeling Notation"
+        },
+        {
+          "titulo": "Versão 2, modelo e notação",
+          "texto": "Business Process Model and Notation",
+          "marca": "o nome mudou para Business Process Model and Notation"
+        },
+        {
+          "titulo": "Veio metamodelo, XML e execução",
+          "texto": "metamodelo, XML de intercâmbio e execução",
+          "marca": "três coisas: um metamodelo formal"
+        },
+        {
+          "titulo": "Virou desenho que roda",
+          "texto": "antes da versão dois, BPMN era desenho, e parava aí",
+          "marca": "antes da versão dois, BPMN era desenho"
+        }
+      ]
+    },
+    {
+      "tipo": "lista",
+      "marca": "Agora os elementos. São cinco categorias, decore as cinco.",
+      "rotulo": "Elementos do BPMN",
+      "titulo": "As cinco categorias de elemento",
+      "elementos": [
+        {
+          "titulo": "Objetos de fluxo",
+          "marca": "Objetos de fluxo. Objetos de conexão.",
+          "rotulo": "Fluxo",
+          "texto": "evento, atividade e gateway, que é o que move o processo"
+        },
+        {
+          "titulo": "Objetos de conexão",
+          "marca": "Raias, em inglês swimlanes.",
+          "rotulo": "Conexão",
+          "texto": "fluxo de sequência, fluxo de mensagem e associação"
+        },
+        {
+          "titulo": "Raias, ou swimlanes",
+          "marca": "Artefatos. E dados.",
+          "rotulo": "Raias",
+          "texto": "pool é o participante, lane é o papel dentro dele"
+        },
+        {
+          "titulo": "Artefatos e dados",
+          "marca": "Os objetos de fluxo são três",
+          "rotulo": "Artefato",
+          "texto": "objeto de dados, grupo e anotação, que não mudam o fluxo"
+        }
+      ]
+    },
+    {
+      "tipo": "placa",
+      "marca": "Eventos. Desenhados como círculo.",
+      "rotulo": "Eventos",
+      "titulo": "Três posições, e a espessura da linha cai",
+      "elementos": [
+        {
+          "titulo": "Início, intermediário e fim",
+          "texto": "são as três posições, e a prova pergunta pelo desenho delas",
+          "marca": "Três posições: evento de início"
+        },
+        {
+          "titulo": "Início tem linha simples e fina",
+          "texto": "nada de linha dupla aqui",
+          "marca": "o evento de início tem linha simples e fina"
+        },
+        {
+          "titulo": "Intermediário tem linha dupla",
+          "texto": "decore esse par, e o de fim tem linha simples e grossa",
+          "marca": "o intermediário tem linha dupla"
+        }
+      ]
+    },
+    {
+      "tipo": "lista",
+      "marca": "Os eventos têm tipos, marcados por um ícone dentro do círculo",
+      "rotulo": "Tipos e comportamento",
+      "titulo": "Dez tipos, e duas formas de se comportar",
+      "elementos": [
+        {
+          "titulo": "Mensagem e temporizador",
+          "marca": "Os que valem saber: mensagem, temporizador",
+          "rotulo": "Comuns",
+          "texto": "os dois mais cobrados, e o temporizador é o do relógio"
+        },
+        {
+          "titulo": "Erro, sinal, condicional",
+          "marca": "erro, sinal, condicional",
+          "rotulo": "Técnicos",
+          "texto": "erro, sinal e condicional, que reagem a algo que aconteceu"
+        },
+        {
+          "titulo": "Escalonamento e compensação",
+          "marca": "escalonamento, compensação",
+          "rotulo": "Processo",
+          "texto": "escalonamento e compensação, que desfazem ou escalam"
+        },
+        {
+          "titulo": "Cancelamento, link, terminação",
+          "marca": "cancelamento, link e terminação",
+          "rotulo": "Fim",
+          "texto": "cancelamento, link e terminação, que encerram o caminho"
+        },
+        {
+          "titulo": "Captura e lançamento",
+          "marca": "evento de captura, em inglês catching",
+          "rotulo": "Forma",
+          "texto": "captura espera o acontecimento, lançamento provoca ele"
+        }
+      ]
+    },
+    {
+      "tipo": "cartoes",
+      "colunas": 2,
+      "marca": "Atividades. Desenhadas como retângulo de cantos arredondados.",
+      "rotulo": "Atividades",
+      "titulo": "Tarefa, subprocesso e os tipos de tarefa",
+      "elementos": [
+        {
+          "titulo": "Tarefa é atômica",
+          "texto": "não decompõe mais do que isso",
+          "marca": "tarefa, que é atômica"
+        },
+        {
+          "titulo": "Subprocesso é decomponível",
+          "texto": "aparece colapsado ou expandido",
+          "marca": "subprocesso, que é decomponível"
+        },
+        {
+          "titulo": "De serviço, de envio e de recebimento",
+          "texto": "uma chama sistema sozinha, uma manda mensagem e a outra fica esperando",
+          "marca": "tarefa de serviço, que é chamada automática de sistema"
+        },
+        {
+          "titulo": "De usuário, manual, de regra e de script",
+          "texto": "com sistema, sem sistema, consultando regra e rodando código",
+          "marca": "tarefa de usuário, que é executada por pessoa com apoio de sistema"
+        }
+      ]
+    },
+    {
+      "tipo": "meme",
+      "formato": "dois_botoes",
+      "marca": "Guarde a distinção entre tarefa de usuário e tarefa manual",
+      "rotulo": "A pegadinha da tarefa",
+      "titulo": "Tem sistema envolvido ou não tem?",
+      "elementos": [
+        {
+          "desenho": "celular",
+          "titulo": "Tarefa de usuário",
+          "texto": "pessoa executando com apoio de sistema, como preencher um formulário no PJe",
+          "marca": "tarefa de usuário tem sistema envolvido, tarefa manual não tem"
+        },
+        {
+          "desenho": "carimbo",
+          "titulo": "Tarefa manual",
+          "texto": "pessoa executando sem sistema nenhum, como carimbar um papel",
+          "marca": "Preencher um formulário no PJe é tarefa de usuário."
+        },
+        {
+          "titulo": "Carimbou papel é manual, digitou no PJe é de usuário",
+          "marca": "Carimbar um papel é tarefa manual."
+        }
+      ]
+    },
+    {
+      "tipo": "lista",
+      "marca": "Gateways. Desenhados como losango, e são o controle de fluxo.",
+      "rotulo": "Gateways",
+      "titulo": "Os gateways que você reconhece de olho",
+      "elementos": [
+        {
+          "rotulo": "XOR",
+          "titulo": "Exclusivo escolhe exatamente um caminho",
+          "texto": "tem um X dentro ou vem vazio, e decide por condição",
+          "marca": "Gateway exclusivo, que é o XOR"
+        },
+        {
+          "rotulo": "OR",
+          "titulo": "Inclusivo segue um ou mais caminhos",
+          "texto": "tem um círculo dentro, e vai por todas as condições verdadeiras",
+          "marca": "Gateway inclusivo, que é o OR"
+        },
+        {
+          "rotulo": "AND",
+          "titulo": "Paralelo segue todos, sem avaliar condição",
+          "texto": "tem um sinal de mais dentro",
+          "marca": "Gateway paralelo, que é o AND"
+        },
+        {
+          "rotulo": "Evento",
+          "titulo": "Baseado em evento, e o complexo para o que sobra",
+          "texto": "um decide por qual evento chega primeiro, o outro é sincronização esquisita",
+          "marca": "Gateway baseado em evento: a decisão depende de qual evento ocorrer primeiro"
+        }
+      ]
+    },
+    {
+      "tipo": "placa",
+      "marca": "A pegadinha favorita das bancas: o gateway paralelo não avalia condição.",
+      "rotulo": "Pegadinha de gateway",
+      "titulo": "Paralelo não avalia condição nenhuma",
+      "elementos": [
+        {
+          "titulo": "Paralelo com condição na saída é questão errada",
+          "texto": "se a questão falar disso, marque errada sem pensar duas vezes",
+          "marca": "Se a questão falar de gateway paralelo com condições nas saídas, está errada."
+        },
+        {
+          "titulo": "Exclusivo um, inclusivo um ou mais, paralelo todos",
+          "texto": "o paralelo não escolhe nada, ele segue tudo",
+          "marca": "Exclusivo escolhe um, inclusivo escolhe um ou mais"
+        }
+      ]
+    },
+    {
+      "tipo": "lista",
+      "marca": "Objetos de conexão, três.",
+      "rotulo": "Conexões",
+      "titulo": "Três linhas, três desenhos diferentes",
+      "elementos": [
+        {
+          "rotulo": "Sequência",
+          "titulo": "Linha cheia com seta cheia",
+          "texto": "liga objetos de fluxo na ordem de execução",
+          "marca": "Fluxo de sequência, linha cheia com seta cheia"
+        },
+        {
+          "rotulo": "Mensagem",
+          "titulo": "Linha tracejada com círculo na origem e seta vazada",
+          "texto": "representa comunicação entre participantes",
+          "marca": "Fluxo de mensagem, linha tracejada com círculo na origem"
+        },
+        {
+          "rotulo": "Associação",
+          "titulo": "Linha pontilhada, que liga artefato a elemento",
+          "texto": "é a terceira, e a que ninguém lembra",
+          "marca": "E associação, linha pontilhada"
+        }
+      ]
+    },
+    {
+      "tipo": "destaque",
+      "marca": "A regra: fluxo de sequência não pode cruzar a fronteira de um pool.",
+      "rotulo": "A regra de ouro",
+      "titulo": "Entre pools, só mensagem",
+      "elementos": [
+        {
+          "titulo": "__Fluxo de sequência__ não cruza pool",
+          "texto": "entre pools a conversa é só por fluxo de mensagem",
+          "marca": "Comunicação entre pools acontece exclusivamente por fluxo de mensagem."
+        }
+      ]
+    },
+    {
+      "tipo": "vinheta",
+      "marca": "E entenda por que ela existe, que aí nunca esquece",
+      "rotulo": "Por que a regra existe",
+      "titulo": "Ninguém manda na casa do outro",
+      "legenda": "O tribunal não executa atividade dentro do advogado, ele intima e espera",
+      "elementos": [
+        {
+          "desenho": "chefe",
+          "titulo": "Pool é participante autônomo",
+          "texto": "manda no próprio processo, e só nele",
+          "marca": "o pool representa um participante autônomo"
+        },
+        {
+          "desenho": "megafone",
+          "titulo": "Então você manda e espera",
+          "texto": "fluxo de sequência é controle direto, e você não tem",
+          "marca": "você manda uma mensagem e espera"
+        },
+        {
+          "desenho": "tribunal",
+          "titulo": "Tribunal e advogado, dois pools",
+          "texto": "o tribunal intima, que é mensagem, e aguarda",
+          "marca": "num processo que envolve o tribunal e o advogado"
+        },
+        {
+          "desenho": "rede",
+          "titulo": "Lane é casa própria",
+          "texto": "secretaria, gabinete e distribuição, e o fluxo circula à vontade",
+          "marca": "as lanes podem ser secretaria, gabinete e distribuição"
+        }
+      ]
+    },
+    {
+      "tipo": "lista",
+      "marca": "Artefatos, dois: grupo",
+      "rotulo": "O resto do BPMN",
+      "titulo": "Artefatos, dados e os tipos de diagrama",
+      "elementos": [
+        {
+          "titulo": "Grupo e anotação de texto",
+          "texto": "retângulo tracejado e comentário, e nenhum dos dois mexe no fluxo",
+          "marca": "um retângulo tracejado puramente visual e não afeta o fluxo",
+          "rotulo": "Visual"
+        },
+        {
+          "titulo": "Dados",
+          "texto": "objeto, entrada, saída e depósito de dados",
+          "marca": "E dados, com objeto de dados",
+          "rotulo": "Dados"
+        },
+        {
+          "rotulo": "1",
+          "titulo": "Processo: privado e interno, ou público e abstrato",
+          "marca": "Diagrama de processo, que pode ser privado ou interno"
+        },
+        {
+          "rotulo": "2",
+          "titulo": "Colaboração: dois ou mais participantes trocando mensagem",
+          "marca": "Diagrama de colaboração, que mostra dois ou mais participantes"
+        },
+        {
+          "rotulo": "3 e 4",
+          "titulo": "Coreografia é só a sequência de trocas de mensagem",
+          "texto": "não mostra atividade interna, e a conversação é a visão mais agregada",
+          "marca": "Diagrama de coreografia, que foca na sequência de trocas"
+        }
+      ]
+    },
+    {
+      "tipo": "cartoes",
+      "colunas": 2,
+      "marca": "UML é Unified Modeling Language, também do OMG.",
+      "rotulo": "UML 2",
+      "titulo": "Catorze diagramas, e a aritmética que cai",
+      "elementos": [
+        {
+          "titulo": "Sete estruturais",
+          "texto": "classes, objetos, componentes, estrutura composta, pacotes, implantação, perfil",
+          "marca": "Os sete estruturais: classes, objetos, componentes"
+        },
+        {
+          "titulo": "Sete comportamentais",
+          "texto": "casos de uso, atividades, máquina de estados e quatro de interação",
+          "marca": "Os sete comportamentais: casos de uso, atividades"
+        },
+        {
+          "titulo": "Quatro são de interação",
+          "texto": "sequência, comunicação, visão geral da interação e tempo",
+          "marca": "e quatro de interação, que são sequência, comunicação"
+        },
+        {
+          "titulo": "Estrutural é o que o sistema é",
+          "texto": "e comportamental é o que o sistema faz",
+          "marca": "estrutural mostra o que o sistema é"
+        }
+      ]
+    },
+    {
+      "tipo": "rotulado",
+      "desenho": "tribunal",
+      "marca": "Casos de uso. Mostra a interação entre atores e funcionalidades",
+      "rotulo": "Casos de uso",
+      "titulo": "A anatomia do diagrama",
+      "elementos": [
+        {
+          "titulo": "Ator",
+          "texto": "boneco de palito, e não precisa ser gente",
+          "marca": "ator, desenhado como boneco de palito"
+        },
+        {
+          "titulo": "Caso de uso e fronteira",
+          "texto": "elipse com a funcionalidade dentro, e retângulo em volta",
+          "marca": "caso de uso, desenhado como elipse"
+        }
+      ]
+    },
+    {
+      "tipo": "placa",
+      "marca": "Primeira pegadinha: ator não é necessariamente pessoa.",
+      "rotulo": "Pegadinha de ator",
+      "titulo": "Ator não é sinônimo de gente",
+      "elementos": [
+        {
+          "titulo": "Outro sistema é ator, e temporizador também",
+          "texto": "uma integração agendada é ator do seu caso de uso",
+          "marca": "Outro sistema é ator. Um temporizador é ator."
+        },
+        {
+          "titulo": "Ator representa sempre um usuário humano está errada",
+          "texto": "quando a banca escreve sempre, desconfie na hora",
+          "marca": "Se a questão disser que ator representa sempre um usuário humano, está errada."
+        }
+      ]
+    },
+    {
+      "tipo": "contraste",
+      "marca": "e essa é a questão mais frequente de UML em concurso",
+      "rotulo": "Include e extend",
+      "titulo": "Inclusão é obrigatória, extensão é opcional",
+      "elementos": [
+        {
+          "rotulo": "Include",
+          "titulo": "O base sempre executa o incluído",
+          "texto": "serve para fatorar comportamento comum, e realizar pagamento inclui validar cartão sempre",
+          "marca": "Inclusão, em inglês include, é obrigatória."
+        },
+        {
+          "rotulo": "Extend",
+          "titulo": "O base funciona sem o estendido",
+          "texto": "aplicar cupom estende realizar pagamento, porque às vezes tem cupom e às vezes não",
+          "marca": "Extensão, em inglês extend, é opcional e condicional."
+        }
+      ]
+    },
+    {
+      "tipo": "meme",
+      "formato": "dois_botoes",
+      "marca": "Decore pela lógica da dependência.",
+      "rotulo": "A direção da seta",
+      "titulo": "Para onde aponta a seta, afinal?",
+      "elementos": [
+        {
+          "desenho": "corrente",
+          "titulo": "Inclusão aponta para quem ele depende",
+          "texto": "o base depende do incluído para funcionar, então a seta vai do base para o incluído",
+          "marca": "Na inclusão, o base depende do incluído para funcionar"
+        },
+        {
+          "desenho": "ponte",
+          "titulo": "Extensão aponta do extensor para o base",
+          "texto": "o estendido depende do base para ter onde se encaixar, e a direção é a inversa",
+          "marca": "então a seta aponta do extensor para o base"
+        },
+        {
+          "titulo": "Inclusão aponta para dentro, extensão aponta para o base",
+          "marca": "Inclusão é obrigatória e aponta para dentro"
+        }
+      ]
+    },
+    {
+      "tipo": "lista",
+      "marca": "Classes. Mostra as classes, os atributos, as operações",
+      "rotulo": "Classes",
+      "titulo": "Visibilidade e os seis relacionamentos",
+      "elementos": [
+        {
+          "rotulo": "+ -",
+          "titulo": "Mais é público, menos é privado, cerquilha protegido, til pacote",
+          "texto": "é símbolo, e símbolo cai",
+          "marca": "cerquilha é protegido, e til é pacote."
+        },
+        {
+          "rotulo": "1",
+          "titulo": "Associação é linha simples",
+          "texto": "relação estrutural, com multiplicidade nas pontas",
+          "marca": "Associação: linha simples."
+        },
+        {
+          "rotulo": "2",
+          "titulo": "Agregação é losango vazado, do lado do todo",
+          "texto": "todo-parte fraca: a parte vive sem o todo e pode ser compartilhada",
+          "marca": "Agregação: losango vazado, no lado do todo."
+        },
+        {
+          "rotulo": "3",
+          "titulo": "Composição é losango preenchido, do lado do todo",
+          "texto": "todo-parte forte: a parte não existe sem o todo",
+          "marca": "Composição: losango preenchido, no lado do todo."
+        },
+        {
+          "rotulo": "4, 5 e 6",
+          "titulo": "Generalização triângulo vazado, realização tracejada com triângulo",
+          "texto": "a primeira é herança, a segunda implementa interface, e a dependência é tracejada com seta",
+          "marca": "Generalização: linha cheia com triângulo vazado"
+        }
+      ]
+    },
+    {
+      "tipo": "vinheta",
+      "marca": "A distinção agregação versus composição é a mais perguntada",
+      "rotulo": "Composição e agregação",
+      "titulo": "O roteiro, os dias e o Coliseu",
+      "legenda": "Composição leva a parte junto, agregação deixa o Coliseu de pé",
+      "elementos": [
+        {
+          "desenho": "casa_de_cartas",
+          "titulo": "Composição: roteiro e dias",
+          "texto": "apaga o roteiro e os dias somem, porque dia não vive sozinho",
+          "marca": "Um roteiro e os dias dele são composição"
+        },
+        {
+          "desenho": "mapa",
+          "titulo": "Agregação: roteiro e atrações",
+          "texto": "apaga o roteiro e o Coliseu continua lá, em outros roteiros",
+          "marca": "Um roteiro e as atrações são agregação"
+        },
+        {
+          "desenho": "selo",
+          "titulo": "Preenchido é forte",
+          "texto": "losango preenchido é composição, e é a relação forte",
+          "marca": "E a regra do símbolo, que é a que salva na hora da prova"
+        }
+      ]
+    },
+    {
+      "tipo": "lista",
+      "marca": "Sequência. Mostra a interação entre objetos ao longo do tempo",
+      "rotulo": "Sequência",
+      "titulo": "O tempo corre de cima para baixo",
+      "elementos": [
+        {
+          "rotulo": "Tempo",
+          "titulo": "De cima para baixo, e é isso que define o diagrama",
+          "marca": "O tempo corre de cima para baixo, e isso é o que o define."
+        },
+        {
+          "rotulo": "Linha",
+          "titulo": "Linha de vida é a vertical tracejada abaixo do objeto",
+          "texto": "e a barra de ativação é o retângulo em cima dela, o objeto executando",
+          "marca": "linha de vida, que é a linha vertical tracejada"
+        },
+        {
+          "rotulo": "Sinc",
+          "titulo": "Síncrona é linha cheia com ponta preenchida",
+          "texto": "o remetente espera a resposta",
+          "marca": "Mensagem síncrona: linha cheia com ponta de seta preenchida."
+        },
+        {
+          "rotulo": "Assinc",
+          "titulo": "Assíncrona é ponta aberta, retorno é tracejado, e o X mata o objeto",
+          "texto": "o remetente não espera, e o X no fim da linha de vida é a destruição",
+          "marca": "Mensagem assíncrona: linha cheia com ponta de seta aberta"
+        }
+      ]
+    },
+    {
+      "tipo": "lista",
+      "marca": "E os fragmentos combinados, que é o conteúdo mais avançado",
+      "rotulo": "Fragmentos",
+      "titulo": "Cinco operadores no canto da caixa",
+      "elementos": [
+        {
+          "titulo": "alt, o se-senão",
+          "marca": "Decore cinco: alt, que é alternativa",
+          "rotulo": "alt",
+          "texto": "o se-senão, com dois ou mais compartimentos"
+        },
+        {
+          "titulo": "opt, o se sem senão",
+          "marca": "opt, que é opcional",
+          "rotulo": "opt",
+          "texto": "o se sem senão, com um compartimento só"
+        },
+        {
+          "titulo": "loop, repetição",
+          "marca": "loop, que é repetição",
+          "rotulo": "loop",
+          "texto": "repetição, com a condição de parada no cabeçalho"
+        },
+        {
+          "titulo": "par e ref, paralelo e referência",
+          "marca": "par, que é execução paralela",
+          "rotulo": "par e ref",
+          "texto": "par executa em paralelo, ref aponta para outro diagrama"
+        }
+      ]
+    },
+    {
+      "tipo": "cartoes",
+      "colunas": 2,
+      "marca": "Atividades. Mostra fluxo de controle e de dados entre ações.",
+      "rotulo": "Atividades",
+      "titulo": "Os nós, e a mesma pegadinha do BPMN",
+      "elementos": [
+        {
+          "titulo": "Nó inicial e nó final",
+          "texto": "círculo preenchido, e círculo dentro de outro círculo",
+          "marca": "nó inicial, círculo preenchido"
+        },
+        {
+          "titulo": "Ação e partições",
+          "texto": "retângulo de cantos arredondados, e as partições são as raias",
+          "marca": "ação, retângulo de cantos arredondados"
+        },
+        {
+          "titulo": "Decisão e união são losangos",
+          "texto": "a decisão escolhe um caminho, e a união não sincroniza nada",
+          "marca": "nó de decisão e nó de união, ambos losangos"
+        },
+        {
+          "titulo": "Bifurcação e junção são barras",
+          "texto": "a bifurcação segue todos, e a junção espera todos chegarem",
+          "marca": "nó de bifurcação e nó de junção, ambos barras grossas"
+        }
+      ]
+    },
+    {
+      "tipo": "cartoes",
+      "colunas": 2,
+      "marca": "E a pegadinha, que é exatamente a mesma do BPMN",
+      "rotulo": "Decisão e bifurcação",
+      "titulo": "Losango escolhe, barra paraleliza",
+      "elementos": [
+        {
+          "titulo": "Decisão: losango, segue um caminho só",
+          "texto": "uma entrada, várias saídas com condição de guarda, e escolhe uma",
+          "marca": "Nó de decisão é losango, tem uma entrada e várias saídas"
+        },
+        {
+          "titulo": "Bifurcação: barra grossa, segue todos",
+          "texto": "uma entrada, várias saídas sem condição, tudo ao mesmo tempo",
+          "marca": "Nó de bifurcação, em inglês fork, é barra grossa"
+        },
+        {
+          "titulo": "União, o merge, não sincroniza nada",
+          "texto": "fecha a decisão, e ninguém espera por ninguém",
+          "marca": "a decisão fecha com nó de união, em inglês merge"
+        },
+        {
+          "titulo": "Junção, o join, espera todas chegarem",
+          "texto": "fecha a bifurcação, e é a única das quatro que sincroniza",
+          "marca": "A bifurcação fecha com nó de junção, em inglês join"
+        }
+      ]
+    },
+    {
+      "tipo": "lista",
+      "marca": "Requisitos: funcional é o que faz",
+      "rotulo": "Fechamento",
+      "titulo": "O que levar: requisitos e BPMN",
+      "elementos": [
+        {
+          "rotulo": "V&V",
+          "titulo": "Verificação compara com o documento, validação com a necessidade",
+          "texto": "e bom requisito é verificável",
+          "marca": "Verificação compara com o documento, validação compara com a necessidade."
+        },
+        {
+          "rotulo": "Creep",
+          "titulo": "Scope creep vem do cliente, gold plating vem da equipe",
+          "texto": "e as atividades são elicitação, análise, especificação, validação e gerência",
+          "marca": "Scope creep vem do cliente, gold plating vem da equipe."
+        },
+        {
+          "rotulo": "BPMN",
+          "titulo": "É do OMG, e na versão 2.0 virou Modelo e Notação",
+          "texto": "com metamodelo, XML de intercâmbio e semântica de execução, em cinco categorias",
+          "marca": "BPMN é do OMG, e na versão dois ponto zero passou a ser Modelo e Notação"
+        },
+        {
+          "rotulo": "Linha",
+          "titulo": "Início fina, intermediário dupla, fim grossa",
+          "texto": "e tarefa de usuário tem sistema, tarefa manual não tem",
+          "marca": "Evento de início tem linha fina, intermediário tem linha dupla"
+        },
+        {
+          "rotulo": "Pool",
+          "titulo": "Fluxo de sequência não cruza pool, entre pools só mensagem",
+          "texto": "e coreografia mostra troca de mensagem sem processo interno",
+          "marca": "E a regra de ouro: fluxo de sequência não cruza pool"
+        },
+        {
+          "rotulo": "UML",
+          "titulo": "Catorze diagramas, sete estruturais e sete comportamentais",
+          "texto": "e quatro dos comportamentais são de interação",
+          "marca": "UML tem catorze diagramas, sete estruturais e sete comportamentais"
+        }
+      ]
+    },
+    {
+      "tipo": "lista",
+      "marca": "Casos de uso: ator pode ser sistema.",
+      "rotulo": "Fechamento",
+      "titulo": "O que levar: UML na prova",
+      "elementos": [
+        {
+          "rotulo": "UC",
+          "titulo": "Ator pode ser sistema, e a inclusão é obrigatória",
+          "marca": "Inclusão é obrigatória e a seta vai do base para o incluído.",
+          "texto": "e a seta da inclusão vai do base para o incluído"
+        },
+        {
+          "rotulo": "UC",
+          "titulo": "Extensão é opcional, e a seta vai do extensor para o base",
+          "texto": "é o par que a banca inverte",
+          "marca": "Extensão é opcional e a seta vai do extensor para o base."
+        },
+        {
+          "rotulo": "Losango",
+          "titulo": "Vazado é agregação e é fraca, preenchido é composição e é forte",
+          "texto": "mais público, menos privado, cerquilha protegido, til pacote",
+          "marca": "Losango vazado é agregação e é fraca"
+        },
+        {
+          "rotulo": "Seq",
+          "titulo": "Tempo de cima para baixo, preenchida síncrona, aberta assíncrona",
+          "texto": "tracejada é retorno, e os fragmentos são alt, opt, loop, par e ref",
+          "marca": "Sequência: tempo de cima para baixo"
+        },
+        {
+          "rotulo": "Ativ",
+          "titulo": "Losango decide um caminho, barra segue todos, e a junção sincroniza",
+          "marca": "Atividades: losango é decisão e segue um caminho"
+        }
+      ]
+    },
+    {
+      "tipo": "fala",
+      "desenho": "foguete",
+      "marca": "Na próxima, arquitetura de sistemas",
+      "rotulo": "Próxima aula",
+      "titulo": "Arquitetura: SOLID, Clean, microsserviços, REST e nuvem",
+      "elementos": [
+        {
+          "titulo": "É o seu território mais forte",
+          "marca": "É o seu território mais forte"
+        },
+        {
+          "titulo": "E vai ser a aula mais rápida de todas",
+          "marca": "e vai ser a aula mais rápida de todas."
+        }
+      ]
+    }
+  ]
+}

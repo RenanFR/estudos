@@ -1,0 +1,1691 @@
+{
+  "nome": "aula04-lgpd",
+  "cabecalho": "Aula 04, LGPD no setor público",
+  "roteiro": "/Users/renanrodrigues/Documents/Carreira/Estudo-TRF3/aulas/Aula04_roteiro.txt",
+  "audio": "/Users/renanrodrigues/Documents/Carreira/Estudo-TRF3/aulas/Aula04_LGPD_no_Setor_Publico.mp3",
+  "saida": "/Users/renanrodrigues/Documents/Carreira/Estudo-TRF3/aulas/Aula04_LGPD.mp4",
+  "cenas": [
+    {
+      "tipo": "capa",
+      "titulo": "LGPD aplicada ao setor público",
+      "nota": "Lei 13.709. Cai nas específicas com peso dois e nas gerais com peso um. Trinta minutos."
+    },
+    {
+      "tipo": "cartoes",
+      "colunas": 3,
+      "marca": "esta é a aula mais rentável do edital inteiro, e por um motivo aritmético",
+      "rotulo": "Aritmética do edital",
+      "titulo": "Por que esta aula paga mais que as outras",
+      "elementos": [
+        {
+          "rotulo": "Duas vezes",
+          "titulo": "A mesma lei aparece em dois blocos do programa",
+          "texto": "não é repetição de assunto, é dobra de pontuação",
+          "marca": "A LGPD aparece duas vezes no seu programa."
+        },
+        {
+          "rotulo": "Peso 2",
+          "titulo": "Normativos e Plataformas Transversais",
+          "texto": "é o bloco das específicas, onde cada questão vale dois",
+          "marca": "Ela está nas específicas, dentro do bloco de Normativos"
+        },
+        {
+          "rotulo": "Peso 1",
+          "titulo": "Ética no Serviço Público e Integridade",
+          "texto": "mesma lei, três pontos de peso por questão acertada de cada lado",
+          "marca": "E está nas gerais, dentro do bloco de Ética no Serviço Público"
+        }
+      ]
+    },
+    {
+      "tipo": "tempo",
+      "marca": "Lei treze mil setecentos e nove, de catorze de agosto",
+      "rotulo": "As três datas",
+      "titulo": "Quando a lei passou a existir e quando passou a doer",
+      "elementos": [
+        {
+          "rotulo": "ago/2018",
+          "titulo": "Lei 13.709 sancionada",
+          "marca": "de catorze de agosto de dois mil e dezoito."
+        },
+        {
+          "rotulo": "set/2020",
+          "titulo": "A parte geral entra em vigor",
+          "marca": "Entrou em vigor na parte geral em setembro de dois mil e vinte"
+        },
+        {
+          "rotulo": "ago/2021",
+          "titulo": "Só aí as sanções valem",
+          "marca": "as sanções só começaram a valer em agosto de dois mil e vinte e um"
+        },
+        {
+          "rotulo": "O saldo",
+          "titulo": "Um ano sem poder punir",
+          "marca": "Guarde esse detalhe das sanções, porque ele é sintomático"
+        }
+      ]
+    },
+    {
+      "tipo": "fala",
+      "desenho": "elefante",
+      "marca": "a lei valeu por um ano sem poder punir ninguém",
+      "rotulo": "O primeiro ano",
+      "titulo": "A lei valeu um ano inteiro sem poder punir ninguém",
+      "elementos": [
+        {
+          "titulo": "Foi um ano de lei decorativa",
+          "marca": "Foi um ano de lei decorativa."
+        }
+      ]
+    },
+    {
+      "tipo": "fluxo",
+      "marca": "Antes dos artigos, o contexto, porque sem ele a lei parece arbitrária.",
+      "rotulo": "De onde ela veio",
+      "titulo": "A LGPD não nasceu de preocupação com você",
+      "elementos": [
+        {
+          "titulo": "GDPR europeu, 2016",
+          "texto": "a LGPD é filha dele, e não foi altruísmo",
+          "marca": "A LGPD é filha do GDPR europeu"
+        },
+        {
+          "titulo": "Europa exige equivalência",
+          "texto": "só troca dado com país que tenha proteção parecida",
+          "marca": "A Europa decidiu que só trocaria dados"
+        },
+        {
+          "titulo": "Brasil entra na lista",
+          "texto": "exporta serviço e quer empresa estrangeira aqui",
+          "marca": "precisava entrar na lista"
+        }
+      ]
+    },
+    {
+      "tipo": "fala",
+      "desenho": "moeda",
+      "marca": "Então a motivação original não é a sua privacidade",
+      "rotulo": "A motivação real",
+      "titulo": "A privacidade veio de carona",
+      "elementos": [
+        {
+          "titulo": "A sua privacidade foi o efeito colateral agradável de uma exigência comercial",
+          "marca": "A sua privacidade foi o efeito colateral agradável"
+        },
+        {
+          "titulo": "É assim que a maior parte dos direitos chega, de carona em interesse econômico",
+          "marca": "carona em interesse econômico"
+        }
+      ]
+    },
+    {
+      "tipo": "meme",
+      "formato": "recusa_aceita",
+      "marca": "O maior coletor de dados pessoais do Brasil não é o Google",
+      "rotulo": "A tese da aula",
+      "titulo": "Quem é o maior coletor de dados do Brasil",
+      "elementos": [
+        {
+          "reacao": "recusa",
+          "titulo": "Google",
+          "marca": "não é o Google"
+        },
+        {
+          "reacao": "recusa",
+          "titulo": "Facebook, e o banco também não",
+          "marca": "não é o Facebook"
+        },
+        {
+          "reacao": "aceita",
+          "desenho": "tribunal",
+          "titulo": "O Estado",
+          "texto": "não pediu consentimento, e você não pode se recusar",
+          "marca": "É o Estado. O Estado tem o seu CPF"
+        }
+      ]
+    },
+    {
+      "tipo": "destaque",
+      "marca": "Então quando o Estado legisla sobre proteção de dados",
+      "rotulo": "Leitura literal",
+      "titulo": "Quem escreveu a regra joga no campeonato",
+      "elementos": [
+        {
+          "titulo": "Ele escreve a regra do __maior jogador do mercado__",
+          "texto": "e o maior jogador é ele mesmo",
+          "marca": "ele está escrevendo a regra do maior jogador do mercado"
+        },
+        {
+          "titulo": "Artigo por artigo, o cuidado que ele teve",
+          "marca": "E você vai ver, artigo por artigo, o cuidado com que ele se protege",
+          "texto": "dá para ler o zelo na escolha das palavras"
+        }
+      ]
+    },
+    {
+      "tipo": "lista",
+      "marca": "Não é teoria da conspiração, é leitura literal.",
+      "rotulo": "O roteiro da aula",
+      "titulo": "As três proteções que o Estado escreveu para si",
+      "elementos": [
+        {
+          "rotulo": "1",
+          "titulo": "Um capítulo próprio para o poder público",
+          "texto": "regra separada para o maior tratador de dados do país",
+          "marca": "tem um capítulo próprio para o poder público"
+        },
+        {
+          "rotulo": "2",
+          "titulo": "Exceções inteiras que tiram da lei as atividades mais invasivas",
+          "marca": "tem exceções inteiras que tiram da lei as atividades mais invasivas"
+        },
+        {
+          "rotulo": "3",
+          "titulo": "Um parágrafo que retira do Estado a única sanção que dói",
+          "marca": "tem um parágrafo que retira do Estado a única sanção que dói"
+        }
+      ]
+    },
+    {
+      "tipo": "placa",
+      "marca": "Primeiro, o alcance e as exceções, artigos primeiro ao quarto.",
+      "rotulo": "Artigo 1º",
+      "titulo": "A pegadinha do suporte",
+      "elementos": [
+        {
+          "titulo": "Vale para pessoa natural e para pessoa jurídica",
+          "marca": "Artigo primeiro: a lei dispõe sobre o tratamento de dados pessoais",
+          "texto": "de direito público ou privado, sem distinção"
+        },
+        {
+          "titulo": "Inclusive nos meios digitais, não apenas nos digitais",
+          "texto": "está lá para dizer o contrário do que o candidato distraído lê",
+          "marca": "Repare na frase inclusive nos meios digitais."
+        },
+        {
+          "titulo": "Ficha de papel no armário do pessoal é tratamento",
+          "marca": "Ficha de papel no armário do setor de pessoal"
+        },
+        {
+          "titulo": "Planilha no computador do servidor é tratamento",
+          "texto": "e conversa anotada num caderno também",
+          "marca": "Planilha no computador do servidor é tratamento."
+        }
+      ]
+    },
+    {
+      "tipo": "cartoes",
+      "colunas": 3,
+      "marca": "Artigo segundo, os fundamentos.",
+      "rotulo": "Artigo 2º",
+      "titulo": "Sete fundamentos, dois que a banca usa",
+      "elementos": [
+        {
+          "rotulo": "São sete",
+          "titulo": "Ninguém decora sete numa caminhada",
+          "texto": "guarde os dois que a banca mais usa",
+          "marca": "São sete incisos, e ninguém decora sete numa caminhada"
+        },
+        {
+          "rotulo": "Inciso I",
+          "titulo": "Respeito à privacidade",
+          "marca": "O primeiro é o respeito à privacidade."
+        },
+        {
+          "rotulo": "Inciso II",
+          "titulo": "Autodeterminação informativa",
+          "texto": "o conceito central da lei inteira, e cai escrito",
+          "marca": "E o segundo é a autodeterminação informativa"
+        },
+        {
+          "rotulo": "O que é",
+          "titulo": "O dado continua sendo seu depois de sair da sua mão",
+          "marca": "Autodeterminação informativa é a ideia de que o dado sobre você continua sendo seu"
+        },
+        {
+          "rotulo": "Não é posse",
+          "titulo": "É controle",
+          "texto": "saber quem tem, para quê, e poder mandar parar",
+          "marca": "Não é propriedade no sentido de posse, é controle"
+        },
+        {
+          "rotulo": "A virada",
+          "titulo": "Quem coletou é apenas custodiante",
+          "texto": "era dono no modelo antigo, e virou guardião no modelo da lei",
+          "marca": "em que quem coletou é apenas custodiante"
+        }
+      ]
+    },
+    {
+      "tipo": "lista",
+      "marca": "E repare no resto da lista de fundamentos, porque ela é honesta de um jeito raro.",
+      "rotulo": "O resto da lista",
+      "titulo": "A lei declara como fundamento o interesse de quem explora dados",
+      "elementos": [
+        {
+          "rotulo": "1",
+          "titulo": "Desenvolvimento econômico e tecnológico, e inovação",
+          "texto": "no mesmo artigo que lista a privacidade",
+          "marca": "Lá estão, no mesmo artigo, o desenvolvimento econômico"
+        },
+        {
+          "rotulo": "2",
+          "titulo": "Livre iniciativa e livre concorrência",
+          "texto": "fundamento da mesma lei, não exceção dela",
+          "marca": "a livre iniciativa e a livre concorrência"
+        },
+        {
+          "rotulo": "!",
+          "titulo": "O interesse de quem explora dados é fundamento declarado",
+          "texto": "a lei de proteção de dados escreveu isso sobre si mesma",
+          "marca": "A lei de proteção de dados declara como seu próprio fundamento"
+        }
+      ]
+    },
+    {
+      "tipo": "fala",
+      "desenho": "balanca",
+      "marca": "Não é hipocrisia, é equilíbrio declarado",
+      "rotulo": "O que o legislador assumiu",
+      "titulo": "Equilíbrio declarado, com todas as letras",
+      "elementos": [
+        {
+          "titulo": "O legislador disse que não quer proteger a sua privacidade a ponto de atrapalhar o negócio",
+          "marca": "não quer proteger a sua privacidade até o ponto de atrapalhar o negócio"
+        },
+        {
+          "titulo": "Agradeço a sinceridade",
+          "marca": "Agradeço a sinceridade."
+        }
+      ]
+    },
+    {
+      "tipo": "cartoes",
+      "colunas": 2,
+      "marca": "Artigo quarto, as exceções, e aqui está a primeira das três que eu prometi mostrar.",
+      "rotulo": "Artigo 4º",
+      "titulo": "As quatro exceções, e a última é um buraco",
+      "elementos": [
+        {
+          "rotulo": "Inciso I",
+          "titulo": "Pessoa natural, fim particular e não econômico",
+          "texto": "a sua agenda de aniversários não entra na lei",
+          "marca": "por pessoa natural para fins exclusivamente particulares"
+        },
+        {
+          "rotulo": "Inciso II",
+          "titulo": "Jornalístico, artístico ou acadêmico",
+          "marca": "Não se aplica para fins exclusivamente jornalístico"
+        },
+        {
+          "rotulo": "Inciso III",
+          "titulo": "Dado vindo de fora do país em simples trânsito",
+          "marca": "Não se aplica a dados provenientes de fora do país"
+        },
+        {
+          "rotulo": "Inciso IV",
+          "titulo": "Segurança pública, defesa nacional e investigação penal",
+          "texto": "esse é o inciso que importa, e é o que a banca cobra",
+          "marca": "não se aplica para fins exclusivos de segurança pública"
+        }
+      ]
+    },
+    {
+      "tipo": "meme",
+      "formato": "tudo_bem",
+      "marca": "Pare e pondere o tamanho desse último buraco.",
+      "rotulo": "O buraco do inciso IV",
+      "titulo": "O que ficou de fora da lei geral",
+      "elementos": [
+        {
+          "titulo": "A polícia e a inteligência estão fora da LGPD",
+          "marca": "A polícia, a inteligência"
+        },
+        {
+          "titulo": "A investigação criminal e a defesa nacional também",
+          "marca": "a investigação criminal e a defesa nacional estão fora"
+        },
+        {
+          "titulo": "É onde o Estado mais invade, mais vigia e mais erra",
+          "marca": "exatamente onde o Estado mais invade, mais vigia"
+        },
+        {
+          "titulo": "A lei prometeu uma legislação específica",
+          "marca": "O artigo quarto diz que isso será regido por legislação específica"
+        },
+        {
+          "remate": true,
+          "titulo": "Foi retirado daqui e não chegou no outro lugar",
+          "marca": "É que foi retirado deste lugar e não chegou no outro."
+        }
+      ]
+    },
+    {
+      "tipo": "placa",
+      "desenho": "carimbo_negado",
+      "marca": "Para a prova, decore mecanicamente as quatro exceções",
+      "rotulo": "Artigo 4º, parágrafo único",
+      "titulo": "Quem pode tratar o que saiu da lei",
+      "elementos": [
+        {
+          "titulo": "A exceção de segurança pública é a que a banca cobra",
+          "marca": "porque é a que a banca cobra"
+        },
+        {
+          "titulo": "O tratamento tem que ser feito por órgãos públicos",
+          "marca": "esse tratamento seja feito por órgãos públicos"
+        },
+        {
+          "titulo": "Vedado o tratamento por pessoa de direito privado",
+          "texto": "salvo procedimentos sob tutela de pessoa jurídica de direito público",
+          "marca": "vedado o tratamento por pessoa de direito privado"
+        }
+      ]
+    },
+    {
+      "tipo": "rotulado",
+      "desenho": "pessoa",
+      "marca": "Dado pessoal é informação relacionada a pessoa natural identificada",
+      "rotulo": "Dado pessoal",
+      "titulo": "A palavra que abre a lei é identificável",
+      "elementos": [
+        {
+          "titulo": "Não precisa ter o nome",
+          "texto": "se der para chegar na pessoa cruzando com outra coisa, é dado pessoal",
+          "marca": "Guarde a palavra identificável, porque ela é o que abre a lei."
+        },
+        {
+          "titulo": "CPF é o óbvio",
+          "texto": "mas placa de carro e número de matrícula também identificam",
+          "marca": "CPF é óbvio, mas placa de carro"
+        },
+        {
+          "titulo": "IP e identificador de dispositivo",
+          "marca": "endereço de IP e identificador de dispositivo também são"
+        },
+        {
+          "titulo": "O deviceId do aparelho é dado pessoal",
+          "texto": "o cuidado com ele no seu mundo não é paranoia",
+          "marca": "o deviceId do aparelho é dado pessoal"
+        }
+      ]
+    },
+    {
+      "tipo": "lista",
+      "marca": "Dado pessoal sensível é a categoria especial",
+      "rotulo": "Artigo 5º, II",
+      "titulo": "Dado sensível é lista fechada, decore os seis",
+      "elementos": [
+        {
+          "rotulo": "1",
+          "titulo": "Origem racial ou étnica",
+          "texto": "a lista é fechada e decorável",
+          "marca": "Origem racial ou étnica."
+        },
+        {
+          "rotulo": "2",
+          "titulo": "Convicção religiosa",
+          "marca": "Convicção religiosa."
+        },
+        {
+          "rotulo": "3",
+          "titulo": "Opinião política",
+          "marca": "Opinião política."
+        },
+        {
+          "rotulo": "4",
+          "titulo": "Filiação a sindicato ou a organização religiosa",
+          "texto": "filosófica ou política também entram",
+          "marca": "Filiação a sindicato ou a organização de caráter religioso"
+        },
+        {
+          "rotulo": "5",
+          "titulo": "Saúde ou vida sexual",
+          "marca": "Dado referente à saúde ou à vida sexual."
+        },
+        {
+          "rotulo": "6",
+          "titulo": "Genético ou biométrico",
+          "texto": "quando vinculado a uma pessoa natural",
+          "marca": "Dado genético ou biométrico, quando vinculado"
+        }
+      ]
+    },
+    {
+      "tipo": "vinheta",
+      "marca": "Entenda por que essa lista existe, que aí você não esquece.",
+      "rotulo": "Por que esses seis",
+      "titulo": "A lista não é de pudor",
+      "legenda": "Não é que esses dados sejam mais íntimos, é que eles já serviram para perseguir gente",
+      "elementos": [
+        {
+          "desenho": "algema",
+          "titulo": "Serviram para perseguição",
+          "texto": "historicamente foi com eles que se escolheu quem seria caçado",
+          "marca": "É que historicamente eles foram usados para perseguir gente."
+        },
+        {
+          "desenho": "pilha_de_papel",
+          "titulo": "As quatro colunas do censo",
+          "texto": "religião, etnia, opinião política e filiação sindical",
+          "marca": "são as quatro colunas de qualquer censo que antecedeu uma perseguição"
+        },
+        {
+          "desenho": "cadeado",
+          "titulo": "Biometria não se troca",
+          "texto": "é a única senha que você não pode trocar depois de vazar",
+          "marca": "biometria é a única senha que você não pode trocar"
+        }
+      ]
+    },
+    {
+      "tipo": "placa",
+      "marca": "Dado anonimizado é o dado que perdeu a possibilidade de associação",
+      "rotulo": "Artigo 12",
+      "titulo": "A pegadinha do dado anonimizado",
+      "elementos": [
+        {
+          "titulo": "Anonimizado não é dado pessoal, e por isso sai da lei",
+          "marca": "dado anonimizado não é dado pessoal, e por isso sai da lei"
+        },
+        {
+          "titulo": "Volta a ser dado pessoal se a anonimização for revertida",
+          "marca": "ele volta a ser dado pessoal se o processo de anonimização for revertido"
+        },
+        {
+          "titulo": "Basta poder reverter com esforços razoáveis",
+          "marca": "ou se puder ser revertido com esforços razoáveis"
+        }
+      ]
+    },
+    {
+      "tipo": "contraste",
+      "marca": "E não confunda com pseudonimização, que a lei trata no artigo décimo terceiro.",
+      "rotulo": "Artigo 13",
+      "titulo": "Esse par é questão clássica",
+      "elementos": [
+        {
+          "rotulo": "Pseudonimizar",
+          "titulo": "Troca o identificador direto por um código",
+          "texto": "a chave que permite voltar fica guardada em outro lugar, então continua sendo dado pessoal",
+          "marca": "mantendo em outro lugar a chave que permite voltar"
+        },
+        {
+          "rotulo": "Anonimizar",
+          "titulo": "Corta a ponte",
+          "texto": "sem volta possível, e por isso sai da lei",
+          "marca": "Anonimizar é cortar a ponte."
+        }
+      ]
+    },
+    {
+      "tipo": "vinheta",
+      "marca": "Os três papéis, e esses você não pode errar.",
+      "rotulo": "Quem é quem",
+      "titulo": "Os três que aparecem em toda prova",
+      "legenda": "Controlador decide, operador executa, encarregado atende",
+      "elementos": [
+        {
+          "desenho": "chefe",
+          "titulo": "Controlador",
+          "texto": "toma as decisões sobre o tratamento",
+          "marca": "Controlador é quem toma as decisões sobre o tratamento."
+        },
+        {
+          "desenho": "robo",
+          "titulo": "Operador",
+          "texto": "realiza o tratamento em nome do controlador",
+          "marca": "Operador é quem realiza o tratamento em nome do controlador."
+        },
+        {
+          "desenho": "megafone",
+          "titulo": "Encarregado",
+          "texto": "canal entre controlador, titulares e autoridade nacional",
+          "marca": "Encarregado é a pessoa indicada para atuar como canal"
+        }
+      ]
+    },
+    {
+      "tipo": "cartoes",
+      "colunas": 3,
+      "marca": "Traduzindo com o seu trabalho, que fixa na hora.",
+      "rotulo": "No seu dia a dia",
+      "titulo": "Os mesmos três papéis no OND",
+      "elementos": [
+        {
+          "rotulo": "Controladora",
+          "titulo": "A Agamatec",
+          "texto": "decide quais dados do viajante coleta e para quê",
+          "marca": "a Agamatec é controladora"
+        },
+        {
+          "rotulo": "Operadora",
+          "titulo": "A AWS",
+          "texto": "processa o que você mandar, do jeito que você mandar, e não decide finalidade",
+          "marca": "A AWS é operadora"
+        },
+        {
+          "rotulo": "Encarregado",
+          "titulo": "A pessoa de contato",
+          "texto": "é o que o mercado chama de DPO",
+          "marca": "o que o mercado chama de DPO"
+        }
+      ]
+    },
+    {
+      "tipo": "cartoes",
+      "colunas": 2,
+      "marca": "Grupo um, sobre o para quê.",
+      "rotulo": "Artigo 6º, o mais cobrado",
+      "titulo": "O núcleo da lei, e se guardar só três guarde esses",
+      "elementos": [
+        {
+          "rotulo": "Finalidade",
+          "titulo": "Propósito legítimo, específico e informado",
+          "texto": "e não pode ser usado depois para outra coisa",
+          "marca": "Finalidade: o tratamento tem propósito legítimo"
+        },
+        {
+          "rotulo": "Adequação",
+          "titulo": "Compatível com a finalidade informada",
+          "marca": "Adequação: o tratamento é compatível com a finalidade"
+        },
+        {
+          "rotulo": "Necessidade",
+          "titulo": "Coleta o mínimo indispensável",
+          "texto": "é o princípio da minimização",
+          "marca": "Necessidade: coleta o mínimo indispensável"
+        },
+        {
+          "rotulo": "Resumo",
+          "titulo": "Esses três andam juntos e são o coração da lei",
+          "marca": "Se você só guardar três, guarde esses."
+        }
+      ]
+    },
+    {
+      "tipo": "cartoes",
+      "colunas": 3,
+      "marca": "Grupo dois, sobre o titular.",
+      "rotulo": "Grupo 2",
+      "titulo": "O que o titular pode exigir",
+      "elementos": [
+        {
+          "rotulo": "Livre acesso",
+          "titulo": "Consulta facilitada e gratuita",
+          "texto": "a forma, a duração e a integralidade dos seus dados",
+          "marca": "Livre acesso: o titular consegue consultar"
+        },
+        {
+          "rotulo": "Qualidade",
+          "titulo": "Exatidão, clareza, relevância e atualização",
+          "marca": "Qualidade dos dados: exatidão, clareza"
+        },
+        {
+          "rotulo": "Transparência",
+          "titulo": "Informação clara, precisa e acessível",
+          "texto": "sobre o tratamento e sobre quem trata",
+          "marca": "Transparência: informação clara, precisa"
+        }
+      ]
+    },
+    {
+      "tipo": "cartoes",
+      "colunas": 2,
+      "marca": "Grupo três, sobre o dever de quem trata.",
+      "rotulo": "Grupo 3",
+      "titulo": "O dever de quem trata o dado",
+      "elementos": [
+        {
+          "rotulo": "Segurança",
+          "titulo": "Medidas técnicas e administrativas de proteção",
+          "marca": "Segurança: medidas técnicas e administrativas de proteção."
+        },
+        {
+          "rotulo": "Prevenção",
+          "titulo": "Agir antes para que o dano não aconteça",
+          "texto": "prevenção é agir antes, segurança é proteger durante",
+          "marca": "Prevenção: adoção de medidas para prevenir dano"
+        },
+        {
+          "rotulo": "Não discriminação",
+          "titulo": "Nada de fins discriminatórios ilícitos ou abusivos",
+          "marca": "Não discriminação: impossibilidade de tratamento para fins discriminatórios"
+        },
+        {
+          "rotulo": "Accountability",
+          "titulo": "Responsabilização e prestação de contas",
+          "texto": "o agente demonstra que adotou medidas eficazes",
+          "marca": "E responsabilização e prestação de contas"
+        }
+      ]
+    },
+    {
+      "tipo": "destaque",
+      "marca": "Esse último é o mais importante na prática e o mais ignorado.",
+      "rotulo": "Accountability",
+      "titulo": "O princípio que inverte o ônus",
+      "elementos": [
+        {
+          "titulo": "Não basta estar conforme, é preciso poder provar",
+          "texto": "é a diferença entre o código estar seguro e você ter o log que mostra",
+          "marca": "Não basta estar em conformidade, é preciso poder provar."
+        },
+        {
+          "titulo": "__Responsabilização e prestação de contas__",
+          "texto": "é a dupla de palavras que cai escrita",
+          "marca": "Decore a dupla de palavras"
+        }
+      ]
+    },
+    {
+      "tipo": "meme",
+      "formato": "recusa_aceita",
+      "marca": "Quarto bloco, as bases legais, artigo sétimo.",
+      "rotulo": "O erro clássico",
+      "titulo": "A LGPD não é a lei do consentimento",
+      "elementos": [
+        {
+          "reacao": "aceita",
+          "titulo": "Dez bases legais, alternativas, basta uma",
+          "texto": "não são cumulativas, e a primeira delas é o consentimento",
+          "marca": "São dez bases legais, e são alternativas, não cumulativas."
+        },
+        {
+          "reacao": "recusa",
+          "titulo": "Sem consentimento não se trata dado",
+          "texto": "é o que muita gente acha, e no setor público é redondamente falso",
+          "marca": "muita gente acha que a LGPD é a lei do consentimento"
+        },
+        {
+          "reacao": "aceita",
+          "titulo": "Consentimento é uma das dez bases",
+          "texto": "e no Estado ela é quase sempre a pior escolha",
+          "marca": "Consentimento é uma das dez bases"
+        }
+      ]
+    },
+    {
+      "tipo": "fala",
+      "desenho": "fila",
+      "marca": "Por quê? Pela natureza da relação.",
+      "rotulo": "Consentimento livre",
+      "titulo": "Em que sentido o cidadão consente livremente",
+      "elementos": [
+        {
+          "titulo": "Consentimento é manifestação livre, informada e inequívoca",
+          "texto": "a palavra que interessa aqui é livre",
+          "marca": "é manifestação livre, informada e inequívoca"
+        },
+        {
+          "titulo": "Ele não consente, ele cumpre",
+          "texto": "se não pode recusar sem perder o benefício, não é livre, e não sendo livre é nulo",
+          "marca": "Ele não consente, ele cumpre."
+        },
+        {
+          "titulo": "O Estado que pede consentimento está construindo uma base jurídica de papel",
+          "marca": "está construindo uma base jurídica de papel"
+        }
+      ]
+    },
+    {
+      "tipo": "lista",
+      "marca": "A base real do setor público é o inciso terceiro do artigo sétimo",
+      "rotulo": "A base que sustenta tudo",
+      "titulo": "O que de fato autoriza um tribunal a tratar dado",
+      "elementos": [
+        {
+          "rotulo": "III",
+          "titulo": "Execução de políticas públicas",
+          "texto": "tratamento e uso compartilhado de dados necessários a ela",
+          "marca": "o tratamento e uso compartilhado de dados necessários à execução de políticas públicas previstas"
+        },
+        {
+          "rotulo": "Onde",
+          "titulo": "Previstas em leis, regulamentos, contratos ou convênios",
+          "texto": "é a base que sustenta quase tudo que um tribunal faz",
+          "marca": "Essa é a base que sustenta quase tudo que um tribunal faz."
+        },
+        {
+          "rotulo": "II",
+          "titulo": "Cumprimento de obrigação legal ou regulatória",
+          "texto": "pelo controlador, e é a vizinha de porta da base de política pública",
+          "marca": "o inciso segundo, cumprimento de obrigação legal"
+        }
+      ]
+    },
+    {
+      "tipo": "lista",
+      "marca": "As outras bases que vale guardar",
+      "rotulo": "Artigo 7º",
+      "titulo": "As outras bases, de passagem",
+      "elementos": [
+        {
+          "rotulo": "1",
+          "titulo": "Execução de contrato",
+          "marca": "execução de contrato, exercício regular"
+        },
+        {
+          "rotulo": "2",
+          "titulo": "Exercício regular de direitos em processo",
+          "texto": "judicial, administrativo ou arbitral",
+          "marca": "exercício regular de direitos em processo judicial"
+        },
+        {
+          "rotulo": "3",
+          "titulo": "Proteção da vida ou da incolumidade física",
+          "marca": "proteção da vida ou da incolumidade física"
+        },
+        {
+          "rotulo": "4",
+          "titulo": "Tutela da saúde",
+          "marca": "tutela da saúde, legítimo interesse"
+        },
+        {
+          "rotulo": "5",
+          "titulo": "Legítimo interesse do controlador",
+          "marca": "legítimo interesse do controlador, e proteção do crédito"
+        },
+        {
+          "rotulo": "6",
+          "titulo": "Proteção do crédito",
+          "marca": "e proteção do crédito."
+        }
+      ]
+    },
+    {
+      "tipo": "contraste",
+      "marca": "E uma nota sobre legítimo interesse, porque ela cai",
+      "rotulo": "Legítimo interesse",
+      "titulo": "A base que o poder público não pode invocar",
+      "elementos": [
+        {
+          "rotulo": "Setor privado",
+          "titulo": "Legítimo interesse do controlador",
+          "texto": "a empresa tem interesse próprio e pode invocá-lo, dentro dos limites",
+          "marca": "legítimo interesse é base do setor privado"
+        },
+        {
+          "rotulo": "Poder público",
+          "titulo": "Competência legal, e só",
+          "texto": "não tem interesse próprio legítimo a invocar, tem atribuição",
+          "marca": "porque o poder público não tem interesse próprio legítimo"
+        }
+      ]
+    },
+    {
+      "tipo": "cartoes",
+      "colunas": 3,
+      "marca": "Dados sensíveis têm regime próprio, no artigo décimo primeiro.",
+      "rotulo": "Artigo 11",
+      "titulo": "Regime mais rígido e com menos portas",
+      "elementos": [
+        {
+          "rotulo": "Com consentimento",
+          "titulo": "Específico e destacado, para finalidades específicas",
+          "marca": "Ou consentimento específico e destacado, para finalidades específicas"
+        },
+        {
+          "rotulo": "Sem consentimento",
+          "titulo": "Só nas hipóteses do inciso segundo",
+          "texto": "obrigação legal, política pública, pesquisa, direitos, vida, saúde e fraude",
+          "marca": "ou sem consentimento nas hipóteses do inciso segundo"
+        },
+        {
+          "rotulo": "Decore",
+          "titulo": "Específico e destacado",
+          "texto": "é o que separa esse consentimento do comum",
+          "marca": "Guarde duas palavras, específico e destacado"
+        }
+      ]
+    },
+    {
+      "tipo": "placa",
+      "marca": "E crianças e adolescentes, artigo décimo quarto.",
+      "rotulo": "Artigo 14",
+      "titulo": "Criança e adolescente, o detalhe que cai",
+      "elementos": [
+        {
+          "titulo": "Tratamento no melhor interesse da criança e do adolescente",
+          "marca": "deve ser realizado no melhor interesse da criança"
+        },
+        {
+          "titulo": "Consentimento específico e em destaque de um dos pais",
+          "marca": "exige-se consentimento específico e em destaque dado por pelo menos um dos pais"
+        },
+        {
+          "titulo": "O requisito parental é expresso para criança",
+          "texto": "é assim que a questão vem escrita",
+          "marca": "o requisito do consentimento parental é expresso para criança"
+        },
+        {
+          "titulo": "Não se pode cobrar dado como pedágio de diversão",
+          "texto": "é vedado condicionar jogo ou aplicação ao fornecimento além do necessário",
+          "marca": "não se pode cobrar dado como pedágio de diversão"
+        }
+      ]
+    },
+    {
+      "tipo": "lista",
+      "marca": "Quinto bloco, os direitos do titular, artigo décimo oitavo.",
+      "rotulo": "Artigo 18",
+      "titulo": "Nove direitos em três grupos",
+      "elementos": [
+        {
+          "rotulo": "Saber",
+          "titulo": "Confirmação da existência de tratamento e acesso aos dados",
+          "marca": "Saber: confirmação da existência de tratamento"
+        },
+        {
+          "rotulo": "Consertar",
+          "titulo": "Correção de dados incompletos, inexatos ou desatualizados",
+          "marca": "Consertar: correção de dados incompletos"
+        },
+        {
+          "rotulo": "Consertar",
+          "titulo": "Anonimização, bloqueio ou eliminação do desnecessário e do excessivo",
+          "texto": "e também do que foi tratado em desconformidade com a lei",
+          "marca": "Anonimização, bloqueio ou eliminação de dados desnecessários"
+        },
+        {
+          "rotulo": "Mexer",
+          "titulo": "Portabilidade a outro fornecedor",
+          "marca": "Mexer: portabilidade a outro fornecedor."
+        },
+        {
+          "rotulo": "Mexer",
+          "titulo": "Saber com quem o controlador compartilhou",
+          "texto": "e saber que pode não consentir, e o que acontece se negar",
+          "marca": "Informação sobre as entidades com quem o controlador compartilhou."
+        },
+        {
+          "rotulo": "Mexer",
+          "titulo": "Revogação do consentimento",
+          "marca": "E revogação do consentimento."
+        },
+        {
+          "rotulo": "15 dias",
+          "titulo": "O prazo da resposta completa, quando a lei fixa prazo",
+          "marca": "é de quinze dias para a resposta completa"
+        }
+      ]
+    },
+    {
+      "tipo": "cartoes",
+      "colunas": 3,
+      "marca": "E o artigo vigésimo, que é o artigo do futuro",
+      "rotulo": "Artigo 20",
+      "titulo": "Revisão de decisão automatizada",
+      "elementos": [
+        {
+          "rotulo": "O direito",
+          "titulo": "Pedir revisão de decisão tomada só por máquina",
+          "texto": "decisões que afetem os interesses do titular",
+          "marca": "o titular tem direito a solicitar a revisão de decisões tomadas unicamente"
+        },
+        {
+          "rotulo": "Inclui",
+          "titulo": "Inclui a definição de perfil do titular",
+          "marca": "incluídas as decisões destinadas a definir o seu perfil pessoal",
+          "texto": "pessoal, profissional, de consumo e de crédito"
+        },
+        {
+          "rotulo": "É a sua área",
+          "titulo": "O algoritmo que nega crédito, o modelo que vê risco",
+          "texto": "e o ranqueamento que decide ordem de atendimento",
+          "marca": "É o artigo que fala do algoritmo que nega crédito"
+        }
+      ]
+    },
+    {
+      "tipo": "fala",
+      "desenho": "robo",
+      "marca": "E tem uma história que vale saber",
+      "rotulo": "A expressão que sumiu",
+      "titulo": "A lei garante revisão, e não garante revisor humano",
+      "elementos": [
+        {
+          "titulo": "A versão original dizia que a revisão seria feita por pessoa natural",
+          "marca": "a versão original da lei dizia que a revisão seria feita por pessoa natural"
+        },
+        {
+          "titulo": "Essa expressão foi retirada do texto",
+          "marca": "Essa expressão foi retirada."
+        },
+        {
+          "titulo": "Você tem direito a pedir que o algoritmo reveja a decisão do algoritmo",
+          "texto": "guarde isso, porque é tanto piada quanto questão",
+          "marca": "você tem direito a pedir que o algoritmo reveja a decisão do algoritmo"
+        }
+      ]
+    },
+    {
+      "tipo": "fluxo",
+      "marca": "Sexto bloco, e agora o capítulo que é o coração desta aula",
+      "rotulo": "Artigo 23",
+      "titulo": "O tripé que autoriza o órgão a tratar",
+      "elementos": [
+        {
+          "titulo": "Artigos 23 ao 32",
+          "texto": "o capítulo que cai no seu concurso",
+          "marca": "o tratamento de dados pelo poder público, artigos vigésimo terceiro ao trigésimo segundo"
+        },
+        {
+          "titulo": "Finalidade pública",
+          "texto": "o tratamento atende a uma finalidade pública",
+          "marca": "deverá ser realizado para o atendimento de sua finalidade pública"
+        },
+        {
+          "titulo": "Interesse público",
+          "texto": "na persecução do interesse público",
+          "marca": "na persecução do interesse público"
+        },
+        {
+          "titulo": "Competência legal",
+          "texto": "para executar competência ou cumprir atribuição legal",
+          "marca": "com o objetivo de executar as competências legais"
+        }
+      ]
+    },
+    {
+      "tipo": "placa",
+      "marca": "Decore esse tripé, porque é questão pronta",
+      "rotulo": "Fora do tripé",
+      "titulo": "O que não autoriza o órgão a coletar",
+      "elementos": [
+        {
+          "titulo": "Fora disso o órgão não tem autorização para tratar",
+          "marca": "Fora disso, o órgão não tem autorização para tratar."
+        },
+        {
+          "titulo": "Não pode coletar porque o dado seria útil",
+          "marca": "Ele não pode coletar dado porque seria útil"
+        },
+        {
+          "titulo": "Nem porque dá para fazer um painel bonito",
+          "marca": "porque dá para fazer um painel bonito"
+        }
+      ]
+    },
+    {
+      "tipo": "cartoes",
+      "colunas": 3,
+      "marca": "E o mesmo artigo traz duas obrigações.",
+      "rotulo": "Artigo 23",
+      "titulo": "As duas obrigações do mesmo artigo",
+      "elementos": [
+        {
+          "rotulo": "Primeira",
+          "titulo": "Informar previsão legal, finalidade e práticas",
+          "texto": "em veículo de fácil acesso, preferencialmente no próprio site",
+          "marca": "fornecer informações claras e atualizadas sobre a previsão legal"
+        },
+        {
+          "rotulo": "Segunda",
+          "titulo": "Indicar encarregado",
+          "texto": "e essa cai muito",
+          "marca": "indicar um encarregado"
+        },
+        {
+          "rotulo": "Decore",
+          "titulo": "No poder público não é recomendação, é obrigação",
+          "marca": "a indicação do encarregado não é recomendação, é obrigação"
+        }
+      ]
+    },
+    {
+      "tipo": "destaque",
+      "marca": "Artigo vigésimo quarto, e esse é um bom detalhe.",
+      "rotulo": "Artigo 24",
+      "titulo": "Empresa pública em concorrência",
+      "elementos": [
+        {
+          "titulo": "Mesmo tratamento da pessoa jurídica privada",
+          "texto": "vale para empresa pública e sociedade de economia mista",
+          "marca": "As empresas públicas e as sociedades de economia mista"
+        },
+        {
+          "titulo": "Se a Caixa compete com banco privado",
+          "texto": "não pode ter regra de dado mais frouxa que o concorrente",
+          "marca": "Faz sentido: se a Caixa compete com banco privado"
+        }
+      ]
+    },
+    {
+      "tipo": "contraste",
+      "marca": "Mas guarde a condição: em regime de concorrência.",
+      "rotulo": "Artigo 24",
+      "titulo": "Empresa pública muda de regime conforme o que faz",
+      "elementos": [
+        {
+          "rotulo": "Em concorrência",
+          "titulo": "Mesmo tratamento das pessoas jurídicas de direito privado",
+          "texto": "se a Caixa compete com banco privado, não pode ter regra de dado mais frouxa que o concorrente",
+          "marca": "Quando a empresa pública executa política pública"
+        },
+        {
+          "rotulo": "Executando política pública",
+          "titulo": "Volta para o regime do poder público",
+          "texto": "a condição que você precisa guardar é o regime de concorrência",
+          "marca": "ela volta para o regime do poder público"
+        }
+      ]
+    },
+    {
+      "tipo": "destaque",
+      "marca": "Artigo vigésimo sexto, o compartilhamento",
+      "rotulo": "Artigo 26, caput",
+      "titulo": "A segunda proteção que o Estado escreveu para si",
+      "elementos": [
+        {
+          "titulo": "Uso compartilhado com finalidade específica",
+          "texto": "execução de políticas públicas e atribuição legal",
+          "marca": "O uso compartilhado de dados pelo poder público deve atender"
+        },
+        {
+          "titulo": "Respeitados os princípios de proteção de dados",
+          "texto": "a mesma lista de princípios do artigo sexto",
+          "marca": "respeitados os princípios de proteção de dados"
+        }
+      ]
+    },
+    {
+      "tipo": "cartoes",
+      "colunas": 3,
+      "marca": "E o parágrafo primeiro: é vedada ao poder público a transferência",
+      "rotulo": "As exceções",
+      "titulo": "Quando a transferência é permitida",
+      "elementos": [
+        {
+          "rotulo": "Regra",
+          "titulo": "Vedada a transferência a entidades privadas",
+          "texto": "de bases de dados a que o poder público tenha acesso",
+          "marca": "Vedada. Essa é a regra."
+        },
+        {
+          "rotulo": "I",
+          "titulo": "Execução descentralizada de atividade pública",
+          "texto": "quando a atividade exige a transferência para acontecer",
+          "marca": "em casos de execução descentralizada de atividade pública"
+        },
+        {
+          "rotulo": "II",
+          "titulo": "Quando os dados já são acessíveis publicamente",
+          "marca": "quando os dados forem acessíveis publicamente"
+        },
+        {
+          "rotulo": "III",
+          "titulo": "Previsão legal, contrato, convênio ou congênere",
+          "marca": "quando houver previsão legal ou a transferência for respaldada"
+        },
+        {
+          "rotulo": "IV",
+          "titulo": "Prevenção de fraude e proteção do titular",
+          "texto": "fraudes e irregularidades, ou segurança e integridade do titular",
+          "marca": "na hipótese de prevenção de fraudes e irregularidades"
+        }
+      ]
+    },
+    {
+      "tipo": "meme",
+      "formato": "recusa_aceita",
+      "marca": "Guarde a estrutura para a prova: a regra é a vedação",
+      "rotulo": "Como a banca erra de propósito",
+      "titulo": "As duas formulações falsas do artigo 26",
+      "elementos": [
+        {
+          "reacao": "recusa",
+          "titulo": "Pode compartilhar livremente com a iniciativa privada",
+          "marca": "que o poder público pode livremente compartilhar com a iniciativa privada"
+        },
+        {
+          "reacao": "recusa",
+          "titulo": "É absolutamente vedado compartilhar",
+          "marca": "Se disser que é absolutamente vedado, também está errada."
+        },
+        {
+          "reacao": "aceita",
+          "titulo": "Vedado como regra, com exceções expressas",
+          "marca": "É vedado como regra, com exceções expressas."
+        }
+      ]
+    },
+    {
+      "tipo": "cartoes",
+      "colunas": 3,
+      "marca": "Artigo vigésimo sétimo: a comunicação ou o uso compartilhado",
+      "rotulo": "Artigo 27",
+      "titulo": "Comunicar dado de órgão público a ente privado",
+      "elementos": [
+        {
+          "rotulo": "Regra",
+          "titulo": "Depende de consentimento do titular",
+          "marca": "a pessoa de direito privado depende de consentimento do titular"
+        },
+        {
+          "rotulo": "Exceção",
+          "titulo": "As dispensas de consentimento da própria lei",
+          "marca": "a dispensa de consentimento prevista na própria lei"
+        },
+        {
+          "rotulo": "Exceção",
+          "titulo": "Uso compartilhado a que seja dada publicidade",
+          "marca": "os casos de uso compartilhado em que seja dada publicidade"
+        }
+      ]
+    },
+    {
+      "tipo": "lista",
+      "marca": "Artigos vigésimo nono ao trigésimo segundo, os poderes da autoridade nacional",
+      "rotulo": "Artigos 29 a 32",
+      "titulo": "O que a autoridade nacional pode fazer com o poder público",
+      "elementos": [
+        {
+          "rotulo": "Olho no verbo",
+          "titulo": "Repare no verbo de cada um, porque o verbo é a piada",
+          "marca": "E repare no verbo de cada um, porque o verbo é a piada."
+        },
+        {
+          "rotulo": "Poderá",
+          "titulo": "Solicitar informe sobre o âmbito e a natureza dos dados tratados",
+          "marca": "A autoridade poderá solicitar informe específico"
+        },
+        {
+          "rotulo": "Poderá",
+          "titulo": "Enviar informe com medidas cabíveis quando houver infração",
+          "marca": "Poderá enviar informe com medidas cabíveis"
+        }
+      ]
+    },
+    {
+      "tipo": "fala",
+      "desenho": "tartaruga",
+      "marca": "Solicitar, enviar informe, solicitar.",
+      "rotulo": "O verbo que falta",
+      "titulo": "Note o que não aparece em nenhum desses artigos",
+      "elementos": [
+        {
+          "titulo": "Note o que não tem nesse capítulo: multar",
+          "texto": "três artigos de poderes e nenhum deles cobra nada",
+          "marca": "Note o que não tem nesse capítulo: multar."
+        }
+      ]
+    },
+    {
+      "tipo": "rotulado",
+      "desenho": "banco_de_dados",
+      "marca": "Sétimo bloco, as obrigações operacionais",
+      "rotulo": "Artigo 37",
+      "titulo": "O registro das operações de tratamento",
+      "elementos": [
+        {
+          "titulo": "Controlador e operador devem manter",
+          "texto": "registro das operações de tratamento que realizarem",
+          "marca": "o controlador e o operador devem manter registro das operações"
+        },
+        {
+          "titulo": "É o inventário de dados",
+          "texto": "o que o mercado chama de data mapping",
+          "marca": "É o inventário de dados, o que o mercado chama de data mapping."
+        },
+        {
+          "titulo": "Primeiro trabalho de qualquer adequação",
+          "texto": "e sempre o mais chato, que é descobrir onde o dado está",
+          "marca": "é sempre o mais chato: descobrir onde o dado está"
+        },
+        {
+          "titulo": "Ninguém sabe inteiramente",
+          "texto": "é a resposta honesta em qualquer órgão de porte",
+          "marca": "a resposta honesta é ninguém sabe inteiramente"
+        }
+      ]
+    },
+    {
+      "tipo": "rotulado",
+      "desenho": "documento",
+      "marca": "Artigo trigésimo oitavo: a autoridade nacional poderá determinar",
+      "rotulo": "Artigo 38",
+      "titulo": "O que tem dentro de um RIPD",
+      "elementos": [
+        {
+          "titulo": "Tipos de dados coletados",
+          "marca": "a descrição dos tipos de dados coletados"
+        },
+        {
+          "titulo": "Metodologia de coleta e de segurança",
+          "marca": "a metodologia utilizada para a coleta"
+        },
+        {
+          "titulo": "Medidas, salvaguardas e mitigação",
+          "texto": "a análise do controlador sobre os mecanismos de mitigação de risco",
+          "marca": "a análise do controlador quanto a medidas, salvaguardas"
+        },
+        {
+          "titulo": "Na letra da lei, por determinação",
+          "texto": "o mercado faz preventivo, mas a prova cobra a letra",
+          "marca": "ele é elaborado quando a autoridade determina"
+        }
+      ]
+    },
+    {
+      "tipo": "lista",
+      "marca": "Artigo quadragésimo primeiro: o controlador deverá indicar encarregado.",
+      "rotulo": "Artigo 41",
+      "titulo": "O que o encarregado faz",
+      "elementos": [
+        {
+          "rotulo": "Titular",
+          "titulo": "Aceitar reclamações, prestar esclarecimento e adotar providências",
+          "marca": "aceitar reclamações e comunicações dos titulares"
+        },
+        {
+          "rotulo": "Autoridade",
+          "titulo": "Receber comunicações da autoridade nacional e adotar providências",
+          "marca": "Receber comunicações da autoridade nacional e adotar providências."
+        },
+        {
+          "rotulo": "Casa",
+          "titulo": "Orientar funcionários e contratados sobre as práticas de proteção",
+          "marca": "Orientar os funcionários e os contratados da entidade"
+        },
+        {
+          "rotulo": "Resto",
+          "titulo": "Executar as demais atribuições do controlador ou de norma complementar",
+          "marca": "executar as demais atribuições determinadas pelo controlador"
+        }
+      ]
+    },
+    {
+      "tipo": "lista",
+      "marca": "Artigo quadragésimo oitavo, o incidente",
+      "rotulo": "Artigo 48",
+      "titulo": "O único artigo com dever de contar que deu errado",
+      "elementos": [
+        {
+          "rotulo": "Para quem",
+          "titulo": "Comunicar à autoridade nacional e ao titular",
+          "texto": "quando o incidente possa acarretar risco ou dano relevante",
+          "marca": "O controlador deverá comunicar à autoridade nacional e ao titular"
+        },
+        {
+          "rotulo": "1",
+          "titulo": "Natureza dos dados afetados",
+          "marca": "a descrição da natureza dos dados afetados"
+        },
+        {
+          "rotulo": "2",
+          "titulo": "Informações sobre os titulares envolvidos",
+          "marca": "as informações sobre os titulares envolvidos"
+        },
+        {
+          "rotulo": "3",
+          "titulo": "Medidas técnicas e de segurança utilizadas",
+          "marca": "a indicação das medidas técnicas e de segurança utilizadas"
+        },
+        {
+          "rotulo": "4",
+          "titulo": "Riscos relacionados ao incidente",
+          "marca": "os riscos relacionados ao incidente"
+        },
+        {
+          "rotulo": "5",
+          "titulo": "Motivos da demora, se a comunicação não foi imediata",
+          "marca": "os motivos da demora caso a comunicação não tenha sido imediata"
+        },
+        {
+          "rotulo": "6",
+          "titulo": "Medidas adotadas para reverter ou mitigar o prejuízo",
+          "marca": "as medidas adotadas para reverter ou mitigar os efeitos do prejuízo"
+        }
+      ]
+    },
+    {
+      "tipo": "contraste",
+      "marca": "Duas notas. Primeira, o destinatário é duplo: autoridade e titular.",
+      "rotulo": "O prazo",
+      "titulo": "Prazo razoável contra setenta e duas horas",
+      "elementos": [
+        {
+          "rotulo": "LGPD",
+          "titulo": "Prazo razoável",
+          "texto": "a expressão mais frouxa do vocabulário jurídico, e se a prova citar a lei é razoável",
+          "marca": "a lei original escreveu prazo razoável"
+        },
+        {
+          "rotulo": "GDPR",
+          "titulo": "Setenta e duas horas",
+          "texto": "a diferença entre as duas é a diferença entre uma regra e uma intenção",
+          "marca": "Compare com o GDPR, que diz setenta e duas horas."
+        }
+      ]
+    },
+    {
+      "tipo": "lista",
+      "marca": "Oitavo e último bloco, as sanções",
+      "rotulo": "Artigo 52, a terceira proteção",
+      "titulo": "O que a autoridade nacional pode aplicar",
+      "elementos": [
+        {
+          "rotulo": "I",
+          "titulo": "Advertência, com prazo para medidas corretivas",
+          "marca": "Advertência, com indicação de prazo para adoção de medidas corretivas."
+        },
+        {
+          "rotulo": "II",
+          "titulo": "Multa simples de até dois por cento do faturamento",
+          "texto": "do último exercício, limitada a cinquenta milhões de reais por infração",
+          "marca": "Multa simples, de até dois por cento do faturamento"
+        },
+        {
+          "rotulo": "III e IV",
+          "titulo": "Multa diária e publicização da infração",
+          "marca": "Multa diária. Publicização da infração."
+        },
+        {
+          "rotulo": "V",
+          "titulo": "Bloqueio dos dados até a regularização",
+          "marca": "Bloqueio dos dados pessoais a que se refere a infração até a sua regularização."
+        },
+        {
+          "rotulo": "VI",
+          "titulo": "Eliminação dos dados a que se refere a infração",
+          "marca": "Eliminação dos dados pessoais a que se refere a infração."
+        },
+        {
+          "rotulo": "X",
+          "titulo": "Suspensão parcial do funcionamento do banco de dados",
+          "marca": "Suspensão parcial do funcionamento do banco de dados."
+        },
+        {
+          "rotulo": "XI e XII",
+          "titulo": "Suspensão da atividade e proibição do tratamento",
+          "texto": "proibição parcial ou total do exercício de atividades de tratamento",
+          "marca": "Suspensão do exercício da atividade de tratamento."
+        }
+      ]
+    },
+    {
+      "tipo": "placa",
+      "marca": "Decore os números da multa",
+      "rotulo": "Os números",
+      "titulo": "O par que a banca mais cobra",
+      "elementos": [
+        {
+          "titulo": "Até dois por cento do faturamento do último exercício",
+          "marca": "até dois por cento do faturamento, teto de cinquenta milhões de reais"
+        },
+        {
+          "titulo": "Teto de cinquenta milhões de reais por infração",
+          "marca": "É o par que a banca mais cobra."
+        }
+      ]
+    },
+    {
+      "tipo": "contraste",
+      "marca": "porque é o parágrafo mais eloquente da lei",
+      "rotulo": "Artigo 52, parágrafo 3º",
+      "titulo": "Quais incisos valem para órgão público",
+      "elementos": [
+        {
+          "rotulo": "Aplica",
+          "titulo": "Incisos I, IV, V, VI, X, XI e XII",
+          "texto": "advertência, publicização, bloqueio, eliminação, suspensão e proibição",
+          "marca": "poderá ser aplicado às entidades e aos órgãos públicos"
+        },
+        {
+          "rotulo": "Ficou de fora",
+          "titulo": "Incisos II e III",
+          "texto": "multa simples e multa diária, as duas únicas que doem no bolso",
+          "marca": "O segundo e o terceiro. Multa simples e multa diária."
+        }
+      ]
+    },
+    {
+      "tipo": "meme",
+      "formato": "tudo_bem",
+      "desenho": "tribunal",
+      "marca": "Ou seja: o Estado, que é o maior tratador de dados pessoais do país",
+      "rotulo": "O que sobra para o órgão",
+      "titulo": "O maior tratador de dados do país",
+      "elementos": [
+        {
+          "titulo": "Coleta compulsoriamente",
+          "marca": "que coleta compulsoriamente"
+        },
+        {
+          "titulo": "Não pede consentimento",
+          "marca": "que não pede consentimento"
+        },
+        {
+          "titulo": "E de quem você não pode se recusar",
+          "marca": "de quem você não pode se recusar"
+        },
+        {
+          "titulo": "Dado bloqueado, eliminado, atividade suspensa",
+          "marca": "Pode ter o dado bloqueado ou eliminado."
+        },
+        {
+          "remate": true,
+          "titulo": "Não pode ser multado",
+          "marca": "Não pode ser multado."
+        }
+      ]
+    },
+    {
+      "tipo": "destaque",
+      "marca": "E tem uma camada ainda melhor.",
+      "rotulo": "Artigo 31",
+      "titulo": "Sem prejuízo das Leis 8.112 e 8.429",
+      "elementos": [
+        {
+          "titulo": "Regime disciplinar e improbidade continuam valendo",
+          "texto": "o artigo diz isso com todas as letras",
+          "marca": "O artigo diz sem prejuízo da Lei oito mil cento e doze"
+        }
+      ]
+    },
+    {
+      "tipo": "contraste",
+      "marca": "Traduzindo: o órgão não paga, mas o servidor responde",
+      "rotulo": "Sem prejuízo das Leis 8.112 e 8.429",
+      "titulo": "Quem de fato responde quando vaza",
+      "elementos": [
+        {
+          "rotulo": "O órgão",
+          "titulo": "Não paga",
+          "texto": "não existe multa para o órgão que nunca investiu em segurança",
+          "marca": "A instituição é imune e a pessoa física é exposta."
+        },
+        {
+          "rotulo": "O servidor",
+          "titulo": "Regime disciplinar e improbidade",
+          "texto": "a instituição é imune, a pessoa física é exposta, e isso fixa melhor com raiva",
+          "marca": "existe processo disciplinar para quem operava o sistema desfinanciado"
+        }
+      ]
+    },
+    {
+      "tipo": "meme",
+      "formato": "recusa_aceita",
+      "marca": "Para a prova, as duas formulações que caem.",
+      "rotulo": "Decida na hora",
+      "titulo": "Certo e errado sobre multa a órgão público",
+      "elementos": [
+        {
+          "reacao": "recusa",
+          "titulo": "A ANPD pode multar órgão público em dois por cento",
+          "marca": "pode aplicar multa de até dois por cento do faturamento aos órgãos públicos"
+        },
+        {
+          "reacao": "aceita",
+          "titulo": "Tudo menos multa simples e multa diária",
+          "texto": "advertência, publicização, bloqueio, eliminação, suspensão e proibição",
+          "marca": "mas não a multa simples ou diária, está certa"
+        }
+      ]
+    },
+    {
+      "tipo": "tempo",
+      "marca": "Uma última nota institucional.",
+      "rotulo": "A ANPD",
+      "titulo": "A trajetória da autoridade nacional, que também cai",
+      "elementos": [
+        {
+          "rotulo": "2018",
+          "titulo": "Criada pela própria lei",
+          "marca": "a ANPD, foi criada pela própria lei"
+        },
+        {
+          "rotulo": "No começo",
+          "titulo": "Dentro da Presidência",
+          "marca": "integrante da Presidência da República, sem personalidade jurídica própria"
+        },
+        {
+          "rotulo": "Depois",
+          "titulo": "Autarquia de natureza especial",
+          "marca": "foi transformada em autarquia de natureza especial"
+        }
+      ]
+    },
+    {
+      "tipo": "fala",
+      "desenho": "olho",
+      "marca": "E guarde a ironia estrutural",
+      "rotulo": "A ironia estrutural",
+      "titulo": "Quem fiscaliza o Estado nasceu dentro do Estado",
+      "elementos": [
+        {
+          "titulo": "O fiscal da proteção de dados do Estado nasceu dentro do Estado",
+          "texto": "orçado pelo Estado, com dirigentes indicados pelo Presidente",
+          "marca": "o fiscal da proteção de dados do Estado nasceu dentro do Estado"
+        },
+        {
+          "titulo": "É o mesmo padrão da aula um, com o CNJ presidido pelo presidente do maior tribunal",
+          "marca": "em que o CNJ que fiscaliza os tribunais é presidido"
+        }
+      ]
+    },
+    {
+      "tipo": "destaque",
+      "marca": "Fechando, o que levar dessa caminhada.",
+      "rotulo": "Revisão",
+      "titulo": "A lei e as datas",
+      "elementos": [
+        {
+          "titulo": "__Lei 13.709__, em vigor desde setembro de 2020",
+          "texto": "e sanções desde agosto de 2021",
+          "marca": "em vigor desde setembro de dois mil e vinte, sanções desde agosto"
+        },
+        {
+          "titulo": "Vale para papel e para digital",
+          "marca": "Vale para papel e para digital."
+        }
+      ]
+    },
+    {
+      "tipo": "lista",
+      "marca": "Dado pessoal exige apenas que a pessoa seja identificável.",
+      "rotulo": "Revisão",
+      "titulo": "Definições e papéis, em quatro linhas",
+      "elementos": [
+        {
+          "rotulo": "1",
+          "titulo": "Sensível é lista fechada de seis itens",
+          "texto": "dado pessoal exige apenas que a pessoa seja identificável",
+          "marca": "Sensível é lista fechada de seis itens."
+        },
+        {
+          "rotulo": "2",
+          "titulo": "Anonimizado sai da lei",
+          "texto": "deixou de ser dado pessoal, deixou de ser assunto da LGPD",
+          "marca": "Anonimizado sai da lei"
+        },
+        {
+          "rotulo": "3",
+          "titulo": "Pseudonimizado não sai",
+          "texto": "ainda dá para voltar à pessoa, então continua na lei",
+          "marca": "pseudonimizado não."
+        },
+        {
+          "rotulo": "4",
+          "titulo": "Controlador decide, operador executa, encarregado atende",
+          "marca": "Controlador decide, operador executa"
+        }
+      ]
+    },
+    {
+      "tipo": "cartoes",
+      "colunas": 3,
+      "marca": "Nove direitos do titular, em três grupos: saber, consertar, mexer.",
+      "rotulo": "Revisão",
+      "titulo": "Direitos, poder público e operacional",
+      "elementos": [
+        {
+          "rotulo": "Artigo 20",
+          "titulo": "Garante revisão, sem exigir que o revisor seja humano",
+          "marca": "E o artigo vigésimo garante revisão de decisão automatizada"
+        },
+        {
+          "rotulo": "Artigo 23",
+          "titulo": "Tripé e encarregado obrigatório",
+          "texto": "finalidade pública, interesse público, competência legal",
+          "marca": "tripé do artigo vigésimo terceiro, finalidade pública"
+        },
+        {
+          "rotulo": "Artigo 24",
+          "titulo": "Empresa pública em concorrência segue o regime privado",
+          "marca": "Empresa pública em concorrência segue o regime privado."
+        },
+        {
+          "rotulo": "Artigo 26",
+          "titulo": "Vedada a transferência a privados, com exceções",
+          "marca": "vedada a transferência a entidades privadas, com exceções expressas"
+        },
+        {
+          "rotulo": "Operacional",
+          "titulo": "Registro das operações e RIPD por determinação",
+          "marca": "Operacional: registro das operações, relatório de impacto"
+        }
+      ]
+    },
+    {
+      "tipo": "placa",
+      "marca": "Sanções: até dois por cento do faturamento, teto de cinquenta milhões por infração.",
+      "rotulo": "Revisão",
+      "titulo": "O fecho das sanções",
+      "elementos": [
+        {
+          "titulo": "O parágrafo 3º exclui os órgãos públicos da multa",
+          "marca": "exclui os órgãos públicos da multa"
+        },
+        {
+          "titulo": "Sobra advertência, publicização, bloqueio e eliminação",
+          "marca": "deixando para eles advertência, publicização, bloqueio"
+        },
+        {
+          "titulo": "Sem prejuízo das Leis 8.112 e 8.429",
+          "texto": "o órgão não paga e o servidor responde",
+          "marca": "suspensão e proibição, sem prejuízo da Lei oito mil cento e doze"
+        }
+      ]
+    },
+    {
+      "tipo": "destaque",
+      "marca": "Com isso o bloco de Normativos e Plataformas Transversais está inteiro",
+      "rotulo": "Fim do bloco",
+      "titulo": "Cinco caminhadas e o bloco inteiro",
+      "elementos": [
+        {
+          "titulo": "__Cinco caminhadas__ e o buraco de maior retorno",
+          "texto": "virou terreno conhecido",
+          "marca": "Cinco caminhadas e o buraco de maior retorno do edital virou terreno conhecido."
+        },
+        {
+          "titulo": "A próxima é Governança de TI, o segundo buraco",
+          "texto": "e o maior em volume",
+          "marca": "a gente entra em Governança de Tecnologia da Informação"
+        }
+      ]
+    }
+  ]
+}

@@ -289,8 +289,8 @@
     }
   ],
   "video": {
-    "url": "https://firebasestorage.googleapis.com/v0/b/agama-tec.appspot.com/o/estudos%2Ftrf3%2Faulas%2Faula08-projetos.mp4?alt=media&token=60716553-3088-465f-942a-5fc5cf7b752b",
-    "poster": "https://firebasestorage.googleapis.com/v0/b/agama-tec.appspot.com/o/estudos%2Ftrf3%2Faulas%2Faula08-projetos.jpg?alt=media&token=60716553-3088-465f-942a-5fc5cf7b752b",
+    "url": "https://firebasestorage.googleapis.com/v0/b/agama-tec.appspot.com/o/estudos%2Ftrf3%2Faulas%2Faula08-projetos.mp4?alt=media&token=680539c7-3c9a-4498-b1ce-92b742d0e69e",
+    "poster": "https://firebasestorage.googleapis.com/v0/b/agama-tec.appspot.com/o/estudos%2Ftrf3%2Faulas%2Faula08-projetos.jpg?alt=media&token=680539c7-3c9a-4498-b1ce-92b742d0e69e",
     "duracao": "31 min",
     "capitulos": [
       {
@@ -298,56 +298,232 @@
         "t": 0
       },
       {
-        "titulo": "De processos para princípios",
-        "t": 309
+        "titulo": "O que ficou do ITIL",
+        "t": 14
       },
       {
-        "titulo": "Gente, entrega e incerteza",
-        "t": 411
+        "titulo": "Serviço não acaba, projeto acaba",
+        "t": 32
+      },
+      {
+        "titulo": "Metade você já vive",
+        "t": 59
+      },
+      {
+        "titulo": "Projeto contra operação",
+        "t": 94
+      },
+      {
+        "titulo": "Projeto é ficante, operação é casamento",
+        "t": 174
+      },
+      {
+        "titulo": "A curva de custo da mudança",
+        "t": 215
+      },
+      {
+        "titulo": "O tribunal é uma casa de obra",
+        "t": 264
+      },
+      {
+        "titulo": "Corpo de conhecimento do PMI",
+        "t": 291
+      },
+      {
+        "titulo": "O catálogo que a sétima jogou fora",
+        "t": 303
+      },
+      {
+        "titulo": "Conhecimento é camisa dez",
+        "t": 347
+      },
+      {
+        "titulo": "De processos para princípios",
+        "t": 356
+      },
+      {
+        "titulo": "A frase exata que a banca usa",
+        "t": 395
+      },
+      {
+        "titulo": "Três blocos de quatro",
+        "t": 407
+      },
+      {
+        "titulo": "Os doze, dois a dois",
+        "t": 424
       },
       {
         "titulo": "Onde o projeto precisa ter desempenho",
-        "t": 505
+        "t": 495
       },
       {
-        "titulo": "Preditiva, adaptativa e híbrida",
-        "t": 542
+        "titulo": "O método virou decisão de projeto",
+        "t": 522
       },
       {
-        "titulo": "Portfólio, programa, projeto",
+        "titulo": "As três abordagens, e o híbrido na prática",
+        "t": 536
+      },
+      {
+        "titulo": "Iterativo não é incremental",
+        "t": 589
+      },
+      {
+        "titulo": "Risco virou parte da incerteza",
+        "t": 611
+      },
+      {
+        "titulo": "As ferramentas em três categorias",
+        "t": 644
+      },
+      {
+        "titulo": "Pergunte o que o item produz",
+        "t": 686
+      },
+      {
+        "titulo": "Onde o projeto mora",
         "t": 718
       },
       {
-        "titulo": "VP, VA e CR",
-        "t": 816
+        "titulo": "O triângulo de talentos mudou",
+        "t": 763
       },
       {
-        "titulo": "Valor agregado sempre por cima",
-        "t": 881
+        "titulo": "A sacada do método",
+        "t": 792
       },
       {
-        "titulo": "Quatro valores, e a frase que todo mundo esquece",
-        "t": 960
+        "titulo": "Os três valores de base",
+        "t": 818
       },
       {
-        "titulo": "Responsabilidades, não papéis",
-        "t": 1023
+        "titulo": "O exemplo de duzentos mil",
+        "t": 846
       },
       {
-        "titulo": "A pergunta favorita pós-2020",
-        "t": 1059
+        "titulo": "Os dois índices do valor agregado",
+        "t": 883
       },
       {
-        "titulo": "Sistema puxado, WIP e Lei de Little",
-        "t": 1114
+        "titulo": "Como ler os índices sem errar",
+        "t": 904
       },
       {
-        "titulo": "SAFe, LeSS, Scrum at Scale e Spotify",
-        "t": 1415
+        "titulo": "Valor agregado fica por cima",
+        "t": 928
       },
       {
-        "titulo": "Os pontos que pagam",
-        "t": 1637
+        "titulo": "Os quatro valores, sempre no mesmo formato",
+        "t": 951
+      },
+      {
+        "titulo": "O manifesto não dispensa documentação",
+        "t": 987
+      },
+      {
+        "titulo": "Três responsabilidades, não papéis",
+        "t": 1013
+      },
+      {
+        "titulo": "A Sprint contém os outros quatro",
+        "t": 1048
+      },
+      {
+        "titulo": "O pareamento favorito das bancas",
+        "t": 1061
+      },
+      {
+        "titulo": "O que saiu do guia em 2020",
+        "t": 1091
+      },
+      {
+        "titulo": "O que tem dentro do método",
+        "t": 1115
+      },
+      {
+        "titulo": "O coração do Kanban",
+        "t": 1144
+      },
+      {
+        "titulo": "O que a banca troca de lugar",
+        "t": 1183
+      },
+      {
+        "titulo": "A única que fala de como escrever código",
+        "t": 1225
+      },
+      {
+        "titulo": "Semana de quarenta horas",
+        "t": 1249
+      },
+      {
+        "titulo": "Kaizen e os sete desperdícios",
+        "t": 1279
+      },
+      {
+        "titulo": "Os sete princípios do Lean para software",
+        "t": 1337
+      },
+      {
+        "titulo": "Postergar contra o plano diretor",
+        "t": 1359
+      },
+      {
+        "titulo": "De nove pessoas para quarenta times",
+        "t": 1385
+      },
+      {
+        "titulo": "O que cai do SAFe",
+        "t": 1419
+      },
+      {
+        "titulo": "O SAFe é cascata disfarçada?",
+        "t": 1471
+      },
+      {
+        "titulo": "LeSS e Scrum at Scale",
+        "t": 1516
+      },
+      {
+        "titulo": "O modelo Spotify nunca foi framework",
+        "t": 1588
+      },
+      {
+        "titulo": "O essencial em três camadas",
+        "t": 1640
+      },
+      {
+        "titulo": "O que precisa estar de cor",
+        "t": 1673
+      },
+      {
+        "titulo": "As quatro respostas, com nome",
+        "t": 1744
+      },
+      {
+        "titulo": "Se o enunciado disser isso",
+        "t": 1759
+      },
+      {
+        "titulo": "E se disser isso aqui",
+        "t": 1794
+      },
+      {
+        "titulo": "E se vier conta",
+        "t": 1815
+      },
+      {
+        "titulo": "As afirmações que a banca planta",
+        "t": 1831
+      },
+      {
+        "titulo": "Squad, tribo, capítulo e guilda",
+        "t": 1852
+      },
+      {
+        "titulo": "O que pode dar errado",
+        "t": 1863
       }
     ]
   }

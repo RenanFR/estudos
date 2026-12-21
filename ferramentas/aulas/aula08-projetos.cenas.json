@@ -1,0 +1,1542 @@
+{
+  "nome": "aula08-projetos",
+  "cabecalho": "Aula 08, PMBOK 7 e métodos ágeis",
+  "roteiro": "/Users/renanrodrigues/Documents/Carreira/Estudo-TRF3/aulas/Aula08_roteiro.txt",
+  "audio": "/Users/renanrodrigues/Documents/Carreira/Estudo-TRF3/aulas/Aula08_PMBOK_7_e_Metodologias_Ageis.mp3",
+  "saida": "/Users/renanrodrigues/Documents/Carreira/Estudo-TRF3/aulas/Aula08_Projetos.mp4",
+  "cenas": [
+    {
+      "tipo": "capa",
+      "titulo": "PMBOK 7 e métodos ágeis",
+      "nota": "Conhecimentos específicos, peso 2. Trinta e um minutos."
+    },
+    {
+      "tipo": "lista",
+      "marca": "Na Aula sete você viu o ITIL",
+      "rotulo": "Vindo da aula sete",
+      "titulo": "O que ficou do ITIL",
+      "elementos": [
+        {
+          "rotulo": "1",
+          "titulo": "Sistema de Valor de Serviço",
+          "texto": "organizar a tecnologia pelo que o usuário usa, não pelo que o time constrói",
+          "marca": "Você viu o Sistema de Valor de Serviço"
+        },
+        {
+          "rotulo": "2",
+          "titulo": "Sete princípios orientadores",
+          "marca": "os sete princípios orientadores"
+        },
+        {
+          "rotulo": "3",
+          "titulo": "Cadeia de valor com seis atividades",
+          "texto": "que não são sequenciais",
+          "marca": "a cadeia de valor com seis atividades que não são sequenciais"
+        },
+        {
+          "rotulo": "4",
+          "titulo": "O par incidente e problema",
+          "marca": "e o par incidente e problema"
+        }
+      ]
+    },
+    {
+      "tipo": "contraste",
+      "marca": "o ITIL inteiro fala de serviço, que é uma coisa que não acaba",
+      "rotulo": "Vindo da aula sete",
+      "titulo": "Serviço não acaba, projeto acaba",
+      "elementos": [
+        {
+          "titulo": "O serviço não tem data de término",
+          "texto": "nasce, opera, um dia é substituído, e enquanto existe é contínuo e repetitivo",
+          "marca": "O serviço de peticionamento não tem data de término."
+        },
+        {
+          "titulo": "O projeto tem começo, meio e fim",
+          "texto": "é a outra metade do mundo, e é a caminhada de hoje",
+          "marca": "A aula de hoje é sobre a outra metade do mundo"
+        }
+      ]
+    },
+    {
+      "tipo": "destaque",
+      "marca": "Essa aula tem uma vantagem grande para você",
+      "rotulo": "O plano da aula",
+      "titulo": "Metade você já vive",
+      "elementos": [
+        {
+          "titulo": "Metade da aula é o seu dia a dia",
+          "texto": "Scrum, Kanban, XP e Lean você vive há anos",
+          "marca": "Scrum, Kanban, XP e Lean você vive há anos."
+        },
+        {
+          "titulo": "O buraco é o vocabulário do PMI",
+          "texto": "devagar no PMBOK, rápido no que você já sabe",
+          "marca": "eu vou devagar no PMBOK, que é o buraco"
+        }
+      ]
+    },
+    {
+      "tipo": "cartoes",
+      "colunas": 3,
+      "marca": "Projeto é um esforço temporário empreendido para criar um produto",
+      "rotulo": "Conceito de abertura",
+      "titulo": "Projeto contra operação",
+      "elementos": [
+        {
+          "rotulo": "Temporário",
+          "titulo": "Tem começo e fim definidos",
+          "texto": "não quer dizer curto, quer dizer finito, e a hidrelétrica de doze anos é projeto",
+          "marca": "Temporário porque tem começo e fim definidos."
+        },
+        {
+          "rotulo": "Exclusivo",
+          "titulo": "O resultado é singular",
+          "texto": "a décima agência do banco, naquele terreno, com aquelas pessoas, é única",
+          "marca": "Exclusivo porque o resultado é singular."
+        },
+        {
+          "rotulo": "Operação",
+          "titulo": "Contínua e repetitiva, o oposto nas duas pontas",
+          "texto": "implantar o peticionamento é projeto, manter o sistema no ar é operação",
+          "marca": "E operação é o oposto nas duas pontas"
+        },
+        {
+          "rotulo": "Projeto",
+          "titulo": "Exige termo de abertura e encerramento formal",
+          "texto": "início e fim definidos, e orçamento próprio",
+          "marca": "então exige termo de abertura, encerramento formal e orçamento próprio"
+        },
+        {
+          "rotulo": "Operação",
+          "titulo": "Tem orçamento por período e nível de serviço",
+          "texto": "não encerra, então não tem indicador de conclusão",
+          "marca": "Operação não encerra, então tem orçamento por período"
+        },
+        {
+          "rotulo": "Na prova",
+          "titulo": "A banca descreve a situação e pede a classificação",
+          "texto": "pergunte se existe data em que aquilo termina e resultado que não se repete",
+          "marca": "A banca costuma descrever uma situação e pedir a classificação"
+        }
+      ]
+    },
+    {
+      "tipo": "fala",
+      "desenho": "pessoa_feliz",
+      "marca": "Em duas palavras: projeto é ficante, operação é casamento.",
+      "rotulo": "A âncora da aula",
+      "titulo": "Projeto é ficante, operação é casamento",
+      "elementos": [
+        {
+          "titulo": "O ficante tem data pra acabar e cada um é um",
+          "texto": "é exatamente o temporário e o exclusivo, com outra roupa",
+          "marca": "O ficante tem data pra acabar e cada um é um."
+        },
+        {
+          "titulo": "O casamento é todo dia e sempre igual",
+          "texto": "essa é a fronteira entre a aula de hoje e a aula passada",
+          "marca": "O casamento é todo dia e sempre igual."
+        },
+        {
+          "titulo": "No projeto não há repetição, você estima o que ainda não existe",
+          "texto": "compromete dinheiro antes de saber e depois responde por aquele número",
+          "marca": "Você precisa estimar prazo e custo de uma coisa que ainda não existe"
+        }
+      ]
+    },
+    {
+      "tipo": "cartoes",
+      "marca": "O gerenciamento de projetos nasceu disso, na engenharia e na construção civil",
+      "rotulo": "A herança",
+      "titulo": "A curva de custo da mudança",
+      "elementos": [
+        {
+          "rotulo": "1969",
+          "titulo": "PMI fundado, com DNA de obra",
+          "texto": "nasceu onde o erro aparece em concreto e custa caro",
+          "marca": "O PMI foi fundado em mil novecentos e sessenta e nove"
+        },
+        {
+          "rotulo": "Herança",
+          "titulo": "Planejar inteiro antes de começar",
+          "texto": "porque mudar depois é absurdamente caro",
+          "marca": "o PMBOK herdou esse DNA"
+        },
+        {
+          "rotulo": "A ruptura",
+          "titulo": "Essa herança explica até a sétima edição",
+          "texto": "guarde, porque ela explica tudo o que vem a seguir",
+          "marca": "Guarde essa herança, porque ela explica tudo"
+        },
+        {
+          "titulo": "Na obra, mudar depois da fundação custa uma fortuna",
+          "texto": "é o DNA que o PMBOK herdou, de coisa que se planeja inteira antes de começar",
+          "marca": "Na construção civil, mudar a planta depois da fundação pronta custa uma fortuna.",
+          "rotulo": "Obra"
+        },
+        {
+          "titulo": "No software, mudar a tela custa uma tarde",
+          "texto": "método feito para uma curva não serve para a outra, e a briga toda é sobre isso",
+          "marca": "No software, mudar a tela depois de pronta custa uma tarde.",
+          "rotulo": "Software"
+        },
+        {
+          "rotulo": "A briga",
+          "titulo": "Tradicional contra ágil é briga sobre essa curva",
+          "texto": "método feito para uma curva não serve para a outra",
+          "marca": "é uma briga sobre o formato dessa curva"
+        }
+      ],
+      "colunas": 3
+    },
+    {
+      "tipo": "destaque",
+      "marca": "E por que isso está no seu edital se você trabalha com ágil?",
+      "rotulo": "Por que cai",
+      "titulo": "O tribunal é uma casa de obra",
+      "elementos": [
+        {
+          "titulo": "Contrata, empenha, fiscaliza e presta contas",
+          "texto": "o dinheiro público se move por projeto, não por backlog",
+          "marca": "Porque o tribunal é uma casa de obra."
+        },
+        {
+          "titulo": "Sprint dentro de moldura preditiva",
+          "texto": "você vai viver nessa costura",
+          "marca": "a moldura contratual em volta é preditiva"
+        }
+      ]
+    },
+    {
+      "tipo": "destaque",
+      "marca": "PMBOK é o Project Management Body of Knowledge",
+      "rotulo": "O que é o PMBOK",
+      "titulo": "Corpo de conhecimento do PMI",
+      "elementos": [
+        {
+          "titulo": "Publicado pelo PMI",
+          "texto": "Project Management Institute, o dono do corpo de conhecimento",
+          "marca": "publicado pelo PMI, Project Management Institute"
+        },
+        {
+          "titulo": "A sétima edição saiu em 2021",
+          "texto": "e a banca compara a sexta com a sétima o tempo inteiro",
+          "marca": "A sétima edição saiu em dois mil e vinte e um."
+        }
+      ]
+    },
+    {
+      "tipo": "lista",
+      "marca": "Antes de entrar nela, você precisa saber o que ela substituiu",
+      "rotulo": "Sexta edição, 2017",
+      "titulo": "O catálogo que a sétima jogou fora",
+      "elementos": [
+        {
+          "rotulo": "5",
+          "titulo": "Grupos de processos, da iniciação ao encerramento",
+          "texto": "iniciação, planejamento, execução, monitoramento e controle, e encerramento",
+          "marca": "Cinco grupos de processos: iniciação, planejamento, execução"
+        },
+        {
+          "rotulo": "10",
+          "titulo": "Áreas de conhecimento",
+          "texto": "integração, escopo, cronograma, custos, qualidade, recursos, comunicações e mais três",
+          "marca": "Dez áreas de conhecimento: integração, escopo, cronograma"
+        },
+        {
+          "rotulo": "49",
+          "titulo": "Processos cruzando grupos com áreas",
+          "texto": "cada um com entradas, ferramentas e técnicas, e saídas",
+          "marca": "E quarenta e nove processos cruzando grupos com áreas"
+        },
+        {
+          "rotulo": "6ª",
+          "titulo": "Decore os três números, porque caem como comparação",
+          "marca": "Decore esses três números da sexta edição"
+        }
+      ]
+    },
+    {
+      "tipo": "fala",
+      "desenho": "trofeu",
+      "marca": "E para não trocar qual número vai em qual",
+      "rotulo": "Mnemônico",
+      "titulo": "Conhecimento é camisa dez",
+      "elementos": [
+        {
+          "titulo": "São dez áreas de conhecimento porque o camisa dez é quem entende do jogo",
+          "texto": "assim você não troca o dez pelo cinco na hora da prova",
+          "marca": "Conhecimento é camisa dez."
+        }
+      ]
+    },
+    {
+      "tipo": "cartoes",
+      "marca": "A sétima edição jogou o catálogo fora.",
+      "rotulo": "A ruptura de 2021",
+      "titulo": "De processos para princípios",
+      "elementos": [
+        {
+          "titulo": "Saiu grupo, saiu área, saíram os quarenta e nove",
+          "texto": "o catálogo descrevia um mundo em que se planeja tudo antes porque mudar é caro",
+          "marca": "Não tem mais grupo de processos, não tem mais área de conhecimento",
+          "rotulo": "Saiu"
+        },
+        {
+          "titulo": "Entraram doze princípios e oito domínios",
+          "texto": "doze princípios e oito domínios no lugar de quarenta e nove processos",
+          "marca": "No lugar entraram doze princípios e oito domínios de desempenho.",
+          "rotulo": "Entrou"
+        },
+        {
+          "rotulo": "Por quê",
+          "titulo": "O PMI perdia relevância para o ágil a cada ano",
+          "texto": "o mundo de planejar tudo antes acabou na maior parte do software",
+          "marca": "Esse mundo acabou na maior parte do software."
+        }
+      ],
+      "colunas": 3
+    },
+    {
+      "tipo": "placa",
+      "desenho": "placa_atencao",
+      "marca": "A palavra que resume a sétima edição é adaptação",
+      "rotulo": "Pegadinha de prova",
+      "titulo": "A frase exata que a banca usa",
+      "elementos": [
+        {
+          "titulo": "A sexta é baseada em **processos**",
+          "texto": "cinco grupos, dez áreas, quarenta e nove processos",
+          "marca": "a sexta edição é baseada em processos"
+        },
+        {
+          "titulo": "A sétima é baseada em **princípios**",
+          "texto": "doze princípios, oito domínios, e a palavra da casa é adaptação",
+          "marca": "a sétima é baseada em princípios"
+        }
+      ]
+    },
+    {
+      "tipo": "cartoes",
+      "colunas": 3,
+      "marca": "Segundo, os doze princípios. Antes da lista, a âncora",
+      "rotulo": "Doze princípios",
+      "titulo": "Três blocos de quatro",
+      "elementos": [
+        {
+          "rotulo": "Bloco 1",
+          "titulo": "Gente",
+          "texto": "quatro princípios sobre quem toca o projeto",
+          "marca": "Pense em três blocos de quatro."
+        },
+        {
+          "rotulo": "Bloco 2",
+          "titulo": "Entrega",
+          "texto": "quatro princípios sobre o que sai do projeto",
+          "marca": "O bloco de gente, o bloco de entrega e o bloco de incerteza."
+        },
+        {
+          "rotulo": "Bloco 3",
+          "titulo": "Incerteza",
+          "texto": "quatro princípios sobre o que você não controla",
+          "marca": "Guarde os três nomes dos blocos agora"
+        }
+      ]
+    },
+    {
+      "tipo": "lista",
+      "marca": "Bloco gente, quatro princípios.",
+      "rotulo": "Bloco gente e bloco entrega",
+      "titulo": "Os doze, dois a dois",
+      "elementos": [
+        {
+          "rotulo": "Gente",
+          "titulo": "Custódia e equipe",
+          "texto": "guardião diligente do que não é seu, e ambiente colaborativo",
+          "marca": "Custódia, em inglês stewardship"
+        },
+        {
+          "rotulo": "Gente",
+          "titulo": "Partes interessadas e liderança",
+          "texto": "engaje-se efetivamente, e demonstre comportamento de liderança",
+          "marca": "Partes interessadas: engaje-se efetivamente com elas."
+        },
+        {
+          "rotulo": "Entrega",
+          "titulo": "Valor e qualidade embutida",
+          "texto": "qualidade construída no processo, não inspecionada no final",
+          "marca": "Valor: foque no valor, e é o mesmo princípio do ITIL"
+        },
+        {
+          "rotulo": "Entrega",
+          "titulo": "Adaptação e mudança",
+          "texto": "adapte com base no contexto, o princípio-chave da edição inteira",
+          "marca": "Adaptação: adapte com base no contexto"
+        },
+        {
+          "rotulo": "Risco",
+          "titulo": "Pensamento sistêmico e complexidade",
+          "texto": "reconheça, avalie e responda à interação entre as partes",
+          "marca": "Pensamento sistêmico: reconheça, avalie e responda"
+        },
+        {
+          "rotulo": "Risco",
+          "titulo": "Risco otimizado e resiliência",
+          "texto": "otimize as respostas a riscos, em vez de tentar zerá-los",
+          "marca": "Risco: otimize as respostas a riscos"
+        }
+      ]
+    },
+    {
+      "tipo": "cartoes",
+      "colunas": 2,
+      "marca": "Terceiro, os oito domínios de desempenho.",
+      "rotulo": "Oito domínios",
+      "titulo": "Onde o projeto precisa ter desempenho",
+      "elementos": [
+        {
+          "rotulo": "1 e 2",
+          "titulo": "Partes interessadas e equipe",
+          "marca": "Um: partes interessadas.",
+          "texto": "quem é afetado e quem faz o trabalho"
+        },
+        {
+          "rotulo": "3 e 4",
+          "titulo": "Abordagem e ciclo de vida, planejamento",
+          "marca": "Três: abordagem de desenvolvimento e ciclo de vida.",
+          "texto": "o método escolhido e o plano que sai dele"
+        },
+        {
+          "rotulo": "5 e 6",
+          "titulo": "Trabalho do projeto e entrega",
+          "marca": "Cinco: trabalho do projeto.",
+          "texto": "o que se faz no dia a dia e o que se entrega"
+        },
+        {
+          "rotulo": "7 e 8",
+          "titulo": "Medição e incerteza",
+          "marca": "Sete: medição.",
+          "texto": "o que se mede e o que não dá para prever"
+        }
+      ]
+    },
+    {
+      "tipo": "contraste",
+      "marca": "O terceiro, abordagem de desenvolvimento e ciclo de vida",
+      "rotulo": "Domínio 3",
+      "titulo": "O método virou decisão de projeto",
+      "elementos": [
+        {
+          "rotulo": "Antes",
+          "titulo": "O método era premissa da casa",
+          "texto": "a empresa já tinha decidido como se faz projeto, e o projeto só obedecia",
+          "marca": "escolher a abordagem virou uma decisão de projeto"
+        },
+        {
+          "rotulo": "Agora",
+          "titulo": "O método é escolha do projeto",
+          "texto": "cada projeto decide a abordagem pelo que ele é, e isso é mudança grande",
+          "marca": "antes o método era dado, agora o método é escolhido"
+        }
+      ]
+    },
+    {
+      "tipo": "cartoes",
+      "colunas": 3,
+      "marca": "É aqui que entram as três abordagens que você precisa saber de cor.",
+      "rotulo": "Domínio 3",
+      "titulo": "As três abordagens, e o híbrido na prática",
+      "elementos": [
+        {
+          "rotulo": "Preditiva",
+          "titulo": "Cascata, escopo definido no início",
+          "texto": "mudança controlada e cara, serve quando o requisito é estável",
+          "marca": "Preditiva, também chamada cascata ou waterfall"
+        },
+        {
+          "rotulo": "Adaptativa",
+          "titulo": "Ágil, escopo evolui em ciclos curtos",
+          "texto": "mudança é esperada e barata, serve quando o requisito é incerto",
+          "marca": "Adaptativa, ou ágil: escopo evolui"
+        },
+        {
+          "rotulo": "Híbrida",
+          "titulo": "Preditiva onde é fixo, adaptativa onde é incerto",
+          "texto": "não é meio-termo covarde, é escolha legítima",
+          "marca": "Híbrida: combina as duas."
+        },
+        {
+          "titulo": "Infraestrutura e legado vão preditivos",
+          "texto": "dependem de contrato assinado e de janela de terceiro",
+          "marca": "a infraestrutura e a integração com o sistema legado vão preditivas"
+        },
+        {
+          "titulo": "A interface do usuário vai adaptativa",
+          "texto": "ninguém sabe ainda qual tela funciona para quem usa aquilo oito horas por dia",
+          "marca": "e a interface do usuário vai adaptativa"
+        }
+      ]
+    },
+    {
+      "tipo": "placa",
+      "desenho": "placa_atencao",
+      "marca": "Dentro de adaptativo, duas palavras que a banca troca de propósito.",
+      "rotulo": "Pegadinha de prova",
+      "titulo": "Iterativo não é incremental",
+      "elementos": [
+        {
+          "titulo": "**Iterativo** refina",
+          "texto": "refazer a mesma coisa melhorando a cada volta",
+          "marca": "Iterativo é refazer a mesma coisa melhorando a cada volta"
+        },
+        {
+          "titulo": "**Incremental** acrescenta",
+          "texto": "entregar pedaços novos somando ao que já existe",
+          "marca": "Incremental é entregar pedaços novos somando ao que já existe"
+        },
+        {
+          "titulo": "Ágil costuma ser os dois ao mesmo tempo",
+          "texto": "e é por isso que a confusão é fácil",
+          "marca": "Ágil geralmente é os dois ao mesmo tempo"
+        }
+      ]
+    },
+    {
+      "tipo": "camadas",
+      "marca": "E o oitavo domínio, incerteza, agrupa risco, ambiguidade",
+      "rotulo": "Domínio 8",
+      "titulo": "Risco virou parte da incerteza",
+      "elementos": [
+        {
+          "titulo": "Risco: a parte que você consegue nomear e registrar",
+          "texto": "na sexta edição era área de conhecimento isolada, com processos próprios",
+          "marca": "Repare que na sexta edição risco era uma área de conhecimento isolada"
+        },
+        {
+          "titulo": "Incerteza: risco, ambiguidade, complexidade, volatilidade",
+          "texto": "na sétima, risco virou parte de um domínio maior",
+          "marca": "Na sétima, risco virou parte de um domínio maior chamado incerteza."
+        },
+        {
+          "titulo": "O que você não sabe que não sabe",
+          "texto": "essa parte não cabe em registro de risco nenhum",
+          "marca": "O resto da incerteza é o que você não sabe que não sabe"
+        }
+      ]
+    },
+    {
+      "tipo": "cartoes",
+      "colunas": 3,
+      "marca": "Modelos, métodos e artefatos.",
+      "rotulo": "Sétima edição",
+      "titulo": "As ferramentas em três categorias",
+      "elementos": [
+        {
+          "rotulo": "Modelo",
+          "titulo": "Uma forma de pensar, uma estratégia explicativa",
+          "texto": "liderança situacional: o estilo muda conforme a maturidade de quem é liderado",
+          "marca": "Modelo é uma forma de pensar, uma estratégia explicativa"
+        },
+        {
+          "rotulo": "Método",
+          "titulo": "Um meio de alcançar um resultado",
+          "texto": "estimativa de três pontos: otimista, mais provável, pessimista, com média ponderada",
+          "marca": "Método é um meio de alcançar um resultado"
+        },
+        {
+          "rotulo": "Artefato",
+          "titulo": "Um documento, uma saída, um entregável",
+          "texto": "o termo de abertura e o registro de riscos",
+          "marca": "Artefato é um documento, uma saída, um entregável"
+        }
+      ]
+    },
+    {
+      "tipo": "fluxo",
+      "marca": "O critério para classificar qualquer item novo",
+      "rotulo": "Como classificar",
+      "titulo": "Pergunte o que o item produz",
+      "elementos": [
+        {
+          "titulo": "Explica a situação?",
+          "texto": "é modelo, porque não diz o que fazer",
+          "marca": "Se o resultado é uma forma de entender a situação"
+        },
+        {
+          "titulo": "Dá um número ou decisão?",
+          "texto": "é método, porque é procedimento",
+          "marca": "Se o resultado é um procedimento que leva a um número"
+        },
+        {
+          "titulo": "Vira documento que fica?",
+          "texto": "é artefato, e é onde aquilo mora",
+          "marca": "Se o resultado é um documento que fica, é artefato."
+        }
+      ]
+    },
+    {
+      "tipo": "piramide",
+      "marca": "Sistema de entrega de valor.",
+      "rotulo": "Hierarquia que cai",
+      "titulo": "Onde o projeto mora",
+      "elementos": [
+        {
+          "titulo": "Portfólio",
+          "texto": "decide o que fazer com o dinheiro que existe",
+          "marca": "Portfólio contém programas e projetos"
+        },
+        {
+          "titulo": "Programa",
+          "texto": "projetos relacionados, gerenciados juntos pelo benefício",
+          "marca": "Programa é um conjunto de projetos relacionados"
+        },
+        {
+          "titulo": "Projeto",
+          "texto": "o esforço temporário e exclusivo que você já conhece",
+          "marca": "E projeto é o esforço temporário e exclusivo que você já conhece."
+        },
+        {
+          "titulo": "Sinergia",
+          "texto": "programa se relaciona, portfólio só divide o cofre",
+          "marca": "A palavra que separa programa de portfólio é sinergia."
+        }
+      ]
+    },
+    {
+      "tipo": "contraste",
+      "marca": "E o triângulo de talentos do PMI, que mudou de nome e de conteúdo",
+      "rotulo": "Periférico, mas cai",
+      "titulo": "O triângulo de talentos mudou",
+      "elementos": [
+        {
+          "titulo": "Hoje: formas de trabalhar, poder e visão de negócio",
+          "texto": "é periférico, mas é barato de decorar e já foi cobrado",
+          "marca": "habilidades de poder e visão de negócio"
+        },
+        {
+          "titulo": "Antes: técnico, liderança e estratégico",
+          "texto": "gerenciamento técnico de projetos, liderança, e gerenciamento estratégico",
+          "marca": "Na versão anterior era gerenciamento técnico de projetos"
+        }
+      ]
+    },
+    {
+      "tipo": "destaque",
+      "marca": "Gerenciamento de valor agregado, em inglês Earned Value Management",
+      "rotulo": "Valor agregado",
+      "titulo": "A sacada do método",
+      "elementos": [
+        {
+          "titulo": "Percentual de conclusão mente, dinheiro não",
+          "texto": "dizer que o projeto está em setenta por cento não significa nada",
+          "marca": "percentual de conclusão mente, dinheiro não"
+        },
+        {
+          "titulo": "Os últimos trinta custam metade do total",
+          "texto": "por isso se mede tudo na mesma moeda",
+          "marca": "porque os últimos trinta costumam custar metade do total"
+        }
+      ]
+    },
+    {
+      "tipo": "cartoes",
+      "colunas": 3,
+      "marca": "São três valores de base.",
+      "rotulo": "EVM",
+      "titulo": "Os três valores de base",
+      "elementos": [
+        {
+          "rotulo": "VP, planned value",
+          "titulo": "O que estava previsto estar pronto hoje",
+          "texto": "expresso em dinheiro, segundo o plano",
+          "marca": "quanto de trabalho estava previsto estar concluído nesta data"
+        },
+        {
+          "rotulo": "VA, earned value",
+          "titulo": "O que foi efetivamente concluído",
+          "texto": "não é quanto você gastou, é quanto valia, no plano, o que você entregou",
+          "marca": "quanto de trabalho foi efetivamente concluído, medido no mesmo dinheiro"
+        },
+        {
+          "rotulo": "CR, actual cost",
+          "titulo": "Quanto você gastou de fato",
+          "texto": "a conta que a contabilidade fecha",
+          "marca": "E custo real, em inglês actual cost"
+        }
+      ]
+    },
+    {
+      "tipo": "lista",
+      "marca": "Agora o exemplo numérico, porque isso só gruda com número.",
+      "rotulo": "Fim do quinto mês",
+      "titulo": "O exemplo de duzentos mil",
+      "elementos": [
+        {
+          "rotulo": "200",
+          "titulo": "Projeto de dez meses, vinte mil por mês",
+          "texto": "duzentos mil reais com gasto uniforme, e estamos no fim do quinto mês",
+          "marca": "Um projeto de duzentos mil reais, planejado para dez meses"
+        },
+        {
+          "rotulo": "VP",
+          "titulo": "Cem mil, que é cinco meses vezes vinte mil",
+          "texto": "não são cento e vinte mil, era para você ter entregue metade do projeto",
+          "marca": "São cinco meses vezes vinte mil, ou seja, cem mil reais."
+        },
+        {
+          "rotulo": "VA",
+          "titulo": "Oitenta mil de trabalho concluído, pelos preços do plano",
+          "marca": "vê que entregou oitenta mil reais de trabalho"
+        },
+        {
+          "rotulo": "CR",
+          "titulo": "Cento e dez mil já gastos, segundo a contabilidade",
+          "marca": "E a contabilidade diz que você já gastou cem e dez mil reais."
+        }
+      ]
+    },
+    {
+      "tipo": "contraste",
+      "marca": "Agora os dois índices, que são o que cai.",
+      "rotulo": "CPI e SPI",
+      "titulo": "Os dois índices do valor agregado",
+      "elementos": [
+        {
+          "titulo": "CPI: valor agregado sobre custo real",
+          "texto": "oitenta sobre cento e dez dá zero vírgula setenta e três, ou seja, estourou o custo",
+          "marca": "o CPI, é valor agregado dividido por custo real"
+        },
+        {
+          "titulo": "SPI: valor agregado sobre valor planejado",
+          "texto": "oitenta sobre cem dá zero vírgula oito, ou seja, está atrasado",
+          "marca": "o SPI, é valor agregado dividido por valor planejado"
+        }
+      ]
+    },
+    {
+      "tipo": "placa",
+      "desenho": "balanca",
+      "marca": "A regra de leitura é a mesma para os dois",
+      "rotulo": "Pegadinha de prova",
+      "titulo": "Como ler os índices sem errar",
+      "elementos": [
+        {
+          "titulo": "Maior que um é bom, menor que um é ruim",
+          "texto": "igual a um está em dia, e a regra vale para os dois",
+          "marca": "maior que um é bom, menor que um é ruim, igual a um está em dia"
+        },
+        {
+          "titulo": "CPI 0,73: setenta e três centavos por real gasto",
+          "texto": "estourou o custo, e não tem conversa",
+          "marca": "CPI de zero vírgula setenta e três significa que para cada real gasto"
+        },
+        {
+          "titulo": "SPI 0,8: entregou oitenta por cento do previsto",
+          "texto": "está atrasado em relação ao plano de hoje",
+          "marca": "SPI de zero vírgula oito significa que entregou oitenta por cento"
+        }
+      ]
+    },
+    {
+      "tipo": "placa",
+      "desenho": "placa_atencao",
+      "marca": "Decore as duas fórmulas pela posição do valor agregado",
+      "rotulo": "Mnemônico",
+      "titulo": "Valor agregado fica por cima",
+      "elementos": [
+        {
+          "titulo": "Valor agregado fica sempre por cima",
+          "texto": "nas duas fórmulas, o que muda é quem está embaixo",
+          "marca": "valor agregado fica sempre por cima"
+        },
+        {
+          "titulo": "Custo embaixo dá custo, plano embaixo dá prazo",
+          "texto": "custo real embaixo é o CPI, valor planejado embaixo é o SPI",
+          "marca": "Valor agregado sempre por cima. Custo embaixo dá custo"
+        }
+      ]
+    },
+    {
+      "tipo": "cartoes",
+      "colunas": 2,
+      "marca": "Sexto, agora o ágil, e aqui eu vou mais rápido",
+      "rotulo": "Manifesto, 2001",
+      "titulo": "Os quatro valores, sempre no mesmo formato",
+      "elementos": [
+        {
+          "rotulo": "Vocabulário",
+          "titulo": "O que falta não é o conceito, é a palavra da banca",
+          "texto": "o vocabulário exato e as atualizações recentes",
+          "marca": "é o vocabulário exato que a banca usa e as atualizações recentes"
+        },
+        {
+          "rotulo": "2001",
+          "titulo": "Dezessete signatários numa estação de esqui em Utah",
+          "texto": "quatro valores, sempre no formato tal coisa mais que tal outra",
+          "marca": "Manifesto ágil, dois mil e um, dezessete signatários"
+        },
+        {
+          "rotulo": "Esquerda",
+          "titulo": "Indivíduos e software funcionando",
+          "texto": "mais que processos, ferramentas e documentação abrangente",
+          "marca": "Indivíduos e interações mais que processos e ferramentas."
+        },
+        {
+          "rotulo": "Esquerda",
+          "titulo": "Colaboração e resposta a mudanças",
+          "texto": "mais que negociação de contratos e mais que seguir um plano",
+          "marca": "Colaboração com o cliente mais que negociação de contratos."
+        }
+      ]
+    },
+    {
+      "tipo": "meme",
+      "formato": "recusa_aceita",
+      "marca": "E a frase que vem logo depois dos quatro valores é a que mais cai",
+      "rotulo": "A frase esquecida",
+      "titulo": "O manifesto não dispensa documentação",
+      "elementos": [
+        {
+          "reacao": "aceita",
+          "titulo": "Os itens da direita têm valor, só que menos",
+          "texto": "ainda que haja valor nos itens à direita, valorizamos mais os itens à esquerda",
+          "marca": "ainda que haja valor nos itens à direita"
+        },
+        {
+          "reacao": "recusa",
+          "titulo": "O manifesto ágil dispensa documentação",
+          "texto": "se a questão afirmar isso, está errada, e é a pegadinha mais barata do assunto",
+          "marca": "Se a questão afirmar que o manifesto ágil dispensa documentação"
+        }
+      ]
+    },
+    {
+      "tipo": "vinheta",
+      "marca": "Scrum. Guia oficial atualizado em dois mil e vinte",
+      "rotulo": "Quem é quem no Scrum",
+      "titulo": "Três responsabilidades, não papéis",
+      "legenda": "Em dois mil e vinte viraram accountabilities, e o time de desenvolvimento sumiu de dentro do time",
+      "elementos": [
+        {
+          "desenho": "coroa",
+          "titulo": "Product Owner",
+          "texto": "responde pelo valor do produto",
+          "marca": "Product Owner, Scrum Master e Desenvolvedores."
+        },
+        {
+          "desenho": "escudo",
+          "titulo": "Scrum Master",
+          "texto": "cuida do método e tira o impedimento da frente",
+          "marca": "E mudou também a estrutura"
+        },
+        {
+          "desenho": "multidao",
+          "titulo": "Desenvolvedores",
+          "texto": "um Scrum Team único, sem hierarquia interna",
+          "marca": "Existe um Scrum Team único, com desenvolvedores dentro dele"
+        }
+      ]
+    },
+    {
+      "tipo": "lista",
+      "marca": "Cinco eventos: a Sprint, que é o contêiner de todos os outros",
+      "rotulo": "Cinco eventos",
+      "titulo": "A Sprint contém os outros quatro",
+      "elementos": [
+        {
+          "rotulo": "1",
+          "titulo": "Planejamento da Sprint",
+          "texto": "o primeiro evento dentro do contêiner",
+          "marca": "o Planejamento da Sprint"
+        },
+        {
+          "rotulo": "2",
+          "titulo": "Reunião Diária",
+          "marca": "a Reunião Diária"
+        },
+        {
+          "rotulo": "3",
+          "titulo": "Revisão da Sprint e Retrospectiva da Sprint",
+          "texto": "uma olha o produto, a outra olha o time",
+          "marca": "a Revisão da Sprint"
+        },
+        {
+          "rotulo": "!",
+          "titulo": "A Sprint tem duração máxima de um mês",
+          "texto": "o prazo é teto, não é meta",
+          "marca": "A Sprint tem duração máxima de um mês."
+        }
+      ]
+    },
+    {
+      "tipo": "cartoes",
+      "colunas": 3,
+      "marca": "Três artefatos, cada um com um compromisso associado",
+      "rotulo": "Artefato e compromisso",
+      "titulo": "O pareamento favorito das bancas",
+      "elementos": [
+        {
+          "rotulo": "Backlog do Produto",
+          "titulo": "Compromisso: **Meta do Produto**",
+          "marca": "O Backlog do Produto tem como compromisso a Meta do Produto."
+        },
+        {
+          "rotulo": "Backlog da Sprint",
+          "titulo": "Compromisso: **Meta da Sprint**",
+          "marca": "O Backlog da Sprint tem como compromisso a Meta da Sprint."
+        },
+        {
+          "rotulo": "Incremento",
+          "titulo": "Compromisso: **Definição de Pronto**",
+          "marca": "O Incremento tem como compromisso a Definição de Pronto."
+        },
+        {
+          "rotulo": "Pilares e valores",
+          "titulo": "Transparência, inspeção e adaptação",
+          "texto": "mais compromisso, foco, abertura, respeito e coragem",
+          "marca": "Três pilares: transparência, inspeção e adaptação."
+        }
+      ]
+    },
+    {
+      "tipo": "placa",
+      "desenho": "lixeira",
+      "marca": "E duas remoções do guia de dois mil e vinte que valem como pegadinha.",
+      "rotulo": "Pegadinha de prova",
+      "titulo": "O que saiu do guia em 2020",
+      "elementos": [
+        {
+          "titulo": "Saíram as três perguntas da reunião diária",
+          "texto": "o que fiz ontem, o que farei hoje e quais impedimentos, nada disso é obrigatório",
+          "marca": "Saíram as três perguntas obrigatórias da reunião diária"
+        },
+        {
+          "titulo": "Saiu a obrigação de melhoria na retrospectiva",
+          "texto": "não precisa mais virar item no backlog da próxima sprint",
+          "marca": "E saiu a obrigatoriedade de a retrospectiva gerar um item de melhoria"
+        },
+        {
+          "titulo": "Questão que exige as três perguntas está errada",
+          "texto": "está desatualizada, é material velho",
+          "marca": "Se a questão afirmar que o Scrum exige as três perguntas na reunião diária, está desatualizada"
+        }
+      ]
+    },
+    {
+      "tipo": "rotulado",
+      "desenho": "fila",
+      "marca": "Kanban. Origem na Toyota, trazido para o mundo do software",
+      "rotulo": "Anatomia do Kanban",
+      "titulo": "O que tem dentro do método",
+      "elementos": [
+        {
+          "titulo": "Sistema puxado",
+          "texto": "puxado quando há capacidade, não empurrado quando há demanda",
+          "marca": "É um sistema puxado, e essa é a palavra central"
+        },
+        {
+          "titulo": "Visualize o fluxo",
+          "texto": "o quadro existe para o trabalho parar de ser invisível",
+          "marca": "As práticas: visualize o fluxo de trabalho"
+        },
+        {
+          "titulo": "Limite o trabalho em progresso",
+          "texto": "gerencie o fluxo e torne as políticas explícitas",
+          "marca": "limite o trabalho em progresso, gerencie o fluxo"
+        },
+        {
+          "titulo": "Melhore colaborativamente",
+          "texto": "com ciclos de feedback, não com reforma decidida de cima",
+          "marca": "implemente ciclos de feedback e melhore colaborativamente"
+        }
+      ]
+    },
+    {
+      "tipo": "cartoes",
+      "marca": "O limite de trabalho em progresso, o WIP, é o coração do método",
+      "rotulo": "WIP e Lei de Little",
+      "titulo": "O coração do Kanban",
+      "elementos": [
+        {
+          "titulo": "Menos tarefas simultâneas, entrega mais rápida",
+          "texto": "menos tempo de espera, e isso é contraintuitivo para qualquer gestor",
+          "marca": "menos tarefas simultâneas significa menos tempo de espera"
+        },
+        {
+          "titulo": "Vale em qualquer fila do mundo",
+          "texto": "do pedágio ao pronto-socorro",
+          "marca": "do pedágio ao pronto-socorro"
+        },
+        {
+          "titulo": "Atravessamento = WIP / vazão",
+          "texto": "é a fórmula inteira, e ela não negocia",
+          "marca": "o tempo de atravessamento é igual ao trabalho em progresso dividido pela vazão"
+        },
+        {
+          "titulo": "Sem contratar ninguém",
+          "texto": "a única alavanca que sobra é reduzir o simultâneo",
+          "marca": "se você quer entregar mais rápido sem contratar ninguém"
+        }
+      ],
+      "colunas": 2
+    },
+    {
+      "tipo": "cartoes",
+      "marca": "E guarde o par tempo de atravessamento e tempo de ciclo",
+      "rotulo": "Comparações prontas",
+      "titulo": "O que a banca troca de lugar",
+      "elementos": [
+        {
+          "titulo": "Atravessamento, lead time",
+          "texto": "conta do pedido do cliente até a entrega, e é o que o cliente sente",
+          "marca": "Tempo de atravessamento conta do pedido do cliente até a entrega."
+        },
+        {
+          "titulo": "Ciclo, cycle time",
+          "texto": "conta de quando o time começou até terminar, e a diferença é a fila invisível",
+          "marca": "Tempo de ciclo conta de quando o time começou a trabalhar até terminar."
+        },
+        {
+          "titulo": "Scrum: cadenciado em sprints",
+          "texto": "escopo comprometido na sprint e responsabilidades definidas",
+          "marca": "Scrum é cadenciado em sprints, com escopo comprometido"
+        },
+        {
+          "titulo": "Kanban: fluxo contínuo",
+          "texto": "sem sprint obrigatória, sem papéis prescritos, e controla por limite de WIP",
+          "marca": "Kanban é fluxo contínuo, sem sprint obrigatória"
+        }
+      ],
+      "colunas": 2
+    },
+    {
+      "tipo": "cartoes",
+      "colunas": 3,
+      "marca": "XP, Extreme Programming, de Kent Beck.",
+      "rotulo": "XP",
+      "titulo": "A única que fala de como escrever código",
+      "elementos": [
+        {
+          "rotulo": "Código",
+          "titulo": "Programação em par e TDD",
+          "texto": "a única metodologia ágil que fala de como escrever código",
+          "marca": "programação em par, desenvolvimento guiado por testes"
+        },
+        {
+          "rotulo": "Fluxo",
+          "titulo": "Integração contínua, refatoração, projeto simples",
+          "texto": "e propriedade coletiva, porque ninguém é dono de arquivo nenhum",
+          "marca": "testes, integração contínua, refatoração"
+        },
+        {
+          "rotulo": "Gente",
+          "titulo": "Cliente presente e semana de quarenta horas",
+          "texto": "mais pequenas entregas e padrão de codificação",
+          "marca": "pequenas entregas, cliente presente"
+        }
+      ]
+    },
+    {
+      "tipo": "fala",
+      "desenho": "pessoa_cansada",
+      "marca": "Guarde duas delas com destaque.",
+      "rotulo": "A prática mais engraçada",
+      "titulo": "Semana de quarenta horas",
+      "elementos": [
+        {
+          "titulo": "Uma engenharia que proíbe hora extra porque programador cansado introduz defeito",
+          "texto": "é correto, é medido, está escrito",
+          "marca": "é a prática mais engraçada da lista inteira"
+        },
+        {
+          "titulo": "E é ignorado por toda empresa que diz adotar XP",
+          "texto": "universalmente, sem exceção conhecida",
+          "marca": "e é universalmente ignorado por todas as empresas que dizem adotar XP"
+        }
+      ]
+    },
+    {
+      "tipo": "cartoes",
+      "marca": "Lean. Origem no Sistema de Produção Toyota.",
+      "rotulo": "Lean",
+      "titulo": "Kaizen e os sete desperdícios",
+      "elementos": [
+        {
+          "rotulo": "Lean",
+          "titulo": "Eliminar desperdício e maximizar valor",
+          "texto": "com fluxo puxado e melhoria contínua, que em japonês é kaizen",
+          "marca": "A ideia central é eliminar desperdício e maximizar valor"
+        },
+        {
+          "titulo": "Passos pequenos e constantes",
+          "texto": "feita por quem executa, não decidida de cima",
+          "marca": "kaizen é melhoria em passos pequenos e constantes"
+        },
+        {
+          "titulo": "Mil correções minúsculas do operador",
+          "texto": "batem uma reforma grande feita pelo consultor",
+          "marca": "mil correções minúsculas feitas pelo operador batem uma reforma grande"
+        },
+        {
+          "rotulo": "Superprodução",
+          "titulo": "Construir função que ninguém pediu",
+          "texto": "o desperdício mais caro e o mais fácil de cometer",
+          "marca": "superprodução é construir função que ninguém pediu"
+        },
+        {
+          "rotulo": "Espera",
+          "titulo": "Tarefa parada aguardando aprovação",
+          "texto": "o trabalho não anda, mas continua custando",
+          "marca": "espera é tarefa parada aguardando aprovação"
+        },
+        {
+          "rotulo": "Estoque",
+          "titulo": "Código pronto e não entregue",
+          "texto": "valor que já custou e ainda não rendeu nada",
+          "marca": "estoque é código pronto e não entregue"
+        },
+        {
+          "rotulo": "Defeito",
+          "titulo": "Retrabalho",
+          "texto": "transporte, processamento excessivo e movimentação completam os sete",
+          "marca": "e defeito é retrabalho"
+        }
+      ],
+      "colunas": 4
+    },
+    {
+      "tipo": "lista",
+      "marca": "E a versão para software, o Lean Software Development",
+      "rotulo": "Poppendieck",
+      "titulo": "Os sete princípios do Lean para software",
+      "elementos": [
+        {
+          "rotulo": "1 e 2",
+          "titulo": "Elimine o desperdício, construa qualidade no processo",
+          "marca": "elimine o desperdício, construa qualidade no processo"
+        },
+        {
+          "rotulo": "3 e 4",
+          "titulo": "Crie conhecimento, postergue o compromisso",
+          "marca": "crie conhecimento, postergue o compromisso"
+        },
+        {
+          "rotulo": "5 a 7",
+          "titulo": "Entregue rápido, respeite as pessoas, otimize o todo",
+          "marca": "entregue rápido, respeite as pessoas e otimize o todo"
+        },
+        {
+          "rotulo": "!",
+          "titulo": "Postergue o compromisso é o mais subestimado",
+          "texto": "decidir cedo, com informação escassa, custa mais que decidir tarde",
+          "marca": "Guarde postergue o compromisso, porque é o mais subestimado"
+        }
+      ]
+    },
+    {
+      "tipo": "contraste",
+      "marca": "e o mais útil dos sete",
+      "rotulo": "O atrito com a aula cinco",
+      "titulo": "Postergar contra o plano diretor",
+      "elementos": [
+        {
+          "titulo": "Lean: decida tarde, com a informação já na mão",
+          "texto": "decidir cedo, quando a informação é escassa, é mais caro que decidir tarde",
+          "marca": "decidir cedo, quando a informação é escassa, é mais caro que decidir tarde"
+        },
+        {
+          "titulo": "Setor público: decida dois anos antes",
+          "texto": "o plano diretor é, em termos lean, um compromisso antecipado obrigatório",
+          "marca": "que exige que você decida, dois anos antes, qual ferramenta vai comprar"
+        }
+      ]
+    },
+    {
+      "tipo": "meme",
+      "formato": "cerebro",
+      "marca": "Sétimo, agilidade em escala, que o seu edital nomeia",
+      "rotulo": "O problema real",
+      "titulo": "De nove pessoas para quarenta times",
+      "elementos": [
+        {
+          "titulo": "Um time de cinco a nove pessoas",
+          "texto": "o Scrum funciona bem aqui, e foi para isso que ele foi escrito",
+          "marca": "Scrum funciona bem com um time de cinco a nove pessoas."
+        },
+        {
+          "titulo": "Quarenta times no mesmo produto",
+          "texto": "a coordenação entre times simplesmente não está no Scrum, que é silencioso",
+          "marca": "E se você tem quarenta times trabalhando no mesmo produto?"
+        },
+        {
+          "titulo": "Improvisar a coordenação",
+          "texto": "o caos do ágil com a lentidão do cascata, o pior dos dois mundos",
+          "marca": "E improvisar coordenação com quarenta times gera o pior dos dois mundos"
+        },
+        {
+          "titulo": "Quatro respostas com nome e sobrenome",
+          "texto": "e você precisa saber nomear as quatro",
+          "marca": "Quatro respostas, e você precisa saber nomear as quatro."
+        }
+      ]
+    },
+    {
+      "tipo": "rotulado",
+      "desenho": "trator",
+      "marca": "SAFe, Scaled Agile Framework, de Dean Leffingwell.",
+      "rotulo": "Anatomia do SAFe",
+      "titulo": "O que cai do SAFe",
+      "elementos": [
+        {
+          "titulo": "Quatro configurações",
+          "texto": "essencial, solução ampla, portfólio e completa",
+          "marca": "Tem quatro configurações: essencial, solução ampla, portfólio e completa."
+        },
+        {
+          "titulo": "Agile Release Train",
+          "texto": "time de times, de cinquenta a cento e vinte e cinco pessoas",
+          "marca": "o Agile Release Train, o trem de entrega ágil"
+        },
+        {
+          "titulo": "PI Planning",
+          "texto": "dois dias em que todos os times do trem planejam juntos",
+          "marca": "o PI Planning, planejamento de incremento de programa"
+        },
+        {
+          "titulo": "Lean Portfolio Management",
+          "texto": "dinheiro por fluxo de valor, não por projeto aprovado",
+          "marca": "e o Lean Portfolio Management, que é a camada em que o dinheiro"
+        }
+      ]
+    },
+    {
+      "tipo": "meme",
+      "formato": "dois_botoes",
+      "marca": "E vale a crítica honesta, porque ela também é conteúdo",
+      "rotulo": "As duas leituras",
+      "titulo": "O SAFe é cascata disfarçada?",
+      "elementos": [
+        {
+          "desenho": "carimbo_negado",
+          "titulo": "Para o purista, é cascata disfarçada",
+          "texto": "camada de portfólio, épico aprovado em comitê, três meses de planejamento e arquiteto",
+          "marca": "O SAFe é acusado de ser cascata disfarçada."
+        },
+        {
+          "desenho": "tribunal",
+          "titulo": "Para dez mil pessoas, é o que funciona",
+          "texto": "as duas leituras estão certas ao mesmo tempo",
+          "marca": "Para uma organização de dez mil pessoas, é a única coisa que funciona"
+        },
+        {
+          "titulo": "O ágil que a hierarquia engole sem deixar de existir",
+          "marca": "ele é o ágil que a estrutura hierárquica consegue engolir"
+        }
+      ]
+    },
+    {
+      "tipo": "cartoes",
+      "marca": "LeSS, Large-Scale Scrum, de Craig Larman e Bas Vodde.",
+      "rotulo": "As outras respostas",
+      "titulo": "LeSS e Scrum at Scale",
+      "elementos": [
+        {
+          "rotulo": "LeSS",
+          "titulo": "Em vez de acrescentar camadas, ele remove",
+          "texto": "um Product Owner, um backlog, uma sprint comum e vários times",
+          "marca": "É o oposto filosófico do SAFe: em vez de acrescentar camadas"
+        },
+        {
+          "titulo": "SAFe acomoda o ágil na estrutura que existe",
+          "texto": "e o slogan é escalar por descaladamento, simplificando a organização",
+          "marca": "O SAFe foi escrito para organização grande que já tem hierarquia"
+        },
+        {
+          "titulo": "LeSS pede que a organização simplifique antes",
+          "texto": "um Product Owner, um backlog, uma sprint comum e vários times",
+          "marca": "O LeSS parte da premissa oposta, de que a estrutura é que atrapalha"
+        },
+        {
+          "rotulo": "Na prática",
+          "titulo": "SAFe em tribunal e em banco, LeSS é raro",
+          "texto": "o LeSS exige uma mudança que quase ninguém topa fazer",
+          "marca": "o SAFe é o que se adota em tribunal e em banco, e o LeSS é raro"
+        },
+        {
+          "titulo": "Ciclo do Scrum Master",
+          "texto": "sobre o como, o processo que atravessa os times",
+          "marca": "com dois ciclos entrelaçados: um do Scrum Master, sobre o como"
+        },
+        {
+          "titulo": "Ciclo do Product Owner",
+          "texto": "sobre o quê, a prioridade que atravessa os times",
+          "marca": "e um do Product Owner, sobre o quê"
+        }
+      ],
+      "colunas": 3
+    },
+    {
+      "tipo": "meme",
+      "formato": "tudo_bem",
+      "desenho": "pessoa_sentada",
+      "marca": "E o modelo Spotify, com squads, tribos, capítulos e guildas.",
+      "rotulo": "Culto à carga",
+      "titulo": "O modelo Spotify nunca foi framework",
+      "elementos": [
+        {
+          "titulo": "Nunca foi framework, foi a foto de um momento",
+          "marca": "O modelo Spotify não é um framework."
+        },
+        {
+          "titulo": "Um artigo de dois mil e doze virou receita de bolo",
+          "marca": "publicada num artigo em dois mil e doze"
+        },
+        {
+          "titulo": "Os autores disseram que não era para copiar",
+          "marca": "Os próprios autores depois disseram publicamente"
+        },
+        {
+          "titulo": "A própria Spotify já não trabalhava mais assim",
+          "marca": "que a própria Spotify já não trabalhava mais assim"
+        },
+        {
+          "remate": true,
+          "titulo": "Milhares copiaram um organograma já jogado fora",
+          "marca": "milhares de empresas se reorganizaram inteiras imitando o organograma"
+        }
+      ]
+    },
+    {
+      "tipo": "camadas",
+      "marca": "Fechando, o que levar dessa caminhada.",
+      "rotulo": "O que levar",
+      "titulo": "O essencial em três camadas",
+      "elementos": [
+        {
+          "titulo": "Projeto é temporário e exclusivo, operação é contínua",
+          "texto": "e a briga entre tradicional e ágil é uma briga sobre o custo da mudança",
+          "marca": "Projeto é temporário e exclusivo. Operação é contínua e repetitiva."
+        },
+        {
+          "titulo": "Sexta edição: processos, com 5, 10 e 49",
+          "texto": "cinco grupos, dez áreas de conhecimento e quarenta e nove processos",
+          "marca": "com cinco grupos de processos, dez áreas de conhecimento e quarenta e nove processos"
+        },
+        {
+          "titulo": "Sétima edição: princípios, com 12 e 8",
+          "texto": "de dois mil e vinte e um, e a palavra da sétima é adaptação",
+          "marca": "A palavra da sétima é adaptação."
+        }
+      ]
+    },
+    {
+      "tipo": "lista",
+      "marca": "Os doze princípios em três blocos de quatro: gente, entrega e incerteza.",
+      "rotulo": "Resumo",
+      "titulo": "O que precisa estar de cor",
+      "elementos": [
+        {
+          "rotulo": "8",
+          "titulo": "Domínios, de partes interessadas a incerteza",
+          "texto": "abordagem e ciclo de vida, planejamento, trabalho, entrega, medição e incerteza",
+          "marca": "Os oito domínios: partes interessadas, equipe, abordagem de desenvolvimento"
+        },
+        {
+          "rotulo": "3",
+          "titulo": "Abordagens: preditiva, adaptativa e híbrida",
+          "texto": "iterativo refina, incremental acrescenta",
+          "marca": "Abordagens: preditiva, adaptativa e híbrida."
+        },
+        {
+          "rotulo": "MMA",
+          "titulo": "Modelos explicam, métodos fazem, artefatos registram",
+          "texto": "portfólio contém, programa tem sinergia, projeto é temporário",
+          "marca": "Modelos explicam, métodos fazem, artefatos registram."
+        },
+        {
+          "rotulo": "EVM",
+          "titulo": "Valor agregado é sempre o numerador",
+          "texto": "CPI sobre custo real mede custo, SPI sobre valor planejado mede prazo",
+          "marca": "Valor agregado é sempre o numerador."
+        },
+        {
+          "rotulo": "Ágil",
+          "titulo": "Manifesto de 2001, Scrum, Kanban, XP e Lean",
+          "texto": "sprint de no máximo um mês, e sem as três perguntas obrigatórias desde 2020",
+          "marca": "Manifesto ágil de dois mil e um, quatro valores"
+        },
+        {
+          "rotulo": "Kanban e Lean",
+          "titulo": "Sistema puxado, limite de WIP e Lei de Little",
+          "texto": "mais XP e os sete princípios dos Poppendieck",
+          "marca": "Kanban: sistema puxado, limite de trabalho em progresso, Lei de Little."
+        }
+      ]
+    },
+    {
+      "tipo": "vinheta",
+      "marca": "Em escala: SAFe acrescenta estrutura e tem trem de entrega ágil",
+      "rotulo": "Quem é quem na escala",
+      "titulo": "As quatro respostas, com nome",
+      "legenda": "Uma acrescenta camada, uma remove, uma se repete, e a última nunca foi framework",
+      "elementos": [
+        {
+          "desenho": "trator",
+          "titulo": "SAFe",
+          "texto": "acrescenta estrutura, com trem de entrega ágil e PI Planning",
+          "marca": "e PI Planning. LeSS remove"
+        },
+        {
+          "desenho": "escada",
+          "titulo": "LeSS",
+          "texto": "remove estrutura e escala por descaladamento",
+          "marca": "estrutura e escala por descaladamento."
+        },
+        {
+          "desenho": "engrenagem",
+          "titulo": "Scrum at Scale",
+          "texto": "o Scrum aplicado sobre o próprio Scrum, de forma recursiva",
+          "marca": "Scrum at Scale é recursivo."
+        },
+        {
+          "desenho": "multidao",
+          "titulo": "Spotify",
+          "texto": "squad, tribo, capítulo e guilda, e nunca foi framework",
+          "marca": "E Spotify, com squads, tribos, capítulos e guildas, nunca foi um framework."
+        }
+      ]
+    },
+    {
+      "tipo": "placa",
+      "desenho": "lupa",
+      "marca": "E agora o treino do enunciado para a imagem.",
+      "rotulo": "Treino do enunciado",
+      "titulo": "Se o enunciado disser isso",
+      "elementos": [
+        {
+          "titulo": "Esforço temporário para resultado exclusivo",
+          "texto": "projeto, o ficante, porque operação é casamento, contínua e repetitiva",
+          "marca": "Se o enunciado disser esforço temporário para criar um resultado exclusivo."
+        },
+        {
+          "titulo": "Cinco grupos e dez áreas de conhecimento",
+          "texto": "sexta edição, camisa dez é conhecimento, e quarenta e nove processos",
+          "marca": "Se disser cinco grupos de processos e dez áreas de conhecimento."
+        },
+        {
+          "titulo": "Doze princípios e oito domínios",
+          "texto": "sétima edição, de dois mil e vinte e um, baseada em princípios",
+          "marca": "Se disser doze princípios e oito domínios de desempenho."
+        }
+      ]
+    },
+    {
+      "tipo": "placa",
+      "desenho": "alvo",
+      "marca": "Se disser otimize as respostas a riscos.",
+      "rotulo": "Treino do enunciado",
+      "titulo": "E se disser isso aqui",
+      "elementos": [
+        {
+          "titulo": "Otimize as respostas a riscos",
+          "texto": "princípio dez, otimize e nunca elimine, porque risco zero é custo infinito",
+          "marca": "Princípio dez. Otimize, nunca elimine."
+        },
+        {
+          "titulo": "Escopo definido no início, mudança controlada",
+          "texto": "preditiva, ou cascata",
+          "marca": "Preditiva, ou cascata."
+        },
+        {
+          "titulo": "Refinamento a cada volta",
+          "texto": "iterativo, porque incremental é acrescentar pedaço novo",
+          "marca": "Iterativo. Incremental é acrescentar pedaço novo."
+        }
+      ]
+    },
+    {
+      "tipo": "placa",
+      "desenho": "semaforo",
+      "marca": "Se disser valor agregado dividido por custo real.",
+      "rotulo": "Treino do enunciado",
+      "titulo": "E se vier conta",
+      "elementos": [
+        {
+          "titulo": "Valor agregado dividido por custo real",
+          "texto": "CPI, desempenho de custo, e o valor agregado fica sempre por cima",
+          "marca": "CPI, desempenho de custo."
+        },
+        {
+          "titulo": "Valor agregado dividido por valor planejado",
+          "texto": "SPI, desempenho de prazo",
+          "marca": "SPI, desempenho de prazo."
+        },
+        {
+          "titulo": "Índice menor que um",
+          "texto": "ruim nos dois casos, você está comendo poeira",
+          "marca": "Ruim nos dois casos. Você está comendo poeira."
+        }
+      ]
+    },
+    {
+      "tipo": "meme",
+      "formato": "recusa_aceita",
+      "marca": "Se disser que o manifesto ágil dispensa documentação.",
+      "rotulo": "Certo e errado",
+      "titulo": "As afirmações que a banca planta",
+      "elementos": [
+        {
+          "reacao": "recusa",
+          "titulo": "O manifesto ágil dispensa documentação",
+          "texto": "errado, os itens da direita têm valor, só que menos",
+          "marca": "Errado. Os itens da direita têm valor, só que menos."
+        },
+        {
+          "reacao": "recusa",
+          "titulo": "O Scrum exige as três perguntas na diária",
+          "texto": "errado, saíram no guia de dois mil e vinte",
+          "marca": "Errado. Saíram no guia de dois mil e vinte."
+        },
+        {
+          "reacao": "aceita",
+          "titulo": "Sistema puxado com limite de trabalho em progresso",
+          "texto": "Kanban, e a Lei de Little diz que menos coisa ao mesmo tempo entrega mais rápido",
+          "marca": "Kanban. E a Lei de Little diz que menos coisa ao mesmo tempo entrega mais rápido."
+        }
+      ]
+    },
+    {
+      "tipo": "fala",
+      "desenho": "multidao",
+      "marca": "Se disser squad, tribo, capítulo e guilda.",
+      "rotulo": "A última do treino",
+      "titulo": "Squad, tribo, capítulo e guilda",
+      "elementos": [
+        {
+          "titulo": "Modelo Spotify, e nunca foi framework",
+          "texto": "o mundo copiou o organograma que a própria Spotify já tinha jogado fora",
+          "marca": "Modelo Spotify. E nunca foi framework"
+        }
+      ]
+    },
+    {
+      "tipo": "destaque",
+      "marca": "Na próxima caminhada, a quinta pergunta do nosso mapa",
+      "rotulo": "Próxima aula",
+      "titulo": "O que pode dar errado",
+      "elementos": [
+        {
+          "titulo": "Gestão de riscos, e o que se faz antes",
+          "texto": "ISO 31000, ISO 27005 e NIST 800-30",
+          "marca": "Gestão de riscos, com ISO trinta e um mil"
+        },
+        {
+          "titulo": "A aula mais barata do bloco inteiro",
+          "texto": "as três normas dizem quase a mesma coisa com palavras diferentes",
+          "marca": "porque as três normas dizem quase a mesma coisa com palavras diferentes"
+        }
+      ]
+    }
+  ]
+}

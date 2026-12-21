@@ -1,0 +1,1412 @@
+{
+  "nome": "aula09-riscos",
+  "cabecalho": "Aula 09, gestão de riscos",
+  "roteiro": "/Users/renanrodrigues/Documents/Carreira/Estudo-TRF3/aulas/Aula09_roteiro.txt",
+  "audio": "/Users/renanrodrigues/Documents/Carreira/Estudo-TRF3/aulas/Aula09_Gestao_de_Riscos_ISO_31000_27005_NIST.mp3",
+  "saida": "/Users/renanrodrigues/Documents/Carreira/Estudo-TRF3/aulas/Aula09_Riscos.mp4",
+  "cenas": [
+    {
+      "tipo": "capa",
+      "titulo": "As três normas de risco",
+      "nota": "ISO 31000, ISO 27005 e NIST SP 800-30. Conhecimentos específicos, peso 2."
+    },
+    {
+      "tipo": "lista",
+      "marca": "Na Aula oito você viu o PMBOK sétima edição",
+      "rotulo": "Vindo da aula oito",
+      "titulo": "O que ficou do PMBOK",
+      "elementos": [
+        {
+          "rotulo": "1",
+          "titulo": "Doze princípios e oito domínios de desempenho",
+          "marca": "baseado em doze princípios e oito domínios de desempenho"
+        },
+        {
+          "rotulo": "2",
+          "titulo": "O oitavo domínio se chama incerteza",
+          "texto": "e é ele que engloba o risco",
+          "marca": "e viu que o oitavo domínio se chama incerteza e engloba o risco"
+        },
+        {
+          "rotulo": "3",
+          "titulo": "O décimo princípio: otimize as respostas a riscos",
+          "marca": "Guardou também o décimo princípio"
+        },
+        {
+          "rotulo": "!",
+          "titulo": "Otimize no lugar de elimine",
+          "texto": "o verbo muda a cobrança inteira da questão",
+          "marca": "com o verbo otimize no lugar de elimine"
+        }
+      ]
+    },
+    {
+      "tipo": "destaque",
+      "marca": "Esta é a aula mais barata do bloco inteiro",
+      "rotulo": "O plano da aula",
+      "titulo": "A segunda metade é tradução",
+      "elementos": [
+        {
+          "titulo": "As três dizem a mesma coisa com outras palavras",
+          "texto": "o conceito uma vez, e depois só o vocabulário de cada uma",
+          "marca": "As três normas dizem basicamente a mesma coisa com palavras diferentes."
+        },
+        {
+          "titulo": "Entendeu a primeira metade, a segunda é tradução",
+          "texto": "mais as diferenças que a banca explora",
+          "marca": "Se você entender a primeira metade, a segunda é tradução."
+        }
+      ]
+    },
+    {
+      "tipo": "meme",
+      "formato": "tudo_bem",
+      "desenho": "pessoa_sentada",
+      "marca": "Porque a cabeça humana é péssima nisso, e de um jeito previsível.",
+      "rotulo": "Por que precisa de norma",
+      "titulo": "A cabeça humana erra de um jeito previsível",
+      "elementos": [
+        {
+          "titulo": "Superestima o risco vívido e recente",
+          "marca": "A gente superestima o risco que é vívido e recente"
+        },
+        {
+          "titulo": "Depois da invasão, todo mundo quer investir",
+          "marca": "Depois de uma notícia de invasão, todo mundo quer investir em segurança."
+        },
+        {
+          "titulo": "O risco não mudou, a memória mudou",
+          "marca": "O risco não mudou nesses seis meses."
+        },
+        {
+          "titulo": "Péssima com probabilidade baixa e dano enorme",
+          "marca": "E a gente é especialmente ruim com o evento de probabilidade baixa"
+        },
+        {
+          "remate": true,
+          "titulo": "Funciona perfeitamente até o dia em que nada funciona",
+          "marca": "Ele funciona perfeitamente até o dia em que não funciona mais nada."
+        }
+      ]
+    },
+    {
+      "tipo": "destaque",
+      "marca": "Então a gestão de risco não existe para substituir o bom senso.",
+      "rotulo": "A tese da aula",
+      "titulo": "O que a gestão de risco faz",
+      "elementos": [
+        {
+          "titulo": "Força o implícito a virar explícito e escrito",
+          "texto": "não existe para substituir o bom senso",
+          "marca": "Ela existe para forçar o que é implícito a virar explícito e escrito."
+        },
+        {
+          "titulo": "Torna a escolha consciente e rastreável",
+          "texto": "e não serve para eliminar risco nenhum",
+          "marca": "ela é a tese da aula inteira"
+        }
+      ]
+    },
+    {
+      "tipo": "contraste",
+      "marca": "O produto final de um processo de gestão de risco não é segurança.",
+      "rotulo": "O produto final",
+      "titulo": "O que sai no fim do processo",
+      "elementos": [
+        {
+          "titulo": "Uma decisão documentada sobre quanto perigo aceitar",
+          "texto": "e tomada por quem tinha autoridade para aceitar",
+          "marca": "É uma decisão documentada sobre quanto perigo a casa aceita correr"
+        },
+        {
+          "titulo": "A diferença entre registro útil e planilha morta",
+          "texto": "é por isso que planilha de risco que ninguém lê não conta como gestão",
+          "marca": "é também a diferença entre um registro de risco útil e uma planilha que ninguém lê"
+        }
+      ]
+    },
+    {
+      "tipo": "cartoes",
+      "colunas": 3,
+      "marca": "Pela ISO trinta e um mil, risco é o efeito da incerteza nos objetivos.",
+      "rotulo": "Definição",
+      "titulo": "Três palavras, e cada uma importa",
+      "elementos": [
+        {
+          "rotulo": "Objetivos",
+          "titulo": "Risco não existe no vácuo",
+          "texto": "sem objetivo definido não há como falar de risco, falta o ponto de referência",
+          "marca": "Objetivos, porque risco não existe no vácuo."
+        },
+        {
+          "rotulo": "Exemplo",
+          "titulo": "Objetivo é março, então atrasar é risco",
+          "texto": "sem data combinada, atrasar é só o calendário passando",
+          "marca": "Se o objetivo é entregar em março, atrasar é risco."
+        },
+        {
+          "rotulo": "Incerteza",
+          "titulo": "Se você tem certeza não é risco, é problema",
+          "texto": "risco é o que pode acontecer, problema é o que já aconteceu",
+          "marca": "Incerteza, porque se você tem certeza não é risco, é problema."
+        },
+        {
+          "rotulo": "Exemplo",
+          "titulo": "O servidor pode cair é risco",
+          "texto": "o servidor caiu é problema, ou incidente, na linguagem do ITIL",
+          "marca": "O servidor pode cair é risco."
+        },
+        {
+          "rotulo": "Efeito",
+          "titulo": "Não está escrito dano, nem prejuízo",
+          "texto": "está escrito efeito, e a norma diz que pode ser positivo",
+          "marca": "E agora a palavra que é a pegadinha: efeito."
+        }
+      ]
+    },
+    {
+      "tipo": "placa",
+      "desenho": "placa_atencao",
+      "marca": "Decore isso, porque é a questão mais frequente sobre ISO trinta e um mil",
+      "rotulo": "Pegadinha de prova",
+      "titulo": "Risco inclui oportunidade",
+      "elementos": [
+        {
+          "titulo": "Risco não é necessariamente negativo",
+          "texto": "o efeito pode ser positivo, e aí risco vira oportunidade",
+          "marca": "risco não é necessariamente negativo"
+        },
+        {
+          "titulo": "Possibilidade de evento causar dano está incompleta",
+          "texto": "e em prova, geralmente está errada",
+          "marca": "Se a questão disser que risco é a possibilidade de um evento causar dano"
+        }
+      ]
+    },
+    {
+      "tipo": "placa",
+      "desenho": "alvo",
+      "marca": "E repare como isso conversa com a aula passada",
+      "rotulo": "Conversa com o PMBOK",
+      "titulo": "Otimize, nunca elimine",
+      "elementos": [
+        {
+          "titulo": "Otimize as respostas, não elimine os riscos",
+          "texto": "a ISO lista assumir ou aumentar o risco para perseguir oportunidade",
+          "marca": "o décimo princípio do PMBOK diz otimize as respostas a riscos"
+        },
+        {
+          "titulo": "Risco zero é custo infinito e oportunidade zero",
+          "texto": "os dois documentos estão dizendo a mesma coisa",
+          "marca": "risco zero é custo infinito, e também é oportunidade zero"
+        }
+      ]
+    },
+    {
+      "tipo": "contraste",
+      "marca": "Risco com efeito positivo não existe, na prática, no setor público.",
+      "rotulo": "Risco positivo",
+      "titulo": "A norma prevê, o incentivo apaga",
+      "elementos": [
+        {
+          "rotulo": "A norma",
+          "titulo": "Prevê o risco positivo expressamente",
+          "texto": "a oportunidade está escrita lá, não é omissão do texto",
+          "marca": "Não porque a norma não preveja, porque ela prevê expressamente."
+        },
+        {
+          "rotulo": "O incentivo",
+          "titulo": "O sistema de incentivos elimina a possibilidade",
+          "texto": "o que apaga a oportunidade não é o texto, é a conta que o gestor faz",
+          "marca": "Mas porque o sistema de incentivos elimina a possibilidade."
+        }
+      ]
+    },
+    {
+      "tipo": "meme",
+      "formato": "dois_botoes",
+      "marca": "Dois cenários possíveis.",
+      "rotulo": "A conta do gestor",
+      "titulo": "Os dois cenários de quem assina",
+      "elementos": [
+        {
+          "desenho": "trofeu",
+          "titulo": "O projeto dá certo: não acontece nada",
+          "texto": "sem bônus, sem promoção, sem aumento, e no máximo uma menção na cerimônia com café",
+          "marca": "Cenário um, o projeto dá certo."
+        },
+        {
+          "desenho": "tribunal",
+          "titulo": "O projeto dá errado: processo e auditoria",
+          "texto": "Tribunal de Contas, CNJ, responsabilização pessoal e o nome num relatório público para sempre",
+          "marca": "Cenário dois, o projeto dá errado."
+        },
+        {
+          "titulo": "Ganho zero, perda ilimitada",
+          "marca": "Resuma a conta: ganho zero, perda ilimitada."
+        }
+      ]
+    },
+    {
+      "tipo": "camadas",
+      "marca": "Diante dessa assimetria, a estratégia racional de qualquer pessoa sensata",
+      "rotulo": "A consequência",
+      "titulo": "Por que o órgão público é conservador",
+      "elementos": [
+        {
+          "titulo": "A estratégia racional é nunca assumir risco",
+          "texto": "e a forma mais segura de não assumir risco é não decidir nada novo",
+          "marca": "E a forma mais segura de nunca assumir risco é não decidir nada novo"
+        },
+        {
+          "titulo": "Manter fornecedor, prorrogar contrato e repetir",
+          "texto": "porque o que já foi feito antes já foi auditado e sobreviveu",
+          "marca": "porque o que já foi feito antes já foi auditado e sobreviveu"
+        },
+        {
+          "titulo": "Não é incompetência, é aritmética",
+          "texto": "a assimetria torna a inovação irracional para quem teria que assinar por ela",
+          "marca": "Não é incompetência e não é desinteresse."
+        }
+      ]
+    },
+    {
+      "tipo": "destaque",
+      "marca": "O Estado não tem aversão a risco por cultura.",
+      "rotulo": "Para estudo de caso",
+      "titulo": "Aversão por cálculo",
+      "elementos": [
+        {
+          "titulo": "Tem por cálculo, e o cálculo está certo",
+          "texto": "a assimetria entre o prêmio do acerto e a punição do erro",
+          "marca": "Tem por cálculo, e o cálculo está certo."
+        },
+        {
+          "titulo": "A gestão de riscos vira evitação sistemática",
+          "texto": "a norma continua escrita, e ninguém a pratica no sentido dela",
+          "marca": "reduzindo-a à evitação sistemática"
+        }
+      ]
+    },
+    {
+      "tipo": "fluxo",
+      "marca": "Segundo, a estrutura da ISO trinta e um mil, versão dois mil e dezoito.",
+      "rotulo": "ISO 31000, 2018",
+      "titulo": "As três partes, em ordem de dependência",
+      "elementos": [
+        {
+          "titulo": "Princípios",
+          "texto": "o que a boa gestão precisa ser, critério de qualidade",
+          "marca": "Os princípios dizem o que uma boa gestão de risco precisa ser"
+        },
+        {
+          "titulo": "Estrutura",
+          "texto": "o arranjo que sustenta aquilo dentro da casa",
+          "marca": "A estrutura é o arranjo organizacional que sustenta aquilo"
+        },
+        {
+          "titulo": "Processo",
+          "texto": "a sequência que se executa caso a caso",
+          "marca": "O processo é a sequência de atividades que se executa caso a caso."
+        }
+      ]
+    },
+    {
+      "tipo": "placa",
+      "desenho": "placa_atencao",
+      "marca": "Sem princípio, o processo roda sem critério.",
+      "rotulo": "Pegadinha de prova",
+      "titulo": "Não troque estrutura por processo",
+      "elementos": [
+        {
+          "titulo": "Sem estrutura, o processo roda uma vez e morre",
+          "texto": "porque ninguém é dono dele",
+          "marca": "Sem estrutura, o processo roda uma vez e morre"
+        },
+        {
+          "titulo": "A banca troca estrutura por processo de propósito",
+          "texto": "e pergunta quantas e quais são as partes de forma direta",
+          "marca": "evita trocar estrutura por processo, que é a confusão que ela explora"
+        },
+        {
+          "titulo": "Filosofia, organização e método",
+          "texto": "princípios dizem por que, estrutura diz quem sustenta, processo diz o passo a passo",
+          "marca": "Filosofia, organização e método."
+        }
+      ]
+    },
+    {
+      "tipo": "chips",
+      "marca": "No centro de todos está a criação e a proteção de valor",
+      "rotulo": "Oito princípios",
+      "titulo": "Os oito em volta do valor",
+      "elementos": [
+        {
+          "titulo": "Integrada",
+          "marca": "Integrada: gestão de risco não é uma área separada"
+        },
+        {
+          "titulo": "Comitê que não muda decisão",
+          "marca": "Se existe um comitê de risco que se reúne e nada muda"
+        },
+        {
+          "titulo": "Estruturada e abrangente",
+          "marca": "Estruturada e abrangente: o processo é o mesmo em toda a organização"
+        },
+        {
+          "titulo": "Resultados comparáveis",
+          "marca": "para que os resultados sejam comparáveis entre áreas"
+        },
+        {
+          "titulo": "Personalizada",
+          "marca": "Personalizada: proporcional ao contexto e ao objetivo da casa."
+        },
+        {
+          "titulo": "Inclusiva",
+          "marca": "Inclusiva: envolve as partes interessadas de verdade."
+        },
+        {
+          "titulo": "Dinâmica",
+          "marca": "Dinâmica: o risco muda, aparece e desaparece"
+        },
+        {
+          "titulo": "Melhor informação disponível",
+          "marca": "Melhor informação disponível: eu comento adiante"
+        },
+        {
+          "titulo": "Fatores humanos e culturais",
+          "marca": "Fatores humanos e culturais: o outro que eu comento adiante."
+        },
+        {
+          "titulo": "Melhoria contínua",
+          "marca": "Melhoria contínua: o processo de gestão de risco também é avaliado"
+        }
+      ]
+    },
+    {
+      "tipo": "cartoes",
+      "colunas": 2,
+      "marca": "Desses oito, dois merecem comentário maior",
+      "rotulo": "Os dois que mais caem",
+      "titulo": "Informação disponível e fator humano",
+      "elementos": [
+        {
+          "rotulo": "Princípio 6",
+          "titulo": "Melhor informação disponível",
+          "texto": "a norma não finge que existe informação perfeita",
+          "marca": "porque esse princípio admite o óbvio que a maioria dos modelos esconde"
+        },
+        {
+          "rotulo": "O que pede",
+          "titulo": "Use o melhor que tem e escreva as limitações",
+          "texto": "é honesto, e é raro",
+          "marca": "Ela pede que você use o melhor que tem"
+        },
+        {
+          "rotulo": "Princípio 7",
+          "titulo": "Fatores humanos e culturais",
+          "texto": "percepção de risco não é objetiva, e isso afeta a decisão de verdade",
+          "marca": "porque reconhece que percepção de risco não é objetiva"
+        },
+        {
+          "rotulo": "Na prática",
+          "titulo": "Trivial para quem desenvolve, grave para quem atende",
+          "texto": "o mesmo risco de indisponibilidade, duas leituras",
+          "marca": "O mesmo risco de indisponibilidade soa trivial para quem desenvolve"
+        }
+      ]
+    },
+    {
+      "tipo": "cartoes",
+      "colunas": 3,
+      "marca": "A Estrutura, em inglês framework, tem a liderança e o comprometimento no centro",
+      "rotulo": "A Estrutura",
+      "titulo": "Liderança no centro, cinco atividades em volta",
+      "elementos": [
+        {
+          "rotulo": "O ciclo",
+          "titulo": "Integração, concepção, implementação",
+          "texto": "mais avaliação e melhoria, e o ciclo não para",
+          "marca": "em volta cinco atividades num ciclo"
+        },
+        {
+          "rotulo": "No centro",
+          "titulo": "Liderança e comprometimento",
+          "texto": "sem alta administração nada funciona, e vale para toda norma de gestão",
+          "marca": "Guarde que no centro está a liderança"
+        },
+        {
+          "rotulo": "Pegadinha",
+          "titulo": "A responsabilidade não é da área técnica",
+          "texto": "quando a questão disser isso, desconfie",
+          "marca": "Quando a questão disser que a responsabilidade pela gestão de riscos é da área técnica"
+        }
+      ]
+    },
+    {
+      "tipo": "lista",
+      "marca": "E o Processo, que é a parte que mais cai.",
+      "rotulo": "Seis elementos",
+      "titulo": "O processo, e a ordem importa",
+      "elementos": [
+        {
+          "rotulo": "1 e 2",
+          "titulo": "Comunicação e consulta, escopo, contexto e critérios",
+          "marca": "Comunicação e consulta. Escopo, contexto e critérios."
+        },
+        {
+          "rotulo": "3 e 4",
+          "titulo": "Processo de avaliação de riscos e tratamento de riscos",
+          "marca": "Processo de avaliação de riscos. Tratamento de riscos."
+        },
+        {
+          "rotulo": "5 e 6",
+          "titulo": "Monitoramento e análise crítica, registro e relato",
+          "marca": "Monitoramento e análise crítica. Registro e relato."
+        }
+      ]
+    },
+    {
+      "tipo": "placa",
+      "desenho": "placa_atencao",
+      "marca": "são transversais: acontecem durante todo o processo",
+      "rotulo": "Pegadinha de prova",
+      "titulo": "Dois deles não são etapa",
+      "elementos": [
+        {
+          "titulo": "Comunicação e consulta é transversal",
+          "texto": "acontece durante todo o processo, não numa etapa isolada",
+          "marca": "não numa etapa isolada"
+        },
+        {
+          "titulo": "Monitoramento e análise crítica também é",
+          "texto": "a banca gosta de pôr comunicação como primeira etapa, e aí a alternativa está errada",
+          "marca": "porque a banca gosta de colocar comunicação como primeira etapa"
+        }
+      ]
+    },
+    {
+      "tipo": "fluxo",
+      "marca": "Agora o terceiro elemento, que é o mais importante de todos",
+      "rotulo": "Risk assessment",
+      "titulo": "A tríade que é questão garantida",
+      "elementos": [
+        {
+          "titulo": "Identificação",
+          "texto": "encontrar, reconhecer e descrever os riscos",
+          "marca": "Identificação de riscos: encontrar, reconhecer e descrever os riscos."
+        },
+        {
+          "titulo": "Análise",
+          "texto": "o nível do risco, por probabilidade e consequência",
+          "marca": "Análise de riscos: compreender a natureza do risco"
+        },
+        {
+          "titulo": "Avaliação, evaluation",
+          "texto": "compara com os critérios e decide se é aceitável",
+          "marca": "comparar o resultado da análise com os critérios de risco"
+        },
+        {
+          "titulo": "Identificar, analisar, avaliar",
+          "texto": "decore os três e decore a ordem",
+          "marca": "Decore os três e decore a ordem: identificar, analisar, avaliar."
+        }
+      ]
+    },
+    {
+      "tipo": "placa",
+      "desenho": "labirinto",
+      "marca": "E atenção ao vocabulário em português, porque aqui a tradução prega uma peça feia.",
+      "rotulo": "Armadilha de tradução",
+      "titulo": "Avaliação quer dizer duas coisas",
+      "elementos": [
+        {
+          "titulo": "Avaliação de riscos é o guarda-chuva dos três",
+          "texto": "e avaliação também é o nome do terceiro passo sozinho",
+          "marca": "A norma usa a expressão avaliação de riscos para o conjunto dos três"
+        },
+        {
+          "titulo": "Em inglês: assessment e evaluation",
+          "texto": "assessment para o conjunto, evaluation para o passo, e em português não dá",
+          "marca": "Em inglês a diferença é clara"
+        },
+        {
+          "titulo": "Pare e pergunte de qual dos dois a questão fala",
+          "texto": "a armadilha já derrubou muita gente que sabia a matéria",
+          "marca": "Guarde a armadilha, porque ela já derrubou muita gente"
+        }
+      ]
+    },
+    {
+      "tipo": "contraste",
+      "marca": "A diferença prática entre análise e avaliação, que é o que a banca cobra",
+      "rotulo": "Número contra decisão",
+      "titulo": "Análise mede, avaliação decide",
+      "elementos": [
+        {
+          "titulo": "Análise produz um número ou um nível",
+          "texto": "a análise diz que o risco é alto, e para por aí",
+          "marca": "análise produz um número ou um nível"
+        },
+        {
+          "titulo": "Avaliação produz uma decisão",
+          "texto": "diz se risco alto é aceitável aqui, nesta casa, para este objetivo",
+          "marca": "A avaliação diz se risco alto é aceitável aqui"
+        }
+      ]
+    },
+    {
+      "tipo": "lista",
+      "marca": "Terceiro, o tratamento de riscos.",
+      "rotulo": "Sete opções da ISO 31000",
+      "titulo": "As sete da norma, que quase ninguém ensina",
+      "elementos": [
+        {
+          "rotulo": "1 e 2",
+          "titulo": "Evitar o risco, assumir ou aumentar o risco",
+          "texto": "evitar é não iniciar, aumentar é ir atrás da oportunidade",
+          "marca": "As sete: evitar o risco, decidindo não iniciar"
+        },
+        {
+          "rotulo": "3",
+          "titulo": "Remover a fonte de risco",
+          "marca": "Remover a fonte de risco."
+        },
+        {
+          "rotulo": "4 e 5",
+          "titulo": "Alterar a probabilidade, alterar as consequências",
+          "texto": "são duas opções distintas na norma, não uma",
+          "marca": "Alterar as consequências."
+        },
+        {
+          "rotulo": "6 e 7",
+          "titulo": "Compartilhar o risco e reter o risco",
+          "texto": "por contrato ou seguro, e reter por decisão informada",
+          "marca": "Compartilhar o risco, por contrato ou seguro."
+        }
+      ]
+    },
+    {
+      "tipo": "cartoes",
+      "colunas": 3,
+      "marca": "E a redução clássica, em quatro verbos",
+      "rotulo": "Quatro verbos",
+      "titulo": "O que cada um faz com a atividade",
+      "elementos": [
+        {
+          "rotulo": "O critério",
+          "titulo": "O que cada um faz com a atividade que gera o risco",
+          "texto": "é assim que a questão descreve, então guarde por aí",
+          "marca": "é o que cada um faz com a atividade que gera o risco"
+        },
+        {
+          "rotulo": "Evitar",
+          "titulo": "Elimina a atividade",
+          "texto": "o risco vai a zero, e é o único dos quatro em que isso acontece",
+          "marca": "Evitar elimina a atividade."
+        },
+        {
+          "rotulo": "Mitigar",
+          "titulo": "Mantém a atividade e age na probabilidade ou no impacto",
+          "texto": "o risco continua existindo, só que menor",
+          "marca": "Mitigar, ou reduzir, mantém a atividade"
+        },
+        {
+          "rotulo": "Transferir",
+          "titulo": "Mantém a atividade e passa a consequência adiante",
+          "texto": "por seguro ou por cláusula contratual",
+          "marca": "Transferir, ou compartilhar, mantém a atividade"
+        },
+        {
+          "rotulo": "Pegadinha",
+          "titulo": "Transferir não reduz a probabilidade do evento",
+          "texto": "só muda quem arca com o resultado",
+          "marca": "transferir não reduz a probabilidade de o evento acontecer"
+        },
+        {
+          "rotulo": "Aceitar",
+          "titulo": "Mantém a atividade e não age sobre o risco",
+          "texto": "mas exige decisão registrada, porque a norma diz reter por decisão informada",
+          "marca": "Aceitar, ou reter, mantém a atividade e não age sobre o risco"
+        }
+      ]
+    },
+    {
+      "tipo": "cartoes",
+      "colunas": 2,
+      "marca": "Agora os mesmos quatro com exemplo técnico, que é como vai aparecer na prova.",
+      "rotulo": "Exemplo técnico",
+      "titulo": "Os quatro verbos com o CPF do usuário",
+      "elementos": [
+        {
+          "rotulo": "Evitar",
+          "titulo": "Não armazenar o CPF do usuário",
+          "texto": "o risco de vazar CPF desaparece porque o dado não existe",
+          "marca": "você decide não armazenar o CPF do usuário"
+        },
+        {
+          "rotulo": "Mitigar",
+          "titulo": "Armazenar criptografado e com acesso restrito",
+          "texto": "a atividade continua, o risco diminui",
+          "marca": "Mitigar: você armazena, mas criptografado e com acesso restrito."
+        },
+        {
+          "rotulo": "Transferir",
+          "titulo": "Seguro cibernético ou terceiro responsável",
+          "texto": "por cláusula contratual, e o evento continua podendo acontecer",
+          "marca": "Transferir: você contrata seguro cibernético"
+        },
+        {
+          "rotulo": "Aceitar",
+          "titulo": "Custo de tratar maior que o dano esperado",
+          "texto": "e documenta essa conclusão, senão não vale",
+          "marca": "Aceitar: você conclui que o risco é baixo"
+        }
+      ]
+    },
+    {
+      "tipo": "meme",
+      "formato": "tudo_bem",
+      "desenho": "pessoa_dormindo",
+      "marca": "E agora o ponto fino que separa o candidato bom do candidato mediano",
+      "rotulo": "Reter sem decidir",
+      "titulo": "O que acontece em quase todo órgão",
+      "elementos": [
+        {
+          "titulo": "Aceitar risco é legítimo e maduro",
+          "marca": "Aceitar risco é uma opção legítima e madura."
+        },
+        {
+          "titulo": "Reter sem decisão nenhuma é outra coisa",
+          "marca": "que é reter o risco sem decisão nenhuma"
+        },
+        {
+          "titulo": "Classificado como alto, e simplesmente nada acontece",
+          "marca": "classificado como alto, e simplesmente nada acontece"
+        },
+        {
+          "titulo": "Ninguém decidiu aceitar, ninguém decidiu tratar",
+          "marca": "Ninguém decidiu aceitar. Ninguém decidiu tratar."
+        },
+        {
+          "remate": true,
+          "titulo": "O prazo passou e o risco permaneceu por inércia",
+          "marca": "O prazo passou e o risco permaneceu por inércia."
+        }
+      ]
+    },
+    {
+      "tipo": "contraste",
+      "marca": "Isso tem uma consequência jurídica que vale saber desde já",
+      "rotulo": "Consequência jurídica",
+      "titulo": "Documentar protege, omitir expõe",
+      "elementos": [
+        {
+          "titulo": "Aceitação documentada protege o gestor",
+          "texto": "porque demonstra decisão fundamentada",
+          "marca": "aceitação documentada protege o gestor"
+        },
+        {
+          "titulo": "Omissão expõe o gestor",
+          "texto": "registro sem tratamento e sem aceitação é prova de ciência sem prova de diligência",
+          "marca": "Omissão expõe o gestor, porque demonstra que ele sabia e não agiu."
+        }
+      ]
+    },
+    {
+      "tipo": "fala",
+      "desenho": "pessoa_suando",
+      "marca": "Você produziu o documento que comprova que foi avisado.",
+      "rotulo": "Se você for nomeado",
+      "titulo": "A regra prática da matéria inteira",
+      "elementos": [
+        {
+          "titulo": "Ou trata, ou aceita por escrito, e nunca deixa em aberto",
+          "texto": "é a observação mais prática que dá para fazer sobre a matéria inteira",
+          "marca": "ou trata, ou aceita por escrito, e nunca deixa em aberto"
+        }
+      ]
+    },
+    {
+      "tipo": "contraste",
+      "marca": "Quarto, mais quatro conceitos de risco que caem",
+      "rotulo": "Inerente e residual",
+      "titulo": "Antes do controle e depois dele",
+      "elementos": [
+        {
+          "titulo": "Risco inerente é antes de qualquer controle",
+          "texto": "é o risco cru, sem nada aplicado em cima",
+          "marca": "Risco inerente é o risco antes de qualquer controle."
+        },
+        {
+          "titulo": "Risco residual é o que sobra depois dos controles",
+          "texto": "e é sobre o residual que se decide aceitar ou tratar mais",
+          "marca": "Risco residual é o que sobra depois dos controles aplicados."
+        }
+      ]
+    },
+    {
+      "tipo": "contraste",
+      "marca": "Apetite a risco é a quantidade de risco que a organização está disposta a assumir",
+      "rotulo": "A banca troca os dois",
+      "titulo": "Apetite é da casa, tolerância é da meta",
+      "elementos": [
+        {
+          "titulo": "Apetite: estratégico e geral",
+          "texto": "definido uma vez pela alta administração, vale para a organização inteira",
+          "marca": "O apetite é definido uma vez pela alta administração"
+        },
+        {
+          "titulo": "Tolerância: operacional e específica",
+          "texto": "diz quanto aquele indicador pode variar antes de exigir ação",
+          "marca": "A tolerância é definida objetivo por objetivo"
+        }
+      ]
+    },
+    {
+      "tipo": "placa",
+      "desenho": "balanca",
+      "marca": "E a matriz de risco, que é a ferramenta mais usada do mundo",
+      "rotulo": "Crítica técnica",
+      "titulo": "O que a matriz de risco é",
+      "elementos": [
+        {
+          "titulo": "Probabilidade num eixo, impacto no outro",
+          "texto": "e o nível de risco é a combinação dos dois",
+          "marca": "probabilidade num eixo, impacto no outro"
+        },
+        {
+          "titulo": "Popular porque é visual, fraca porque ordena demais",
+          "texto": "trata probabilidade e impacto como se fossem grandezas comparáveis",
+          "marca": "A matriz é popular porque é visual"
+        }
+      ]
+    },
+    {
+      "tipo": "placa",
+      "desenho": "placa_atencao",
+      "marca": "Um evento de probabilidade baixíssima e impacto catastrófico",
+      "rotulo": "Crítica técnica",
+      "titulo": "Por que a matriz engana",
+      "elementos": [
+        {
+          "titulo": "Probabilidade baixíssima e dano catastrófico vira média",
+          "texto": "foi o caso do sequestro de dados que parou o Superior Tribunal de Justiça",
+          "marca": "como o ataque de sequestro de dados que parou o Superior Tribunal de Justiça"
+        },
+        {
+          "titulo": "Média não mobiliza orçamento nem vira projeto",
+          "texto": "e é exatamente por isso que o backup segregado não estava pronto",
+          "marca": "E média não mobiliza orçamento, média não vira projeto"
+        }
+      ]
+    },
+    {
+      "tipo": "lista",
+      "marca": "Agora o exemplo longo, atravessando o processo inteiro com um caso só.",
+      "rotulo": "Caso real",
+      "titulo": "As regras abertas do Firestore",
+      "elementos": [
+        {
+          "rotulo": "Caso",
+          "titulo": "Leitura e escrita sem autenticação em quase tudo",
+          "texto": "as regras do Firestore do OND, por um período",
+          "marca": "as regras do Firestore do OND"
+        },
+        {
+          "rotulo": "1",
+          "titulo": "Escopo, contexto e critérios",
+          "texto": "o objetivo é proteger dado pessoal de viajante",
+          "marca": "O objetivo é proteger dado pessoal de viajante"
+        },
+        {
+          "rotulo": "Critério",
+          "titulo": "Vazamento de dado pessoal identificável é inaceitável",
+          "texto": "sem esse critério escrito antes, a avaliação lá na frente não tem com o que comparar",
+          "marca": "Repare que sem esse critério escrito antes"
+        }
+      ]
+    },
+    {
+      "tipo": "lista",
+      "marca": "Identificação. O risco é: acesso não autorizado a dados pessoais",
+      "rotulo": "Identificar e analisar",
+      "titulo": "Do risco descrito ao nível alto",
+      "elementos": [
+        {
+          "rotulo": "2",
+          "titulo": "A descrição tem que ser frase com sujeito e verbo",
+          "texto": "não a palavra Firestore numa célula de planilha",
+          "marca": "não a palavra Firestore numa célula"
+        },
+        {
+          "rotulo": "3",
+          "titulo": "Probabilidade alta: basta conhecer o endereço do projeto",
+          "texto": "não exige nenhuma habilidade especial",
+          "marca": "Probabilidade: alta, porque não exige nenhuma habilidade especial"
+        },
+        {
+          "rotulo": "3",
+          "titulo": "Consequência alta: dado pessoal com nome, e aciona a LGPD",
+          "texto": "nível de risco resultante: alto",
+          "marca": "Consequência: alta, porque envolve dado pessoal com nome"
+        },
+        {
+          "rotulo": "Inerente",
+          "titulo": "Esse é o risco inerente, antes de qualquer controle",
+          "marca": "E esse é o risco inerente, porque é o risco antes de qualquer controle."
+        }
+      ]
+    },
+    {
+      "tipo": "cartoes",
+      "colunas": 3,
+      "marca": "Avaliação. O nível alto é comparado com o critério que foi escrito lá atrás.",
+      "rotulo": "Avaliar e tratar",
+      "titulo": "Da decisão até o risco residual",
+      "elementos": [
+        {
+          "rotulo": "4",
+          "titulo": "A avaliação decide: precisa de tratamento",
+          "texto": "não pode ser retido, porque o critério já dizia isso",
+          "marca": "a avaliação decide: precisa de tratamento, não pode ser retido"
+        },
+        {
+          "rotulo": "Lembrete",
+          "titulo": "A análise deu o número, a avaliação deu a decisão",
+          "texto": "são etapas diferentes de propósito",
+          "marca": "Repare que a análise deu o número e a avaliação deu a decisão."
+        },
+        {
+          "rotulo": "5",
+          "titulo": "Evitar inviabilizaria o produto",
+          "texto": "deixar de armazenar aquele dado não é opção aqui",
+          "marca": "evitar, deixando de armazenar aquele dado"
+        },
+        {
+          "rotulo": "5",
+          "titulo": "Transferir não se aplica",
+          "texto": "responsabilidade por dado pessoal não se transfere perante o titular",
+          "marca": "Transferir, o que não se aplica"
+        },
+        {
+          "rotulo": "5",
+          "titulo": "Sobra mitigar",
+          "texto": "regras de segurança por autenticação e por propriedade do documento",
+          "marca": "Então sobra mitigar: regras de segurança por autenticação"
+        },
+        {
+          "rotulo": "Residual",
+          "titulo": "Sobra quem está autenticado e não deveria ver aquilo",
+          "texto": "avaliado de novo, e aí sim pode ser aceito por decisão informada",
+          "marca": "Aplicado o controle, sobra um risco residual"
+        }
+      ]
+    },
+    {
+      "tipo": "contraste",
+      "marca": "Monitoramento e análise crítica. Alguém olha periodicamente",
+      "rotulo": "Fecha o percurso",
+      "titulo": "Monitorar e registrar",
+      "elementos": [
+        {
+          "titulo": "Monitorar é contínuo, não é etapa final",
+          "texto": "alguém olha se a regra continua lá e se coleção nova nasceu aberta",
+          "marca": "Isso não é etapa final, é contínuo"
+        },
+        {
+          "titulo": "Registro e relato é o produto final",
+          "texto": "o risco, a análise, a decisão, o controle, o residual aceito e por quem",
+          "marca": "Registro e relato. Tudo isso vira registro"
+        }
+      ]
+    },
+    {
+      "tipo": "cartoes",
+      "colunas": 2,
+      "marca": "Quinto, ISO IEC vinte e sete mil e cinco.",
+      "rotulo": "Quem faz o quê",
+      "titulo": "A família 27000 e a 31000",
+      "elementos": [
+        {
+          "rotulo": "27001",
+          "titulo": "Requisitos do SGSI, e é a certificável",
+          "texto": "sistema de gestão de segurança da informação",
+          "marca": "ISO vinte e sete mil e um é a norma de requisitos"
+        },
+        {
+          "rotulo": "27002",
+          "titulo": "O catálogo de controles",
+          "texto": "a lista do que se implementa",
+          "marca": "ISO vinte e sete mil e dois é o catálogo de controles."
+        },
+        {
+          "rotulo": "27005",
+          "titulo": "Gestão de riscos de segurança da informação",
+          "texto": "dá apoio à vinte e sete mil e um",
+          "marca": "ISO vinte e sete mil e cinco é a orientação para gestão de riscos"
+        },
+        {
+          "rotulo": "31000",
+          "titulo": "Não é certificável, é diretriz",
+          "texto": "e esse contraste cai",
+          "marca": "E decore também que a ISO trinta e um mil não é certificável"
+        }
+      ]
+    },
+    {
+      "tipo": "destaque",
+      "marca": "O vocabulário específico da vinte e sete mil e cinco é uma cadeia de quatro elementos",
+      "rotulo": "A frase da 27005",
+      "titulo": "A frase que responde várias questões",
+      "elementos": [
+        {
+          "titulo": "Uma ameaça explora uma vulnerabilidade de um ativo",
+          "texto": "causando impacto, e é essa a frase inteira",
+          "marca": "A frase é esta: uma ameaça explora uma vulnerabilidade de um ativo"
+        },
+        {
+          "titulo": "Repita a frase, porque ela cai inteira",
+          "texto": "cara, porta aberta, o que está dentro, estrago",
+          "marca": "Repita essa frase, porque ela é a resposta de várias questões"
+        }
+      ]
+    },
+    {
+      "tipo": "vinheta",
+      "marca": "E a imagem que distribui os quatro papéis",
+      "rotulo": "Quem é quem na cadeia",
+      "titulo": "Ativo, ameaça, vulnerabilidade, impacto",
+      "legenda": "O cara, a porta aberta, o que está lá dentro e o estrago",
+      "elementos": [
+        {
+          "desenho": "cofre",
+          "titulo": "Ativo, o que está lá dentro",
+          "texto": "dado, sistema, pessoa, processo e reputação",
+          "marca": "Ativo é qualquer coisa que tenha valor para a organização"
+        },
+        {
+          "desenho": "mascara",
+          "titulo": "Ameaça, o cara",
+          "texto": "causa potencial de incidente, humana ou natural",
+          "marca": "Ameaça é a causa potencial de um incidente indesejado"
+        },
+        {
+          "desenho": "cadeado_aberto",
+          "titulo": "Vulnerabilidade, a porta aberta",
+          "texto": "a fraqueza que a ameaça pode explorar",
+          "marca": "Vulnerabilidade é a fraqueza que a ameaça pode explorar."
+        },
+        {
+          "desenho": "bomba",
+          "titulo": "Impacto, o estrago",
+          "texto": "a consequência de tudo isso",
+          "marca": "Impacto é a consequência."
+        }
+      ]
+    },
+    {
+      "tipo": "placa",
+      "desenho": "placa_atencao",
+      "marca": "E o ponto que a banca mais cobra nesse grupo",
+      "rotulo": "Pegadinha de prova",
+      "titulo": "Risco exige o par",
+      "elementos": [
+        {
+          "titulo": "Vulnerabilidade sozinha não é risco",
+          "texto": "uma vulnerabilidade que nenhuma ameaça alcança não gera risco nenhum",
+          "marca": "vulnerabilidade sozinha não é risco"
+        },
+        {
+          "titulo": "Ameaça sozinha também não é risco",
+          "texto": "risco exige o encontro dos dois, então decore a necessidade do par",
+          "marca": "Risco exige o encontro dos dois."
+        }
+      ]
+    },
+    {
+      "tipo": "placa",
+      "desenho": "cadeado_aberto",
+      "marca": "Use o mesmo exemplo de agora há pouco, que já está fresco",
+      "rotulo": "O caso de novo",
+      "titulo": "Os quatro papéis no Firestore",
+      "elementos": [
+        {
+          "titulo": "No Firestore: a regra aberta é a vulnerabilidade",
+          "texto": "varrer coleção pública é a ameaça, o dado é o ativo, vazar é o impacto",
+          "marca": "as regras abertas do Firestore são a vulnerabilidade"
+        },
+        {
+          "titulo": "Tire qualquer um dos quatro e a frase não fecha",
+          "marca": "Tire qualquer um dos quatro e a frase não fecha."
+        }
+      ]
+    },
+    {
+      "tipo": "contraste",
+      "marca": "A edição de dois mil e vinte e dois da vinte e sete mil e cinco trouxe uma atualização",
+      "rotulo": "Atualização de 2022",
+      "titulo": "Duas abordagens de identificação",
+      "elementos": [
+        {
+          "titulo": "Baseada em ativos, a tradicional",
+          "texto": "lista os ativos e para cada um levanta ameaça e vulnerabilidade, mais completa e mais cara",
+          "marca": "A baseada em ativos, que é a tradicional"
+        },
+        {
+          "titulo": "Baseada em eventos, a nova",
+          "texto": "parte de cenários de evento e trabalha para trás até os ativos, mais rápida e estratégica",
+          "marca": "E a baseada em eventos, em que você parte de cenários"
+        }
+      ]
+    },
+    {
+      "tipo": "cartoes",
+      "marca": "Sexto, NIST SP oitocentos e trinta.",
+      "rotulo": "NIST",
+      "titulo": "Um Estado que documenta",
+      "elementos": [
+        {
+          "rotulo": "O que é",
+          "titulo": "National Institute of Standards and Technology",
+          "texto": "dos Estados Unidos, e a série SP 800 trata de segurança da informação",
+          "marca": "NIST é o National Institute of Standards and Technology"
+        },
+        {
+          "rotulo": "Como circula",
+          "titulo": "Obrigatório lá, adotado de graça no mundo todo",
+          "texto": "documentos do governo americano, de uso voluntário fora de lá",
+          "marca": "de uso obrigatório para a administração federal de lá"
+        },
+        {
+          "rotulo": "O contraexemplo",
+          "titulo": "Um Estado que distribui padrão técnico de graça",
+          "texto": "NIST e ITIL britânico são os dois contraexemplos honestos",
+          "marca": "um Estado produzindo padrão técnico de qualidade e disponibilizando de graça"
+        },
+        {
+          "rotulo": "O padrão",
+          "titulo": "Produz melhor quando documenta do que quando decreta",
+          "texto": "NIST e ITIL são bibliotecas voluntárias, não normas com comitê e sanção",
+          "marca": "são bibliotecas voluntárias, e não normas obrigatórias com comitê"
+        }
+      ],
+      "colunas": 3
+    },
+    {
+      "tipo": "fluxo",
+      "marca": "A SP oitocentos e trinta, revisão um, de dois mil e doze",
+      "rotulo": "Quatro passos",
+      "titulo": "Guia para conduzir avaliações de risco",
+      "elementos": [
+        {
+          "titulo": "Preparar para a avaliação",
+          "texto": "é o passo que quase ninguém faz direito",
+          "marca": "Preparar para a avaliação. Conduzir a avaliação."
+        },
+        {
+          "titulo": "Conduzir a avaliação",
+          "texto": "e tem cinco tarefas dentro dele",
+          "marca": "Comunicar os resultados. Manter a avaliação."
+        },
+        {
+          "titulo": "Comunicar e manter",
+          "texto": "é aqui que morre a maior parte das avaliações",
+          "marca": "Decore os quatro, e repare na elegância dos dois últimos"
+        },
+        {
+          "titulo": "Relatório produzido, ninguém lê",
+          "texto": "e nunca mais é atualizado, e o NIST sabia disso",
+          "marca": "o relatório é produzido, ninguém lê, e nunca mais é atualizado"
+        }
+      ]
+    },
+    {
+      "tipo": "lista",
+      "marca": "Dentro do segundo passo, conduzir a avaliação, existem cinco tarefas",
+      "rotulo": "Cinco tarefas",
+      "titulo": "A análise de risco destrinchada",
+      "elementos": [
+        {
+          "rotulo": "1",
+          "titulo": "Identificar fontes e eventos de ameaça",
+          "marca": "Identificar fontes e eventos de ameaça."
+        },
+        {
+          "rotulo": "2",
+          "titulo": "Identificar vulnerabilidades e condições predisponentes",
+          "marca": "Identificar vulnerabilidades e condições predisponentes."
+        },
+        {
+          "rotulo": "3 e 4",
+          "titulo": "Determinar a probabilidade e a magnitude do impacto",
+          "texto": "determinados separadamente, cada um por si",
+          "marca": "Determinar a probabilidade de ocorrência."
+        },
+        {
+          "rotulo": "5",
+          "titulo": "Determinar o risco, que é função dos dois",
+          "texto": "é a mesma mecânica da matriz, escrita como procedimento",
+          "marca": "E determinar o risco."
+        }
+      ]
+    },
+    {
+      "tipo": "cartoes",
+      "colunas": 3,
+      "marca": "Os três níveis de gestão de risco, que vêm da SP oitocentos e trinta e nove",
+      "rotulo": "SP 800-39",
+      "titulo": "Risco se gerencia em três níveis",
+      "elementos": [
+        {
+          "rotulo": "Nível 1",
+          "titulo": "Organização",
+          "texto": "é onde o risco encontra a estratégia da casa",
+          "marca": "nível da organização, nível da missão ou processo de negócio"
+        },
+        {
+          "rotulo": "Nível 2",
+          "titulo": "Missão ou processo de negócio",
+          "texto": "é onde o risco encontra o que a casa faz todo dia",
+          "marca": "e nível do sistema de informação"
+        },
+        {
+          "rotulo": "Nível 3",
+          "titulo": "Sistema de informação",
+          "texto": "decisão aqui não resolve risco do nível organizacional",
+          "marca": "porque é a crítica correta a quem acha que segurança se resolve comprando ferramenta"
+        }
+      ]
+    },
+    {
+      "tipo": "lista",
+      "marca": "E o Framework de Segurança Cibernética do NIST, o CSF",
+      "rotulo": "CSF",
+      "titulo": "As funções, na ordem do ataque",
+      "elementos": [
+        {
+          "rotulo": "5",
+          "titulo": "Identificar, proteger, detectar, responder, recuperar",
+          "texto": "as cinco funções da versão um",
+          "marca": "A versão um tinha cinco funções: identificar, proteger"
+        },
+        {
+          "rotulo": "6",
+          "titulo": "Governar, no centro, na versão 2.0",
+          "texto": "de 2024, e por ser recente é pergunta provável",
+          "marca": "acrescentou uma sexta função no centro, governar"
+        },
+        {
+          "rotulo": "!",
+          "titulo": "Guarde a ordem pela lógica temporal do ataque",
+          "texto": "antes identifica e protege, durante detecta e responde, depois recupera",
+          "marca": "antes você identifica e protege, durante você detecta e responde"
+        }
+      ]
+    },
+    {
+      "tipo": "camadas",
+      "marca": "Fechando, o que levar dessa caminhada.",
+      "rotulo": "O que levar",
+      "titulo": "O essencial da aula",
+      "elementos": [
+        {
+          "titulo": "Não elimina risco, torna a escolha rastreável",
+          "texto": "é a tese da aula inteira, e vale para as três normas",
+          "marca": "Gestão de risco não serve para eliminar risco, serve para tornar"
+        },
+        {
+          "titulo": "Risco é o efeito da incerteza nos objetivos",
+          "texto": "e o efeito pode ser positivo, porque risco inclui oportunidade",
+          "marca": "Risco é o efeito da incerteza nos objetivos, e o efeito pode ser positivo."
+        },
+        {
+          "titulo": "ISO 31000: princípios, estrutura e processo",
+          "texto": "oito princípios, liderança no centro, seis elementos no processo, e não certifica",
+          "marca": "ISO trinta e um mil, de dois mil e dezoito: princípios, estrutura e processo."
+        },
+        {
+          "titulo": "Tratamento: evitar, mitigar, transferir e aceitar",
+          "texto": "sete na norma, quatro na versão clássica, e aceitar exige decisão informada",
+          "marca": "Tratamento: sete opções na norma, quatro na versão clássica"
+        }
+      ]
+    },
+    {
+      "tipo": "lista",
+      "marca": "ISO vinte e sete mil e um certifica, vinte e sete mil e dois lista controles",
+      "rotulo": "Resumo",
+      "titulo": "As outras duas normas",
+      "elementos": [
+        {
+          "rotulo": "27005",
+          "titulo": "Ameaça explora vulnerabilidade de um ativo, causando impacto",
+          "texto": "e risco exige ameaça e vulnerabilidade juntas",
+          "marca": "A cadeia é: uma ameaça explora uma vulnerabilidade de um ativo"
+        },
+        {
+          "rotulo": "2022",
+          "titulo": "Abordagem por ativos e abordagem por eventos",
+          "marca": "A edição de dois mil e vinte e dois admite abordagem por ativos e por eventos."
+        },
+        {
+          "rotulo": "800-30",
+          "titulo": "Preparar, conduzir, comunicar e manter",
+          "texto": "e três níveis na 800-39: organização, missão e sistema",
+          "marca": "NIST SP oitocentos e trinta: preparar, conduzir, comunicar e manter."
+        },
+        {
+          "rotulo": "CSF",
+          "titulo": "Identificar, proteger, detectar, responder e recuperar",
+          "texto": "mais governar na versão dois",
+          "marca": "mais governar na versão dois."
+        }
+      ]
+    },
+    {
+      "tipo": "placa",
+      "desenho": "lupa",
+      "marca": "E agora o treino do enunciado para a imagem.",
+      "rotulo": "Treino do enunciado",
+      "titulo": "Se o enunciado disser isso",
+      "elementos": [
+        {
+          "titulo": "Efeito da incerteza nos objetivos",
+          "texto": "definição certa de risco, e a palavra é efeito, não dano",
+          "marca": "Se o enunciado disser efeito da incerteza nos objetivos."
+        },
+        {
+          "titulo": "Possibilidade de um evento causar dano",
+          "texto": "errado, ou no mínimo incompleto, porque o efeito pode ser positivo",
+          "marca": "Se disser que risco é a possibilidade de um evento causar dano."
+        },
+        {
+          "titulo": "Princípios, estrutura e processo",
+          "texto": "as três partes da ISO 31000",
+          "marca": "Se disser princípios, estrutura e processo."
+        }
+      ]
+    },
+    {
+      "tipo": "placa",
+      "desenho": "bussola",
+      "marca": "Se pedir a tríade do processo de avaliação de riscos.",
+      "rotulo": "Treino do enunciado",
+      "titulo": "E se pedir o processo",
+      "elementos": [
+        {
+          "titulo": "A tríade do processo de avaliação",
+          "texto": "identificar, analisar, avaliar, ou seja, viu, mediu, decidiu se encara",
+          "marca": "Identificar, analisar, avaliar. Viu, mediu, decidiu se encara."
+        },
+        {
+          "titulo": "Comparar o resultado com os critérios de risco",
+          "texto": "é a avaliação, o terceiro passo, e a análise só dá o nível",
+          "marca": "É a avaliação, o terceiro passo, o que decide."
+        }
+      ]
+    },
+    {
+      "tipo": "placa",
+      "desenho": "semaforo",
+      "marca": "Se disser decidir não iniciar ou não continuar a atividade.",
+      "rotulo": "Treino do enunciado",
+      "titulo": "E se disser tratamento",
+      "elementos": [
+        {
+          "titulo": "Decidir não iniciar ou não continuar",
+          "texto": "evitar, porque a atividade deixa de existir",
+          "marca": "Evitar. A atividade deixa de existir."
+        },
+        {
+          "titulo": "Compartilhar por contrato ou seguro",
+          "texto": "transferir, e a probabilidade continua a mesma",
+          "marca": "Se disser compartilhar por contrato ou seguro."
+        },
+        {
+          "titulo": "Reter o risco por decisão informada",
+          "texto": "aceitar, e tem que estar por escrito, senão é omissão",
+          "marca": "Aceitar. E tem que estar por escrito, senão é omissão."
+        }
+      ]
+    },
+    {
+      "tipo": "placa",
+      "desenho": "termometro",
+      "marca": "Se disser risco antes dos controles.",
+      "rotulo": "Treino do enunciado",
+      "titulo": "E se disser medida",
+      "elementos": [
+        {
+          "titulo": "Risco antes dos controles",
+          "texto": "inerente, e depois dos controles é residual",
+          "marca": "Inerente. Antes de qualquer controle."
+        },
+        {
+          "titulo": "Quanto a organização está disposta a assumir",
+          "texto": "apetite, porque tolerância é a variação em torno de uma meta",
+          "marca": "Apetite. Tolerância é a variação em torno de uma meta específica."
+        }
+      ]
+    },
+    {
+      "tipo": "meme",
+      "formato": "recusa_aceita",
+      "marca": "Se disser que uma vulnerabilidade, por si só, constitui risco.",
+      "rotulo": "Certo e errado",
+      "titulo": "As últimas do treino",
+      "elementos": [
+        {
+          "reacao": "recusa",
+          "titulo": "Uma vulnerabilidade, por si só, é risco",
+          "texto": "errado, precisa de ameaça e vulnerabilidade juntas, cara e porta aberta",
+          "marca": "Errado. Precisa de ameaça e vulnerabilidade juntas."
+        },
+        {
+          "reacao": "aceita",
+          "titulo": "Norma certificável de segurança da informação",
+          "texto": "vinte e sete mil e um, porque a dois lista controles e a cinco trata risco",
+          "marca": "Vinte e sete mil e um. A dois lista controles, a cinco trata risco."
+        },
+        {
+          "reacao": "aceita",
+          "titulo": "Preparar, conduzir, comunicar e manter",
+          "texto": "NIST SP oitocentos e trinta",
+          "marca": "Se disser preparar, conduzir, comunicar e manter."
+        }
+      ]
+    },
+    {
+      "tipo": "fala",
+      "desenho": "escudo",
+      "marca": "Se disser identificar, proteger, detectar, responder e recuperar.",
+      "rotulo": "A última do treino",
+      "titulo": "As cinco funções do CSF",
+      "elementos": [
+        {
+          "titulo": "CSF do NIST, e na versão dois ponto zero entrou governar",
+          "texto": "antes identifica e protege, durante detecta e responde, depois recupera",
+          "marca": "CSF do NIST. E na versão dois ponto zero entrou governar."
+        }
+      ]
+    },
+    {
+      "tipo": "destaque",
+      "marca": "Na próxima caminhada, a sexta pergunta do nosso mapa",
+      "rotulo": "Próxima aula",
+      "titulo": "Como o Estado compra tecnologia",
+      "elementos": [
+        {
+          "titulo": "Lei catorze mil cento e trinta e três",
+          "texto": "a aula mais densa em letra de lei do bloco inteiro",
+          "marca": "Lei catorze mil cento e trinta e três."
+        },
+        {
+          "titulo": "Depois dela sobra só qualidade e medição",
+          "texto": "e aí o bloco de governança está fechado",
+          "marca": "Depois dela sobra só a aula onze, de qualidade e medição"
+        }
+      ]
+    }
+  ]
+}

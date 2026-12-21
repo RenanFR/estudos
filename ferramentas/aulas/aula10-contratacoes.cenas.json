@@ -1,0 +1,1476 @@
+{
+  "nome": "aula10-contratacoes",
+  "cabecalho": "Aula 10, contratações de TI e a Lei 14.133",
+  "roteiro": "/Users/renanrodrigues/Documents/Carreira/Estudo-TRF3/aulas/Aula10_roteiro.txt",
+  "audio": "/Users/renanrodrigues/Documents/Carreira/Estudo-TRF3/aulas/Aula10_Contratacoes_de_TI_Lei_14133.mp3",
+  "saida": "/Users/renanrodrigues/Documents/Carreira/Estudo-TRF3/aulas/Aula10_Contratacoes.mp4",
+  "cenas": [
+    {
+      "tipo": "capa",
+      "titulo": "Contratações de TI e a Lei 14.133",
+      "nota": "Conhecimentos específicos, peso 2."
+    },
+    {
+      "tipo": "destaque",
+      "marca": "Na Aula nove você viu gestão de riscos",
+      "rotulo": "Vindo da aula nove",
+      "titulo": "A conta que volta inteira hoje",
+      "elementos": [
+        {
+          "titulo": "Acertar não rende nada, errar custa caro",
+          "texto": "então a estratégia racional do gestor é nunca assumir risco",
+          "marca": "no setor público, acertar não rende nada e errar custa caro"
+        },
+        {
+          "titulo": "Hoje é a mesma assimetria, aplicada ao dinheiro",
+          "texto": "guarde ela aquecida, porque não sai mais da aula",
+          "marca": "Guarde essa assimetria aquecida"
+        }
+      ]
+    },
+    {
+      "tipo": "destaque",
+      "marca": "Esta é a sexta pergunta do nosso mapa: como o Estado compra tecnologia.",
+      "rotulo": "Por que esta aula",
+      "titulo": "Por que a tecnologia do Estado é ruim",
+      "elementos": [
+        {
+          "titulo": "Não é cultura, não é salário, não é competência",
+          "texto": "a resposta não está em nenhuma das três",
+          "marca": "a resposta não está em cultura, não está em salário"
+        },
+        {
+          "titulo": "Está nesta lei e no incentivo que ela cria",
+          "texto": "mas primeiro a letra, que é o que paga ponto",
+          "marca": "Está nesta lei e no sistema de incentivos que ela cria."
+        }
+      ]
+    },
+    {
+      "tipo": "contraste",
+      "marca": "Quando você gasta o seu próprio dinheiro, você escolhe o fornecedor que quiser",
+      "rotulo": "O problema que a lei resolve",
+      "titulo": "Dinheiro seu e dinheiro de todo mundo",
+      "elementos": [
+        {
+          "titulo": "Dinheiro seu: escolhe pelo motivo que quiser",
+          "texto": "pode escolher o mais caro porque confia, ou o amigo, ou por intuição",
+          "marca": "Ninguém te pede explicação, porque o dinheiro é seu e o prejuízo também."
+        },
+        {
+          "titulo": "Dinheiro de todo mundo: isso deixa de ser possível",
+          "texto": "e não é por desconfiança moral, é por um problema de prova",
+          "marca": "E não é por desconfiança moral, é por um problema de prova"
+        }
+      ]
+    },
+    {
+      "tipo": "meme",
+      "formato": "dois_botoes",
+      "marca": "escolha livre e favorecimento são indistinguíveis vistos de fora",
+      "rotulo": "O problema de prova",
+      "titulo": "O auditor não consegue separar os dois",
+      "elementos": [
+        {
+          "desenho": "pessoa_feliz",
+          "titulo": "O gestor escolheu o que julga melhor",
+          "texto": "e esse fornecedor, por acaso, é amigo dele",
+          "marca": "Se o gestor escolhe o fornecedor que ele julga melhor"
+        },
+        {
+          "desenho": "mascara",
+          "titulo": "O gestor favoreceu o amigo",
+          "texto": "três anos depois, não existe nenhuma forma de separar uma coisa da outra",
+          "marca": "não existe nenhuma forma de um auditor, três anos depois"
+        },
+        {
+          "titulo": "As duas produzem exatamente o mesmo documento",
+          "marca": "As duas produzem exatamente o mesmo documento."
+        }
+      ]
+    },
+    {
+      "tipo": "fluxo",
+      "marca": "A licitação existe para resolver isso, e o jeito que ela resolve é radical",
+      "rotulo": "A troca",
+      "titulo": "Discricionariedade por previsibilidade",
+      "elementos": [
+        {
+          "titulo": "Tira o julgamento da mão",
+          "texto": "em vez de confiar e depois auditar a intenção",
+          "marca": "ela troca discricionariedade por previsibilidade"
+        },
+        {
+          "titulo": "Põe num procedimento",
+          "texto": "público e igual para todos",
+          "marca": "o sistema tira o julgamento da mão dele e põe num procedimento"
+        },
+        {
+          "titulo": "Qualquer um recalcula",
+          "texto": "o vencedor sai dos autos, lendo os papéis",
+          "marca": "produz um vencedor que qualquer pessoa consegue recalcular lendo os autos"
+        }
+      ]
+    },
+    {
+      "tipo": "destaque",
+      "marca": "Guarde o preço dessa troca, porque ele é a tese desta aula",
+      "rotulo": "A tese da aula",
+      "titulo": "Conformidade não é qualidade",
+      "elementos": [
+        {
+          "titulo": "O procedimento verifica conformidade",
+          "texto": "sabe conferir se a certidão está válida e se o preço é o menor",
+          "marca": "um procedimento consegue verificar conformidade, e não consegue reconhecer qualidade"
+        },
+        {
+          "titulo": "O procedimento não reconhece qualidade",
+          "texto": "não percebe quem entrega software que cai em produção",
+          "marca": "o outro entrega software que funciona na demonstração e cai em produção"
+        }
+      ]
+    },
+    {
+      "tipo": "fala",
+      "desenho": "pessoa_cansada",
+      "marca": "Então a licitação é um sistema desenhado para impedir o mau gestor",
+      "rotulo": "O fio da aula",
+      "titulo": "Impede o mau e impede o bom",
+      "elementos": [
+        {
+          "titulo": "E o custo disso é que ele também impede o bom gestor",
+          "texto": "nos dois casos, pelo mesmo mecanismo",
+          "marca": "e o custo disso é que ele também impede o bom gestor"
+        },
+        {
+          "titulo": "Decore a formulação, porque é parágrafo pronto de estudo de caso",
+          "texto": "ela volta em cada artigo daqui para a frente",
+          "marca": "Decore essa formulação, porque ela é o fio da aula inteira"
+        }
+      ]
+    },
+    {
+      "tipo": "cartoes",
+      "marca": "É a Nova Lei de Licitações e Contratos Administrativos.",
+      "rotulo": "O que a lei revogou",
+      "titulo": "Três normas num artigo só",
+      "elementos": [
+        {
+          "rotulo": "Art. 193",
+          "titulo": "O artigo que revoga",
+          "marca": "o artigo cento e noventa e três é o que revoga",
+          "texto": "é ele que apaga as três leis anteriores"
+        },
+        {
+          "rotulo": "1993",
+          "titulo": "Lei 8.666, trinta anos no ar",
+          "marca": "Revogou a Lei oito mil seiscentos e sessenta e seis",
+          "texto": "a lei geral de licitações que valeu três décadas"
+        },
+        {
+          "rotulo": "2002",
+          "titulo": "Lei 10.520, a Lei do Pregão",
+          "marca": "Revogou a Lei dez mil quinhentos e vinte",
+          "texto": "o pregão vinha de lei própria, e virou modalidade da lei geral"
+        },
+        {
+          "rotulo": "2011",
+          "titulo": "RDC, feito para as obras da Copa",
+          "marca": "que era o Regime Diferenciado de Contratações",
+          "texto": "o Regime Diferenciado de Contratações"
+        }
+      ],
+      "colunas": 2
+    },
+    {
+      "tipo": "placa",
+      "desenho": "placa_atencao",
+      "marca": "E guarde o detalhe da transição, porque é pegadinha clássica",
+      "rotulo": "Pegadinha de prova",
+      "titulo": "Dois regimes ao mesmo tempo",
+      "elementos": [
+        {
+          "titulo": "A lei nova é de 2021, mas conviveu com a antiga",
+          "texto": "a 8.666 só deixou de valer no fim de dois mil e vinte e três",
+          "marca": "a lei nova é de dois mil e vinte e um, mas conviveu com a antiga por quase três anos"
+        },
+        {
+          "titulo": "A Administração escolhia por qual lei conduzia",
+          "texto": "cada licitação, desde que não misturasse as duas no mesmo processo",
+          "marca": "a Administração escolhia por qual das duas conduzia cada licitação"
+        },
+        {
+          "titulo": "É duas versões incompatíveis de uma API em produção",
+          "texto": "por três anos, com o consumidor escolhendo a cada chamada, e com dinheiro público",
+          "marca": "é manter duas versões incompatíveis de uma API em produção por três anos"
+        }
+      ]
+    },
+    {
+      "tipo": "placa",
+      "marca": "Segundo, os princípios, artigo quinto.",
+      "rotulo": "Artigo 5º",
+      "titulo": "A lista de princípios não cai inteira",
+      "elementos": [
+        {
+          "titulo": "A lei antiga tinha poucos, a nova tem lista longa",
+          "texto": "não adianta decorar os onze em fila, a banca não cobra a fila",
+          "marca": "A lei antiga tinha poucos, a nova tem uma lista longa."
+        },
+        {
+          "titulo": "Decore os que são novidade",
+          "texto": "são esses que a banca usa para distinguir uma lei da outra",
+          "marca": "Decore os que são novidade, porque são esses que a banca usa"
+        }
+      ]
+    },
+    {
+      "tipo": "cartoes",
+      "colunas": 3,
+      "marca": "Além dos clássicos legalidade, impessoalidade, moralidade",
+      "rotulo": "Artigo 5º",
+      "titulo": "Os princípios em três famílias",
+      "elementos": [
+        {
+          "rotulo": "Clássicos",
+          "titulo": "Legalidade, impessoalidade, moralidade e mais duas",
+          "texto": "publicidade e eficiência, que já vinham da lei antiga",
+          "marca": "publicidade e eficiência, a lei quatorze mil cento e trinta e três acrescentou outros onze"
+        },
+        {
+          "rotulo": "Antes de comprar",
+          "titulo": "Planejamento e motivação",
+          "texto": "estudar antes de licitar e explicar por escrito a razão de cada escolha",
+          "marca": "Família um, antes de comprar: planejamento"
+        },
+        {
+          "rotulo": "Durante a disputa",
+          "titulo": "Transparência, competitividade, proporcionalidade",
+          "texto": "mais razoabilidade, segregação de funções e celeridade, que dá seis",
+          "marca": "Família dois, durante a disputa, seis princípios"
+        },
+        {
+          "rotulo": "Durante a disputa",
+          "titulo": "Segregação de funções e celeridade",
+          "texto": "celeridade é o dever de não deixar o processo apodrecer na gaveta",
+          "marca": "e celeridade, que é o dever de não deixar o processo apodrecer na gaveta"
+        },
+        {
+          "rotulo": "Olhando o resultado",
+          "titulo": "Eficácia, economicidade e sustentável",
+          "texto": "a necessidade foi atendida, valeu o dinheiro, e qual o efeito ambiental e social",
+          "marca": "Família três, olhando o resultado, três princípios"
+        },
+        {
+          "rotulo": "A conta",
+          "titulo": "Dois, seis e três, que dá onze",
+          "texto": "antes de comprar, durante a disputa, e olhando o resultado",
+          "marca": "Dois, seis e três, que dá onze."
+        }
+      ]
+    },
+    {
+      "tipo": "cartoes",
+      "colunas": 3,
+      "marca": "Quatro deles merecem comentário maior.",
+      "rotulo": "Os que mais caem",
+      "titulo": "Quatro princípios com comentário",
+      "elementos": [
+        {
+          "rotulo": "Planejamento",
+          "titulo": "A lei antiga era sobre como fazer a licitação",
+          "texto": "a lei nova é sobre como planejar antes de licitar, e essa frase explica a reforma",
+          "marca": "a lei antiga era sobre como fazer a licitação"
+        },
+        {
+          "rotulo": "Planejamento",
+          "titulo": "Toda a fase preparatória existe por causa dele",
+          "texto": "se precisar de uma frase para explicar a reforma inteira, é essa",
+          "marca": "Se você precisar de uma frase para explicar a reforma inteira, é essa."
+        },
+        {
+          "rotulo": "Segregação",
+          "titulo": "Quem planeja, julga, fiscaliza e paga não é a mesma pessoa",
+          "texto": "é o princípio quatro do COBIT, da aula seis, aplicado ao dinheiro",
+          "marca": "Aqui significa que quem planeja, quem julga, quem fiscaliza e quem paga"
+        },
+        {
+          "rotulo": "Economicidade",
+          "titulo": "Não é a mesma coisa que menor preço",
+          "texto": "é a melhor relação entre custo e benefício ao longo da vida do contrato",
+          "marca": "Economicidade, que não é a mesma coisa que menor preço"
+        },
+        {
+          "rotulo": "A contradição",
+          "titulo": "Escolheu economicidade e empurra para menor preço",
+          "texto": "guarde a contradição, porque ela é a aula em miniatura",
+          "marca": "criou mecanismos que na prática empurram todo mundo para menor preço"
+        },
+        {
+          "rotulo": "Sustentável",
+          "titulo": "Desenvolvimento nacional sustentável",
+          "texto": "é o gancho do bloco de Sustentabilidade: mesma lei, dois blocos do edital",
+          "marca": "E desenvolvimento nacional sustentável, que é o gancho das contratações sustentáveis"
+        }
+      ]
+    },
+    {
+      "tipo": "lista",
+      "marca": "Terceiro, e essa é a reforma mais acertada da lei inteira: a inversão de fases.",
+      "rotulo": "Artigo 17",
+      "titulo": "As sete fases, na ordem",
+      "elementos": [
+        {
+          "rotulo": "1 e 2",
+          "titulo": "Preparatória e divulgação do edital",
+          "marca": "Preparatória. Divulgação do edital."
+        },
+        {
+          "rotulo": "3 e 4",
+          "titulo": "Apresentação de propostas e lances, e julgamento",
+          "marca": "Apresentação de propostas e lances. Julgamento."
+        },
+        {
+          "rotulo": "5 a 7",
+          "titulo": "Habilitação, recursal e homologação",
+          "marca": "Habilitação. Recursal. Homologação."
+        },
+        {
+          "rotulo": "Repare",
+          "titulo": "A habilitação vem depois do julgamento",
+          "texto": "na lei antiga era o contrário",
+          "marca": "Repare onde está a habilitação: depois do julgamento."
+        }
+      ]
+    },
+    {
+      "tipo": "cartoes",
+      "marca": "Na lei antiga era o contrário: primeiro se habilitava todo mundo",
+      "rotulo": "Como era antes",
+      "titulo": "Conferir a pilha dos vinte",
+      "elementos": [
+        {
+          "titulo": "A comissão conferia a documentação dos vinte",
+          "texto": "certidão federal, estadual, municipal, trabalhista, FGTS, balanço, atestado, registro",
+          "marca": "conferindo certidão, balanço, atestado e regularidade fiscal de cada licitante",
+          "rotulo": "O rito antigo"
+        },
+        {
+          "rotulo": "O volume",
+          "titulo": "Vinte interessados, vinte documentações completas",
+          "texto": "conferidas uma por uma pela comissão, e documentação não é uma folha, é uma pilha",
+          "marca": "Numa licitação com vinte interessados"
+        },
+        {
+          "titulo": "E dezenove análises iam para o lixo",
+          "texto": "semanas de trabalho de gente qualificada, porque só uma empresa ganha",
+          "marca": "dezenove daquelas análises iam para o lixo",
+          "rotulo": "O desperdício"
+        }
+      ],
+      "colunas": 3
+    },
+    {
+      "tipo": "fluxo",
+      "marca": "Com a inversão, você julga as propostas primeiro",
+      "rotulo": "Como é agora",
+      "titulo": "Avaliação sob demanda",
+      "elementos": [
+        {
+          "titulo": "Julga as propostas",
+          "texto": "e descobre quem é a melhor",
+          "marca": "descobre quem é a melhor"
+        },
+        {
+          "titulo": "Confere só a dessa uma",
+          "texto": "se ela passar, acabou",
+          "marca": "e só então confere a documentação dessa uma"
+        },
+        {
+          "titulo": "Se não passar, chama a segunda",
+          "texto": "e confere a dela",
+          "marca": "você chama a segunda colocada e confere a dela"
+        },
+        {
+          "titulo": "É filtrar na consulta",
+          "texto": "em vez de carregar tudo para filtrar na memória",
+          "marca": "Isso é, literalmente, avaliação sob demanda no lugar de avaliação antecipada."
+        }
+      ]
+    },
+    {
+      "tipo": "placa",
+      "desenho": "placa_atencao",
+      "marca": "Decore numa frase só: primeiro você olha o preço, depois você pede a certidão.",
+      "rotulo": "Pegadinha de prova",
+      "titulo": "Primeiro o preço, depois a certidão",
+      "elementos": [
+        {
+          "titulo": "Antes era o contrário",
+          "texto": "e o Estado conferia documento dos vinte para ficar com um",
+          "marca": "Antes era o contrário, e o Estado conferia documento dos vinte para ficar com um."
+        },
+        {
+          "titulo": "O julgamento vem antes da habilitação",
+          "texto": "se a questão inverter, está errada",
+          "marca": "Na Lei quatorze mil cento e trinta e três, o julgamento vem antes da habilitação."
+        },
+        {
+          "titulo": "É das perguntas mais frequentes sobre a lei nova",
+          "texto": "é fácil de escrever e discrimina bem quem estudou",
+          "marca": "porque é fácil de escrever e discrimina bem quem estudou"
+        }
+      ]
+    },
+    {
+      "tipo": "lista",
+      "marca": "Quarto, as modalidades, artigo vigésimo oitavo.",
+      "rotulo": "Artigo 28",
+      "titulo": "Cinco modalidades, e duas que morreram",
+      "elementos": [
+        {
+          "rotulo": "5",
+          "titulo": "Pregão e concorrência, as duas primeiras das cinco",
+          "texto": "pregão para bens e serviços comuns, concorrência para o resto",
+          "marca": "As cinco: pregão, concorrência"
+        },
+        {
+          "rotulo": "5",
+          "titulo": "Concurso, leilão e diálogo competitivo",
+          "texto": "fecham a lista das cinco modalidades que a lei nova admite",
+          "marca": "As cinco: pregão, concorrência, concurso, leilão e diálogo"
+        },
+        {
+          "rotulo": "✗",
+          "titulo": "Tomada de preços e convite deixaram de existir",
+          "texto": "é a pergunta de ouro do tema, e a alternativa falsa mais usada",
+          "marca": "tomada de preços e convite deixaram de existir"
+        },
+        {
+          "rotulo": "✗",
+          "titulo": "Eram da lei antiga, definidas por faixa de valor",
+          "texto": "e foram eliminadas, então citar uma delas entre as da lei nova é erro",
+          "marca": "Elas eram modalidades da lei antiga, definidas por faixa de valor"
+        }
+      ]
+    },
+    {
+      "tipo": "meme",
+      "formato": "recusa_aceita",
+      "marca": "Guarde pelo convite, que é o que não deixa esquecer",
+      "rotulo": "A pergunta de ouro",
+      "titulo": "Convite morreu, e por quê",
+      "elementos": [
+        {
+          "reacao": "recusa",
+          "titulo": "Convite, que era onde o amigo entrava",
+          "texto": "era a modalidade em que a própria Administração escolhia quem chamava",
+          "marca": "convite morreu porque convite era exatamente onde o amigo entrava"
+        },
+        {
+          "reacao": "recusa",
+          "titulo": "Tomada de preços, também extinta",
+          "texto": "se a questão listar uma delas, está errada, e é a alternativa falsa mais usada do tema",
+          "marca": "Morreram as duas, tomada de preços e convite."
+        },
+        {
+          "reacao": "aceita",
+          "titulo": "As cinco são taxativas",
+          "texto": "é vedado criar outras modalidades ou combinar as existentes",
+          "marca": "é vedado criar outras modalidades ou combinar as existentes"
+        }
+      ]
+    },
+    {
+      "tipo": "cartoes",
+      "colunas": 3,
+      "marca": "Agora cada uma em uma linha, com foco no que importa para tecnologia.",
+      "rotulo": "As cinco",
+      "titulo": "Uma linha para cada modalidade",
+      "elementos": [
+        {
+          "rotulo": "Pregão",
+          "titulo": "Bens e serviços comuns, objetivamente definidos",
+          "texto": "a mais usada, normalmente eletrônica, com disputa de lances",
+          "marca": "Pregão: para bens e serviços comuns"
+        },
+        {
+          "rotulo": "Concorrência",
+          "titulo": "Bens e serviços especiais, obras e engenharia",
+          "texto": "é a modalidade dos objetos complexos",
+          "marca": "Concorrência: para bens e serviços especiais"
+        },
+        {
+          "rotulo": "Concurso",
+          "titulo": "Trabalho técnico, científico ou artístico",
+          "texto": "com prêmio ao vencedor, e não é concurso público de cargo",
+          "marca": "Concurso: para escolha de trabalho técnico, científico ou artístico"
+        },
+        {
+          "rotulo": "Leilão",
+          "titulo": "Alienação de bens, ou seja, é para vender",
+          "texto": "não é para comprar",
+          "marca": "Leilão: para alienação de bens"
+        },
+        {
+          "rotulo": "Diálogo competitivo",
+          "titulo": "A nova, importada do direito europeu",
+          "texto": "para inovação, ou quando a Administração não consegue definir a solução sozinha",
+          "marca": "Diálogo competitivo: a modalidade nova, importada do direito europeu."
+        },
+        {
+          "rotulo": "Como funciona",
+          "titulo": "A Administração conversa com os licitantes antes",
+          "texto": "e só depois elabora o edital definitivo com a solução construída no diálogo",
+          "marca": "a Administração conversa com os licitantes previamente selecionados"
+        }
+      ]
+    },
+    {
+      "tipo": "cartoes",
+      "marca": "Pare no diálogo competitivo um instante",
+      "rotulo": "A sua modalidade",
+      "titulo": "O Estado descobrindo a descoberta",
+      "elementos": [
+        {
+          "rotulo": "O problema",
+          "titulo": "O requisito desconhecido",
+          "texto": "a licitação pressupõe que a casa já sabe o que quer antes de perguntar",
+          "marca": "O que o diálogo competitivo resolve é o problema do requisito desconhecido."
+        },
+        {
+          "rotulo": "Onde falha",
+          "titulo": "Funciona para cadeira, papel e combustível",
+          "texto": "não funciona para tecnologia, porque a casa não sabe o que é possível e o mercado sabe",
+          "marca": "Isso funciona muito bem para comprar cadeira, papel e combustível."
+        },
+        {
+          "rotulo": "O que é",
+          "titulo": "O Estado descobrindo a descoberta",
+          "texto": "é conversar com o fornecedor antes de escrever o requisito, e isso virou norma em 2021",
+          "marca": "o diálogo competitivo é, em essência, o Estado descobrindo a descoberta"
+        }
+      ],
+      "colunas": 3
+    },
+    {
+      "tipo": "meme",
+      "formato": "dois_botoes",
+      "marca": "Qualquer pessoa que já fez levantamento de requisito sabe disso há trinta anos.",
+      "rotulo": "Por que é raro",
+      "titulo": "A melhor modalidade é a que mais expõe",
+      "elementos": [
+        {
+          "desenho": "bussola",
+          "titulo": "A mais adequada para tecnologia",
+          "texto": "conversar com o fornecedor antes do edital é o certo tecnicamente",
+          "marca": "E, por isso mesmo, é raríssimo na prática."
+        },
+        {
+          "desenho": "tribunal",
+          "titulo": "E a que mais expõe o gestor",
+          "texto": "é exatamente a situação que todo manual de controle ensina a desconfiar",
+          "marca": "é exatamente a situação que todo manual de controle ensina a desconfiar"
+        },
+        {
+          "titulo": "Por isso quase ninguém usa",
+          "marca": "e por isso quase ninguém usa"
+        }
+      ]
+    },
+    {
+      "tipo": "lista",
+      "marca": "Quinto, os critérios de julgamento, artigo trigésimo terceiro.",
+      "rotulo": "Artigo 33",
+      "titulo": "Os seis critérios de julgamento",
+      "elementos": [
+        {
+          "rotulo": "1 e 2",
+          "titulo": "Menor preço e maior desconto",
+          "texto": "os dois critérios puramente objetivos, e os mais usados",
+          "marca": "Menor preço. Maior desconto."
+        },
+        {
+          "rotulo": "3",
+          "titulo": "Melhor técnica ou conteúdo artístico",
+          "texto": "para o que não se resolve comparando preço",
+          "marca": "Melhor técnica ou conteúdo artístico."
+        },
+        {
+          "rotulo": "4 e 5",
+          "titulo": "Técnica e preço, e maior lance no caso do leilão",
+          "texto": "maior lance só aparece quando a Administração está vendendo",
+          "marca": "Técnica e preço. Maior lance, no caso do leilão."
+        },
+        {
+          "rotulo": "6",
+          "titulo": "Maior retorno econômico",
+          "texto": "é a novidade da lei, e vem junto com o contrato de eficiência",
+          "marca": "E maior retorno econômico."
+        }
+      ]
+    },
+    {
+      "tipo": "destaque",
+      "marca": "Guarde maior retorno econômico, porque é a novidade",
+      "rotulo": "Contrato de eficiência",
+      "titulo": "A empresa ganha se o Estado gastar menos",
+      "elementos": [
+        {
+          "titulo": "Remunerado por parcela da economia gerada",
+          "texto": "é o critério do contrato de eficiência",
+          "marca": "em que o contratado é remunerado por uma parcela da economia"
+        },
+        {
+          "titulo": "Incentivo correto e raríssimo",
+          "texto": "vale notar que o legislador sabia desenhar incentivo quando quis",
+          "marca": "É um modelo de incentivo correto e raríssimo"
+        }
+      ]
+    },
+    {
+      "tipo": "placa",
+      "desenho": "carimbo_negado",
+      "marca": "E aqui entra o nó de tecnologia, que você precisa entender bem",
+      "rotulo": "Artigo 29, parágrafo único",
+      "titulo": "Onde o pregão é vedado",
+      "elementos": [
+        {
+          "titulo": "Vedado para serviço técnico especializado",
+          "texto": "de natureza predominantemente intelectual",
+          "marca": "veda o pregão para a contratação de serviços técnicos especializados"
+        },
+        {
+          "titulo": "Vedado também para obra e engenharia",
+          "texto": "com exceção dos serviços comuns de engenharia",
+          "marca": "com exceção dos serviços comuns de engenharia"
+        }
+      ]
+    },
+    {
+      "tipo": "meme",
+      "formato": "cerebro",
+      "marca": "Agora a pergunta de um milhão: desenvolvimento de software é serviço técnico especializado",
+      "rotulo": "A pergunta de um milhão",
+      "titulo": "Software é trabalho intelectual?",
+      "elementos": [
+        {
+          "titulo": "Conceitualmente, sim, e com folga",
+          "texto": "arquitetar um sistema é atividade intelectual",
+          "marca": "Conceitualmente, sim, e com folga."
+        },
+        {
+          "titulo": "O resultado depende de quem faz",
+          "texto": "e a diferença entre um bom e um mau fornecedor não é objetivamente definível",
+          "marca": "o resultado depende diretamente da qualidade de quem faz"
+        },
+        {
+          "titulo": "É como contratar advogado por menor preço",
+          "texto": "você recebe exatamente aquilo que pagou, e descobre isso tarde",
+          "marca": "Comprar desenvolvimento por menor preço é como contratar advogado por menor preço"
+        }
+      ]
+    },
+    {
+      "tipo": "meme",
+      "formato": "dois_botoes",
+      "marca": "E a razão não é técnica, é de incentivo.",
+      "rotulo": "O cálculo do gestor",
+      "titulo": "Menor preço contra técnica e preço",
+      "elementos": [
+        {
+          "desenho": "moeda",
+          "titulo": "Menor preço: objetivo e à prova de auditoria",
+          "texto": "ganhou quem cobrou menos, o relatório fica limpo e a sua noite fica tranquila",
+          "marca": "Se você usa menor preço, a decisão é objetiva"
+        },
+        {
+          "desenho": "fogo",
+          "titulo": "Técnica e preço: todo critério técnico é atacável",
+          "texto": "recurso, alegação de direcionamento, representação no Tribunal de Contas, seis meses de atraso",
+          "marca": "Se você usa técnica e preço, você precisa definir critérios de pontuação técnica"
+        },
+        {
+          "titulo": "Todo critério técnico é atacável",
+          "marca": "E aí vem o problema: todo critério técnico é atacável."
+        }
+      ]
+    },
+    {
+      "tipo": "destaque",
+      "marca": "O licitante que perdeu entra com recurso",
+      "rotulo": "O cálculo racional",
+      "titulo": "O que custa escolher técnica e preço",
+      "elementos": [
+        {
+          "titulo": "Seis meses de atraso, dois anos respondendo",
+          "texto": "e no fim o contrato pode ser anulado, com você no meio",
+          "marca": "A licitação atrasa seis meses, você responde a questionamento por dois anos"
+        },
+        {
+          "titulo": "Risco pessoal zero contra risco pessoal alto",
+          "texto": "a pessoa sensata escolhe menor preço e dorme à noite",
+          "marca": "menor preço tem resultado pior e risco pessoal zero"
+        }
+      ]
+    },
+    {
+      "tipo": "destaque",
+      "marca": "Guarde a conclusão, porque é a tese desta aula na forma mais afiada",
+      "rotulo": "A tese afiada",
+      "titulo": "A menos questionável, não a melhor",
+      "elementos": [
+        {
+          "titulo": "Não a melhor, e sim a menos questionável",
+          "texto": "e a menos questionável é quase sempre a mais barata",
+          "marca": "a lei de licitações não seleciona a melhor solução, seleciona a solução menos questionável"
+        },
+        {
+          "titulo": "Mediocridade com trilha de auditoria impecável",
+          "texto": "o resultado não é corrupção",
+          "marca": "O resultado não é corrupção, é mediocridade com trilha de auditoria impecável."
+        }
+      ]
+    },
+    {
+      "tipo": "fala",
+      "desenho": "polvo",
+      "marca": "E isso explica, de quebra, o fenômeno que o artigo quinto da Resolução trezentos e trinta e cinco",
+      "rotulo": "Amarração com a aula um",
+      "titulo": "O fornecedor que doa o sistema",
+      "elementos": [
+        {
+          "titulo": "Se a decisão é por preço, o preço zero vence sempre",
+          "texto": "e aí foi preciso outra norma para proibir o mais barato de todos",
+          "marca": "Se a decisão é por preço, o preço zero vence sempre."
+        },
+        {
+          "titulo": "O presente cobra depois, em dependência tecnológica",
+          "texto": "é um sistema corrigindo o próprio incentivo com uma proibição",
+          "marca": "porque descobriu que o presente cobra depois, em dependência tecnológica"
+        }
+      ]
+    },
+    {
+      "tipo": "cartoes",
+      "colunas": 3,
+      "marca": "Sexto, a fase preparatória e o Estudo Técnico Preliminar.",
+      "rotulo": "Artigo 18",
+      "titulo": "A fase preparatória e o plano do ano",
+      "elementos": [
+        {
+          "rotulo": "Art. 18",
+          "titulo": "A fase preparatória é caracterizada pelo planejamento",
+          "texto": "e deve ser compatível com o plano de contratações anual e com as leis orçamentárias",
+          "marca": "a fase preparatória é caracterizada pelo planejamento"
+        },
+        {
+          "rotulo": "PCA",
+          "titulo": "A contratação precisa estar prevista no plano do ano",
+          "texto": "é o primo do PDTI da aula cinco: o que não foi previsto antes não se compra agora",
+          "marca": "Guarde o plano de contratações anual, o PCA"
+        },
+        {
+          "rotulo": "Caput",
+          "titulo": "A necessidade tem que ser fundamentada em ETP",
+          "texto": "que caracterize o interesse público envolvido",
+          "marca": "seja fundamentada em estudo técnico preliminar"
+        }
+      ]
+    },
+    {
+      "tipo": "destaque",
+      "marca": "A definição formal do ETP está no artigo sexto, inciso vigésimo",
+      "rotulo": "Artigo 6º, XX",
+      "titulo": "A definição citável do ETP",
+      "elementos": [
+        {
+          "titulo": "Documento constitutivo da primeira etapa",
+          "texto": "do planejamento de uma contratação, e vale decorar porque é citável",
+          "marca": "e vale decorar porque ela é citável"
+        },
+        {
+          "titulo": "Dá base ao TR ou ao projeto básico",
+          "texto": "e também ao anteprojeto, então ele vem antes de tudo que você já viu",
+          "marca": "dá base ao anteprojeto, ao termo de referência"
+        }
+      ]
+    },
+    {
+      "tipo": "rotulado",
+      "desenho": "documento",
+      "marca": "Três coisas dessa definição caem.",
+      "rotulo": "Anatomia do ETP",
+      "titulo": "Três coisas da definição caem",
+      "elementos": [
+        {
+          "titulo": "Primeira etapa do planejamento",
+          "texto": "é o documento constitutivo dessa primeira etapa",
+          "marca": "Primeira: é a primeira etapa do planejamento."
+        },
+        {
+          "titulo": "Caracteriza o interesse e a solução",
+          "texto": "o interesse público envolvido e a sua melhor solução",
+          "marca": "Segunda: ele caracteriza o interesse público e a melhor solução."
+        },
+        {
+          "titulo": "É anterior ao Termo de Referência",
+          "texto": "e dá base ao anteprojeto, ao TR ou ao projeto básico",
+          "marca": "Terceira: ele é anterior ao Termo de Referência"
+        }
+      ]
+    },
+    {
+      "tipo": "contraste",
+      "marca": "A diferença entre os dois, em uma frase que resolve",
+      "rotulo": "ETP e TR",
+      "titulo": "Uma frase que resolve a diferença",
+      "elementos": [
+        {
+          "titulo": "O ETP responde por que comprar",
+          "texto": "e o que faz sentido comprar",
+          "marca": "o ETP responde por que comprar e o que faz sentido comprar"
+        },
+        {
+          "titulo": "O TR responde o que exatamente comprar",
+          "texto": "e como será cobrado",
+          "marca": "O TR responde o que exatamente comprar e como será cobrado."
+        }
+      ]
+    },
+    {
+      "tipo": "cartoes",
+      "colunas": 3,
+      "marca": "O conteúdo do ETP está no parágrafo primeiro do artigo décimo oitavo, com treze incisos.",
+      "rotulo": "Artigo 18, §1º e §2º",
+      "titulo": "Treze incisos, cinco obrigatórios",
+      "elementos": [
+        {
+          "rotulo": "O número",
+          "titulo": "Decore o treze, não decore os treze",
+          "texto": "o que cai é o número e quais são os cinco obrigatórios",
+          "marca": "Decore o número treze e decore os cinco que são obrigatórios"
+        },
+        {
+          "rotulo": "§2º",
+          "titulo": "Incisos primeiro, quarto, sexto, oitavo e décimo terceiro",
+          "texto": "é o parágrafo segundo que diz exatamente isso",
+          "marca": "o estudo deve conter, no mínimo, os elementos dos incisos primeiro, quarto, sexto"
+        },
+        {
+          "rotulo": "Os outros oito",
+          "titulo": "A ausência dos demais exige justificativa",
+          "texto": "ou seja, dá para não ter, desde que você explique por escrito",
+          "marca": "e a ausência dos demais exige justificativa"
+        }
+      ]
+    },
+    {
+      "tipo": "lista",
+      "marca": "Os cinco obrigatórios, na ordem",
+      "rotulo": "Cinco de treze",
+      "titulo": "Os cinco obrigatórios, na ordem",
+      "elementos": [
+        {
+          "rotulo": "I",
+          "titulo": "Descrição da necessidade, pelo interesse público",
+          "texto": "considerado o problema a ser resolvido",
+          "marca": "descrição da necessidade da contratação, considerado o problema a ser resolvido"
+        },
+        {
+          "rotulo": "IV",
+          "titulo": "Estimativas das quantidades, com memórias de cálculo",
+          "marca": "Estimativas das quantidades, com memórias de cálculo."
+        },
+        {
+          "rotulo": "VI",
+          "titulo": "Estimativa do valor, com preços unitários referenciais",
+          "marca": "Estimativa do valor da contratação, com preços unitários referenciais."
+        },
+        {
+          "rotulo": "VIII",
+          "titulo": "Justificativas para o parcelamento ou não",
+          "marca": "Justificativas para o parcelamento ou não da contratação."
+        },
+        {
+          "rotulo": "XIII",
+          "titulo": "Posicionamento conclusivo sobre a adequação",
+          "texto": "da contratação para o atendimento da necessidade",
+          "marca": "E posicionamento conclusivo sobre a adequação da contratação"
+        }
+      ]
+    },
+    {
+      "tipo": "fala",
+      "desenho": "cerebro",
+      "marca": "Decore esses cinco, porque é a questão mais específica e mais provável de todo este tema.",
+      "rotulo": "A sequência que não se esquece",
+      "titulo": "Cinco perguntas, cinco incisos",
+      "elementos": [
+        {
+          "titulo": "Pra quê, quanto, quanto custa, inteiro ou repartido, e vale a pena",
+          "texto": "necessidade, quantidade, valor, parcelamento, conclusão",
+          "marca": "pra quê, quanto, quanto custa, inteiro ou repartido, e vale a pena"
+        },
+        {
+          "titulo": "Cinco perguntas, cinco incisos obrigatórios, de treze no total",
+          "marca": "Cinco perguntas, cinco incisos obrigatórios, de treze no total."
+        }
+      ]
+    },
+    {
+      "tipo": "placa",
+      "desenho": "lupa",
+      "marca": "E dos oito não obrigatórios, vale conhecer três pelo nome",
+      "rotulo": "Não obrigatórios",
+      "titulo": "Os três que mais aparecem",
+      "elementos": [
+        {
+          "titulo": "Levantamento de mercado e solução como um todo",
+          "texto": "mais a descrição de possíveis impactos ambientais com medidas mitigadoras",
+          "marca": "levantamento de mercado, descrição da solução como um todo"
+        },
+        {
+          "titulo": "É a peça mais importante e também a mais fingida",
+          "texto": "em teoria, é a pesquisa das alternativas com comparação entre soluções",
+          "marca": "porque é a peça mais importante do documento e também a mais fingida"
+        }
+      ]
+    },
+    {
+      "tipo": "placa",
+      "desenho": "papel_rasgado",
+      "marca": "Na prática, em muitos órgãos, é a cotação de três fornecedores",
+      "rotulo": "O que acontece de verdade",
+      "titulo": "Três preços e uma solução só",
+      "elementos": [
+        {
+          "titulo": "Três fornecedores que revendem o mesmo produto",
+          "texto": "documentado como se fossem três alternativas diferentes",
+          "marca": "o que produz três preços e uma única solução"
+        },
+        {
+          "titulo": "Formalmente perfeito e materialmente vazio",
+          "texto": "e é a única parte em que conhecimento técnico real muda o resultado",
+          "marca": "O estudo fica formalmente perfeito e materialmente vazio."
+        },
+        {
+          "titulo": "Depois do ETP o processo é jurídico",
+          "texto": "antes do ETP não existe processo, e o levantamento de mercado é a janela",
+          "marca": "Depois do ETP, o processo é jurídico."
+        }
+      ]
+    },
+    {
+      "tipo": "lista",
+      "marca": "Sétimo, o Termo de Referência. Artigo sexto, inciso vigésimo terceiro.",
+      "rotulo": "Dez elementos",
+      "titulo": "O que vai dentro do Termo de Referência",
+      "elementos": [
+        {
+          "rotulo": "TR",
+          "titulo": "O documento necessário para contratar bens e serviços",
+          "texto": "é o que o licitante lê para saber o que está sendo pedido e como vai ser cobrado",
+          "marca": "O TR é o documento necessário para a contratação de bens e serviços."
+        },
+        {
+          "rotulo": "1 a 3",
+          "titulo": "Objeto, fundamentação e solução como um todo",
+          "marca": "Definição do objeto. Fundamentação da contratação."
+        },
+        {
+          "rotulo": "4 a 6",
+          "titulo": "Requisitos, modelo de execução e modelo de gestão",
+          "marca": "Requisitos da contratação. Modelo de execução do objeto."
+        },
+        {
+          "rotulo": "7 e 8",
+          "titulo": "Critérios de medição e pagamento, e forma de seleção",
+          "marca": "Critérios de medição e pagamento. Forma e critérios de seleção do fornecedor."
+        },
+        {
+          "rotulo": "9 e 10",
+          "titulo": "Estimativas do valor e adequação orçamentária",
+          "marca": "Estimativas do valor. E adequação orçamentária."
+        }
+      ]
+    },
+    {
+      "tipo": "fala",
+      "desenho": "pessoa",
+      "marca": "Dois desses são onde a contratação de tecnologia vive ou morre",
+      "rotulo": "Os dois decisivos",
+      "titulo": "Onde a contratação de tecnologia vive ou morre",
+      "elementos": [
+        {
+          "titulo": "Presta atenção nestes dois, porque é onde você vai trabalhar",
+          "marca": "e eu quero que você preste atenção porque é conhecimento aplicado"
+        }
+      ]
+    },
+    {
+      "tipo": "contraste",
+      "marca": "Modelo de execução do objeto é como o serviço será prestado.",
+      "rotulo": "Os dois decisivos",
+      "titulo": "Execução e medição",
+      "elementos": [
+        {
+          "titulo": "Modelo de execução: como o serviço será prestado",
+          "texto": "por projeto, por sprint, por demanda ou por alocação, com ambiente, processo e artefatos",
+          "marca": "é aqui que se define se a entrega é por projeto, por sprint"
+        },
+        {
+          "titulo": "Critérios de medição: como se mede para pagar",
+          "texto": "exige definir, antes de começar, uma unidade de medida objetiva para trabalho intelectual",
+          "marca": "Critérios de medição e pagamento é como se mede o que foi entregue"
+        }
+      ]
+    },
+    {
+      "tipo": "cartoes",
+      "colunas": 2,
+      "marca": "As opções que o setor público usa, cada uma com o seu defeito.",
+      "rotulo": "Unidades de medida",
+      "titulo": "Quatro medidas, quatro defeitos",
+      "elementos": [
+        {
+          "rotulo": "Hora alocada",
+          "titulo": "O pior de todos",
+          "texto": "remunera presença e não resultado, e cria incentivo direto para demorar",
+          "marca": "Por hora alocada, que é o pior de todos"
+        },
+        {
+          "rotulo": "Ponto de função",
+          "titulo": "A mais comum, e você estuda na próxima aula",
+          "texto": "mede tamanho funcional, não esforço e não valor",
+          "marca": "Por ponto de função, que é a solução mais comum"
+        },
+        {
+          "rotulo": "Entrega acordada",
+          "titulo": "A mais correta e a mais difícil de licitar",
+          "texto": "exige definir entregas antes de saber o que será entregue",
+          "marca": "Por entrega acordada, que é a mais correta e a mais difícil de licitar"
+        },
+        {
+          "rotulo": "Nível de serviço",
+          "titulo": "Funciona para sustentação, mal para desenvolvimento",
+          "texto": "é a quarta, e fecha a lista das opções usadas",
+          "marca": "E por nível de serviço, que funciona bem para sustentação"
+        }
+      ]
+    },
+    {
+      "tipo": "destaque",
+      "marca": "Guarde o diagnóstico, porque é bom e é raro",
+      "rotulo": "O diagnóstico",
+      "titulo": "O problema é metrológico",
+      "elementos": [
+        {
+          "titulo": "Não é jurídico, é metrológico",
+          "texto": "não existe boa medida para trabalho intelectual, e a lei exige uma",
+          "marca": "o problema da contratação pública de software não é jurídico, é metrológico"
+        },
+        {
+          "titulo": "Por isso ponto de função continua vivo",
+          "texto": "no mercado privado é peça de museu, aqui está no seu edital",
+          "marca": "que no mercado privado é peça de museu"
+        }
+      ]
+    },
+    {
+      "tipo": "vinheta",
+      "marca": "Oitavo, gestão contratual. Quem faz o quê.",
+      "rotulo": "Quem é quem no contrato",
+      "titulo": "Agente, gestor e fiscal",
+      "legenda": "Quem atesta a entrega não é quem assina o aditivo, e isso é de propósito",
+      "elementos": [
+        {
+          "desenho": "martelo",
+          "titulo": "Agente de contratação",
+          "texto": "conduz o processo licitatório, e no pregão é o pregoeiro",
+          "marca": "a pessoa designada pela autoridade competente para tomar as providências"
+        },
+        {
+          "desenho": "escudo",
+          "titulo": "Comissão de contratação",
+          "texto": "em objeto complexo, pode substituir o agente",
+          "marca": "pode ser substituído por comissão de contratação"
+        },
+        {
+          "desenho": "pasta",
+          "titulo": "Gestor do contrato",
+          "texto": "prazo, saldo, aditivo, prorrogação, a parte administrativa",
+          "marca": "o gestor cuida do contrato, do prazo, do saldo, do aditivo"
+        },
+        {
+          "desenho": "lupa",
+          "titulo": "Fiscal do contrato",
+          "texto": "verifica se o que foi entregue é o que foi contratado, e atesta",
+          "marca": "O fiscal cuida da execução, de verificar se o que foi entregue"
+        }
+      ]
+    },
+    {
+      "tipo": "placa",
+      "desenho": "placa_atencao",
+      "marca": "A razão da separação é de responsabilidade.",
+      "rotulo": "Por que separa",
+      "titulo": "Aceitar e pagar não moram juntos",
+      "elementos": [
+        {
+          "titulo": "Quem atesta assume responsabilidade técnica",
+          "texto": "pelo que foi recebido",
+          "marca": "Quem atesta a entrega assume responsabilidade técnica"
+        },
+        {
+          "titulo": "Quem paga e assina o aditivo assume a administrativa",
+          "texto": "juntar as duas numa pessoa só é a concentração que o controle interno existe para evitar",
+          "marca": "e quem autoriza o pagamento e assina o aditivo assume responsabilidade administrativa"
+        },
+        {
+          "titulo": "O fiscal técnico quase nunca responde pelo contrato",
+          "texto": "e é por isso que a lei separa as funções",
+          "marca": "o fiscal técnico quase nunca é quem responde pelo contrato"
+        }
+      ]
+    },
+    {
+      "tipo": "meme",
+      "formato": "tudo_bem",
+      "desenho": "pessoa_sentada",
+      "marca": "E guarde o ponto que mais importa para a sua vida se você for nomeado",
+      "rotulo": "A cadeira que o cargo oferece",
+      "titulo": "Você vai ser fiscal técnico",
+      "elementos": [
+        {
+          "titulo": "Empresa escolhida por preço",
+          "marca": "uma entrega feita por uma empresa que foi escolhida por preço"
+        },
+        {
+          "titulo": "Modelo de medição que não mede qualidade",
+          "marca": "sob um modelo de medição que não mede qualidade"
+        },
+        {
+          "titulo": "Contrato que você não escreveu, escopo de dois anos",
+          "marca": "num contrato que você não escreveu e cujo escopo foi definido dois anos antes"
+        },
+        {
+          "titulo": "Recusou o atesto, o contrato trava e o problema vira seu",
+          "marca": "Se você recusar o atesto, o contrato trava e o problema vira seu."
+        },
+        {
+          "remate": true,
+          "titulo": "Atestou, a responsabilidade é sua",
+          "marca": "Se atestar, a responsabilidade é sua."
+        }
+      ]
+    },
+    {
+      "tipo": "lista",
+      "marca": "Agora o percurso completo, de ponta a ponta, para amarrar tudo numa história só.",
+      "rotulo": "Ponta a ponta",
+      "titulo": "O percurso inteiro de uma contratação",
+      "elementos": [
+        {
+          "rotulo": "0",
+          "titulo": "Tem que estar no PCA e no plano diretor de tecnologia",
+          "texto": "se não estiver, para aqui",
+          "marca": "ela tem que estar no plano de contratações anual"
+        },
+        {
+          "rotulo": "1",
+          "titulo": "Alguém da área técnica escreve o ETP",
+          "texto": "necessidade, quantidades, valor, parcelamento, levantamento de mercado e conclusão",
+          "marca": "escreve o Estudo Técnico Preliminar: descreve a necessidade a partir do problema real"
+        },
+        {
+          "rotulo": "2",
+          "titulo": "Com o ETP aprovado, escreve-se o Termo de Referência",
+          "texto": "objeto, requisitos, modelo de execução, e os critérios de medição e pagamento",
+          "marca": "Com o ETP aprovado, escreve-se o Termo de Referência"
+        },
+        {
+          "rotulo": "3",
+          "titulo": "Escolhe-se a modalidade e o critério",
+          "texto": "serviço comum vai a pregão por menor preço, intelectual vai a concorrência",
+          "marca": "Escolhe-se a modalidade e o critério."
+        },
+        {
+          "rotulo": "4",
+          "titulo": "A sequência do artigo décimo sétimo",
+          "texto": "edital, propostas, julgamento, e só então a habilitação do vencedor",
+          "marca": "Vem a sequência do artigo décimo sétimo"
+        },
+        {
+          "rotulo": "5",
+          "titulo": "E aí começa a parte longa, que dura anos",
+          "texto": "gestor no contrato, fiscal atestando entrega por entrega, medição por ponto de função",
+          "marca": "E aí começa a parte longa, que dura anos"
+        }
+      ]
+    },
+    {
+      "tipo": "placa",
+      "desenho": "ampulheta",
+      "marca": "Nono, duas coisas finais que caem.",
+      "rotulo": "Prazos",
+      "titulo": "Cinco anos, prorrogáveis até dez",
+      "elementos": [
+        {
+          "titulo": "Serviço contínuo pode ter prazo de até cinco anos",
+          "texto": "prorrogável sucessivamente até o máximo de dez anos",
+          "marca": "Serviços e fornecimentos contínuos podem ter prazo de até cinco anos"
+        },
+        {
+          "titulo": "Dez anos é um horizonte gigantesco em tecnologia",
+          "texto": "é prender a casa a uma escolha arquitetural decidida por gente que já saiu",
+          "marca": "E note por que isso é especialmente relevante em tecnologia"
+        }
+      ]
+    },
+    {
+      "tipo": "placa",
+      "desenho": "martelo",
+      "marca": "Sanções, artigos cento e cinquenta e cinco e cento e cinquenta e seis.",
+      "rotulo": "Sanções",
+      "titulo": "Quatro sanções e dois prazos",
+      "elementos": [
+        {
+          "titulo": "Advertência, multa, impedimento e inidoneidade",
+          "texto": "são as quatro, e caem em questão de contagem",
+          "marca": "Quatro sanções: advertência, multa, impedimento de licitar e contratar"
+        },
+        {
+          "titulo": "Impedimento até três anos, inidoneidade de três a seis",
+          "texto": "decore o par três e seis",
+          "marca": "impedimento por até três anos, e inidoneidade de três a seis anos"
+        }
+      ]
+    },
+    {
+      "tipo": "camadas",
+      "marca": "E um lembrete de amarração entre as aulas",
+      "rotulo": "Amarração",
+      "titulo": "Três camadas para contratar um sistema",
+      "elementos": [
+        {
+          "titulo": "Lei 14.133, a lei de licitações",
+          "texto": "a contratação de tecnologia no Judiciário não obedece só a ela",
+          "marca": "a contratação de tecnologia no Judiciário não obedece só a esta lei"
+        },
+        {
+          "titulo": "Resolução 335, artigo quinto",
+          "texto": "proíbe sistema que gere dependência tecnológica, mesmo de forma não onerosa",
+          "marca": "que proíbe a contratação de sistema que gere dependência tecnológica"
+        },
+        {
+          "titulo": "Resolução 522 e o MoReq Jus",
+          "texto": "sistema que não adere ao modelo não entra na PDPJ",
+          "marca": "porque sistema que não adere ao modelo não entra na PDPJ"
+        },
+        {
+          "titulo": "Se a prova pedir para articular normas, é essa",
+          "texto": "três camadas normativas para contratar um sistema",
+          "marca": "Três camadas normativas para contratar um sistema."
+        }
+      ]
+    },
+    {
+      "tipo": "camadas",
+      "marca": "Fechando, o que levar dessa caminhada.",
+      "rotulo": "O que levar",
+      "titulo": "O essencial da aula",
+      "elementos": [
+        {
+          "titulo": "Troca discricionariedade por previsibilidade",
+          "texto": "e o procedimento verifica conformidade, não reconhece qualidade",
+          "marca": "A licitação troca discricionariedade por previsibilidade"
+        },
+        {
+          "titulo": "O artigo 193 revogou a 8.666, o pregão e o RDC",
+          "texto": "a lei nova é de dois mil e vinte e um",
+          "marca": "O artigo cento e noventa e três revogou a Lei oito mil seiscentos e sessenta e seis"
+        },
+        {
+          "titulo": "Princípios novos: planejamento e segregação de funções",
+          "texto": "mais celeridade, economicidade e desenvolvimento nacional sustentável",
+          "marca": "Princípios novos a destacar: planejamento, segregação de funções"
+        },
+        {
+          "titulo": "Sete fases, e o julgamento vem antes da habilitação",
+          "marca": "Sete fases, e o julgamento vem antes da habilitação."
+        }
+      ]
+    },
+    {
+      "tipo": "lista",
+      "marca": "Cinco modalidades: pregão, concorrência, concurso, leilão e diálogo competitivo.",
+      "rotulo": "Resumo",
+      "titulo": "Modalidades e critérios de cor",
+      "elementos": [
+        {
+          "rotulo": "5",
+          "titulo": "Tomada de preços e convite foram extintas",
+          "texto": "e é vedado criar ou combinar modalidades",
+          "marca": "Tomada de preços e convite foram extintas"
+        },
+        {
+          "rotulo": "6",
+          "titulo": "Seis critérios de julgamento",
+          "texto": "menor preço, maior desconto, técnica, técnica e preço, maior lance e retorno econômico",
+          "marca": "Seis critérios de julgamento: menor preço, maior desconto"
+        },
+        {
+          "rotulo": "Pregão",
+          "titulo": "Vedado para serviço predominantemente intelectual",
+          "texto": "e é esse o nó da contratação de software",
+          "marca": "O pregão é vedado para serviço técnico especializado de natureza predominantemente intelectual."
+        }
+      ]
+    },
+    {
+      "tipo": "lista",
+      "marca": "ETP: artigo sexto, inciso vigésimo.",
+      "rotulo": "Resumo",
+      "titulo": "Documentos, gestão e a tese",
+      "elementos": [
+        {
+          "rotulo": "ETP",
+          "titulo": "Primeira etapa do planejamento, base do TR",
+          "texto": "treze elementos, cinco obrigatórios: necessidade, quantidades, valor, parcelamento, conclusão",
+          "marca": "cinco obrigatórios pelo parágrafo segundo"
+        },
+        {
+          "rotulo": "TR",
+          "titulo": "Dez elementos, e dois decisivos em tecnologia",
+          "texto": "modelo de execução e critérios de medição e pagamento",
+          "marca": "TR: artigo sexto, inciso vigésimo terceiro, dez elementos"
+        },
+        {
+          "rotulo": "Gestão",
+          "titulo": "Gestor olha o contrato, fiscal olha a entrega",
+          "texto": "contínuos até cinco anos, prorrogáveis até dez, impedimento três, inidoneidade seis",
+          "marca": "Gestão: agente de contratação, que no pregão é o pregoeiro."
+        },
+        {
+          "rotulo": "A tese",
+          "titulo": "Seleciona a menos questionável, não a melhor",
+          "texto": "e isso produz mediocridade com auditoria limpa",
+          "marca": "a licitação pública não seleciona a melhor solução, seleciona a menos questionável"
+        }
+      ]
+    },
+    {
+      "tipo": "placa",
+      "desenho": "lupa",
+      "marca": "E agora o treino do enunciado para a imagem.",
+      "rotulo": "Treino do enunciado",
+      "titulo": "Se o enunciado disser isso",
+      "elementos": [
+        {
+          "titulo": "A habilitação precede o julgamento",
+          "texto": "errado, porque primeiro o preço e depois a certidão",
+          "marca": "Se o enunciado disser que a habilitação precede o julgamento."
+        },
+        {
+          "titulo": "Tomada de preços ou convite entre as modalidades",
+          "texto": "errado, as duas foram extintas, e convite era onde o amigo entrava",
+          "marca": "Se listar tomada de preços ou convite entre as modalidades."
+        },
+        {
+          "titulo": "Solução que a Administração não define sozinha",
+          "texto": "diálogo competitivo",
+          "marca": "Se disser modalidade para objeto cuja solução a Administração não consegue definir sozinha."
+        }
+      ]
+    },
+    {
+      "tipo": "placa",
+      "desenho": "carimbo_negado",
+      "marca": "Se disser bens e serviços comuns, com padrões objetivamente definidos no edital.",
+      "rotulo": "Treino do enunciado",
+      "titulo": "Bens comuns vão a pregão",
+      "elementos": [
+        {
+          "titulo": "Serviço técnico predominantemente intelectual",
+          "texto": "pregão é vedado, artigo vinte e nove, parágrafo único, e é o nó do software",
+          "marca": "Pregão é vedado. Artigo vinte e nove, parágrafo único."
+        },
+        {
+          "titulo": "Remunerado por parcela da economia gerada",
+          "texto": "maior retorno econômico, em contrato de eficiência",
+          "marca": "Maior retorno econômico, em contrato de eficiência."
+        }
+      ]
+    },
+    {
+      "tipo": "placa",
+      "desenho": "pasta",
+      "marca": "Se disser documento constitutivo da primeira etapa do planejamento da contratação.",
+      "rotulo": "Treino do enunciado",
+      "titulo": "E se disser documento",
+      "elementos": [
+        {
+          "titulo": "Documento constitutivo da primeira etapa",
+          "texto": "Estudo Técnico Preliminar, artigo sexto, inciso vigésimo",
+          "marca": "Estudo Técnico Preliminar. Artigo sexto, inciso vigésimo."
+        },
+        {
+          "titulo": "Documento necessário para contratar bens e serviços",
+          "texto": "Termo de Referência, e o ETP sempre vem antes",
+          "marca": "Termo de Referência. Artigo sexto, inciso vigésimo terceiro. E o ETP sempre vem antes."
+        },
+        {
+          "titulo": "Os obrigatórios do ETP",
+          "texto": "pra quê, quanto, quanto custa, inteiro ou repartido, vale a pena, cinco de treze",
+          "marca": "Pra quê, quanto, quanto custa, inteiro ou repartido, vale a pena."
+        }
+      ]
+    },
+    {
+      "tipo": "meme",
+      "formato": "recusa_aceita",
+      "marca": "Se disser acompanha prazo, saldo e aditivo.",
+      "rotulo": "Certo e errado",
+      "titulo": "As últimas do treino",
+      "elementos": [
+        {
+          "reacao": "aceita",
+          "titulo": "Acompanha prazo, saldo e aditivo",
+          "texto": "gestor, porque quem verifica e atesta a entrega é o fiscal",
+          "marca": "Gestor. Quem verifica e atesta a entrega é o fiscal."
+        },
+        {
+          "reacao": "aceita",
+          "titulo": "Até cinco anos, prorrogáveis até dez",
+          "texto": "serviços e fornecimentos contínuos",
+          "marca": "Se disser até cinco anos, prorrogáveis até dez."
+        },
+        {
+          "reacao": "aceita",
+          "titulo": "Impedimento de licitar e contratar",
+          "texto": "até três anos, porque inidoneidade é de três a seis",
+          "marca": "Até três anos. Inidoneidade é de três a seis."
+        }
+      ]
+    },
+    {
+      "tipo": "destaque",
+      "marca": "Na próxima caminhada, a sétima e última pergunta do nosso mapa",
+      "rotulo": "Próxima aula",
+      "titulo": "O processo é confiável ou é heroísmo?",
+      "elementos": [
+        {
+          "titulo": "CMMI, MPS.BR e Análise de Pontos de Função",
+          "texto": "e com ela o bloco de governança se fecha",
+          "marca": "CMMI, MPS ponto BR e Análise de Pontos de Função."
+        },
+        {
+          "titulo": "E por que ponto de função é a menos ruim",
+          "texto": "você vai entender isso com número",
+          "marca": "por que a análise de pontos de função que acabei de criticar continua sendo a menos ruim"
+        }
+      ]
+    }
+  ]
+}

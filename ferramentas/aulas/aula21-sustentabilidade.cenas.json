@@ -1,0 +1,971 @@
+{
+  "nome": "aula21-sustentabilidade",
+  "cabecalho": "Aula 21, sustentabilidade e meio ambiente",
+  "roteiro": "/Users/renanrodrigues/Documents/Carreira/Estudo-TRF3/aulas/Aula21_roteiro.txt",
+  "audio": "/Users/renanrodrigues/Documents/Carreira/Estudo-TRF3/aulas/Aula21_Sustentabilidade_e_Meio_Ambiente.mp3",
+  "saida": "/Users/renanrodrigues/Documents/Carreira/Estudo-TRF3/aulas/Aula21_Sustentabilidade.mp4",
+  "cenas": [
+    {
+      "tipo": "capa",
+      "titulo": "Sustentabilidade e meio ambiente",
+      "nota": "Conhecimentos gerais, peso 1. Vinte minutos de varredura."
+    },
+    {
+      "tipo": "fala",
+      "desenho": "foguete",
+      "marca": "É o bloco mais barato das suas gerais.",
+      "rotulo": "Leitura estratégica",
+      "titulo": "O bloco mais barato das gerais",
+      "elementos": [
+        {
+          "titulo": "Conteúdo pequeno, normas curtas, duas ou três questões",
+          "texto": "não dá para investir aqui o que você investe em específicas",
+          "marca": "O conteúdo é pequeno, as normas são curtas"
+        },
+        {
+          "titulo": "Então é uma passada ordenada, com os números que caem",
+          "texto": "varredura rápida e bom custo-benefício",
+          "marca": "Varredura rápida, bom custo-benefício"
+        }
+      ]
+    },
+    {
+      "tipo": "lista",
+      "marca": "Primeiro bloco: o conceito e a base constitucional.",
+      "rotulo": "Relatório Brundtland",
+      "titulo": "A definição canônica, citada literalmente",
+      "elementos": [
+        {
+          "rotulo": "1987",
+          "titulo": "Comissão Mundial sobre Meio Ambiente e Desenvolvimento, da ONU",
+          "marca": "Ela vem do Relatório Brundtland"
+        },
+        {
+          "rotulo": "título",
+          "titulo": "Nosso Futuro Comum",
+          "marca": "com o título Nosso Futuro Comum."
+        },
+        {
+          "rotulo": "definição",
+          "titulo": "Atende às necessidades do presente",
+          "texto": "sem comprometer a capacidade das gerações futuras de atender às suas",
+          "marca": "desenvolvimento sustentável é aquele que atende às necessidades do presente"
+        }
+      ]
+    },
+    {
+      "tipo": "destaque",
+      "marca": "E repare na palavra que organiza o conceito inteiro",
+      "rotulo": "O eixo de todo o resto",
+      "titulo": "Intergeracionalidade",
+      "elementos": [
+        {
+          "titulo": "__Gerações futuras__",
+          "texto": "solidariedade entre gerações, em linguagem jurídica",
+          "marca": "A ideia central é a solidariedade entre gerações"
+        },
+        {
+          "titulo": "É daqui que sai todo o resto",
+          "texto": "inclusive o caput do artigo 225 da Constituição",
+          "marca": "É esse o eixo de todo o resto."
+        }
+      ]
+    },
+    {
+      "tipo": "vinheta",
+      "marca": "E o tripé, em inglês triple bottom line",
+      "rotulo": "Triple bottom line",
+      "titulo": "O tripé de Elkington",
+      "legenda": "Tira uma perna do tripé e não sobra sustentabilidade",
+      "elementos": [
+        {
+          "desenho": "nuvem",
+          "titulo": "Ambiental, social, econômico",
+          "texto": "os três pés, formulados por John Elkington",
+          "marca": "formulado por John Elkington"
+        },
+        {
+          "desenho": "balanca",
+          "titulo": "Nenhum sozinho basta",
+          "texto": "sustentabilidade só existe com os três ao mesmo tempo",
+          "marca": "Nenhum dos três sozinho é sustentabilidade."
+        },
+        {
+          "desenho": "selo",
+          "titulo": "ESG",
+          "texto": "na formulação moderna, a terceira dimensão vira governança",
+          "marca": "E guarde a formulação mais moderna"
+        }
+      ]
+    },
+    {
+      "tipo": "destaque",
+      "marca": "Agora a Constituição. O artigo central é o duzentos e vinte e cinco",
+      "rotulo": "Artigo 225, caput",
+      "titulo": "A frase que a prova copia inteira",
+      "elementos": [
+        {
+          "titulo": "Meio ambiente ecologicamente equilibrado",
+          "texto": "bem de uso comum do povo e essencial à sadia qualidade de vida",
+          "marca": "Todos têm direito ao meio ambiente ecologicamente equilibrado"
+        },
+        {
+          "titulo": "Dever de defender e preservar",
+          "texto": "do poder público e da coletividade, para presentes e futuras gerações",
+          "marca": "impondo-se ao poder público e à coletividade o dever de defendê-lo"
+        }
+      ]
+    },
+    {
+      "tipo": "rotulado",
+      "desenho": "tribunal",
+      "marca": "Quatro elementos para decorar nessa frase.",
+      "rotulo": "Artigo 225",
+      "titulo": "Os quatro elementos do caput",
+      "elementos": [
+        {
+          "titulo": "Direito de todos",
+          "texto": "não é direito de ambientalista, é de todo mundo",
+          "marca": "Primeiro: é um direito de todos."
+        },
+        {
+          "titulo": "Bem de uso comum do povo",
+          "texto": "nem patrimonial nem privado, e ninguém pode se apropriar",
+          "marca": "o meio ambiente é bem de uso comum do povo"
+        },
+        {
+          "titulo": "Dever duplo",
+          "texto": "do poder público e da coletividade, juntos",
+          "marca": "Terceiro: o dever é duplo"
+        },
+        {
+          "titulo": "Presentes e futuras gerações",
+          "texto": "é a intergeracionalidade constitucionalizada",
+          "marca": "Quarto: presentes e futuras gerações"
+        }
+      ]
+    },
+    {
+      "tipo": "placa",
+      "marca": "Os parágrafos do artigo duzentos e vinte e cinco que caem, decore três.",
+      "rotulo": "Parágrafo 1º, inciso IV",
+      "titulo": "Estudo prévio de impacto ambiental",
+      "elementos": [
+        {
+          "titulo": "Exigido para obra com significativa degradação",
+          "marca": "O parágrafo primeiro traz os deveres do poder público"
+        },
+        {
+          "titulo": "EIA é o estudo, RIMA é o relatório dele",
+          "marca": "Decore a sigla EIA, Estudo de Impacto Ambiental"
+        },
+        {
+          "titulo": "Duas palavras: estudo prévio, e dar publicidade",
+          "marca": "E decore duas palavras: estudo prévio"
+        }
+      ]
+    },
+    {
+      "tipo": "destaque",
+      "marca": "O parágrafo terceiro, que é a questão mais frequente",
+      "rotulo": "Parágrafo 3º",
+      "titulo": "A tríplice responsabilidade",
+      "elementos": [
+        {
+          "titulo": "Penal, administrativa e __civil__",
+          "texto": "para pessoa física ou jurídica, pelo mesmo fato",
+          "marca": "as condutas e atividades consideradas lesivas ao meio ambiente sujeitarão"
+        },
+        {
+          "titulo": "**Independentemente**",
+          "texto": "as três esferas são autônomas, e uma não exclui a outra",
+          "marca": "decore a palavra independentemente"
+        }
+      ]
+    },
+    {
+      "tipo": "lista",
+      "marca": "As três esferas são autônomas",
+      "rotulo": "Pessoa jurídica",
+      "titulo": "Por que a empresa responde criminalmente",
+      "elementos": [
+        {
+          "rotulo": "Três esferas",
+          "titulo": "Multada, processada e condenada a reparar, pelo mesmo fato",
+          "texto": "sem que uma esfera exclua as outras duas",
+          "marca": "a empresa pode ser multada administrativamente"
+        },
+        {
+          "rotulo": "Fundamento",
+          "titulo": "O parágrafo cita pessoa jurídica com todas as letras",
+          "texto": "é o que fundamenta a responsabilidade penal da empresa em matéria ambiental",
+          "marca": "E decore que o parágrafo menciona expressamente pessoa jurídica"
+        },
+        {
+          "rotulo": "Raridade",
+          "titulo": "Uma das poucas hipóteses admitidas no direito brasileiro",
+          "texto": "e é justamente por ser rara que a banca gosta dela",
+          "marca": "que é uma das poucas hipóteses admitidas no direito brasileiro"
+        }
+      ]
+    },
+    {
+      "tipo": "placa",
+      "marca": "O parágrafo quarto, que é pura decoreba de lista",
+      "rotulo": "Parágrafo 4º",
+      "titulo": "Cinco espaços são patrimônio nacional",
+      "elementos": [
+        {
+          "titulo": "Floresta Amazônica, Mata Atlântica e Serra do Mar",
+          "marca": "a Floresta Amazônica brasileira, a Mata Atlântica"
+        },
+        {
+          "titulo": "Pantanal Mato-Grossense e Zona Costeira",
+          "marca": "o Pantanal Mato-Grossense e a Zona Costeira"
+        },
+        {
+          "titulo": "Cerrado e Caatinga não estão na lista",
+          "marca": "o Cerrado e a Caatinga não são mencionados"
+        },
+        {
+          "titulo": "A pegadinha é supor que todo bioma está lá",
+          "marca": "porque o candidato supõe que todos os biomas estão lá"
+        }
+      ]
+    },
+    {
+      "tipo": "cartoes",
+      "colunas": 3,
+      "marca": "E mais um artigo da Constituição que o seu edital pede pelo nome",
+      "rotulo": "Artigo 170, inciso VI",
+      "titulo": "Meio ambiente na ordem econômica",
+      "elementos": [
+        {
+          "rotulo": "O que faz",
+          "titulo": "Põe a defesa do meio ambiente entre os princípios",
+          "texto": "da ordem econômica, ao lado dos outros princípios do artigo",
+          "marca": "o artigo cento e setenta, inciso sexto, coloca a defesa do meio ambiente"
+        },
+        {
+          "rotulo": "EC 42, de 2003",
+          "titulo": "Admite tratamento diferenciado pelo impacto ambiental",
+          "texto": "dos produtos, dos serviços e dos processos de elaboração e prestação",
+          "marca": "com a redação dada pela Emenda Constitucional quarenta e dois"
+        },
+        {
+          "rotulo": "Por que importa",
+          "titulo": "É a base da contratação sustentável",
+          "texto": "se cabe tratamento diferenciado, o Estado pode comprar o menos poluente",
+          "marca": "Guarde esse inciso, porque ele é a base constitucional"
+        }
+      ]
+    },
+    {
+      "tipo": "lista",
+      "marca": "Segundo bloco: os Objetivos de Desenvolvimento Sustentável",
+      "rotulo": "Agenda 2030",
+      "titulo": "Os números que caem",
+      "elementos": [
+        {
+          "rotulo": "2015",
+          "titulo": "Adotada pela Assembleia Geral da ONU",
+          "texto": "no documento Transformando Nosso Mundo",
+          "marca": "A Agenda dois mil e trinta foi adotada em dois mil e quinze"
+        },
+        {
+          "rotulo": "17 e 169",
+          "titulo": "Dezessete objetivos e cento e sessenta e nove metas",
+          "texto": "com prazo em dois mil e trinta",
+          "marca": "dezessete objetivos e cento e sessenta e nove metas, com prazo"
+        },
+        {
+          "rotulo": "8",
+          "titulo": "Antes eram oito ODM, de 2000 a 2015",
+          "texto": "oito ODM, dezessete ODS, e a banca compara os dois",
+          "marca": "os Objetivos de Desenvolvimento do Milênio"
+        },
+        {
+          "rotulo": "5 Ps",
+          "titulo": "Pessoas, planeta, prosperidade, paz e parceria",
+          "texto": "lista fácil, e por isso oferecida na prova",
+          "marca": "Os cinco Ps da Agenda"
+        }
+      ]
+    },
+    {
+      "tipo": "cartoes",
+      "colunas": 2,
+      "marca": "E os três objetivos que importam para o seu concurso",
+      "rotulo": "Os ODS do Judiciário",
+      "titulo": "Três objetivos citados nas normas",
+      "elementos": [
+        {
+          "rotulo": "ODS 16",
+          "titulo": "Paz, justiça e instituições eficazes",
+          "texto": "sociedades pacíficas e inclusivas, acesso à justiça para todos",
+          "marca": "Objetivo dezesseis: promover sociedades pacíficas"
+        },
+        {
+          "rotulo": "Onde você já viu",
+          "titulo": "Nos considerandos da Resolução CNJ 410",
+          "texto": "lá na aula dezoito, e é por isso que ele cai",
+          "marca": "você já o encontrou citado nos considerandos da Resolução CNJ quatrocentos e dez"
+        },
+        {
+          "rotulo": "ODS 13",
+          "titulo": "Ação contra a mudança global do clima",
+          "marca": "Objetivo treze: ação contra a mudança global do clima."
+        },
+        {
+          "rotulo": "ODS 12",
+          "titulo": "Consumo e produção responsáveis",
+          "texto": "é o gancho das contratações sustentáveis",
+          "marca": "Objetivo doze: consumo e produção responsáveis"
+        }
+      ]
+    },
+    {
+      "tipo": "fala",
+      "desenho": "assinatura",
+      "marca": "E guarde a característica geral da Agenda",
+      "rotulo": "A crítica que vira questão",
+      "titulo": "Os ODS não são vinculantes",
+      "elementos": [
+        {
+          "titulo": "Compromisso político, sem sanção e sem execução",
+          "texto": "cada país reporta o que quiser, voluntariamente",
+          "marca": "São compromissos políticos, sem sanção"
+        },
+        {
+          "titulo": "Adesão universal é total, cumprimento é outra conversa",
+          "texto": "e esse descompasso é questão possível, então decore",
+          "marca": "Isso explica o descompasso entre a adesão universal"
+        }
+      ]
+    },
+    {
+      "tipo": "lista",
+      "marca": "Você já viu essa lei inteira na aula dez",
+      "rotulo": "Lei 14.133",
+      "titulo": "O recorte ambiental, três pontos",
+      "elementos": [
+        {
+          "rotulo": "art. 5º",
+          "titulo": "Desenvolvimento nacional sustentável é princípio expresso",
+          "texto": "com esse nome, entre os princípios que regem as contratações",
+          "marca": "o artigo quinto inclui o desenvolvimento nacional sustentável"
+        },
+        {
+          "rotulo": "objetivo",
+          "titulo": "E também é objetivo do processo licitatório",
+          "texto": "junto com o incentivo à inovação, então não é princípio abstrato",
+          "marca": "a lei inclui o incentivo à inovação e ao desenvolvimento nacional sustentável"
+        },
+        {
+          "rotulo": "art. 45",
+          "titulo": "Seis exigências para obras e serviços de engenharia",
+          "texto": "é a parte mais concreta do recorte ambiental da lei",
+          "marca": "o artigo quarenta e cinco estabelece que as licitações de obras"
+        }
+      ]
+    },
+    {
+      "tipo": "lista",
+      "marca": "devem respeitar, especialmente, as normas relativas",
+      "rotulo": "Artigo 45",
+      "titulo": "As seis exigências",
+      "elementos": [
+        {
+          "titulo": "Disposição final adequada dos resíduos sólidos",
+          "marca": "à disposição final ambientalmente adequada dos resíduos sólidos",
+          "rotulo": "1"
+        },
+        {
+          "titulo": "Mitigação por condicionantes e compensação ambiental",
+          "marca": "à mitigação por condicionantes e compensação ambiental",
+          "rotulo": "2"
+        },
+        {
+          "titulo": "Menos consumo de energia e de recursos naturais",
+          "marca": "reduzam o consumo de energia e de recursos naturais",
+          "rotulo": "3"
+        },
+        {
+          "titulo": "Avaliação de impacto de vizinhança",
+          "marca": "à avaliação de impacto de vizinhança",
+          "rotulo": "4"
+        },
+        {
+          "titulo": "Proteção do patrimônio histórico e cultural",
+          "marca": "à proteção do patrimônio histórico",
+          "rotulo": "5"
+        },
+        {
+          "titulo": "Acessibilidade para pessoas com deficiência",
+          "marca": "e à acessibilidade para pessoas com deficiência",
+          "rotulo": "6"
+        }
+      ]
+    },
+    {
+      "tipo": "destaque",
+      "marca": "Decore o conjunto dessas seis exigências, e repare na última",
+      "rotulo": "O gancho com a próxima aula",
+      "titulo": "Acessibilidade está no artigo de sustentabilidade",
+      "elementos": [
+        {
+          "titulo": "Sustentabilidade e inclusão, o __mesmo artigo__",
+          "texto": "é assim que a arquitetura normativa brasileira tratou as duas",
+          "marca": "é a demonstração de que, na arquitetura normativa brasileira"
+        }
+      ]
+    },
+    {
+      "tipo": "vinheta",
+      "marca": "E dois instrumentos que vale nomear.",
+      "rotulo": "Dois instrumentos",
+      "titulo": "Margem de preferência e contrato de eficiência",
+      "legenda": "A empresa ganha mais se o órgão gastar menos energia",
+      "elementos": [
+        {
+          "desenho": "selo",
+          "titulo": "Margem de preferência",
+          "texto": "privilegia reciclado, reciclável, biodegradável e nacional",
+          "marca": "Margem de preferência, que permite privilegiar bens reciclados"
+        },
+        {
+          "desenho": "moeda",
+          "titulo": "Contrato de eficiência",
+          "texto": "o contratado leva uma parcela da economia que ele gerou",
+          "marca": "E o contrato de eficiência, em que o contratado é remunerado"
+        },
+        {
+          "desenho": "alvo",
+          "titulo": "Incentivo no lugar certo",
+          "texto": "alinha o interesse do fornecedor à redução de consumo, e isso é raro",
+          "marca": "O contrato de eficiência é o instrumento mais elegante"
+        }
+      ]
+    },
+    {
+      "tipo": "lista",
+      "marca": "Quarto bloco: Lei doze mil cento e oitenta e sete",
+      "rotulo": "Lei 12.187, de 2009",
+      "titulo": "Política Nacional sobre Mudança do Clima",
+      "elementos": [
+        {
+          "rotulo": "objeto",
+          "titulo": "Institui a política e fixa princípios, objetivos e instrumentos",
+          "texto": "lei curta, com três ou quatro pontos cobráveis",
+          "marca": "ela institui a Política Nacional sobre Mudança do Clima"
+        },
+        {
+          "rotulo": "princípios",
+          "titulo": "Precaução, prevenção, participação cidadã",
+          "texto": "e desenvolvimento sustentável",
+          "marca": "precaução, prevenção, participação cidadã"
+        },
+        {
+          "rotulo": "o que mais cai",
+          "titulo": "Responsabilidades comuns, porém diferenciadas",
+          "texto": "esse é o princípio central do direito internacional do clima",
+          "marca": "e o princípio das responsabilidades comuns, porém diferenciadas."
+        }
+      ]
+    },
+    {
+      "tipo": "destaque",
+      "marca": "Decore esse último com o nome completo",
+      "rotulo": "O mais perguntado",
+      "titulo": "Comuns, porém diferenciadas",
+      "elementos": [
+        {
+          "titulo": "Todos respondem, não na mesma medida",
+          "texto": "todos os países têm responsabilidade pelo problema",
+          "marca": "todos os países têm responsabilidade pelo problema"
+        },
+        {
+          "titulo": "Quem emitiu mais, deve mais",
+          "texto": "e é isso que separa a obrigação do rico e a do país em desenvolvimento",
+          "marca": "porque os desenvolvidos emitiram historicamente muito mais"
+        }
+      ]
+    },
+    {
+      "tipo": "contraste",
+      "marca": "E decore a distinção entre precaução e prevenção",
+      "rotulo": "A banca troca as duas",
+      "titulo": "Prevenção e precaução",
+      "elementos": [
+        {
+          "rotulo": "Prevenção",
+          "titulo": "Risco certo",
+          "texto": "você já sabe qual é o dano, então age para evitar que ele aconteça",
+          "marca": "Prevenção se aplica quando o risco é conhecido e comprovado"
+        },
+        {
+          "rotulo": "Precaução",
+          "titulo": "Risco incerto",
+          "texto": "na dúvida sobre o dano, a ausência de certeza não justifica ficar parado",
+          "marca": "Precaução se aplica quando há incerteza científica"
+        }
+      ]
+    },
+    {
+      "tipo": "placa",
+      "marca": "O compromisso nacional, que é o número que cai",
+      "rotulo": "Lei 12.187",
+      "titulo": "O compromisso nacional voluntário",
+      "elementos": [
+        {
+          "titulo": "Redução das emissões projetadas para 2020",
+          "marca": "de redução das emissões projetadas para dois mil e vinte"
+        },
+        {
+          "titulo": "Faixa de 36,1% a 38,9%, ou seja, 36 a 39",
+          "marca": "na faixa de trinta e seis ponto um por cento"
+        },
+        {
+          "titulo": "E a palavra que a banca cobra é voluntário",
+          "marca": "Decore a palavra voluntário"
+        }
+      ]
+    },
+    {
+      "tipo": "lista",
+      "marca": "Os instrumentos, que vale nomear",
+      "rotulo": "Instrumentos da PNMC",
+      "titulo": "Os cinco que vale ter na cabeça",
+      "elementos": [
+        {
+          "titulo": "Plano Nacional sobre Mudança do Clima",
+          "marca": "o Plano Nacional sobre Mudança do Clima",
+          "rotulo": "plano"
+        },
+        {
+          "titulo": "Fundo Nacional sobre Mudança do Clima",
+          "marca": "o Fundo Nacional sobre Mudança do Clima",
+          "rotulo": "fundo"
+        },
+        {
+          "titulo": "Planos setoriais de mitigação e de adaptação",
+          "marca": "os planos setoriais de mitigação e de adaptação",
+          "rotulo": "setores"
+        },
+        {
+          "titulo": "Comunicações Nacionais do Brasil",
+          "marca": "as Comunicações Nacionais do Brasil",
+          "rotulo": "relatos"
+        },
+        {
+          "titulo": "Mercado Brasileiro de Redução de Emissões",
+          "marca": "e o Mercado Brasileiro de Redução de Emissões.",
+          "rotulo": "mercado"
+        }
+      ]
+    },
+    {
+      "tipo": "contraste",
+      "marca": "E a distinção conceitual que atravessa toda a matéria do clima",
+      "rotulo": "Questão certa",
+      "titulo": "Mitigação e adaptação",
+      "elementos": [
+        {
+          "rotulo": "Mitigação",
+          "titulo": "Age sobre a causa",
+          "texto": "reduzir emissão, aumentar sumidouro de carbono, trocar a matriz energética",
+          "marca": "Mitigação é agir sobre a causa"
+        },
+        {
+          "rotulo": "Adaptação",
+          "titulo": "Age sobre a consequência",
+          "texto": "preparar a cidade para a enchente, a lavoura para a seca, a obra para o calor",
+          "marca": "Adaptação é agir sobre a consequência"
+        }
+      ]
+    },
+    {
+      "tipo": "meme",
+      "formato": "dois_botoes",
+      "marca": "Decore o par e decore a implicação política",
+      "rotulo": "Por que a conta nunca fecha",
+      "titulo": "Mitigar ou adaptar",
+      "elementos": [
+        {
+          "desenho": "nuvem",
+          "titulo": "Mitigar",
+          "texto": "bem coletivo global: reduzir emissão aqui beneficia o planeta todo, inclusive quem não reduziu",
+          "marca": "mitigação é um bem coletivo global"
+        },
+        {
+          "desenho": "escudo",
+          "titulo": "Adaptar",
+          "texto": "bem local: proteger a sua cidade beneficia a sua cidade, e dá para mostrar a obra",
+          "marca": "Adaptação é um bem local"
+        },
+        {
+          "titulo": "Todo país adapta mais, porque mitigar tem carona",
+          "marca": "porque adaptação tem beneficiário identificável"
+        }
+      ]
+    },
+    {
+      "tipo": "lista",
+      "marca": "E vale saber, como atualização",
+      "rotulo": "Atualização de 2024",
+      "titulo": "O mercado regulado de carbono",
+      "elementos": [
+        {
+          "rotulo": "2024",
+          "titulo": "Sistema Brasileiro de Comércio de Emissões",
+          "texto": "de gases de efeito estufa, instituído em 2024",
+          "marca": "o Sistema Brasileiro de Comércio de Emissões"
+        },
+        {
+          "rotulo": "Lei 15.042",
+          "titulo": "Criou um mercado regulado de carbono",
+          "texto": "é a Lei quinze mil e quarenta e dois",
+          "marca": "por meio da Lei quinze mil e quarenta e dois, criando um mercado regulado de carbono"
+        },
+        {
+          "rotulo": "Por quê",
+          "titulo": "Norma recente é alvo de banca",
+          "texto": "então vale ter o nome na cabeça, mesmo sem o detalhe",
+          "marca": "É recente, e norma recente é alvo de banca"
+        }
+      ]
+    },
+    {
+      "tipo": "placa",
+      "marca": "E repare no nome que o seu edital usa",
+      "rotulo": "Resolução CNJ 433, de 2021",
+      "titulo": "O nome mudou, e o edital cita o novo",
+      "elementos": [
+        {
+          "titulo": "Em 2021 era Política para o Meio Ambiente, sem clima",
+          "marca": "a resolução se chamava Política Nacional do Poder Judiciário para o Meio Ambiente"
+        },
+        {
+          "titulo": "A Resolução 611, de 2024, acrescentou o clima",
+          "marca": "A Resolução CNJ seiscentos e onze, de dois mil e vinte e quatro, alterou"
+        },
+        {
+          "titulo": "O edital cita o nome novo com o número antigo",
+          "marca": "porque o edital cita o nome novo com o número antigo"
+        },
+        {
+          "titulo": "Dizer que a 433 já tratava de clima é impreciso",
+          "marca": "Se a alternativa disser que a Resolução quatrocentos e trinta e três instituiu"
+        }
+      ]
+    },
+    {
+      "tipo": "rotulado",
+      "desenho": "satelite",
+      "marca": "O conteúdo, em linhas gerais",
+      "rotulo": "Resolução CNJ 433",
+      "titulo": "Os nomes próprios da norma",
+      "elementos": [
+        {
+          "titulo": "Direitos intergeracionais",
+          "texto": "atuação estratégica dos órgãos do Sistema de Justiça",
+          "marca": "a norma estabelece a atuação estratégica dos órgãos"
+        },
+        {
+          "titulo": "Informação geográfica",
+          "texto": "ferramentas eletrônicas para o planejamento local",
+          "marca": "previu o uso de ferramentas eletrônicas de informação geográfica"
+        },
+        {
+          "titulo": "Fonamb",
+          "texto": "Fórum Nacional para o Meio Ambiente, criado em 2024",
+          "marca": "criou o Fórum Nacional para o Meio Ambiente do Poder Judiciário"
+        },
+        {
+          "titulo": "SireneJud",
+          "texto": "o painel de dados ambientais e interinstitucionais",
+          "marca": "E vale guardar o nome do painel de dados ambientais"
+        }
+      ]
+    },
+    {
+      "tipo": "camadas",
+      "marca": "Resolução CJF setecentos e nove, de dois mil e vinte e um",
+      "rotulo": "Resolução CJF 709, de 2021",
+      "titulo": "A norma da sua casa",
+      "elementos": [
+        {
+          "titulo": "Política de Sustentabilidade da Justiça Federal, a PSJF",
+          "texto": "princípios, objetivos, instrumentos e diretrizes",
+          "marca": "que institui a Política de Sustentabilidade da Justiça Federal"
+        },
+        {
+          "titulo": "CJF, TRFs e Seções Judiciárias formulam a sua",
+          "texto": "a resolução é a moldura, e cada tribunal faz a política dentro dela",
+          "marca": "O artigo primeiro diz que ela estabelece princípios"
+        },
+        {
+          "titulo": "A moldura, e cada tribunal faz a sua dentro dela",
+          "texto": "a política própria de cada órgão nasce com esse teto",
+          "marca": "Então ela é a moldura, e cada tribunal faz a sua política dentro dela."
+        },
+        {
+          "titulo": "Plano de Logística Sustentável, o PLS",
+          "texto": "é o instrumento central dessa família de normas, e o alvo mais provável",
+          "marca": "o Plano de Logística Sustentável, a sigla PLS."
+        }
+      ]
+    },
+    {
+      "tipo": "contraste",
+      "marca": "O PLS é o documento de planejamento em que cada órgão define metas",
+      "rotulo": "A mesma lógica da aula cinco",
+      "titulo": "Política e plano",
+      "elementos": [
+        {
+          "rotulo": "Política",
+          "titulo": "Define o rumo",
+          "texto": "é o PETI da sustentabilidade",
+          "marca": "a política define o rumo e o plano define o cronograma"
+        },
+        {
+          "rotulo": "PLS",
+          "titulo": "Define metas, projetos, indicadores e responsáveis",
+          "texto": "por biênio, e é o PDTI da sustentabilidade",
+          "marca": "Política é o PETI da sustentabilidade"
+        }
+      ]
+    },
+    {
+      "tipo": "lista",
+      "marca": "E os temas típicos de indicador num PLS",
+      "rotulo": "Indicadores de um PLS",
+      "titulo": "O que o plano mede na prática",
+      "elementos": [
+        {
+          "titulo": "Papel, água e energia elétrica",
+          "marca": "consumo de papel, de água, de energia elétrica",
+          "rotulo": "consumo"
+        },
+        {
+          "titulo": "Gestão de resíduos e coleta seletiva",
+          "marca": "gestão de resíduos e coleta seletiva",
+          "rotulo": "resíduos"
+        },
+        {
+          "titulo": "Contratações sustentáveis",
+          "marca": "contratações sustentáveis; qualidade de vida",
+          "rotulo": "compras"
+        },
+        {
+          "titulo": "Qualidade de vida no ambiente de trabalho",
+          "marca": "qualidade de vida no ambiente de trabalho",
+          "rotulo": "pessoas"
+        },
+        {
+          "titulo": "Acessibilidade e inclusão",
+          "marca": "e acessibilidade e inclusão.",
+          "rotulo": "acesso"
+        }
+      ]
+    },
+    {
+      "tipo": "lista",
+      "marca": "E vale saber que existe a norma superior do Judiciário inteiro",
+      "rotulo": "Resolução CNJ 400, de 2021",
+      "titulo": "A norma guarda-chuva",
+      "elementos": [
+        {
+          "rotulo": "CNJ 400",
+          "titulo": "A norma superior do Judiciário inteiro nessa matéria",
+          "texto": "é a Resolução CNJ quatrocentos, de dois mil e vinte e um",
+          "marca": "que é a Resolução CNJ quatrocentos, de dois mil e vinte e um"
+        },
+        {
+          "rotulo": "O que faz",
+          "titulo": "Dispõe sobre a política de sustentabilidade do Judiciário",
+          "texto": "é a referência à qual os planos de logística sustentável se alinham",
+          "marca": "que dispõe sobre a política de sustentabilidade no âmbito do Poder Judiciário"
+        },
+        {
+          "rotulo": "Por quê",
+          "titulo": "O edital não a nomeia, mas as normas dele citam ela",
+          "texto": "então tenha o número na cabeça",
+          "marca": "O seu edital não a nomeia"
+        }
+      ]
+    },
+    {
+      "tipo": "meme",
+      "formato": "tudo_bem",
+      "marca": "Repare na estrutura do que a gente acabou de ver.",
+      "rotulo": "O diagnóstico",
+      "titulo": "Sete camadas de instrumento",
+      "elementos": [
+        {
+          "titulo": "Política nacional de clima do Judiciário",
+          "marca": "Existe uma política nacional de clima do Judiciário"
+        },
+        {
+          "titulo": "Política do Judiciário e política da Justiça Federal",
+          "marca": "uma política de sustentabilidade do Judiciário"
+        },
+        {
+          "titulo": "Plano de logística sustentável por órgão",
+          "marca": "um plano de logística sustentável por órgão"
+        },
+        {
+          "titulo": "Fórum, observatório, painel e indicadores",
+          "marca": "um fórum nacional, um observatório"
+        },
+        {
+          "remate": true,
+          "titulo": "E a medida de sucesso é papel, água e energia",
+          "marca": "cuja medida de sucesso mais concreta é a quantidade de papel"
+        }
+      ]
+    },
+    {
+      "tipo": "fala",
+      "desenho": "pilha_de_papel",
+      "marca": "Mas é o mesmo padrão que você viu nas aulas um e dois",
+      "rotulo": "A tese da série",
+      "titulo": "Por que o Estado entrega processo",
+      "elementos": [
+        {
+          "titulo": "Diante de um objetivo, cria-se governança sobre o objetivo",
+          "texto": "e o consumo público é enorme, então reduzi-lo importa de verdade",
+          "marca": "diante de um objetivo, a resposta institucional é criar uma estrutura de governança"
+        },
+        {
+          "titulo": "Estrutura é visível, publicável, auditável e barata",
+          "texto": "a redução do consumo é invisível, é lenta, e ninguém ganha nada por consegui-la",
+          "marca": "A estrutura é visível, é publicável"
+        },
+        {
+          "titulo": "Resultado difícil e processo fácil: sai processo",
+          "texto": "a frase serve para sustentabilidade, segurança, governança de TI e integridade",
+          "marca": "Quando o resultado é difícil de produzir e o processo é fácil de documentar"
+        }
+      ]
+    },
+    {
+      "tipo": "lista",
+      "marca": "Fechando, o que levar dessa caminhada.",
+      "rotulo": "Fechamento",
+      "titulo": "Conceito e Constituição",
+      "elementos": [
+        {
+          "rotulo": "1987",
+          "titulo": "Brundtland: atender ao presente sem comprometer o futuro",
+          "marca": "Desenvolvimento sustentável é a definição do Relatório Brundtland"
+        },
+        {
+          "rotulo": "tripé",
+          "titulo": "Ambiental, social e econômico, de Elkington",
+          "marca": "Tripé ambiental, social e econômico, de Elkington."
+        },
+        {
+          "rotulo": "art. 225",
+          "titulo": "Bem de uso comum, dever duplo, presentes e futuras gerações",
+          "marca": "Constituição, artigo duzentos e vinte e cinco: meio ambiente é bem de uso comum"
+        },
+        {
+          "rotulo": "EIA",
+          "titulo": "Estudo prévio de impacto ambiental, com publicidade",
+          "marca": "Estudo prévio de impacto ambiental com publicidade."
+        },
+        {
+          "rotulo": "sanções",
+          "titulo": "Penais e administrativas, independentemente de reparar",
+          "texto": "inclusive para pessoa jurídica",
+          "marca": "Sanções penais e administrativas independentemente da obrigação de reparar"
+        },
+        {
+          "rotulo": "patrimônio",
+          "titulo": "Cinco espaços, sem Cerrado e sem Caatinga",
+          "texto": "e o artigo 170, inciso VI, traz o meio ambiente na ordem econômica",
+          "marca": "Cinco espaços são patrimônio nacional"
+        }
+      ]
+    },
+    {
+      "tipo": "lista",
+      "marca": "Agenda dois mil e trinta: adotada em dois mil e quinze",
+      "rotulo": "Fechamento",
+      "titulo": "Agenda, licitações e clima",
+      "elementos": [
+        {
+          "rotulo": "Agenda",
+          "titulo": "17 objetivos, 169 metas, cinco Ps, não vinculante",
+          "texto": "e antes dela eram oito ODM",
+          "marca": "dezessete objetivos e cento e sessenta e nove metas, cinco Ps"
+        },
+        {
+          "rotulo": "ODS 16",
+          "titulo": "O da justiça e das instituições",
+          "marca": "O ODS dezesseis é o da justiça e das instituições."
+        },
+        {
+          "rotulo": "14.133",
+          "titulo": "Princípio e objetivo, e o artigo 45 lista seis exigências",
+          "texto": "incluindo acessibilidade, mais margem de preferência e contrato de eficiência",
+          "marca": "desenvolvimento nacional sustentável é princípio e é objetivo"
+        },
+        {
+          "rotulo": "12.187",
+          "titulo": "Comuns porém diferenciadas, e 36 a 39 por cento voluntários",
+          "texto": "mitigação trata da causa, adaptação trata da consequência",
+          "marca": "com o princípio das responsabilidades comuns porém diferenciadas"
+        },
+        {
+          "rotulo": "par",
+          "titulo": "Prevenção é risco certo, precaução é risco incerto",
+          "marca": "Prevenção é risco certo, precaução é risco incerto."
+        }
+      ]
+    },
+    {
+      "tipo": "lista",
+      "marca": "Resolução CNJ quatrocentos e trinta e três de dois mil e vinte e um",
+      "rotulo": "Fechamento",
+      "titulo": "As resoluções e o plano",
+      "elementos": [
+        {
+          "rotulo": "433",
+          "titulo": "O clima entrou pela 611, de 2024, com Fonamb e SireneJud",
+          "marca": "que passou a incluir o clima no nome por força da seiscentos e onze"
+        },
+        {
+          "rotulo": "709",
+          "titulo": "Política de Sustentabilidade da Justiça Federal, com o PLS",
+          "marca": "a Política de Sustentabilidade da Justiça Federal, cujo instrumento"
+        },
+        {
+          "rotulo": "400",
+          "titulo": "A norma guarda-chuva do Judiciário inteiro",
+          "marca": "é a norma guarda-chuva do Judiciário."
+        }
+      ]
+    },
+    {
+      "tipo": "fala",
+      "desenho": "bussola",
+      "marca": "Última caminhada na próxima: direitos humanos e acessibilidade.",
+      "rotulo": "O que vem",
+      "titulo": "A última caminhada",
+      "elementos": [
+        {
+          "titulo": "E lá a orientação é diferente de tudo que eu disse até aqui",
+          "texto": "não é mais estudar tudo",
+          "marca": "E lá eu vou te dar uma orientação estratégica diferente"
+        },
+        {
+          "titulo": "É o único bloco em que a recomendação é não tentar dominar",
+          "texto": "e eu vou te explicar por quê",
+          "marca": "porque é o único bloco do seu edital em que a recomendação racional"
+        }
+      ]
+    }
+  ]
+}

@@ -46,3 +46,6 @@ app.*.map.json
 
 # A pasta docs é o build publicado no GitHub Pages e vai versionada de propósito
 !docs/
+
+# Áudio intermediário da transcrição local
+ferramentas/tempos/*.mp3

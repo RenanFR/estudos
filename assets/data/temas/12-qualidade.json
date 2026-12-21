@@ -276,8 +276,8 @@
     }
   ],
   "video": {
-    "url": "https://firebasestorage.googleapis.com/v0/b/agama-tec.appspot.com/o/estudos%2Ftrf3%2Faulas%2Faula11-qualidade.mp4?alt=media&token=e3565782-933e-4562-9a6d-e538d60ce428",
-    "poster": "https://firebasestorage.googleapis.com/v0/b/agama-tec.appspot.com/o/estudos%2Ftrf3%2Faulas%2Faula11-qualidade.jpg?alt=media&token=e3565782-933e-4562-9a6d-e538d60ce428",
+    "url": "https://firebasestorage.googleapis.com/v0/b/agama-tec.appspot.com/o/estudos%2Ftrf3%2Faulas%2Faula11-qualidade.mp4?alt=media&token=54977309-950e-4a09-8f9d-bff9dec7271f",
+    "poster": "https://firebasestorage.googleapis.com/v0/b/agama-tec.appspot.com/o/estudos%2Ftrf3%2Faulas%2Faula11-qualidade.jpg?alt=media&token=54977309-950e-4a09-8f9d-bff9dec7271f",
     "duracao": "34 min",
     "capitulos": [
       {
@@ -285,52 +285,316 @@
         "t": 0
       },
       {
-        "titulo": "Nasceu para classificar fornecedor",
+        "titulo": "A frase que ficou pendurada",
+        "t": 10
+      },
+      {
+        "titulo": "É confiável ou é heroísmo?",
+        "t": 34
+      },
+      {
+        "titulo": "O melhor retorno por hora que sobrou",
+        "t": 48
+      },
+      {
+        "titulo": "Duas perguntas antes de assinar",
+        "t": 76
+      },
+      {
+        "titulo": "Software é invisível",
+        "t": 88
+      },
+      {
+        "titulo": "De onde vem cada metade da aula",
+        "t": 101
+      },
+      {
+        "titulo": "Pagar por linha de código",
+        "t": 137
+      },
+      {
+        "titulo": "E linha de código não compara nada",
+        "t": 164
+      },
+      {
+        "titulo": "Medir o que o software faz",
+        "t": 182
+      },
+      {
+        "titulo": "Sigla, origem e primeira versão",
         "t": 198
       },
       {
-        "titulo": "Maturidade é da organização, capacidade é do processo",
+        "titulo": "A Defesa americana pediu o modelo",
+        "t": 218
+      },
+      {
+        "titulo": "Nasceu para classificar fornecedor",
+        "t": 239
+      },
+      {
+        "titulo": "O mercado do nível cinco",
+        "t": 256
+      },
+      {
+        "titulo": "A Lei de Goodhart",
+        "t": 279
+      },
+      {
+        "titulo": "Dono, motivo e versão",
+        "t": 296
+      },
+      {
+        "titulo": "As duas representações",
         "t": 322
       },
       {
-        "titulo": "Seis níveis, de zero a cinco",
-        "t": 431
+        "titulo": "Qual é a unidade de medida de cada uma",
+        "t": 355
       },
       {
-        "titulo": "Quatro categorias",
-        "t": 630
+        "titulo": "Você já viu isso no COBIT",
+        "t": 406
       },
       {
-        "titulo": "Sete letras, de G a A",
-        "t": 922
+        "titulo": "Os três primeiros degraus",
+        "t": 429
       },
       {
-        "titulo": "Medem tamanho, não esforço",
-        "t": 1107
+        "titulo": "A diferença entre dois e três",
+        "t": 460
       },
       {
-        "titulo": "ALI e AIE",
-        "t": 1192
+        "titulo": "Quatro mede, cinco mexe",
+        "t": 485
       },
       {
-        "titulo": "EE, SE e CE",
-        "t": 1245
+        "titulo": "Causa especial e causa comum",
+        "t": 507
       },
       {
-        "titulo": "TD, TR e AR",
-        "t": 1404
+        "titulo": "Toda entrega atrasa de dois a cinco dias",
+        "t": 538
       },
       {
-        "titulo": "Catorze características, de 0,65 a 1,35",
-        "t": 1498
+        "titulo": "A atualização que a banca adora",
+        "t": 564
       },
       {
-        "titulo": "O que o ponto de função não paga",
-        "t": 1583
+        "titulo": "A mesma escada do COBIT",
+        "t": 583
       },
       {
-        "titulo": "Os pontos que pagam",
-        "t": 1719
+        "titulo": "Como o conteúdo está organizado",
+        "t": 632
+      },
+      {
+        "titulo": "As quatro categorias por dentro",
+        "t": 657
+      },
+      {
+        "titulo": "Sustentar o hábito e a persistência",
+        "t": 682
+      },
+      {
+        "titulo": "Recortes prontos do modelo",
+        "t": 719
+      },
+      {
+        "titulo": "Os três tipos de avaliação",
+        "t": 769
+      },
+      {
+        "titulo": "Nome, ano e quem coordenou",
+        "t": 785
+      },
+      {
+        "titulo": "Por que o CMMI era inacessível",
+        "t": 814
+      },
+      {
+        "titulo": "O desenho do modelo e a origem da escala",
+        "t": 855
+      },
+      {
+        "titulo": "A escala anda para trás no alfabeto",
+        "t": 896
+      },
+      {
+        "titulo": "Os sete níveis do MPS.BR",
+        "t": 926
+      },
+      {
+        "titulo": "A correspondência com o CMMI",
+        "t": 939
+      },
+      {
+        "titulo": "Sete degraus no lugar de cinco",
+        "t": 966
+      },
+      {
+        "titulo": "As duas respostas para a granularidade",
+        "t": 975
+      },
+      {
+        "titulo": "Os três componentes do MPS.BR",
+        "t": 1018
+      },
+      {
+        "titulo": "Boa política pública, e envelheceu",
+        "t": 1045
+      },
+      {
+        "titulo": "Autor, mantenedor e norma",
+        "t": 1080
+      },
+      {
+        "titulo": "Tamanho funcional, na visão do usuário",
+        "t": 1099
+      },
+      {
+        "titulo": "O que pontos de função não medem",
+        "t": 1117
+      },
+      {
+        "titulo": "Tamanho não é esforço",
+        "t": 1133
+      },
+      {
+        "titulo": "Java ou COBOL, mesmo tamanho",
+        "t": 1156
+      },
+      {
+        "titulo": "Por que são duas e três",
+        "t": 1170
+      },
+      {
+        "titulo": "O que é teu e o que é do vizinho",
+        "t": 1197
+      },
+      {
+        "titulo": "Entrada, saída e consulta",
+        "t": 1247
+      },
+      {
+        "titulo": "Saída ou consulta, o gatilho",
+        "t": 1296
+      },
+      {
+        "titulo": "Os cinco tipos de uma vez",
+        "t": 1325
+      },
+      {
+        "titulo": "Um pedaço do seu próprio app",
+        "t": 1340
+      },
+      {
+        "titulo": "Incluir, alterar e excluir são três",
+        "t": 1364
+      },
+      {
+        "titulo": "Uma soma muda a classificação",
+        "t": 1387
+      },
+      {
+        "titulo": "As três siglas que decidem",
+        "t": 1406
+      },
+      {
+        "titulo": "Qual par se usa em cada caso",
+        "t": 1439
+      },
+      {
+        "titulo": "A definição já diz onde cada um cabe",
+        "t": 1456
+      },
+      {
+        "titulo": "O fator de ajuste e a simetria",
+        "t": 1501
+      },
+      {
+        "titulo": "As três contagens",
+        "t": 1545
+      },
+      {
+        "titulo": "O que o setor público escolheu",
+        "t": 1556
+      },
+      {
+        "titulo": "Junte as duas coisas",
+        "t": 1585
+      },
+      {
+        "titulo": "Quanto vale cada coisa boa",
+        "t": 1602
+      },
+      {
+        "titulo": "Por que o software do Estado é assim",
+        "t": 1649
+      },
+      {
+        "titulo": "A Lei de Goodhart de novo",
+        "t": 1678
+      },
+      {
+        "titulo": "A métrica define o produto. Sempre",
+        "t": 1701
+      },
+      {
+        "titulo": "Por que medir software é difícil",
+        "t": 1722
+      },
+      {
+        "titulo": "O CMMI que precisa estar de cor",
+        "t": 1744
+      },
+      {
+        "titulo": "O MPS.BR que precisa estar de cor",
+        "t": 1793
+      },
+      {
+        "titulo": "A APF que precisa estar de cor",
+        "t": 1813
+      },
+      {
+        "titulo": "A métrica define o produto",
+        "t": 1866
+      },
+      {
+        "titulo": "Se o enunciado disser isso",
+        "t": 1876
+      },
+      {
+        "titulo": "E se descrever um nível",
+        "t": 1908
+      },
+      {
+        "titulo": "Categorias, benchmark e letras",
+        "t": 1929
+      },
+      {
+        "titulo": "E se disser componente ou tamanho",
+        "t": 1950
+      },
+      {
+        "titulo": "E se descrever um arquivo",
+        "t": 1972
+      },
+      {
+        "titulo": "S de Soma, C de Copia",
+        "t": 1985
+      },
+      {
+        "titulo": "As duas últimas",
+        "t": 2004
+      },
+      {
+        "titulo": "Sete aulas e sete perguntas",
+        "t": 2016
+      },
+      {
+        "titulo": "Onde quase todo mundo chega despreparado",
+        "t": 2028
       }
     ]
   }

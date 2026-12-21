@@ -1,0 +1,1798 @@
+{
+  "nome": "aula07-itil",
+  "cabecalho": "Aula 07, ITIL 4 e o Sistema de Valor de Serviço",
+  "roteiro": "/Users/renanrodrigues/Documents/Carreira/Estudo-TRF3/aulas/Aula07_roteiro.txt",
+  "audio": "/Users/renanrodrigues/Documents/Carreira/Estudo-TRF3/aulas/Aula07_ITIL_v4_e_Sistema_de_Valor_de_Servico.mp3",
+  "saida": "/Users/renanrodrigues/Documents/Carreira/Estudo-TRF3/aulas/Aula07_ITIL.mp4",
+  "cenas": [
+    {
+      "tipo": "capa",
+      "titulo": "ITIL 4 e o Sistema de Valor de Serviço",
+      "nota": "A terceira pergunta do mapa: como a casa entrega e sustenta serviço no dia a dia. Trinta e cinco minutos."
+    },
+    {
+      "tipo": "destaque",
+      "marca": "Você viu os quarenta objetivos em cinco domínios",
+      "rotulo": "Onde a aula seis parou",
+      "titulo": "O buraco que o COBIT deixou",
+      "elementos": [
+        {
+          "titulo": "O COBIT nomeia o DSS em seis objetivos e some",
+          "texto": "diz que precisa existir gerenciamento de incidente, e vai embora",
+          "marca": "o COBIT nomeia em seis objetivos e abandona"
+        },
+        {
+          "titulo": "A aula de hoje é a casa que mora naquele buraco",
+          "marca": "A aula de hoje é a casa que mora naquele buraco."
+        }
+      ]
+    },
+    {
+      "tipo": "contraste",
+      "marca": "Decore esse par agora, porque é questão comparativa pronta",
+      "rotulo": "Questão comparativa pronta",
+      "titulo": "O par que aparece com frequência",
+      "elementos": [
+        {
+          "rotulo": "COBIT",
+          "titulo": "Governança, e diz o quê",
+          "texto": "escrito por auditores, lista o que precisa existir e como verificar",
+          "marca": "COBIT é governança e diz o quê"
+        },
+        {
+          "rotulo": "ITIL",
+          "titulo": "Gerenciamento de serviços, e diz o como",
+          "texto": "é o irmão operacional, e é a aula de hoje",
+          "marca": "ITIL é gerenciamento de serviços e diz o como"
+        }
+      ]
+    },
+    {
+      "tipo": "rotulado",
+      "desenho": "rede",
+      "marca": "Antes da origem e das listas, eu preciso te dar um conceito",
+      "rotulo": "Sem ninguém interferir",
+      "titulo": "A área se organiza por tecnologia",
+      "elementos": [
+        {
+          "titulo": "Ela se organiza por tecnologia",
+          "marca": "Pense em como uma área de tecnologia se organiza naturalmente"
+        },
+        {
+          "titulo": "Rede e banco de dados",
+          "marca": "Tem a equipe de rede, a equipe de banco de dados"
+        },
+        {
+          "titulo": "Servidores e desenvolvimento",
+          "marca": "a equipe de servidores, a equipe de desenvolvimento"
+        },
+        {
+          "titulo": "Cada uma prova que está indo bem",
+          "marca": "e cada uma consegue provar que está indo bem"
+        }
+      ]
+    },
+    {
+      "tipo": "meme",
+      "formato": "tudo_bem",
+      "desenho": "pessoa_sentada",
+      "marca": "Agora o usuário liga e diz que não consegue peticionar.",
+      "rotulo": "Quem é o dono do problema",
+      "titulo": "Todos os indicadores verdes e ninguém peticionando",
+      "elementos": [
+        {
+          "titulo": "A rede está no ar e o banco está respondendo",
+          "marca": "A rede está no ar, o banco está respondendo"
+        },
+        {
+          "titulo": "O servidor está de pé e o código está em produção",
+          "marca": "o servidor está de pé e o código está em produção"
+        },
+        {
+          "titulo": "E o advogado continua sem conseguir peticionar",
+          "marca": "e o advogado continua sem conseguir peticionar"
+        },
+        {
+          "remate": true,
+          "titulo": "Cada equipe prova que o problema não é dela",
+          "marca": "Cada equipe prova que o problema não é dela"
+        }
+      ]
+    },
+    {
+      "tipo": "cartoes",
+      "colunas": 2,
+      "marca": "A ideia de serviço existe para resolver isso.",
+      "rotulo": "O que é serviço",
+      "titulo": "Serviço é a coisa que o usuário usa",
+      "elementos": [
+        {
+          "rotulo": "Atravessa",
+          "titulo": "Serviço atravessa todas as caixas",
+          "texto": "rede, banco, servidor e código, tudo junto",
+          "marca": "Serviço é a coisa que o usuário usa, atravessando todas as caixas."
+        },
+        {
+          "rotulo": "Exemplos",
+          "titulo": "Peticionar, consultar processo, receber intimação",
+          "marca": "Peticionar é um serviço."
+        },
+        {
+          "rotulo": "Precisa de dono",
+          "titulo": "Alguém responde pelo serviço inteiro, de ponta a ponta",
+          "texto": "inclusive quando a falha está numa caixa que não é a dele",
+          "marca": "E alguém precisa ser dono do serviço inteiro"
+        }
+      ]
+    },
+    {
+      "tipo": "destaque",
+      "marca": "Gerenciamento de serviços é a disciplina de organizar a tecnologia",
+      "rotulo": "A tese do framework",
+      "titulo": "Por aquilo que o usuário usa",
+      "elementos": [
+        {
+          "titulo": "Organizar pelo que o usuário usa",
+          "marca": "em vez de por aquilo que o time constrói"
+        },
+        {
+          "titulo": "Sem isso, as práticas viram burocracia",
+          "marca": "as trinta e quatro práticas viram uma lista de burocracia sem motivo"
+        }
+      ]
+    },
+    {
+      "tipo": "cartoes",
+      "colunas": 3,
+      "marca": "Primeiro, origem e dono, que a banca pergunta de forma direta.",
+      "rotulo": "Origem",
+      "titulo": "O nome, o país e a agência",
+      "elementos": [
+        {
+          "rotulo": "A sigla",
+          "titulo": "Information Technology Infrastructure Library",
+          "texto": "Biblioteca de Infraestrutura de Tecnologia da Informação",
+          "marca": "ITIL significa Information Technology Infrastructure Library"
+        },
+        {
+          "rotulo": "Onde",
+          "titulo": "Reino Unido, no final dos anos oitenta",
+          "marca": "Nasceu no Reino Unido, no final dos anos oitenta"
+        },
+        {
+          "rotulo": "Quem",
+          "titulo": "Numa agência do governo britânico, a CCTA",
+          "marca": "numa agência do governo britânico chamada CCTA"
+        }
+      ]
+    },
+    {
+      "tipo": "fala",
+      "desenho": "coroa",
+      "marca": "Guarde essa curiosidade, porque é bonita",
+      "rotulo": "A curiosidade",
+      "titulo": "O framework mais usado do mundo foi escrito pelo Estado",
+      "elementos": [
+        {
+          "titulo": "O governo contratava tecnologia de forma inconsistente",
+          "texto": "cada fornecedor fazia do seu jeito e ninguém comparava proposta com proposta",
+          "marca": "O governo britânico percebeu que contratava tecnologia de forma inconsistente"
+        },
+        {
+          "titulo": "Escreveu uma biblioteca para padronizar o próprio consumo",
+          "texto": "e virou padrão mundial",
+          "marca": "Então escreveu uma biblioteca de boas práticas para padronizar o próprio consumo."
+        }
+      ]
+    },
+    {
+      "tipo": "contraste",
+      "marca": "E aqui o Estado fez certo, eu não vou esconder.",
+      "rotulo": "Parágrafo de estudo de caso",
+      "titulo": "Duas maneiras de o Estado tratar boa prática",
+      "elementos": [
+        {
+          "rotulo": "O britânico",
+          "titulo": "Biblioteca de práticas, voluntária",
+          "texto": "documenta o que funciona e deixa adotar, e o mundo copiou por trinta anos",
+          "marca": "O britânico escreveu uma biblioteca de práticas, voluntária"
+        },
+        {
+          "rotulo": "O brasileiro",
+          "titulo": "Resolução obrigatória, com comitê, prazo e sanção",
+          "texto": "decreta e fiscaliza, e produz conformidade documental",
+          "marca": "O brasileiro escreve resolução, obrigatória, com comitê, prazo e sanção."
+        }
+      ]
+    },
+    {
+      "tipo": "tempo",
+      "marca": "Hoje o ITIL pertence a uma empresa privada.",
+      "rotulo": "Dono e versão",
+      "titulo": "De quem é hoje, e desde quando",
+      "elementos": [
+        {
+          "rotulo": "Foi",
+          "titulo": "Da AXELOS",
+          "marca": "Foi da AXELOS"
+        },
+        {
+          "rotulo": "É",
+          "titulo": "Da PeopleCert",
+          "marca": "e hoje é da PeopleCert"
+        },
+        {
+          "rotulo": "2019",
+          "titulo": "A versão quatro",
+          "marca": "A versão quatro saiu em dois mil e dezenove."
+        }
+      ]
+    },
+    {
+      "tipo": "destaque",
+      "marca": "Segundo, a ruptura entre a versão três e a versão quatro",
+      "rotulo": "A ruptura",
+      "titulo": "Cobrada diretamente, e fácil de ganhar",
+      "elementos": [
+        {
+          "titulo": "A versão três é de 2007, atualizada em 2011",
+          "texto": "e era um ciclo de vida do serviço em cinco estágios",
+          "marca": "A versão três, de dois mil e sete, atualizada em dois mil e onze"
+        }
+      ]
+    },
+    {
+      "tipo": "contraste",
+      "marca": "era organizada como um ciclo de vida do serviço, com cinco estágios",
+      "rotulo": "A ruptura",
+      "titulo": "O que a versão quatro jogou fora",
+      "elementos": [
+        {
+          "rotulo": "Versão 3",
+          "titulo": "Cinco estágios de ciclo de vida e vinte e seis processos",
+          "texto": "estratégia, desenho, transição, operação e melhoria contínua",
+          "marca": "Vinte e seis processos distribuídos nesses cinco estágios."
+        },
+        {
+          "rotulo": "Versão 4",
+          "titulo": "Sistema de Valor, Cadeia de Valor e trinta e quatro práticas",
+          "texto": "acabou o ciclo de vida de cinco estágios e acabaram os processos",
+          "marca": "No lugar entraram o Sistema de Valor de Serviço"
+        }
+      ]
+    },
+    {
+      "tipo": "destaque",
+      "marca": "Em dois mil e sete, você desenhava o serviço, depois fazia a transição",
+      "rotulo": "Por que mudou",
+      "titulo": "Sequencial não convive com entrega contínua",
+      "elementos": [
+        {
+          "titulo": "Em 2019 você faz deploy quarenta vezes por dia",
+          "texto": "e desenho, transição e operação acontecem na mesma tarde",
+          "marca": "você faz deploy quarenta vezes por dia"
+        },
+        {
+          "titulo": "Foi o ITIL se reconciliando com DevOps e com ágil",
+          "texto": "depois de uma década fingindo que aquilo era moda passageira",
+          "marca": "o ITIL se reconciliando com DevOps e com ágil"
+        }
+      ]
+    },
+    {
+      "tipo": "placa",
+      "marca": "Decore o contraste: versão três tem cinco estágios",
+      "rotulo": "Como a questão erra",
+      "titulo": "A troca de versão que a banca faz",
+      "elementos": [
+        {
+          "titulo": "Ciclo de vida em cinco estágios atribuído à versão quatro",
+          "texto": "está errada, isso é versão três",
+          "marca": "Se a questão falar de ciclo de vida do serviço em cinco estágios"
+        },
+        {
+          "titulo": "São poucos conceitos, e são muito cobrados",
+          "marca": "Terceiro, os conceitos fundamentais."
+        },
+        {
+          "titulo": "Serviço é um meio de habilitar a cocriação de valor",
+          "texto": "é a definição da versão quatro, e pare nessa palavra: cocriação",
+          "marca": "é um meio de habilitar a cocriação de valor"
+        }
+      ]
+    },
+    {
+      "tipo": "contraste",
+      "marca": "Na versão três, o provedor entregava valor e o consumidor recebia.",
+      "rotulo": "A mudança conceitual",
+      "titulo": "Quem cria o valor",
+      "elementos": [
+        {
+          "rotulo": "Versão 3",
+          "titulo": "O provedor entrega e o consumidor recebe",
+          "marca": "o provedor entregava valor e o consumidor recebia"
+        },
+        {
+          "rotulo": "Versão 4",
+          "titulo": "Provedor e consumidor criam valor juntos",
+          "texto": "parece conversa de consultoria, e tem consequência prática e grande",
+          "marca": "provedor e consumidor criam valor juntos"
+        }
+      ]
+    },
+    {
+      "tipo": "vinheta",
+      "marca": "Pense no OND.",
+      "rotulo": "No OND",
+      "titulo": "Você não entrega valor, você habilita valor",
+      "legenda": "Se ele baixa o aplicativo e nunca abre, você entregou e nenhum valor foi criado",
+      "elementos": [
+        {
+          "desenho": "mapa",
+          "titulo": "Você entrega o roteiro",
+          "texto": "o valor aconteceu? ainda não",
+          "marca": "Você entrega um roteiro."
+        },
+        {
+          "desenho": "pessoa_feliz",
+          "titulo": "O valor exigiu a participação dele",
+          "texto": "acontece quando ele abre, segue o trajeto e chega no lugar certo",
+          "marca": "O valor acontece quando o viajante abre o roteiro"
+        }
+      ]
+    },
+    {
+      "tipo": "fala",
+      "desenho": "servidor",
+      "marca": "Agora aplique num tribunal, porque é o exemplo que importa para a prova.",
+      "rotulo": "No tribunal",
+      "titulo": "Sistema no ar e ninguém usando",
+      "elementos": [
+        {
+          "titulo": "Se o advogado não souber usar e ninguém treinar, nenhum valor existe",
+          "marca": "Se o advogado não souber usar, se a procuradoria não treinar ninguém"
+        },
+        {
+          "titulo": "Projeto público que não investe em adoção morre com o sistema no ar",
+          "marca": "É por isso que projeto de sistema público que não investe em adoção morre"
+        },
+        {
+          "titulo": "Disponibilidade não é valor, é pré-requisito de valor",
+          "texto": "e valor é cocriado, não entregue",
+          "marca": "Disponibilidade não é valor, é pré-requisito de valor."
+        }
+      ]
+    },
+    {
+      "tipo": "contraste",
+      "marca": "Os outros conceitos, mais rápido.",
+      "rotulo": "Output e outcome",
+      "titulo": "Saída é coisa, resultado é mudança na vida de alguém",
+      "elementos": [
+        {
+          "rotulo": "Saída, output",
+          "titulo": "O que o serviço produz",
+          "texto": "o relatório é a saída",
+          "marca": "que é o que o serviço produz"
+        },
+        {
+          "rotulo": "Resultado, outcome",
+          "titulo": "O que o cliente obtém",
+          "texto": "a decisão melhor tomada por causa do relatório é o resultado",
+          "marca": "A decisão melhor tomada por causa do relatório é o resultado."
+        }
+      ]
+    },
+    {
+      "tipo": "contraste",
+      "marca": "E o par mais cobrado de todos: utilidade e garantia.",
+      "rotulo": "O par mais cobrado",
+      "titulo": "Utilidade e garantia",
+      "elementos": [
+        {
+          "rotulo": "Utilidade",
+          "titulo": "Adequação ao propósito",
+          "texto": "é o que o serviço faz, e se ele serve para a função pretendida",
+          "marca": "Utilidade, em inglês utility, é adequação ao propósito."
+        },
+        {
+          "rotulo": "Garantia",
+          "titulo": "Adequação ao uso",
+          "texto": "é o quão bem ele faz",
+          "marca": "Garantia, em inglês warranty, é adequação ao uso."
+        }
+      ]
+    },
+    {
+      "tipo": "cartoes",
+      "colunas": 2,
+      "marca": "E garantia se desdobra em quatro coisas que você deve decorar",
+      "rotulo": "As quatro da garantia",
+      "titulo": "Em que a garantia se desdobra",
+      "elementos": [
+        {
+          "rotulo": "1",
+          "titulo": "Disponibilidade",
+          "texto": "o serviço está no ar na hora em que o usuário precisa dele",
+          "marca": "Vale entender por que o ITIL precisou separar as duas"
+        },
+        {
+          "rotulo": "2",
+          "titulo": "Capacidade",
+          "texto": "aguenta o volume, e não cai quando todo mundo peticiona junto",
+          "marca": "porque é daí que sai a resposta sem decorar nada"
+        },
+        {
+          "rotulo": "3",
+          "titulo": "Segurança",
+          "texto": "só acessa quem pode, e o dado não vaza no caminho",
+          "marca": "Utilidade é uma pergunta sobre a função"
+        },
+        {
+          "rotulo": "4",
+          "titulo": "Continuidade",
+          "texto": "volta a funcionar depois do desastre, e não só no dia bom",
+          "marca": "o serviço faz aquilo ou não faz"
+        }
+      ]
+    },
+    {
+      "tipo": "cartoes",
+      "colunas": 2,
+      "marca": "Ela se decide no desenho, antes de o serviço existir.",
+      "rotulo": "Por que separar",
+      "titulo": "São perguntas de momentos diferentes",
+      "elementos": [
+        {
+          "rotulo": "Utilidade",
+          "titulo": "Binária, e se decide no desenho",
+          "texto": "antes de o serviço existir, e é binária",
+          "marca": "Garantia é uma pergunta sobre o nível em que a função é entregue"
+        },
+        {
+          "rotulo": "Garantia",
+          "titulo": "Gradual, e se decide na operação",
+          "texto": "todo dia, e medida em disponibilidade, capacidade, segurança e continuidade",
+          "marca": "e se decide na operação, todo dia"
+        },
+        {
+          "rotulo": "Por isso",
+          "titulo": "Respondidas por gente diferente",
+          "texto": "e é por isso que o framework não podia tratar as duas como uma coisa só",
+          "marca": "São perguntas de momentos diferentes, respondidas por gente diferente"
+        }
+      ]
+    },
+    {
+      "tipo": "placa",
+      "marca": "E repare onde está o gatilho na frase da banca",
+      "rotulo": "A palavra-gatilho",
+      "titulo": "O enunciado já entrega a resposta",
+      "elementos": [
+        {
+          "titulo": "Propósito é para que serve, logo é utilidade",
+          "marca": "logo adequação ao propósito é utilidade"
+        },
+        {
+          "titulo": "Uso é aguentar ser usado, logo é garantia",
+          "marca": "logo adequação ao uso é garantia"
+        }
+      ]
+    },
+    {
+      "tipo": "meme",
+      "formato": "recusa_aceita",
+      "marca": "E o serviço só tem valor se tiver as duas.",
+      "rotulo": "As duas juntas",
+      "titulo": "Quando o serviço não entrega valor nenhum",
+      "elementos": [
+        {
+          "reacao": "recusa",
+          "titulo": "Faz o que precisa, mas cai três vezes por semana",
+          "texto": "tem utilidade e não tem garantia",
+          "marca": "Um sistema que faz exatamente o que precisa mas cai três vezes por semana"
+        },
+        {
+          "reacao": "recusa",
+          "titulo": "Nunca cai, mas não faz o que o usuário precisa",
+          "texto": "tem garantia e não tem utilidade",
+          "marca": "Um sistema impecavelmente disponível, que nunca cai"
+        },
+        {
+          "reacao": "aceita",
+          "titulo": "As duas juntas",
+          "texto": "só aí existe valor",
+          "marca": "Guarde esse par, porque além de cair ele é a melhor ferramenta"
+        }
+      ]
+    },
+    {
+      "tipo": "fala",
+      "desenho": "termometro",
+      "marca": "Quando alguém disser que o sistema está ótimo",
+      "rotulo": "A ferramenta de argumentação",
+      "titulo": "Isso é garantia, e a utilidade",
+      "elementos": [
+        {
+          "titulo": "Noventa e nove vírgula nove por cento de tempo no ar é garantia",
+          "marca": "porque o tempo no ar é de noventa e nove vírgula nove por cento"
+        },
+        {
+          "titulo": "Na maior parte das vezes não vai haver resposta, porque ninguém mediu",
+          "marca": "Na maior parte das vezes não vai haver resposta, porque ninguém mediu."
+        }
+      ]
+    },
+    {
+      "tipo": "cartoes",
+      "colunas": 2,
+      "marca": "Quarto, as quatro dimensões do gerenciamento de serviços.",
+      "rotulo": "As quatro dimensões",
+      "titulo": "Elas existem para dizer que serviço não é só tecnologia",
+      "elementos": [
+        {
+          "rotulo": "1",
+          "titulo": "Organizações e pessoas",
+          "texto": "estrutura, papéis, cultura e competência",
+          "marca": "Um: organizações e pessoas."
+        },
+        {
+          "rotulo": "2",
+          "titulo": "Informação e tecnologia",
+          "texto": "é o que a maioria imagina ao ouvir tecnologia, e é apenas uma das quatro",
+          "marca": "Dois: informação e tecnologia."
+        },
+        {
+          "rotulo": "3",
+          "titulo": "Parceiros e fornecedores",
+          "texto": "contrato, terceirizado, nuvem, integrador",
+          "marca": "Três: parceiros e fornecedores."
+        },
+        {
+          "rotulo": "4",
+          "titulo": "Fluxos de valor e processos",
+          "texto": "como o trabalho atravessa a organização",
+          "marca": "Quatro: fluxos de valor e processos."
+        }
+      ]
+    },
+    {
+      "tipo": "chips",
+      "marca": "as quatro dimensões são cercadas por fatores externos",
+      "rotulo": "PESTLE",
+      "titulo": "Os fatores externos que cercam as quatro",
+      "elementos": [
+        {
+          "titulo": "político",
+          "marca": "Político, econômico"
+        },
+        {
+          "titulo": "econômico",
+          "marca": "econômico, social"
+        },
+        {
+          "titulo": "social",
+          "marca": "social, tecnológico"
+        },
+        {
+          "titulo": "tecnológico",
+          "marca": "tecnológico, legal e ambiental"
+        },
+        {
+          "titulo": "legal e ambiental",
+          "marca": "Guarde a sigla, é barata e é específica"
+        }
+      ]
+    },
+    {
+      "tipo": "placa",
+      "marca": "Agora pare a caminhada e aplique as quatro dimensões num tribunal",
+      "rotulo": "O diagnóstico que paga ponto",
+      "titulo": "As três dimensões que o tribunal alcança",
+      "elementos": [
+        {
+          "titulo": "Informação e tecnologia o tribunal compra",
+          "texto": "tem orçamento, licitação, servidor novo e nuvem",
+          "marca": "o tribunal compra. Tem orçamento, tem licitação"
+        },
+        {
+          "titulo": "Parceiros e fornecedores ele contrata com abundância",
+          "marca": "o tribunal contrata com abundância"
+        },
+        {
+          "titulo": "Fluxos e processos ele normatiza",
+          "texto": "e a essa altura você já sabe o volume de normatização de que ele é capaz",
+          "marca": "fluxos e processos, o tribunal normatiza"
+        }
+      ]
+    },
+    {
+      "tipo": "fala",
+      "desenho": "pessoa_cansada",
+      "marca": "E a dimensão um, organizações e pessoas, é onde tudo trava.",
+      "rotulo": "Por que rende tão pouco",
+      "titulo": "A única dimensão que ele não mexe é a primeira",
+      "elementos": [
+        {
+          "titulo": "Pessoa, no Estado, não se contrata quando precisa",
+          "texto": "não se realoca, não se treina com agilidade, não se substitui por desempenho",
+          "marca": "Porque pessoa, no Estado, não se contrata quando precisa"
+        },
+        {
+          "titulo": "O quadro é fixado em lei e o concurso leva dois anos",
+          "texto": "a competência que falta hoje chega dois ciclos orçamentários depois",
+          "marca": "O quadro é fixado em lei, o concurso leva dois anos"
+        },
+        {
+          "titulo": "Pode comprar tecnologia de ponta e continuar operando mal",
+          "marca": "o tribunal pode comprar tecnologia de ponta e continuar operando mal"
+        }
+      ]
+    },
+    {
+      "tipo": "placa",
+      "marca": "Isso explica, melhor que qualquer teoria",
+      "rotulo": "A explicação",
+      "titulo": "Por que injetar tecnologia ali rende tão pouco",
+      "elementos": [
+        {
+          "titulo": "Não é a tecnologia",
+          "marca": "Não é a tecnologia."
+        },
+        {
+          "titulo": "É que das quatro dimensões, ele só mexe em três",
+          "marca": "É que das quatro dimensões, ele só consegue mexer em três."
+        }
+      ]
+    },
+    {
+      "tipo": "destaque",
+      "marca": "Quinto, e o centro do seu edital",
+      "rotulo": "O centro do edital",
+      "titulo": "O Sistema de Valor de Serviço",
+      "elementos": [
+        {
+          "titulo": "O edital escreve com todas as letras",
+          "texto": "biblioteca ITIL versão quatro, ciclo e Sistema de Valor de Serviço",
+          "marca": "O edital escreve isso com todas as letras"
+        },
+        {
+          "titulo": "Essa parte vai cair, e vale decorar com cuidado",
+          "marca": "Então essa parte vai cair, e vale decorar com cuidado."
+        }
+      ]
+    },
+    {
+      "tipo": "destaque",
+      "marca": "Antes da lista, a ideia.",
+      "rotulo": "SVS",
+      "titulo": "A caixa que contém todas as outras",
+      "elementos": [
+        {
+          "titulo": "A entrada do SVS é __oportunidade e demanda__",
+          "marca": "A entrada do SVS é oportunidade e demanda."
+        },
+        {
+          "titulo": "A saída é __valor__",
+          "texto": "a banca pergunta exatamente isso",
+          "marca": "Guarde a entrada e a saída, porque a banca pergunta exatamente isso."
+        }
+      ]
+    },
+    {
+      "tipo": "contraste",
+      "marca": "E repare que a entrada tem dois termos distintos de propósito.",
+      "rotulo": "Por que dois termos",
+      "titulo": "Oportunidade e demanda não são a mesma coisa",
+      "elementos": [
+        {
+          "rotulo": "Oportunidade",
+          "titulo": "Nasce dentro da casa, sem ninguém ter pedido",
+          "texto": "alguém percebe que dá para fazer melhor",
+          "marca": "Oportunidade é a possibilidade de melhorar alguma coisa"
+        },
+        {
+          "rotulo": "Demanda",
+          "titulo": "Chega de fora, já formulada como pedido",
+          "texto": "quem só responde a demanda nunca melhora nada por iniciativa própria",
+          "marca": "Demanda é a necessidade manifestada por um consumidor"
+        }
+      ]
+    },
+    {
+      "tipo": "lista",
+      "marca": "E entre a entrada e a saída existem cinco componentes.",
+      "rotulo": "Os cinco componentes",
+      "titulo": "O que existe entre a entrada e a saída",
+      "elementos": [
+        {
+          "rotulo": "1",
+          "titulo": "Princípios orientadores",
+          "texto": "são sete, e é a lista mais cobrada do ITIL 4",
+          "marca": "Um: os princípios orientadores."
+        },
+        {
+          "rotulo": "2",
+          "titulo": "Governança",
+          "texto": "avaliar, dirigir, monitorar, e é aqui que ele aperta a mão do COBIT",
+          "marca": "Note que o ITIL reserva um componente inteiro para governança"
+        },
+        {
+          "rotulo": "3",
+          "titulo": "Cadeia de Valor de Serviço",
+          "texto": "o motor operacional, com seis atividades",
+          "marca": "Três: a Cadeia de Valor de Serviço."
+        },
+        {
+          "rotulo": "4",
+          "titulo": "As práticas, que são trinta e quatro",
+          "marca": "Quatro: as práticas."
+        },
+        {
+          "rotulo": "5",
+          "titulo": "Melhoria contínua",
+          "marca": "Cinco: melhoria contínua."
+        }
+      ]
+    },
+    {
+      "tipo": "destaque",
+      "marca": "Sexto, os sete princípios orientadores.",
+      "rotulo": "Princípios um e dois",
+      "titulo": "A lista mais cobrada do ITIL 4",
+      "elementos": [
+        {
+          "rotulo": "1",
+          "titulo": "Foque no valor",
+          "texto": "tudo precisa se conectar a valor para as partes interessadas",
+          "marca": "Um: foque no valor."
+        },
+        {
+          "rotulo": "2",
+          "titulo": "Comece onde você está",
+          "texto": "não jogue tudo fora, avalie o que já existe, meça e reaproveite",
+          "marca": "Dois: comece onde você está."
+        }
+      ]
+    },
+    {
+      "tipo": "fala",
+      "desenho": "lixeira",
+      "marca": "Por que isso é tão importante?",
+      "rotulo": "O princípio dois",
+      "titulo": "Por que começar do zero é irresistível",
+      "elementos": [
+        {
+          "titulo": "Todo gestor novo declara que o que existia é ruim",
+          "marca": "é declarar que o que existia é ruim e começar do zero"
+        },
+        {
+          "titulo": "O legado é culpa do anterior e o novo é mérito seu",
+          "texto": "e reescrever é mais divertido que entender",
+          "marca": "o legado é culpa do anterior, o novo é mérito seu"
+        },
+        {
+          "titulo": "O princípio dois existe para brecar esse impulso",
+          "marca": "O princípio dois existe para brecar esse impulso."
+        }
+      ]
+    },
+    {
+      "tipo": "meme",
+      "formato": "tudo_bem",
+      "desenho": "pessoa_cansada",
+      "marca": "E no setor público ele é violado de forma estrutural",
+      "rotulo": "Violado por desenho",
+      "titulo": "Por que o princípio dois não sobrevive num tribunal",
+      "elementos": [
+        {
+          "titulo": "Cada nova gestão precisa de uma marca própria",
+          "marca": "Cada nova gestão precisa de uma marca própria."
+        },
+        {
+          "titulo": "Continuar o projeto do antecessor dá crédito a ele",
+          "marca": "Continuar o projeto do antecessor não dá crédito a ninguém"
+        },
+        {
+          "titulo": "O sistema que estava em sessenta por cento é abandonado",
+          "marca": "Então o sistema que estava em sessenta por cento é abandonado"
+        },
+        {
+          "remate": true,
+          "titulo": "O mesmo problema resolvido pela terceira vez pela metade",
+          "marca": "o mesmo problema é resolvido pela terceira vez pela metade"
+        }
+      ]
+    },
+    {
+      "tipo": "lista",
+      "marca": "Três: progrida iterativamente com feedback.",
+      "rotulo": "Do três ao sete",
+      "titulo": "Os cinco princípios que faltam",
+      "elementos": [
+        {
+          "rotulo": "3",
+          "titulo": "Progrida iterativamente com feedback",
+          "texto": "partes menores, entregue, meça, ajuste, e é ágil com outro nome",
+          "marca": "Organize o trabalho em partes menores, entregue, meça, ajuste."
+        },
+        {
+          "rotulo": "4",
+          "titulo": "Colabore e promova visibilidade",
+          "texto": "trabalho invisível não é priorizado e não é melhorado",
+          "marca": "Quatro: colabore e promova visibilidade."
+        },
+        {
+          "rotulo": "5",
+          "titulo": "Pense e trabalhe de forma holística",
+          "texto": "otimizar uma parte pode piorar o todo",
+          "marca": "Cinco: pense e trabalhe de forma holística."
+        },
+        {
+          "rotulo": "6",
+          "titulo": "Mantenha simples e prático",
+          "texto": "se não gera valor, elimine",
+          "marca": "Seis: mantenha simples e prático."
+        },
+        {
+          "rotulo": "7",
+          "titulo": "Otimize e automatize, nessa ordem",
+          "texto": "e a ordem das palavras é deliberada, e cai em prova",
+          "marca": "Sete: otimize e automatize."
+        }
+      ]
+    },
+    {
+      "tipo": "placa",
+      "marca": "E repare na ordem das palavras, porque ela é deliberada",
+      "rotulo": "A ordem do princípio sete",
+      "titulo": "Otimizar vem antes de automatizar",
+      "elementos": [
+        {
+          "titulo": "Primeiro você melhora o processo, depois automatiza",
+          "marca": "Primeiro você melhora o processo, depois você automatiza."
+        },
+        {
+          "titulo": "Automatizar processo ruim produz processo ruim mais rápido",
+          "texto": "e muito mais difícil de corrigir, porque agora está em código",
+          "marca": "Automatizar um processo ruim produz um processo ruim mais rápido"
+        }
+      ]
+    },
+    {
+      "tipo": "meme",
+      "formato": "dois_botoes",
+      "marca": "O caminho padrão de um órgão público diante de um problema de processo",
+      "rotulo": "A escolha que faz suar",
+      "titulo": "Diante de um problema de processo",
+      "elementos": [
+        {
+          "desenho": "engrenagem",
+          "titulo": "Mexer no processo",
+          "texto": "exige mudar norma, convencer pessoa e assumir risco pessoal",
+          "marca": "porque mexer no processo exige mudar norma"
+        },
+        {
+          "desenho": "moeda",
+          "titulo": "Comprar ferramenta",
+          "texto": "exige apenas orçamento",
+          "marca": "Comprar ferramenta exige apenas orçamento"
+        },
+        {
+          "titulo": "Orçamento o Estado tem mais do que coragem",
+          "marca": "e orçamento é o recurso que o Estado tem com mais facilidade do que coragem"
+        }
+      ]
+    },
+    {
+      "tipo": "destaque",
+      "marca": "O resultado é previsível: a ferramenta nova automatiza o processo ruim",
+      "rotulo": "O resultado",
+      "titulo": "O problema com contrato de manutenção",
+      "elementos": [
+        {
+          "titulo": "O problema permanece, com vigência de cinco anos",
+          "marca": "o problema permanece, e agora ele tem contrato de manutenção"
+        },
+        {
+          "titulo": "É o tipo de análise que a banca valoriza",
+          "texto": "sobre transformação digital no Judiciário",
+          "marca": "porque é exatamente o tipo de análise que uma banca valoriza"
+        }
+      ]
+    },
+    {
+      "tipo": "chips",
+      "marca": "Sétimo, a Cadeia de Valor de Serviço.",
+      "rotulo": "As seis atividades",
+      "titulo": "O motor operacional, em seis atividades",
+      "elementos": [
+        {
+          "titulo": "planejar",
+          "marca": "Planejar. Melhorar."
+        },
+        {
+          "titulo": "melhorar",
+          "marca": "Melhorar. Engajar."
+        },
+        {
+          "titulo": "engajar",
+          "marca": "Engajar. Desenhar e fazer a transição."
+        },
+        {
+          "titulo": "desenhar e transicionar",
+          "marca": "Desenhar e fazer a transição. Obter e construir."
+        },
+        {
+          "titulo": "obter e construir",
+          "marca": "Obter e construir. Entregar e suportar."
+        },
+        {
+          "titulo": "entregar e suportar",
+          "marca": "E a frase que carrega as seis na ordem"
+        }
+      ]
+    },
+    {
+      "tipo": "destaque",
+      "marca": "Engatar é engajar, que é a porta de entrada.",
+      "rotulo": "A frase da ordem",
+      "titulo": "A frase que carrega as seis na ordem",
+      "elementos": [
+        {
+          "titulo": "Engatar é engajar, desenrolar é transicionar",
+          "texto": "planejei, melhorei, engatei, desenrolei, obtive, entreguei",
+          "marca": "Desenrolar é desenhar e transicionar."
+        }
+      ]
+    },
+    {
+      "tipo": "placa",
+      "marca": "Três notas que caem.",
+      "rotulo": "As três notas",
+      "titulo": "O que separa a cadeia dos cinco estágios",
+      "elementos": [
+        {
+          "titulo": "As atividades não são sequenciais",
+          "texto": "se combinam em diferentes fluxos de valor, dependendo do caso",
+          "marca": "as atividades não são sequenciais"
+        },
+        {
+          "titulo": "Dizer que a cadeia segue sequência fixa está errado",
+          "marca": "Se a questão disser que a cadeia de valor é executada numa sequência fixa"
+        },
+        {
+          "titulo": "Planejar e melhorar são transversais, não são etapas",
+          "marca": "planejar e melhorar se aplicam a todo o resto"
+        },
+        {
+          "titulo": "Engajar é a porta, e toda demanda entra por ali",
+          "texto": "é a atividade de fronteira com todas as partes interessadas",
+          "marca": "engajar é a atividade de fronteira"
+        }
+      ]
+    },
+    {
+      "tipo": "fluxo",
+      "marca": "Segunda-feira de manhã.",
+      "rotulo": "O exemplo, segunda-feira",
+      "titulo": "Uma ligação atravessando a cadeia",
+      "elementos": [
+        {
+          "titulo": "Engajar",
+          "texto": "a ligação entra pela fronteira",
+          "marca": "A ligação entra por engajar, que é a fronteira."
+        },
+        {
+          "titulo": "Entregar e suportar",
+          "texto": "registra-se um incidente",
+          "marca": "De engajar, aquilo vira trabalho em entregar e suportar"
+        },
+        {
+          "titulo": "Solução de contorno",
+          "texto": "protocolo por outro caminho, prazo salvo",
+          "marca": "Então a central aplica uma solução de contorno"
+        },
+        {
+          "titulo": "Ninguém consertou",
+          "texto": "incidente encerrado em quarenta minutos",
+          "marca": "Note que ninguém consertou nada."
+        }
+      ]
+    },
+    {
+      "tipo": "cartoes",
+      "colunas": 3,
+      "marca": "Na terça, aparecem mais onze chamados iguais.",
+      "rotulo": "O exemplo, terça",
+      "titulo": "Quando o incidente vira problema",
+      "elementos": [
+        {
+          "rotulo": "Vira problema",
+          "titulo": "Deixa de ser incidente, é a causa de vários",
+          "marca": "Isso deixa de ser incidente e vira problema"
+        },
+        {
+          "rotulo": "A causa",
+          "titulo": "Uma validação de certificado rejeitando um tipo de token",
+          "marca": "uma validação de certificado digital passou a rejeitar"
+        },
+        {
+          "rotulo": "Erro conhecido",
+          "titulo": "Problema analisado e não resolvido",
+          "texto": "com a solução de contorno documentada ao lado",
+          "marca": "aquilo é registrado como erro conhecido"
+        }
+      ]
+    },
+    {
+      "tipo": "cartoes",
+      "colunas": 3,
+      "marca": "A correção precisa ir para produção",
+      "rotulo": "O exemplo, a correção",
+      "titulo": "Como a correção sobe",
+      "elementos": [
+        {
+          "rotulo": "Emergencial",
+          "titulo": "Procedimento acelerado de autorização",
+          "texto": "correção urgente com impacto em prazo processual",
+          "marca": "ela é tratada como mudança emergencial"
+        },
+        {
+          "rotulo": "Não é normal",
+          "titulo": "A normal passaria por comitê e levaria duas semanas",
+          "texto": "que o advogado não tem",
+          "marca": "e não como mudança normal, que passaria por comitê"
+        },
+        {
+          "rotulo": "Sobe",
+          "titulo": "Obter e construir, e depois desenhar e transicionar",
+          "marca": "A correção em si é feita em obter e construir"
+        }
+      ]
+    },
+    {
+      "tipo": "destaque",
+      "marca": "com a pergunta que separa organização madura de organização que apaga incêndio",
+      "rotulo": "O exemplo, o fecho",
+      "titulo": "A pergunta que separa quem apaga incêndio",
+      "elementos": [
+        {
+          "titulo": "Por que só descobrimos quando o advogado ligou",
+          "texto": "a resposta vira ação de melhoria, como monitoramento do peticionamento",
+          "marca": "por que a gente só descobriu isso quando o advogado ligou?"
+        },
+        {
+          "titulo": "A ação volta para planejar, a outra transversal",
+          "marca": "Essa ação volta para planejar, que é a outra atividade transversal."
+        }
+      ]
+    },
+    {
+      "tipo": "destaque",
+      "marca": "Repare no que acabou de acontecer.",
+      "rotulo": "Por isso a cadeia existe",
+      "titulo": "Atravessou tudo fora da ordem da lista",
+      "elementos": [
+        {
+          "titulo": "Uma ligação atravessou cinco atividades",
+          "texto": "numa ordem que não é a da lista, e isso é a cadeia não ser sequencial",
+          "marca": "numa ordem que não é a ordem da lista"
+        },
+        {
+          "titulo": "É o que significa a cadeia não ser sequencial",
+          "marca": "Isso é exatamente o que significa dizer que a cadeia de valor não é sequencial."
+        }
+      ]
+    },
+    {
+      "tipo": "cartoes",
+      "colunas": 3,
+      "marca": "Decore a divisão, que é questão pronta.",
+      "rotulo": "Trinta e quatro práticas",
+      "titulo": "A divisão em três grupos",
+      "elementos": [
+        {
+          "rotulo": "14",
+          "titulo": "Práticas gerais de gerenciamento",
+          "marca": "Catorze práticas gerais de gerenciamento."
+        },
+        {
+          "rotulo": "17",
+          "titulo": "Práticas de gerenciamento de serviço",
+          "marca": "Dezessete práticas de gerenciamento de serviço."
+        },
+        {
+          "rotulo": "3",
+          "titulo": "Práticas de gerenciamento técnico",
+          "marca": "Três práticas de gerenciamento técnico."
+        }
+      ]
+    },
+    {
+      "tipo": "cartoes",
+      "colunas": 3,
+      "marca": "porque com o critério você acerta qualquer questão",
+      "rotulo": "Com o critério você acerta qualquer uma",
+      "titulo": "O que separa geral, serviço e técnica",
+      "elementos": [
+        {
+          "rotulo": "14 gerais",
+          "titulo": "Qualquer organização tem, mesmo sem tecnologia",
+          "texto": "fornecedor, projeto, risco, financeiro, pessoas, segurança da informação",
+          "marca": "As catorze gerais são as que qualquer organização tem"
+        },
+        {
+          "rotulo": "Teste do geral",
+          "titulo": "Se faria sentido num açougue, é geral",
+          "marca": "Uma padaria tem gestão de fornecedor, gestão de projeto, gestão de risco"
+        },
+        {
+          "rotulo": "17 de serviço",
+          "titulo": "Só existem porque alguém presta serviço continuado",
+          "texto": "central de serviços, incidentes, problemas, requisições, nível de serviço",
+          "marca": "As dezessete de serviço são as que só existem"
+        },
+        {
+          "rotulo": "Teste do serviço",
+          "titulo": "Se some sem usuário sendo atendido, é de serviço",
+          "marca": "Se a prática some quando não há usuário sendo atendido"
+        },
+        {
+          "rotulo": "3 técnicas",
+          "titulo": "Exigem mexer na máquina",
+          "texto": "implantação, infraestrutura e plataforma, desenvolvimento de software",
+          "marca": "E as três técnicas são as que exigem mexer na máquina"
+        },
+        {
+          "rotulo": "Teste da técnica",
+          "titulo": "Se precisa programar ou operar servidor, é técnica",
+          "marca": "Se precisa de alguém que sabe programar ou operar servidor, é técnica."
+        }
+      ]
+    },
+    {
+      "tipo": "vinheta",
+      "marca": "Açougue, atendimento, máquina.",
+      "rotulo": "Três palavras, três números",
+      "titulo": "Açougue, atendimento, máquina",
+      "legenda": "Confira a soma, do mesmo jeito que fizemos com os quarenta objetivos do COBIT",
+      "elementos": [
+        {
+          "desenho": "moeda",
+          "titulo": "Açougue, catorze",
+          "marca": "Catorze, dezessete, três."
+        },
+        {
+          "desenho": "fila",
+          "titulo": "Atendimento, dezessete",
+          "marca": "Catorze mais dezessete mais três é trinta e quatro."
+        },
+        {
+          "desenho": "terminal",
+          "titulo": "Máquina, três",
+          "texto": "e assim você recupera qualquer número que esquecer",
+          "marca": "porque assim você recupera qualquer número que esquecer"
+        }
+      ]
+    },
+    {
+      "tipo": "destaque",
+      "marca": "E guarde as três técnicas, porque são só três",
+      "rotulo": "As três técnicas",
+      "titulo": "A pergunta mais fácil de fazer",
+      "elementos": [
+        {
+          "titulo": "Implantação, e infraestrutura e plataforma",
+          "marca": "gerenciamento de implantação, gerenciamento de infraestrutura e plataforma"
+        },
+        {
+          "titulo": "E gerenciamento e desenvolvimento de software",
+          "marca": "e gerenciamento e desenvolvimento de software"
+        }
+      ]
+    },
+    {
+      "tipo": "fala",
+      "desenho": "terminal",
+      "marca": "Pare um segundo nessa última.",
+      "rotulo": "A proporção",
+      "titulo": "Desenvolver software é uma das trinta e quatro",
+      "elementos": [
+        {
+          "titulo": "Não é desprezo, é escopo",
+          "texto": "o ITIL não é sobre construir software, é sobre sustentar serviço",
+          "marca": "Isso não é desprezo, é escopo"
+        },
+        {
+          "titulo": "A maior parte do quadro de um tribunal sustenta o que já existe",
+          "texto": "e não escreve sistema novo",
+          "marca": "está em sustentar sistema que já existe"
+        }
+      ]
+    },
+    {
+      "tipo": "contraste",
+      "marca": "Incidente é uma interrupção não planejada de um serviço",
+      "rotulo": "A questão mais frequente",
+      "titulo": "Incidente e problema",
+      "elementos": [
+        {
+          "rotulo": "Incidente",
+          "titulo": "O efeito, e corre contra o relógio",
+          "texto": "o objetivo é restaurar o serviço, não consertar a causa, mesmo que por paliativo",
+          "marca": "O objetivo do gerenciamento de incidentes é restaurar o serviço"
+        },
+        {
+          "rotulo": "Problema",
+          "titulo": "A causa, e corre contra a repetição",
+          "texto": "o servidor caiu é incidente, a memória estar subdimensionada é problema",
+          "marca": "Problema é a causa, ou a causa potencial, de um ou mais incidentes."
+        }
+      ]
+    },
+    {
+      "tipo": "tempo",
+      "marca": "O que amarra os quatro termos é a linha do tempo.",
+      "rotulo": "Os quatro termos",
+      "titulo": "O mesmo episódio em momentos diferentes",
+      "elementos": [
+        {
+          "rotulo": "Agora",
+          "titulo": "Incidente, o serviço fora",
+          "marca": "O incidente é o que o usuário sente agora"
+        },
+        {
+          "rotulo": "Explica",
+          "titulo": "Problema, continua depois",
+          "marca": "O problema é o que explica aquele incidente"
+        },
+        {
+          "rotulo": "Volta sem curar",
+          "titulo": "Solução de contorno",
+          "marca": "A solução de contorno é o que faz o serviço voltar sem mexer na causa"
+        },
+        {
+          "rotulo": "Analisado",
+          "titulo": "Erro conhecido",
+          "marca": "O erro conhecido é o problema já analisado"
+        }
+      ]
+    },
+    {
+      "tipo": "placa",
+      "marca": "Guarde a palavra-gatilho de cada um",
+      "rotulo": "As palavras-gatilho",
+      "titulo": "É ela que vem no enunciado",
+      "elementos": [
+        {
+          "titulo": "Não planejada é incidente",
+          "marca": "porque é ela que vem no enunciado: não planejada é incidente"
+        },
+        {
+          "titulo": "Causa é problema",
+          "marca": "causa é problema"
+        },
+        {
+          "titulo": "Sem resolver a causa é solução de contorno",
+          "marca": "sem resolver a causa é solução de contorno"
+        },
+        {
+          "titulo": "Analisado e não resolvido é erro conhecido",
+          "marca": "e analisado e não resolvido é erro conhecido"
+        }
+      ]
+    },
+    {
+      "tipo": "meme",
+      "formato": "tudo_bem",
+      "desenho": "pessoa_sentada",
+      "marca": "E aqui está o retrato mais fiel de tecnologia pública",
+      "rotulo": "O retrato mais fiel",
+      "titulo": "A solução de contorno promovida a permanente",
+      "elementos": [
+        {
+          "titulo": "O incidente é resolvido e o contorno é documentado",
+          "marca": "O incidente é resolvido, a solução de contorno é documentada"
+        },
+        {
+          "titulo": "O problema nunca é tratado, porque tratar exige projeto",
+          "marca": "o problema nunca é tratado, porque tratar a causa exige projeto"
+        },
+        {
+          "titulo": "Projeto exige orçamento, orçamento exige plano diretor",
+          "texto": "e o plano diretor é de dois anos atrás",
+          "marca": "projeto exige orçamento, orçamento exige plano diretor"
+        },
+        {
+          "remate": true,
+          "titulo": "Então o erro conhecido vira patrimônio da casa",
+          "marca": "Então o erro conhecido vira patrimônio da casa."
+        }
+      ]
+    },
+    {
+      "tipo": "fala",
+      "desenho": "pessoa_feliz",
+      "marca": "Existe gente que se aposenta sabendo de cor a solução de contorno",
+      "rotulo": "Você vai conhecer essa pessoa",
+      "titulo": "Insubstituível, não por talento",
+      "elementos": [
+        {
+          "titulo": "É porque a dívida técnica virou conhecimento tácito",
+          "marca": "mas porque a dívida técnica virou conhecimento tácito"
+        },
+        {
+          "titulo": "Você vai conhecer essa pessoa, e ela vai ser muito simpática",
+          "marca": "Você vai conhecer essa pessoa, e ela vai ser muito simpática."
+        }
+      ]
+    },
+    {
+      "tipo": "contraste",
+      "marca": "Terceira prática: habilitação de mudanças.",
+      "rotulo": "A troca de nome",
+      "titulo": "Gerenciar virou habilitar, e foi de propósito",
+      "elementos": [
+        {
+          "rotulo": "Versão 3",
+          "titulo": "Gerenciamento de mudanças, change management",
+          "texto": "gerenciar soa como controlar e barrar",
+          "marca": "na versão três se chamava gerenciamento de mudanças"
+        },
+        {
+          "rotulo": "Versão 4",
+          "titulo": "Habilitação de mudanças, change enablement",
+          "texto": "habilitar soa como viabilizar com segurança, e é a reconciliação com DevOps",
+          "marca": "Na versão quatro se chama habilitação de mudanças"
+        }
+      ]
+    },
+    {
+      "tipo": "cartoes",
+      "colunas": 3,
+      "marca": "E decore os três tipos de mudança.",
+      "rotulo": "Os três tipos",
+      "titulo": "Padrão, normal e emergencial",
+      "elementos": [
+        {
+          "rotulo": "Padrão",
+          "titulo": "Pré-autorizada, de baixo risco e repetível",
+          "texto": "a palavra-gatilho é pré-autorizada, e não precisa de aprovação caso a caso",
+          "marca": "Mudança padrão é pré-autorizada, de baixo risco, repetível"
+        },
+        {
+          "rotulo": "Normal",
+          "titulo": "Passa por avaliação e autorização",
+          "marca": "Mudança normal passa por avaliação e autorização."
+        },
+        {
+          "rotulo": "Emergencial",
+          "titulo": "O quanto antes, com procedimento acelerado",
+          "texto": "como no exemplo do certificado",
+          "marca": "Mudança emergencial precisa ser implementada o quanto antes"
+        }
+      ]
+    },
+    {
+      "tipo": "meme",
+      "formato": "dois_botoes",
+      "marca": "Guarde a mudança padrão com carinho",
+      "rotulo": "A decisão que ninguém escreveu",
+      "titulo": "Como o deploy de rotina é classificado",
+      "elementos": [
+        {
+          "desenho": "foguete",
+          "titulo": "Mudança padrão",
+          "texto": "é pré-autorizado e você faz, três vezes por semana",
+          "marca": "Se o deploy de rotina é classificado como mudança padrão"
+        },
+        {
+          "desenho": "fila",
+          "titulo": "Mudança normal",
+          "texto": "passa por comitê, uma vez por mês",
+          "marca": "Se é classificado como mudança normal, ele passa por comitê."
+        },
+        {
+          "titulo": "Classificar tudo como normal mata a entrega contínua",
+          "marca": "decidindo que não vai fazer entrega contínua"
+        }
+      ]
+    },
+    {
+      "tipo": "contraste",
+      "marca": "Quarta e quinta práticas: gerenciamento de ativos de tecnologia",
+      "rotulo": "Ativo e configuração",
+      "titulo": "O par que confunde muita gente",
+      "elementos": [
+        {
+          "rotulo": "Ativo",
+          "titulo": "Responde quanto custa e de quem é",
+          "texto": "componente com valor financeiro: custo, contrato, garantia, licença e descarte",
+          "marca": "Ativo de tecnologia é qualquer componente com valor financeiro"
+        },
+        {
+          "rotulo": "Item de configuração",
+          "titulo": "Responde do que depende e o que quebra se cair",
+          "texto": "o que importa nele é o relacionamento com os outros",
+          "marca": "Item de configuração é qualquer componente que precisa ser gerenciado"
+        }
+      ]
+    },
+    {
+      "tipo": "cartoes",
+      "colunas": 2,
+      "marca": "O banco de dados que guarda os itens de configuração",
+      "rotulo": "As duas siglas",
+      "titulo": "Onde a configuração mora",
+      "elementos": [
+        {
+          "rotulo": "CMDB",
+          "titulo": "Configuration Management Database",
+          "texto": "guarda os itens de configuração e as relações entre eles, e seu edital nomeia",
+          "marca": "é o CMDB, Configuration Management Database"
+        },
+        {
+          "rotulo": "CMS",
+          "titulo": "Configuration Management System",
+          "texto": "o conjunto maior de ferramentas e dados de configuração",
+          "marca": "o conjunto maior de ferramentas e dados de configuração é o CMS"
+        }
+      ]
+    },
+    {
+      "tipo": "placa",
+      "marca": "E vale saber por que o CMDB é o eterno fracasso",
+      "rotulo": "Por que o CMDB falha",
+      "titulo": "O eterno fracasso da tecnologia corporativa",
+      "elementos": [
+        {
+          "titulo": "Exige atualização manual a cada mudança",
+          "texto": "por pessoas que não ganham nada por fazer isso e perdem tempo fazendo",
+          "marca": "ele exige que a realidade seja atualizada a cada mudança, manualmente"
+        },
+        {
+          "titulo": "Desatualizado é pior que nenhum",
+          "texto": "dá falsa confiança no plano de contingência",
+          "marca": "Um CMDB desatualizado é pior que nenhum"
+        },
+        {
+          "titulo": "Só funciona alimentado por descoberta e por pipeline",
+          "texto": "ou seja, só existe onde o princípio sete foi respeitado",
+          "marca": "A única versão que funciona é a alimentada automaticamente"
+        }
+      ]
+    },
+    {
+      "tipo": "cartoes",
+      "colunas": 2,
+      "marca": "Mais duas práticas que vale nomear porque caem.",
+      "rotulo": "Mais duas práticas",
+      "titulo": "Central de serviços e nível de serviço",
+      "elementos": [
+        {
+          "rotulo": "Service desk",
+          "titulo": "Ponto único de contato entre provedor e usuários",
+          "texto": "guarde a expressão exata, porque é assim que a questão vem escrita",
+          "marca": "é o ponto único de contato entre o provedor e os usuários"
+        },
+        {
+          "rotulo": "Nível de serviço",
+          "titulo": "Definir, acordar e monitorar metas de serviço",
+          "marca": "que é a prática de definir, acordar e monitorar metas de serviço"
+        }
+      ]
+    },
+    {
+      "tipo": "vinheta",
+      "marca": "Associadas a ela, três siglas que vêm da versão três",
+      "rotulo": "Decore pela contraparte",
+      "titulo": "SLA, OLA e UC",
+      "legenda": "Você não consegue prometer um SLA melhor do que os OLAs e UCs que sustentam ele",
+      "elementos": [
+        {
+          "desenho": "assinatura",
+          "titulo": "SLA, com quem te paga",
+          "texto": "acordo de nível de serviço, firmado com o cliente",
+          "marca": "SLA, Service Level Agreement, acordo de nível de serviço"
+        },
+        {
+          "desenho": "aperto_de_mao",
+          "titulo": "OLA, com o colega da sala do lado",
+          "texto": "acordo de nível operacional, firmado entre áreas internas",
+          "marca": "OLA, Operational Level Agreement, acordo de nível operacional"
+        },
+        {
+          "desenho": "corrente",
+          "titulo": "UC, com o fornecedor",
+          "texto": "contrato de apoio, firmado com fornecedor externo",
+          "marca": "E UC, Underpinning Contract, contrato de apoio"
+        },
+        {
+          "desenho": "escada",
+          "titulo": "Decore pela contraparte",
+          "texto": "é o jeito que não falha",
+          "marca": "Decore pela contraparte, que é o jeito que não falha"
+        }
+      ]
+    },
+    {
+      "tipo": "placa",
+      "marca": "E guarde a lógica que liga os três",
+      "rotulo": "A lógica que liga os três",
+      "titulo": "O SLA não pode ser melhor do que o que o sustenta",
+      "elementos": [
+        {
+          "titulo": "Você não promete ao cliente mais do que os OLAs e UCs dão",
+          "marca": "você não consegue prometer ao cliente um SLA melhor"
+        },
+        {
+          "titulo": "Se o fornecedor garante quatro horas, não prometa duas",
+          "marca": "Se o seu fornecedor de nuvem garante quatro horas, você não pode prometer duas."
+        }
+      ]
+    },
+    {
+      "tipo": "lista",
+      "marca": "Nono e último, o modelo de melhoria contínua",
+      "rotulo": "Melhoria contínua",
+      "titulo": "Sete passos em forma de pergunta",
+      "elementos": [
+        {
+          "rotulo": "1",
+          "titulo": "Qual é a visão?",
+          "marca": "Qual é a visão?"
+        },
+        {
+          "rotulo": "2",
+          "titulo": "Onde estamos agora?",
+          "texto": "é o princípio dois aplicado, começar onde você está",
+          "marca": "Onde estamos agora?"
+        },
+        {
+          "rotulo": "3",
+          "titulo": "Onde queremos estar?",
+          "marca": "Onde queremos estar?"
+        },
+        {
+          "rotulo": "4",
+          "titulo": "Como chegamos lá?",
+          "marca": "Como chegamos lá?"
+        },
+        {
+          "rotulo": "5",
+          "titulo": "Execute a ação",
+          "marca": "Execute a ação."
+        },
+        {
+          "rotulo": "6",
+          "titulo": "Chegamos lá?",
+          "marca": "Chegamos lá?"
+        },
+        {
+          "rotulo": "7",
+          "titulo": "Como mantemos o impulso?",
+          "marca": "Como mantemos o impulso?"
+        }
+      ]
+    },
+    {
+      "tipo": "destaque",
+      "marca": "Repare na elegância da lista.",
+      "rotulo": "Por que o último passo existe",
+      "titulo": "A taxa de mortalidade da melhoria",
+      "elementos": [
+        {
+          "titulo": "A melhoria acontece, ninguém sustenta",
+          "texto": "e seis meses depois o processo voltou exatamente ao que era",
+          "marca": "a melhoria acontece, ninguém sustenta"
+        },
+        {
+          "titulo": "E agora todo mundo está cansado do assunto",
+          "marca": "com a diferença de que agora todo mundo está cansado do assunto"
+        }
+      ]
+    },
+    {
+      "tipo": "cartoes",
+      "colunas": 2,
+      "marca": "Fechando, o que levar dessa caminhada.",
+      "rotulo": "Revisão",
+      "titulo": "Tese, origem e ruptura",
+      "elementos": [
+        {
+          "rotulo": "A tese",
+          "titulo": "Organizar por o que o usuário usa",
+          "texto": "e não por aquilo que o time constrói",
+          "marca": "Gerenciamento de serviços é organizar a tecnologia por aquilo que o usuário usa"
+        },
+        {
+          "rotulo": "Origem",
+          "titulo": "Governo britânico, agência CCTA, fim dos anos oitenta",
+          "texto": "hoje de empresa privada, e a versão quatro é de 2019",
+          "marca": "nasceu no governo britânico no fim dos anos oitenta, na agência CCTA"
+        },
+        {
+          "rotulo": "O par",
+          "titulo": "ITIL diz o como, COBIT diz o quê",
+          "marca": "ITIL diz o como, COBIT diz o quê."
+        },
+        {
+          "rotulo": "Ruptura",
+          "titulo": "Cinco estágios e 26 processos era a versão três",
+          "texto": "a quatro tem SVS, cadeia de valor e 34 práticas",
+          "marca": "A versão três tinha cinco estágios de ciclo de vida e vinte e seis processos."
+        }
+      ]
+    },
+    {
+      "tipo": "cartoes",
+      "colunas": 2,
+      "marca": "Serviço habilita a cocriação de valor.",
+      "rotulo": "Revisão",
+      "titulo": "Conceitos, dimensões e SVS",
+      "elementos": [
+        {
+          "rotulo": "Valor",
+          "titulo": "Cocriado, não entregue",
+          "texto": "saída é o que o serviço produz, resultado é o que o cliente obtém",
+          "marca": "Valor é cocriado, não entregue."
+        },
+        {
+          "rotulo": "O par",
+          "titulo": "Utilidade é propósito, garantia é uso",
+          "texto": "e garantia tem disponibilidade, capacidade, segurança e continuidade",
+          "marca": "Utilidade é adequação ao propósito, garantia é adequação ao uso"
+        },
+        {
+          "rotulo": "Dimensões",
+          "titulo": "Pessoas, tecnologia, parceiros e fluxos",
+          "texto": "cercadas pelos fatores PESTLE",
+          "marca": "Quatro dimensões: organizações e pessoas, informação e tecnologia"
+        },
+        {
+          "rotulo": "SVS",
+          "titulo": "Entra oportunidade e demanda, sai valor",
+          "texto": "princípios, governança, cadeia de valor, práticas e melhoria contínua",
+          "marca": "SVS: entrada é oportunidade e demanda, saída é valor"
+        }
+      ]
+    },
+    {
+      "tipo": "cartoes",
+      "colunas": 2,
+      "marca": "Seis atividades da cadeia de valor: planejar, melhorar, engajar",
+      "rotulo": "Revisão",
+      "titulo": "Cadeia, práticas e os termos de operação",
+      "elementos": [
+        {
+          "rotulo": "Cadeia",
+          "titulo": "Não são sequenciais, e engajar é a porta",
+          "texto": "planejar e melhorar são transversais",
+          "marca": "Não são sequenciais, planejar e melhorar são transversais"
+        },
+        {
+          "rotulo": "Práticas",
+          "titulo": "Catorze gerais, dezessete de serviço, três técnicas",
+          "marca": "Trinta e quatro práticas: catorze gerais, dezessete de serviço, três técnicas."
+        },
+        {
+          "rotulo": "Operação",
+          "titulo": "Incidente restaura, problema é a causa",
+          "texto": "contorno não resolve a causa, erro conhecido é analisado e não resolvido",
+          "marca": "Incidente é interrupção não planejada e o objetivo é restaurar."
+        },
+        {
+          "rotulo": "Siglas",
+          "titulo": "SLA com o cliente, OLA interno, UC com fornecedor",
+          "texto": "ativo é dinheiro, item de configuração é dependência, e o banco é o CMDB",
+          "marca": "SLA com o cliente, OLA interno, UC com fornecedor."
+        }
+      ]
+    },
+    {
+      "tipo": "placa",
+      "marca": "Se o enunciado disser meio de habilitar a cocriação de valor.",
+      "rotulo": "Treino, parte 1",
+      "titulo": "Meio de habilitar a cocriação de valor é serviço",
+      "elementos": [
+        {
+          "titulo": "Adequação ao propósito",
+          "texto": "utilidade, é a função, e é binária",
+          "marca": "Se disser adequação ao propósito."
+        },
+        {
+          "titulo": "Adequação ao uso",
+          "texto": "garantia: disponibilidade, capacidade, segurança e continuidade",
+          "marca": "Se disser adequação ao uso."
+        },
+        {
+          "titulo": "Interrupção não planejada de um serviço",
+          "texto": "incidente, e o objetivo é restaurar, não consertar a causa",
+          "marca": "Se disser interrupção não planejada de um serviço."
+        }
+      ]
+    },
+    {
+      "tipo": "placa",
+      "marca": "Se disser causa, ou causa potencial, de um ou mais incidentes.",
+      "rotulo": "Treino, parte 2",
+      "titulo": "Causa, ou causa potencial, de incidentes é problema",
+      "elementos": [
+        {
+          "titulo": "Medida que reduz o impacto sem resolver a causa",
+          "texto": "solução de contorno",
+          "marca": "Se disser medida que reduz o impacto sem resolver a causa."
+        },
+        {
+          "titulo": "Problema analisado e ainda não resolvido",
+          "texto": "erro conhecido",
+          "marca": "Se disser problema analisado e ainda não resolvido."
+        },
+        {
+          "titulo": "Mudança pré-autorizada, de baixo risco e repetível",
+          "texto": "mudança padrão, e é com a esposa",
+          "marca": "Se disser mudança pré-autorizada, de baixo risco e repetível."
+        }
+      ]
+    },
+    {
+      "tipo": "placa",
+      "marca": "Se disser ponto único de contato.",
+      "rotulo": "Treino, parte 3",
+      "titulo": "Ponto único de contato é a central de serviços",
+      "elementos": [
+        {
+          "titulo": "A versão quatro tem ciclo de vida em cinco estágios",
+          "texto": "errado, cinco estágios e vinte e seis processos é a versão três",
+          "marca": "Se disser que a versão quatro tem ciclo de vida do serviço"
+        },
+        {
+          "titulo": "A cadeia de valor segue uma sequência fixa",
+          "texto": "errado, as seis atividades se combinam em fluxos diferentes",
+          "marca": "Se disser que a cadeia de valor é executada numa sequência fixa."
+        },
+        {
+          "titulo": "A ordem do princípio sete",
+          "texto": "otimize e automatize, nessa ordem",
+          "marca": "Se pedir a ordem do princípio sete."
+        }
+      ]
+    },
+    {
+      "tipo": "placa",
+      "marca": "Se disser acordo firmado com o cliente.",
+      "rotulo": "Treino, parte 4",
+      "titulo": "Acordo firmado com o cliente é o SLA",
+      "elementos": [
+        {
+          "titulo": "Acordo entre áreas internas",
+          "texto": "OLA, com o colega da sala do lado",
+          "marca": "Se disser acordo entre áreas internas."
+        },
+        {
+          "titulo": "Contrato firmado com fornecedor externo",
+          "texto": "UC, contrato de apoio, com o fornecedor",
+          "marca": "Se disser contrato firmado com fornecedor externo."
+        }
+      ]
+    },
+    {
+      "tipo": "destaque",
+      "marca": "Na próxima caminhada, a quarta pergunta do nosso mapa",
+      "rotulo": "Próxima aula",
+      "titulo": "Gerenciamento de projetos",
+      "elementos": [
+        {
+          "titulo": "Como se toca uma entrega que tem começo, meio e fim",
+          "texto": "PMBOK sétima edição, ágil, híbrido e agilidade em escala",
+          "marca": "como se toca uma entrega que tem começo, meio e fim"
+        },
+        {
+          "titulo": "A última parada antes de risco e contratação pública",
+          "marca": "É a última parada do subbloco de gerenciamento"
+        }
+      ]
+    }
+  ]
+}

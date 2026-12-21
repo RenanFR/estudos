@@ -276,8 +276,8 @@
     }
   ],
   "video": {
-    "url": "https://firebasestorage.googleapis.com/v0/b/agama-tec.appspot.com/o/estudos%2Ftrf3%2Faulas%2Faula20-portugues.mp4?alt=media&token=a6b87651-4dea-4603-817c-b0770c6e44fe",
-    "poster": "https://firebasestorage.googleapis.com/v0/b/agama-tec.appspot.com/o/estudos%2Ftrf3%2Faulas%2Faula20-portugues.jpg?alt=media&token=a6b87651-4dea-4603-817c-b0770c6e44fe",
+    "url": "https://firebasestorage.googleapis.com/v0/b/agama-tec.appspot.com/o/estudos%2Ftrf3%2Faulas%2Faula20-portugues.mp4?alt=media&token=ff09a09f-0fc0-40ef-a7b0-5ec2c360dae8",
+    "poster": "https://firebasestorage.googleapis.com/v0/b/agama-tec.appspot.com/o/estudos%2Ftrf3%2Faulas%2Faula20-portugues.jpg?alt=media&token=ff09a09f-0fc0-40ef-a7b0-5ec2c360dae8",
     "duracao": "29 min",
     "capitulos": [
       {
@@ -285,60 +285,240 @@
         "t": 0
       },
       {
-        "titulo": "O teste do masculino",
-        "t": 97
+        "titulo": "As quatro frentes, mais a argumentação",
+        "t": 24
       },
       {
-        "titulo": "Sete casos",
+        "titulo": "Equivalência de estrutura",
+        "t": 52
+      },
+      {
+        "titulo": "Precisam existir as duas coisas",
+        "t": 77
+      },
+      {
+        "titulo": "Resolve noventa por cento",
+        "t": 98
+      },
+      {
+        "titulo": "Duas frases, dois resultados",
+        "t": 110
+      },
+      {
+        "titulo": "Os cinco casos em que ela entra",
+        "t": 123
+      },
+      {
+        "titulo": "Onde ela não entra",
         "t": 184
       },
       {
-        "titulo": "Não separa sujeito do predicado",
-        "t": 293
+        "titulo": "Os pares que valem decorar inteiros",
+        "t": 251
       },
       {
-        "titulo": "Restritiva e explicativa",
-        "t": 368
+        "titulo": "A regra mais importante e a mais violada",
+        "t": 292
       },
       {
-        "titulo": "O par mais cobrado",
-        "t": 533
+        "titulo": "Os seis casos",
+        "t": 318
       },
       {
-        "titulo": "O que concorda e o que não concorda",
-        "t": 625
+        "titulo": "Restritiva contra explicativa",
+        "t": 364
       },
       {
-        "titulo": "Os verbos que mudam com a preposição",
-        "t": 692
+        "titulo": "Duas vírgulas mudam quem está no conjunto",
+        "t": 393
       },
       {
-        "titulo": "As seis atrativas e a mesóclise",
-        "t": 812
+        "titulo": "Ponto e vírgula, dois-pontos e travessão",
+        "t": 404
       },
       {
-        "titulo": "O valor é o que a banca troca",
-        "t": 932
+        "titulo": "Os quatro primeiros casos",
+        "t": 426
       },
       {
-        "titulo": "Duas pegadinhas finas",
-        "t": 977
+        "titulo": "Um dos que, e mais de um",
+        "t": 481
       },
       {
-        "titulo": "O teste da parassíntese",
-        "t": 1107
+        "titulo": "Com quem o verbo concorda",
+        "t": 511
       },
       {
-        "titulo": "A terceira edição, de 2018",
-        "t": 1270
+        "titulo": "Haver e existir na mesma frase",
+        "t": 527
       },
       {
-        "titulo": "As que mais aparecem",
-        "t": 1448
+        "titulo": "Fazer e haver marcando tempo",
+        "t": 556
       },
       {
-        "titulo": "Os pontos que pagam",
-        "t": 1616
+        "titulo": "Apassivadora ou indeterminação",
+        "t": 575
+      },
+      {
+        "titulo": "Tente a passiva com o verbo ser",
+        "t": 604
+      },
+      {
+        "titulo": "Os casos que caem",
+        "t": 619
+      },
+      {
+        "titulo": "Todo processo e todo o processo",
+        "t": 671
+      },
+      {
+        "titulo": "Assistir, visar e aspirar",
+        "t": 681
+      },
+      {
+        "titulo": "Implicar, com ou sem o em",
+        "t": 732
+      },
+      {
+        "titulo": "Mais cinco verbos de decorar",
+        "t": 748
+      },
+      {
+        "titulo": "Três posições para o mesmo pronome",
+        "t": 785
+      },
+      {
+        "titulo": "As seis categorias que puxam o pronome",
+        "t": 808
+      },
+      {
+        "titulo": "Futuro sem atração pede mesóclise",
+        "t": 850
+      },
+      {
+        "titulo": "A construção que ninguém usa falando",
+        "t": 869
+      },
+      {
+        "titulo": "Superfície e sentido",
+        "t": 884
+      },
+      {
+        "titulo": "Anáfora e catáfora",
+        "t": 915
+      },
+      {
+        "titulo": "Os cinco primeiros grupos",
+        "t": 927
+      },
+      {
+        "titulo": "O pois troca de valor conforme a posição",
+        "t": 955
+      },
+      {
+        "titulo": "Concessão, condição, finalidade, proporção e tempo",
+        "t": 970
+      },
+      {
+        "titulo": "Trocou o conectivo, mudou o sentido",
+        "t": 1031
+      },
+      {
+        "titulo": "Quem pratica e quem sofre",
+        "t": 1050
+      },
+      {
+        "titulo": "Da ativa para a passiva",
+        "t": 1071
+      },
+      {
+        "titulo": "Prefixal e sufixal contra parassíntese",
+        "t": 1095
+      },
+      {
+        "titulo": "Regressiva, imprópria e as duas composições",
+        "t": 1140
+      },
+      {
+        "titulo": "As que caem, aos pares",
+        "t": 1169
+      },
+      {
+        "titulo": "Denotação, conotação e os três discursos",
+        "t": 1225
+      },
+      {
+        "titulo": "Cinco modos de usar outro texto",
+        "t": 1247
+      },
+      {
+        "titulo": "As três mudanças da terceira edição",
+        "t": 1266
+      },
+      {
+        "titulo": "Respeitosamente e Atenciosamente",
+        "t": 1304
+      },
+      {
+        "titulo": "Terceira pessoa, e o adjetivo pelo sexo",
+        "t": 1321
+      },
+      {
+        "titulo": "Vossa e Sua",
+        "t": 1357
+      },
+      {
+        "titulo": "As dez qualidades exigidas",
+        "t": 1370
+      },
+      {
+        "titulo": "Data e vocativo",
+        "t": 1383
+      },
+      {
+        "titulo": "Tese, argumento e evidência",
+        "t": 1394
+      },
+      {
+        "titulo": "Os cinco tipos que valem",
+        "t": 1416
+      },
+      {
+        "titulo": "Quatro apelos clássicos",
+        "t": 1434
+      },
+      {
+        "titulo": "Mais seis para a lista",
+        "t": 1474
+      },
+      {
+        "titulo": "A falácia do custo afundado",
+        "t": 1521
+      },
+      {
+        "titulo": "O argumento que o leitor consegue remontar",
+        "t": 1562
+      },
+      {
+        "titulo": "O item 9.38 do edital",
+        "t": 1577
+      },
+      {
+        "titulo": "O que levar da caminhada",
+        "t": 1614
+      },
+      {
+        "titulo": "E o resto da bagagem",
+        "t": 1674
+      },
+      {
+        "titulo": "As onze falácias da lista",
+        "t": 1723
+      },
+      {
+        "titulo": "Faltam duas caminhadas",
+        "t": 1737
       }
     ]
   }

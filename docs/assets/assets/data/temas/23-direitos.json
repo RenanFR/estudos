@@ -230,8 +230,8 @@
     }
   ],
   "video": {
-    "url": "https://firebasestorage.googleapis.com/v0/b/agama-tec.appspot.com/o/estudos%2Ftrf3%2Faulas%2Faula22-direitos.mp4?alt=media&token=66ccda39-bdb5-4055-8498-262456b8ed03",
-    "poster": "https://firebasestorage.googleapis.com/v0/b/agama-tec.appspot.com/o/estudos%2Ftrf3%2Faulas%2Faula22-direitos.jpg?alt=media&token=66ccda39-bdb5-4055-8498-262456b8ed03",
+    "url": "https://firebasestorage.googleapis.com/v0/b/agama-tec.appspot.com/o/estudos%2Ftrf3%2Faulas%2Faula22-direitos.mp4?alt=media&token=7b12d027-b23a-42ba-b78d-7d0133b7996d",
+    "poster": "https://firebasestorage.googleapis.com/v0/b/agama-tec.appspot.com/o/estudos%2Ftrf3%2Faulas%2Faula22-direitos.jpg?alt=media&token=7b12d027-b23a-42ba-b78d-7d0133b7996d",
     "duracao": "30 min",
     "capitulos": [
       {
@@ -239,56 +239,240 @@
         "t": 0
       },
       {
+        "titulo": "Tudo isto, para três ou quatro questões",
+        "t": 14
+      },
+      {
+        "titulo": "Volume enorme, peso minúsculo",
+        "t": 50
+      },
+      {
+        "titulo": "O bloco que parece produtivo",
+        "t": 65
+      },
+      {
+        "titulo": "Não tente dominar este bloco",
+        "t": 81
+      },
+      {
+        "titulo": "O que vale fixar, e só isso",
+        "t": 102
+      },
+      {
         "titulo": "Humanos e fundamentais não são sinônimos",
-        "t": 136
+        "t": 132
+      },
+      {
+        "titulo": "Dois níveis de positivação",
+        "t": 167
+      },
+      {
+        "titulo": "A doutrina moderna prefere dimensões",
+        "t": 182
       },
       {
         "titulo": "Liberdade, igualdade, fraternidade",
-        "t": 183
+        "t": 202
       },
       {
-        "titulo": "Nenhum direito é absoluto",
+        "titulo": "O lema da Revolução Francesa",
+        "t": 260
+      },
+      {
+        "titulo": "Sem consenso doutrinário",
+        "t": 272
+      },
+      {
+        "titulo": "As cinco diretas da lista de sete",
         "t": 292
       },
       {
+        "titulo": "Relatividade",
+        "t": 322
+      },
+      {
+        "titulo": "A exceção da tortura e a aplicação imediata",
+        "t": 345
+      },
+      {
+        "titulo": "Vertical, horizontal e vedação ao retrocesso",
+        "t": 369
+      },
+      {
         "titulo": "Quatro fatos, e só isso",
-        "t": 409
+        "t": 404
       },
       {
-        "titulo": "O primeiro com status de emenda",
-        "t": 548
+        "titulo": "Não vincula formalmente, mas vale",
+        "t": 436
       },
       {
-        "titulo": "A deficiência está na interação",
-        "t": 610
+        "titulo": "Resposta à Segunda Guerra e ao Holocausto",
+        "t": 462
+      },
+      {
+        "titulo": "A declaração e os dois pactos",
+        "t": 487
+      },
+      {
+        "titulo": "Isso já foi na aula passada",
+        "t": 511
+      },
+      {
+        "titulo": "O ponto mais importante da aula",
+        "t": 526
+      },
+      {
+        "titulo": "Por que ela vale mais que lei",
+        "t": 546
+      },
+      {
+        "titulo": "Não é lei ordinária, nem supralegal",
+        "t": 569
+      },
+      {
+        "titulo": "Modelo médico e modelo social",
+        "t": 616
+      },
+      {
+        "titulo": "O problema é a cadeira ou a escada",
+        "t": 650
+      },
+      {
+        "titulo": "A formulação que a lei copiou",
+        "t": 674
       },
       {
         "titulo": "Desenho universal e adaptação razoável",
-        "t": 687
+        "t": 685
       },
       {
-        "titulo": "A definição, elemento por elemento",
-        "t": 784
+        "titulo": "A rampa e o horário",
+        "t": 726
       },
       {
-        "titulo": "O item mais cobrado da LBI",
-        "t": 871
+        "titulo": "Discriminação por motivo de deficiência",
+        "t": 744
       },
       {
-        "titulo": "Capacidade, educação e reservas",
-        "t": 1008
+        "titulo": "A Lei Brasileira de Inclusão",
+        "t": 761
       },
       {
-        "titulo": "Uma linha para cada",
-        "t": 1150
+        "titulo": "A definição legal",
+        "t": 782
       },
       {
-        "titulo": "A norma da sua casa",
-        "t": 1381
+        "titulo": "Os quatro elementos da definição",
+        "t": 809
       },
       {
-        "titulo": "Os pontos que pagam",
+        "titulo": "Acessibilidade, a definição legal",
+        "t": 835
+      },
+      {
+        "titulo": "As seis barreiras, em ordem",
+        "t": 884
+      },
+      {
+        "titulo": "A barreira atitudinal",
+        "t": 948
+      },
+      {
+        "titulo": "Três definições que caem",
+        "t": 974
+      },
+      {
+        "titulo": "A curatela virou medida extraordinária",
+        "t": 1005
+      },
+      {
+        "titulo": "Uma vedação e três números",
+        "t": 1058
+      },
+      {
+        "titulo": "Reserva de cargos e auxílio-inclusão",
+        "t": 1105
+      },
+      {
+        "titulo": "Atendimento prioritário, a lista que cai",
+        "t": 1151
+      },
+      {
+        "titulo": "Lei 10.098 e Decreto 5.296",
+        "t": 1200
+      },
+      {
+        "titulo": "A mais antiga, e a única com crime",
+        "t": 1261
+      },
+      {
+        "titulo": "A classificação do modelo médico",
+        "t": 1300
+      },
+      {
+        "titulo": "Portador foi abandonado",
+        "t": 1332
+      },
+      {
+        "titulo": "Cão-guia",
+        "t": 1359
+      },
+      {
+        "titulo": "A norma da sua casa, primeiros pontos",
+        "t": 1387
+      },
+      {
+        "titulo": "O que é um sistema judicial acessível",
+        "t": 1442
+      },
+      {
+        "titulo": "Isso já apareceu três vezes nesta série",
+        "t": 1471
+      },
+      {
+        "titulo": "Nem boa prática, nem gentileza",
+        "t": 1498
+      },
+      {
+        "titulo": "Espaços, capacitação e terminologia",
+        "t": 1528
+      },
+      {
+        "titulo": "Aqui a norma é boa",
+        "t": 1549
+      },
+      {
+        "titulo": "Entre a norma e a entrega",
+        "t": 1584
+      },
+      {
+        "titulo": "Escrever rende crédito, cumprir rende silêncio",
+        "t": 1602
+      },
+      {
+        "titulo": "Onde está a sua utilidade",
+        "t": 1630
+      },
+      {
+        "titulo": "Teoria geral",
         "t": 1650
+      },
+      {
+        "titulo": "Declaração e Convenção",
+        "t": 1676
+      },
+      {
+        "titulo": "Lei 13.146",
+        "t": 1725
+      },
+      {
+        "titulo": "As demais normas",
+        "t": 1760
+      },
+      {
+        "titulo": "Leia uma vez, fixe o núcleo, e não volte",
+        "t": 1809
       }
     ]
   }

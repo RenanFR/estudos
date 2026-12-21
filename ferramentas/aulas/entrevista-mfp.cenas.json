@@ -1,0 +1,1847 @@
+{
+  "nome": "entrevista-mfp",
+  "cabecalho": "Preparação, MyFitnessPal via X-Team",
+  "roteiro": "/Users/renanrodrigues/Documents/Pessoal/Planejamento_2027/roteiro_audio_myfitnesspal_3240.txt",
+  "audio": "/Users/renanrodrigues/Documents/Pessoal/Planejamento_2027/preparacao_myfitnesspal_3240.mp3",
+  "saida": "/Users/renanrodrigues/Documents/Pessoal/Planejamento_2027/preparacao_myfitnesspal_3240.mp4",
+  "cenas": [
+    {
+      "tipo": "capa",
+      "segundos": 0.0,
+      "titulo": "MyFitnessPal via X-Team, vaga 3240",
+      "nota": "Primeira etapa na quarta, 23 de dezembro, 9h de Brasília, com a Richelle."
+    },
+    {
+      "tipo": "lista",
+      "segundos": 22.0,
+      "rotulo": "A empresa",
+      "titulo": "O que é, e o número que vale",
+      "elementos": [
+        {
+          "segundos": 22.0,
+          "rotulo": "O produto",
+          "titulo": "Aplicativo de registro de alimentação e nutrição",
+          "texto": "é o que a MyFitnessPal faz, e é com isso que a conversa começa"
+        },
+        {
+          "segundos": 26.0,
+          "rotulo": "280 milhões",
+          "titulo": "Mais de 280 milhões de membros desde o começo",
+          "texto": "é o número que circula, e é o que vale citar"
+        },
+        {
+          "segundos": 32.3,
+          "rotulo": "Cuidado com este",
+          "titulo": "150 milhões de dólares de EBITDA por ano",
+          "texto": "vem de fonte secundária. Use com cuidado, ou não use"
+        }
+      ]
+    },
+    {
+      "tipo": "tempo",
+      "segundos": 41.9,
+      "rotulo": "História de dono",
+      "titulo": "Isso importa mais do que parece",
+      "elementos": [
+        {
+          "segundos": 41.9,
+          "rotulo": "2015",
+          "titulo": "Under Armour compra por 475 mi"
+        },
+        {
+          "segundos": 51.4,
+          "rotulo": "2020",
+          "titulo": "Vende por 345 milhões"
+        },
+        {
+          "segundos": 61.7,
+          "rotulo": "abril",
+          "titulo": "Reuters: a venda é explorada"
+        },
+        {
+          "segundos": 66.8,
+          "rotulo": "alvo",
+          "titulo": "Avaliação acima de 1 bilhão"
+        }
+      ]
+    },
+    {
+      "tipo": "destaque",
+      "segundos": 73.8,
+      "rotulo": "A frase que explica a vaga",
+      "titulo": "Janela de venda pede produto novo",
+      "elementos": [
+        {
+          "segundos": 73.8,
+          "titulo": "Crescimento e **produto novo defensável**",
+          "texto": "é o que uma empresa de portfólio precisa mostrar na janela"
+        },
+        {
+          "segundos": 84.0,
+          "titulo": "E foi exatamente o que fizeram em __2026__",
+          "texto": "a vaga existe por causa disso"
+        }
+      ]
+    },
+    {
+      "tipo": "lista",
+      "segundos": 87.6,
+      "rotulo": "O que entregaram",
+      "titulo": "O ano de 2026 da MyFitnessPal",
+      "elementos": [
+        {
+          "segundos": 87.6,
+          "rotulo": "março",
+          "titulo": "Compra da Cal AI, contagem de calorias por foto",
+          "texto": "faturava mais de 30 milhões de dólares por ano"
+        },
+        {
+          "segundos": 97.4,
+          "rotulo": "verão",
+          "titulo": "AI Coach: lê o registro, as metas e os hábitos",
+          "texto": "e recomenda o que fazer em seguida"
+        },
+        {
+          "segundos": 108.2,
+          "rotulo": "junto",
+          "titulo": "Aba Plan, suporte a GLP-1 e aba Progress",
+          "texto": "GLP-1 é a classe dos medicamentos como o Ozempic"
+        },
+        {
+          "segundos": 118.8,
+          "rotulo": "outubro",
+          "titulo": "Várias imagens de uma vez, e a foto da geladeira",
+          "texto": "sugere refeição com o que tem lá dentro"
+        }
+      ]
+    },
+    {
+      "tipo": "contraste",
+      "segundos": 127.9,
+      "rotulo": "Traduzindo para a call",
+      "titulo": "A travessia que eles estão no meio",
+      "elementos": [
+        {
+          "segundos": 127.9,
+          "rotulo": "De onde saíram",
+          "titulo": "Registro manual",
+          "texto": "o usuário digita o que comeu"
+        },
+        {
+          "segundos": 136.5,
+          "rotulo": "Para onde vão",
+          "titulo": "Um assistente que decide o que sugerir",
+          "texto": "o AI Coach é o centro da tese de valor da empresa numa janela de venda"
+        }
+      ]
+    },
+    {
+      "tipo": "fala",
+      "desenho": "foguete",
+      "segundos": 146.3,
+      "rotulo": "Por que contractor",
+      "titulo": "Backend de IA ali não é laboratório",
+      "elementos": [
+        {
+          "segundos": 146.3,
+          "titulo": "É o produto",
+          "texto": "contratam contractor sênior por plataforma em vez de abrir vaga interna, porque precisam de velocidade agora"
+        }
+      ]
+    },
+    {
+      "tipo": "placa",
+      "segundos": 158.4,
+      "rotulo": "Observação de cuidado",
+      "titulo": "Privacidade entra como engenharia",
+      "elementos": [
+        {
+          "segundos": 158.4,
+          "titulo": "O produto lida com dado de saúde, e GLP-1 é dado médico"
+        },
+        {
+          "segundos": 167.8,
+          "titulo": "Resposta sobre dado precisa ter privacidade dentro"
+        },
+        {
+          "segundos": 173.0,
+          "titulo": "O que você manda, o que guarda e o que registra em log"
+        }
+      ]
+    },
+    {
+      "tipo": "destaque",
+      "segundos": 185.1,
+      "rotulo": "A vaga",
+      "titulo": "Senior Backend AI Engineer",
+      "elementos": [
+        {
+          "segundos": 185.1,
+          "titulo": "Backend com IA, de **protótipo até produção**",
+          "texto": "é a frase da descrição, e ela já diz o nível"
+        },
+        {
+          "segundos": 193.3,
+          "titulo": "Desenhar agentes, prompts e __avaliações__",
+          "texto": "mais os serviços que sustentam as experiências com IA"
+        }
+      ]
+    },
+    {
+      "tipo": "cartoes",
+      "colunas": 3,
+      "segundos": 205.0,
+      "rotulo": "Requisitos um e dois",
+      "titulo": "O que cada um pergunta de verdade",
+      "elementos": [
+        {
+          "segundos": 205.0,
+          "rotulo": "1. Backend sênior",
+          "titulo": "Serviços e APIs de produção, mobile e web",
+          "texto": "com fundamentos fortes e capacidade de trabalhar em linguagens diferentes"
+        },
+        {
+          "segundos": 221.1,
+          "rotulo": "O seu chão",
+          "titulo": "Oito anos de Java e Spring Boot",
+          "texto": "camada de integração e mensageria"
+        },
+        {
+          "segundos": 231.0,
+          "rotulo": "2. IA agêntica",
+          "titulo": "O modelo seleciona ferramentas e combina as saídas",
+          "texto": "não é adaptação de currículo, é o mesmo desenho do OND"
+        }
+      ]
+    },
+    {
+      "tipo": "lista",
+      "segundos": 244.9,
+      "rotulo": "Requisitos três a sete",
+      "titulo": "O resto do obrigatório",
+      "elementos": [
+        {
+          "segundos": 244.9,
+          "rotulo": "3",
+          "titulo": "Claude Code, Codex ou Cursor como ferramenta principal",
+          "texto": "com prática sólida de teste e verificação de código"
+        },
+        {
+          "segundos": 257.2,
+          "rotulo": "repare",
+          "titulo": "Não querem quem aceita. Querem quem verifica"
+        },
+        {
+          "segundos": 263.0,
+          "rotulo": "4",
+          "titulo": "Prompt, memória do agente entre sessões e avaliações"
+        },
+        {
+          "segundos": 271.8,
+          "rotulo": "5 e 6",
+          "titulo": "Postgres, MySQL ou Redis, AWS, e colaboração com produto"
+        },
+        {
+          "segundos": 284.2,
+          "rotulo": "7",
+          "titulo": "Quatro horas de sobreposição com fusos dos Estados Unidos"
+        }
+      ]
+    },
+    {
+      "tipo": "lista",
+      "segundos": 289.1,
+      "rotulo": "Diferenciais",
+      "titulo": "Aqui é onde você mora",
+      "elementos": [
+        {
+          "segundos": 289.1,
+          "rotulo": "Ferramentas",
+          "titulo": "LangGraph, LangSmith e servidores MCP",
+          "texto": "é o primeiro grupo de diferenciais da vaga"
+        },
+        {
+          "segundos": 294.3,
+          "rotulo": "Nuvem",
+          "titulo": "AWS Bedrock, APIs da OpenAI e Datadog",
+          "texto": "mais melhoria de fluxo de desenvolvimento"
+        },
+        {
+          "segundos": 299.5,
+          "rotulo": "Fluxo",
+          "titulo": "Comandos customizados, subagentes, hooks e skills",
+          "texto": "reutilizáveis, que é exatamente o que você faz todo dia"
+        },
+        {
+          "segundos": 305.1,
+          "rotulo": "Poliglota",
+          "titulo": "Ruby, Python, Kotlin, Scala, Java ou Node",
+          "texto": "é a lista de linguagens do ambiente deles"
+        }
+      ]
+    },
+    {
+      "tipo": "fala",
+      "desenho": "pessoa_suando",
+      "segundos": 308.3,
+      "rotulo": "A pergunta que pode vir",
+      "titulo": "A linguagem que você não domina",
+      "elementos": [
+        {
+          "segundos": 308.3,
+          "titulo": "A lista não é decorativa: há Ruby e Scala em partes antigas",
+          "texto": "o backend da MyFitnessPal é poliglota de verdade"
+        },
+        {
+          "segundos": 318.4,
+          "titulo": "A resposta honesta é melhor que a bravata"
+        }
+      ]
+    },
+    {
+      "tipo": "destaque",
+      "segundos": 323.4,
+      "rotulo": "O conjunto dos diferenciais",
+      "titulo": "Servidor MCP, subagentes, hooks e skills",
+      "elementos": [
+        {
+          "segundos": 323.4,
+          "titulo": "É a sua **rotina diária**",
+          "texto": "e é o objeto da sua patente"
+        },
+        {
+          "segundos": 334.0,
+          "titulo": "__É raro um anúncio bater tão exatamente__",
+          "texto": "com o que alguém já faz todo dia"
+        }
+      ]
+    },
+    {
+      "tipo": "fluxo",
+      "segundos": 343.0,
+      "rotulo": "O processo da X-Team",
+      "titulo": "Três etapas, uma semana cada",
+      "elementos": [
+        {
+          "segundos": 343.0,
+          "titulo": "Inicial não técnica",
+          "texto": "é a de quarta-feira, com a Richelle"
+        },
+        {
+          "segundos": 351.6,
+          "titulo": "Skills assessment",
+          "texto": "monta o chamado X-Profile"
+        },
+        {
+          "segundos": 355.6,
+          "titulo": "Entrevista com o cliente",
+          "texto": "que aqui é a MyFitnessPal"
+        }
+      ]
+    },
+    {
+      "tipo": "lista",
+      "segundos": 360.1,
+      "rotulo": "A call de quarta",
+      "titulo": "Encaixe, não código",
+      "elementos": [
+        {
+          "segundos": 360.1,
+          "rotulo": "45 min",
+          "titulo": "De encaixe, não de código"
+        },
+        {
+          "segundos": 365.0,
+          "rotulo": "o que se decide",
+          "titulo": "Se você vira candidato apresentável ao cliente"
+        },
+        {
+          "segundos": 368.8,
+          "rotulo": "os temas",
+          "titulo": "Trajetória, contractor, fuso, inglês, taxa e interesse"
+        }
+      ]
+    },
+    {
+      "tipo": "placa",
+      "segundos": 377.6,
+      "rotulo": "Coerência",
+      "titulo": "Duas coisas que você já declarou",
+      "elementos": [
+        {
+          "segundos": 377.6,
+          "titulo": "A taxa no perfil é 40 dólares por hora, desde 15/12"
+        },
+        {
+          "segundos": 387.4,
+          "titulo": "Não baixe. Confirme, e deixe a reação ser deles"
+        },
+        {
+          "segundos": 393.5,
+          "titulo": "Você já se candidatou à 3240 pelo site, e ela já sabe"
+        }
+      ]
+    },
+    {
+      "tipo": "fala",
+      "desenho": "pessoa_cansada",
+      "segundos": 400.8,
+      "rotulo": "O aviso que veio de dentro",
+      "titulo": "Leve em conta sem dizer em voz alta",
+      "elementos": [
+        {
+          "segundos": 400.8,
+          "titulo": "O Thales vê bastante gente parada na X-Team, sem realocação",
+          "texto": "ele é alocado na Riot pela própria X-Team"
+        },
+        {
+          "segundos": 412.6,
+          "titulo": "Entrar na X-Team não é o mesmo que ser alocado",
+          "texto": "a pergunta sobre o que acontece entre contratos é legítima. Faça, com calma, no fim"
+        }
+      ]
+    },
+    {
+      "tipo": "meme",
+      "formato": "dois_botoes",
+      "segundos": 423.1,
+      "rotulo": "Me conta sobre você",
+      "titulo": "Por onde você começa",
+      "elementos": [
+        {
+          "segundos": 423.1,
+          "desenho": "fila",
+          "titulo": "Pela primeira empresa, em ordem",
+          "texto": "é o que todo mundo faz, e gasta os seus melhores minutos"
+        },
+        {
+          "segundos": 429.9,
+          "desenho": "foguete",
+          "titulo": "Pelo arco",
+          "texto": "oito anos numa camada, dois anos construindo a outra metade"
+        }
+      ]
+    },
+    {
+      "tipo": "lista",
+      "segundos": 433.2,
+      "rotulo": "A abertura, pronta",
+      "titulo": "Em inglês, mais ou menos assim",
+      "elementos": [
+        {
+          "segundos": 433.2,
+          "rotulo": "1",
+          "titulo": "Eight years on Java and Spring Boot",
+          "texto": "the layer where services meet other people's systems"
+        },
+        {
+          "segundos": 446.2,
+          "rotulo": "2",
+          "titulo": "An LLM assistant running in production",
+          "texto": "the model picks the tools, calls them, and composes a single answer"
+        },
+        {
+          "segundos": 458.5,
+          "rotulo": "3",
+          "titulo": "I designed that orchestration and filed it as a patent",
+          "texto": "published by the Brazilian patent office in October"
+        },
+        {
+          "segundos": 465.1,
+          "rotulo": "4",
+          "titulo": "I write production code with coding agents",
+          "texto": "and I maintain my own harness: thirty skills, hooks and subagents"
+        },
+        {
+          "segundos": 475.4,
+          "rotulo": "fecho",
+          "titulo": "The agentic part is not something I am learning",
+          "texto": "it is what I already do"
+        }
+      ]
+    },
+    {
+      "tipo": "fala",
+      "desenho": "ampulheta",
+      "segundos": 480.2,
+      "rotulo": "O tamanho da abertura",
+      "titulo": "Trinta e cinco segundos",
+      "elementos": [
+        {
+          "segundos": 480.2,
+          "titulo": "Pare aí, e deixe ela perguntar"
+        }
+      ]
+    },
+    {
+      "tipo": "destaque",
+      "segundos": 486.6,
+      "rotulo": "Bloco cinco",
+      "titulo": "Não reescreva o que você já escreveu",
+      "elementos": [
+        {
+          "segundos": 486.6,
+          "titulo": "Dois bancos de resposta **prontos**",
+          "texto": "e a regra é não reescrever nenhum dos dois. Releia e use"
+        },
+        {
+          "segundos": 497.6,
+          "titulo": "O primeiro é a pasta __Entrevista__, no Rocketbook",
+          "texto": "escrito à mão, por você. É o que você sustenta sem decorar"
+        }
+      ]
+    },
+    {
+      "tipo": "lista",
+      "segundos": 509.0,
+      "rotulo": "Entrevista Comportamental",
+      "titulo": "Cinco respostas já fechadas",
+      "elementos": [
+        {
+          "segundos": 509.0,
+          "rotulo": "desafio",
+          "titulo": "Accountfy, SaaS B2B fintech"
+        },
+        {
+          "segundos": 519.4,
+          "rotulo": "os nomes",
+          "titulo": "Google Launchpad e a mentoria do Seffi Cohen",
+          "texto": "resultado em cliente novo mais satisfação do cliente atual"
+        },
+        {
+          "segundos": 529.6,
+          "rotulo": "diga o nome",
+          "titulo": "Nome é o que separa história verdadeira de genérica"
+        },
+        {
+          "segundos": 536.6,
+          "rotulo": "prazo",
+          "titulo": "O método, com Anatel e cancelamento de planos",
+          "texto": "o porquê do prazo, a complexidade, o risco transparente e o emocional do time"
+        },
+        {
+          "segundos": 551.6,
+          "rotulo": "mentoria",
+          "titulo": "O Alex, em 2018: depurar e acessar servidor"
+        },
+        {
+          "segundos": 560.0,
+          "rotulo": "legado",
+          "titulo": "A Claro, com validação de JSON por regex"
+        }
+      ]
+    },
+    {
+      "tipo": "cartoes",
+      "colunas": 3,
+      "segundos": 565.4,
+      "rotulo": "Duas pontas dessa página",
+      "titulo": "A frase que vale ouro, e a âncora que morreu",
+      "elementos": [
+        {
+          "segundos": 565.4,
+          "rotulo": "Legado",
+          "titulo": "Legado paga as contas",
+          "texto": "e ego não entra nessa conta"
+        },
+        {
+          "segundos": 570.8,
+          "rotulo": "Por que sair",
+          "titulo": "Ownership e abrangência",
+          "texto": "com a Fácil Pay, de equipe pequena e criação do zero, como contraste"
+        },
+        {
+          "segundos": 578.0,
+          "rotulo": "Atenção",
+          "titulo": "Dezessete a vinte mil não existe mais",
+          "texto": "era âncora de CLT em reais. Hoje a sua âncora é 40 dólares a hora"
+        }
+      ]
+    },
+    {
+      "tipo": "lista",
+      "segundos": 590.0,
+      "rotulo": "Storytelling da carreira",
+      "titulo": "Over-employment, e a resposta já está pronta",
+      "elementos": [
+        {
+          "segundos": 590.0,
+          "rotulo": "pronta",
+          "titulo": "Em inglês, melhor do que qualquer versão nova"
+        },
+        {
+          "segundos": 599.2,
+          "rotulo": "condições",
+          "titulo": "Uma part-time e outra full time, fusos distantes",
+          "texto": "e encerramento de projeto passando conhecimento"
+        },
+        {
+          "segundos": 611.0,
+          "rotulo": "nunca",
+          "titulo": "Nunca dois CLT simultâneos, só PJ"
+        },
+        {
+          "segundos": 620.3,
+          "rotulo": "cláusulas",
+          "titulo": "Observou conflito de interesse e nunca quebrou acordo"
+        },
+        {
+          "segundos": 626.8,
+          "rotulo": "o fecho",
+          "titulo": "Mantém o histórico transparente podendo ter omitido"
+        }
+      ]
+    },
+    {
+      "tipo": "lista",
+      "segundos": 632.4,
+      "rotulo": "O resto do arquivo",
+      "titulo": "Diferenciais e desacordo",
+      "elementos": [
+        {
+          "segundos": 632.4,
+          "rotulo": "Diferenciais",
+          "titulo": "Dez itens, da excelência certificada à cultura de estudo",
+          "texto": "é a segunda coisa que vale ter na ponta da língua"
+        },
+        {
+          "segundos": 640.7,
+          "rotulo": "Conflito",
+          "titulo": "O tech lead que mudou o processo no meio da entrega",
+          "texto": "você foi contra, ele insistiu, e você seguiu por hierarquia"
+        },
+        {
+          "segundos": 648.6,
+          "rotulo": "O fecho",
+          "titulo": "Deu problema, você estabilizou com o DevOps e entregou",
+          "texto": "e a abordagem nova acabou beneficiando, que é o remate de reciprocidade"
+        }
+      ]
+    },
+    {
+      "tipo": "cartoes",
+      "colunas": 2,
+      "segundos": 662.4,
+      "rotulo": "Mais dois arquivos",
+      "titulo": "Mentoria e ambiente cross-functional",
+      "elementos": [
+        {
+          "segundos": 662.4,
+          "rotulo": "Mentoria",
+          "titulo": "Começa antes do momento formal",
+          "texto": "na documentação e no plano de onboarding"
+        },
+        {
+          "segundos": 674.0,
+          "rotulo": "A definição",
+          "titulo": "Puxar a pessoa até o nível em que o time opera",
+          "texto": "e muitas vezes ser puxado de volta"
+        },
+        {
+          "segundos": 680.2,
+          "rotulo": "Cross-functional",
+          "titulo": "Os sete pontos, e é requisito explícito da vaga"
+        },
+        {
+          "segundos": 687.8,
+          "rotulo": "O melhor deles",
+          "titulo": "QA é parceiro estratégico, não guardião",
+          "texto": "achado recorrente de QA costuma revelar fraqueza de arquitetura"
+        }
+      ]
+    },
+    {
+      "tipo": "contraste",
+      "segundos": 694.9,
+      "rotulo": "A maior fraqueza",
+      "titulo": "Escrita em alemão, e já com a correção",
+      "elementos": [
+        {
+          "segundos": 694.9,
+          "rotulo": "A fraqueza",
+          "titulo": "Perfeccionismo e dificuldade de delegar",
+          "texto": "mais a tendência de se aprofundar demais em detalhe técnico"
+        },
+        {
+          "segundos": 705.5,
+          "rotulo": "A correção",
+          "titulo": "Pensar largo e escolher a ferramenta certa",
+          "texto": "fraqueza real, com correção em andamento. É exatamente o que se pede"
+        }
+      ]
+    },
+    {
+      "tipo": "lista",
+      "segundos": 717.6,
+      "rotulo": "Screening da Salesforce",
+      "titulo": "A peça que eu não sabia que existia",
+      "elementos": [
+        {
+          "segundos": 717.6,
+          "rotulo": "a peça",
+          "titulo": "É a mais importante de todas para essa vaga"
+        },
+        {
+          "segundos": 722.5,
+          "rotulo": "Alexa e Dialogflow",
+          "titulo": "Design de diálogo, slots e entidades",
+          "texto": "projetos pessoais, com webhooks em Java e Spring para fulfillment"
+        },
+        {
+          "segundos": 732.6,
+          "rotulo": "voz",
+          "titulo": "SSML, confirmação, reprompt e privacidade"
+        },
+        {
+          "segundos": 742.6,
+          "rotulo": "Claro",
+          "titulo": "Monolito na Take Blip, orquestrando por regex e JSON",
+          "texto": "chamava catálogo, agendamento de instalação e fechamento de pedido"
+        }
+      ]
+    },
+    {
+      "tipo": "meme",
+      "formato": "cerebro",
+      "segundos": 755.5,
+      "rotulo": "Pare nisso um segundo",
+      "titulo": "O seu melhor arco, e é totalmente seu",
+      "elementos": [
+        {
+          "segundos": 755.5,
+          "titulo": "Orquestração determinística antes de existir LLM"
+        },
+        {
+          "segundos": 764.7,
+          "titulo": "Slot, confirmação e reprompt: os portões do OND Vai"
+        },
+        {
+          "segundos": 769.5,
+          "titulo": "O que mudou não foi a arquitetura",
+          "texto": "foi quem ocupa o lugar da linguagem"
+        },
+        {
+          "segundos": 773.6,
+          "titulo": "Saiu o regex, entrou o modelo",
+          "texto": "e o esqueleto determinístico continuou"
+        }
+      ]
+    },
+    {
+      "tipo": "fala",
+      "desenho": "chave",
+      "segundos": 779.0,
+      "rotulo": "Como você chegou nesse desenho",
+      "titulo": "A resposta não é que você leu um artigo",
+      "elementos": [
+        {
+          "segundos": 779.0,
+          "titulo": "É que você já tinha feito isso com regex",
+          "texto": "e sabia exatamente o que não podia entregar para o modelo"
+        }
+      ]
+    },
+    {
+      "tipo": "vinheta",
+      "segundos": 789.5,
+      "rotulo": "O segundo banco",
+      "titulo": "A pasta do gestor da ADP",
+      "legenda": "Retry que cobra duas vezes não é bug, é estorno e telefonema",
+      "elementos": [
+        {
+          "segundos": 789.5,
+          "desenho": "servidor",
+          "titulo": "Vinte e oito blocos",
+          "texto": "gravados em inglês, e dois não existem no manuscrito"
+        },
+        {
+          "segundos": 800.2,
+          "desenho": "bug",
+          "titulo": "O incidente do Valkey",
+          "texto": "consumidor ainda apontando para o cache aposentado"
+        },
+        {
+          "segundos": 810.5,
+          "desenho": "lupa",
+          "titulo": "A frase final",
+          "texto": "o conserto quase nunca é a coisa que quebrou, é a suposição"
+        },
+        {
+          "segundos": 816.1,
+          "desenho": "moeda",
+          "titulo": "O gateway da Fácil Pay",
+          "texto": "lambda, fila e worker idempotente"
+        }
+      ]
+    },
+    {
+      "tipo": "destaque",
+      "segundos": 827.4,
+      "rotulo": "Bloco seis",
+      "titulo": "O trabalho real desta semana",
+      "elementos": [
+        {
+          "segundos": 827.4,
+          "titulo": "Cinco histórias que essa vaga **exige**",
+          "texto": "e que o seu banco de respostas não tem"
+        },
+        {
+          "segundos": 834.9,
+          "titulo": "Eu dou o esqueleto, você escreve com os __números__"
+        }
+      ]
+    },
+    {
+      "tipo": "lista",
+      "segundos": 840.4,
+      "rotulo": "História 1",
+      "titulo": "O agente em produção",
+      "elementos": [
+        {
+          "segundos": 840.4,
+          "rotulo": "História 1",
+          "titulo": "O agente em produção, com a versão conferida no código",
+          "texto": "não é de memória, está conferida"
+        },
+        {
+          "segundos": 849.0,
+          "rotulo": "A tese que abre",
+          "titulo": "O modelo é dono da linguagem e da intenção"
+        },
+        {
+          "segundos": 853.8,
+          "rotulo": "E o código",
+          "titulo": "Dono do estado, da validação e de toda escrita"
+        }
+      ]
+    },
+    {
+      "tipo": "rotulado",
+      "desenho": "robo",
+      "segundos": 856.8,
+      "rotulo": "O mecanismo",
+      "titulo": "O que acontece a cada turno",
+      "elementos": [
+        {
+          "segundos": 856.8,
+          "titulo": "Instrução em camadas",
+          "texto": "arquivo base, persona, modo e o contexto do que já foi capturado"
+        },
+        {
+          "segundos": 867.6,
+          "titulo": "Schema fixo, quatro campos",
+          "texto": "o que falar, os dados, o próximo campo em enum, e se terminou"
+        },
+        {
+          "segundos": 877.0,
+          "titulo": "O backend trata como proposta",
+          "texto": "sanitiza o contato, trava o grupo e resolve cidade contra o catálogo"
+        },
+        {
+          "segundos": 888.2,
+          "titulo": "E descarta o que não existe",
+          "texto": "prende a hospedagem na passagem e normaliza código de país"
+        }
+      ]
+    },
+    {
+      "tipo": "placa",
+      "segundos": 894.6,
+      "rotulo": "O encerramento",
+      "titulo": "Passa por três portões, não um",
+      "elementos": [
+        {
+          "segundos": 894.6,
+          "titulo": "O backend re-pergunta, e se ele insiste o código sobrepõe"
+        },
+        {
+          "segundos": 902.6,
+          "titulo": "O aplicativo checa o rascunho e pergunta o que faltar"
+        },
+        {
+          "segundos": 908.4,
+          "titulo": "A revalidação confere cidade, datas e consentimento"
+        },
+        {
+          "segundos": 912.8,
+          "titulo": "Só quando os três concordam a conversa vira requisição"
+        }
+      ]
+    },
+    {
+      "tipo": "destaque",
+      "segundos": 917.4,
+      "rotulo": "O resultado",
+      "titulo": "Vinte turnos difusos entram",
+      "elementos": [
+        {
+          "segundos": 917.4,
+          "titulo": "Um **objeto validado** sai",
+          "texto": "e é a frase que fecha a história"
+        },
+        {
+          "segundos": 921.3,
+          "titulo": "Em produção, __dez idiomas__",
+          "texto": "e a orquestração virou patente do INPI, em 13 de outubro de 2026"
+        }
+      ]
+    },
+    {
+      "tipo": "fala",
+      "desenho": "alvo",
+      "segundos": 929.8,
+      "rotulo": "Como ensaiar",
+      "titulo": "Até caber em noventa segundos",
+      "elementos": [
+        {
+          "segundos": 929.8,
+          "titulo": "E tenha o PDF da arquitetura aberto ao lado"
+        }
+      ]
+    },
+    {
+      "tipo": "lista",
+      "segundos": 934.9,
+      "rotulo": "História 2",
+      "titulo": "Como eu avalio o agente",
+      "elementos": [
+        {
+          "segundos": 934.9,
+          "rotulo": "a peça",
+          "titulo": "O classificador de conversas",
+          "texto": "um LLM como juiz, num job do Spring Batch, sobre conversas reais"
+        },
+        {
+          "segundos": 945.4,
+          "rotulo": "taxonomia",
+          "titulo": "Dez categorias em enum, fechadas",
+          "texto": "o resultado vira contagem e tendência, em vez de prosa"
+        },
+        {
+          "segundos": 960.5,
+          "rotulo": "evidência",
+          "titulo": "O juiz devolve o motivo e os sinais",
+          "texto": "juiz sem evidência é oráculo. E ele declara a própria confiança"
+        },
+        {
+          "segundos": 970.7,
+          "rotulo": "roteamento",
+          "titulo": "Diagnóstico e ação são campos separados",
+          "texto": "bug vai para engenharia, atrito de funil vai para produto"
+        },
+        {
+          "segundos": 982.0,
+          "rotulo": "disciplina",
+          "titulo": "Janela, teto por execução, resultado junto da conversa"
+        }
+      ]
+    },
+    {
+      "tipo": "contraste",
+      "segundos": 988.6,
+      "rotulo": "Diga você mesmo antes que perguntem",
+      "titulo": "O limite dessa história",
+      "elementos": [
+        {
+          "segundos": 988.6,
+          "rotulo": "O que existe",
+          "titulo": "A metade de medição",
+          "texto": "conversa real de produção classificada, com motivo e sinais"
+        },
+        {
+          "segundos": 993.7,
+          "rotulo": "O que falta",
+          "titulo": "A metade de regressão",
+          "texto": "não há conjunto dourado congelado que rode contra um prompt novo"
+        }
+      ]
+    },
+    {
+      "tipo": "lista",
+      "segundos": 1001.4,
+      "rotulo": "A boa notícia",
+      "titulo": "O primeiro é a semente do segundo",
+      "elementos": [
+        {
+          "segundos": 1001.4,
+          "rotulo": "a semente",
+          "titulo": "As conversas classificadas são o corpus",
+          "texto": "e as categorias já são os rótulos"
+        },
+        {
+          "segundos": 1009.9,
+          "rotulo": "o remate",
+          "titulo": "Duas das dez categorias significam que o agente falhou",
+          "texto": "erro técnico e loop"
+        },
+        {
+          "segundos": 1015.1,
+          "rotulo": "por quê",
+          "titulo": "Usuário travado não abre chamado, ele some"
+        }
+      ]
+    },
+    {
+      "tipo": "lista",
+      "segundos": 1021.5,
+      "rotulo": "História 3",
+      "titulo": "Memória e continuidade entre sessões",
+      "elementos": [
+        {
+          "segundos": 1021.5,
+          "rotulo": "a regra",
+          "titulo": "A continuidade é presa à identidade, nunca ao aparelho"
+        },
+        {
+          "segundos": 1031.1,
+          "rotulo": "anônimo",
+          "titulo": "Mora numa chave de dispositivo",
+          "texto": "porque ainda não existe identidade para ancorar"
+        },
+        {
+          "segundos": 1038.2,
+          "rotulo": "identificou",
+          "titulo": "O backend move o documento para a chave da conta",
+          "texto": "e apaga o antigo, no meio da conversa, sem perder um turno"
+        },
+        {
+          "segundos": 1047.4,
+          "rotulo": "gerou roteiro",
+          "titulo": "Migra de novo, agora para dentro da viagem",
+          "texto": "e é dali que o concierge lê depois"
+        }
+      ]
+    },
+    {
+      "tipo": "lista",
+      "segundos": 1054.4,
+      "rotulo": "De propósito",
+      "titulo": "A leitura é tolerante",
+      "elementos": [
+        {
+          "segundos": 1054.4,
+          "rotulo": "quem decide",
+          "titulo": "O cliente manda o dispositivo, o servidor decide a identidade"
+        },
+        {
+          "segundos": 1063.2,
+          "rotulo": "vazio",
+          "titulo": "Chave da conta vazia cai para a do dispositivo"
+        },
+        {
+          "segundos": 1066.7,
+          "rotulo": "migrou",
+          "titulo": "Se a chave não resolve, uma busca por campo acha onde foi"
+        }
+      ]
+    },
+    {
+      "tipo": "destaque",
+      "segundos": 1072.3,
+      "rotulo": "O que volta",
+      "titulo": "Não é só o log de mensagens",
+      "elementos": [
+        {
+          "segundos": 1072.3,
+          "titulo": "Volta o **estado estruturado** e o último turno",
+          "texto": "em que pergunta parou, e qual campo esperava"
+        },
+        {
+          "segundos": 1082.6,
+          "titulo": "Não retoma a transcrição, retoma a __conversa__"
+        }
+      ]
+    },
+    {
+      "tipo": "fala",
+      "desenho": "celular",
+      "segundos": 1087.0,
+      "rotulo": "O gancho para eles",
+      "titulo": "Celular e navegador, o dia inteiro",
+      "elementos": [
+        {
+          "segundos": 1087.0,
+          "titulo": "Quem registra alimentação alterna entre os dois",
+          "texto": "então o Coach tem exatamente esse problema"
+        }
+      ]
+    },
+    {
+      "tipo": "lista",
+      "segundos": 1095.5,
+      "rotulo": "História 4",
+      "titulo": "Quando o agente errou",
+      "elementos": [
+        {
+          "segundos": 1095.5,
+          "rotulo": "a pergunta",
+          "titulo": "Separa quem usou o LLM de quem operou o LLM",
+          "texto": "pense num caso real seu"
+        },
+        {
+          "segundos": 1103.6,
+          "rotulo": "o caso",
+          "titulo": "O parser escolhia tarja de aviso e ícone por palavra",
+          "texto": "uma lista fixa de termos em português"
+        },
+        {
+          "segundos": 1109.2,
+          "rotulo": "o sintoma",
+          "titulo": "Fora do português, nenhum aviso e sempre o ícone genérico"
+        }
+      ]
+    },
+    {
+      "tipo": "placa",
+      "segundos": 1116.4,
+      "rotulo": "A lição",
+      "titulo": "É a mesma coisa de sempre",
+      "elementos": [
+        {
+          "segundos": 1116.4,
+          "titulo": "Comportamento não depende de catálogo de palavra"
+        },
+        {
+          "segundos": 1123.0,
+          "titulo": "Tem que vir da estrutura, ou de um campo tipado na borda"
+        },
+        {
+          "segundos": 1126.6,
+          "titulo": "É falha silenciosa, e não falha barulhenta"
+        }
+      ]
+    },
+    {
+      "tipo": "lista",
+      "segundos": 1133.8,
+      "rotulo": "História 5",
+      "titulo": "Custo e latência",
+      "elementos": [
+        {
+          "segundos": 1133.8,
+          "rotulo": "a pergunta",
+          "titulo": "Com 280 milhões de membros, quanto custa por chamada"
+        },
+        {
+          "segundos": 1142.4,
+          "rotulo": "o seu caso",
+          "titulo": "Três jobs diários pagam modelo, TTS e armazenamento",
+          "texto": "antes de entregar valor. E você mapeou isso"
+        },
+        {
+          "segundos": 1151.7,
+          "rotulo": "prepare",
+          "titulo": "Como reduzir custo sem derrubar qualidade",
+          "texto": "cache, modelo menor para a tarefa fácil, batelada, e cortar o que ninguém lê"
+        }
+      ]
+    },
+    {
+      "tipo": "destaque",
+      "segundos": 1162.9,
+      "rotulo": "Bloco sete",
+      "titulo": "Quase nada aqui é escrever",
+      "elementos": [
+        {
+          "segundos": 1162.9,
+          "titulo": "A regra deste bloco **mudou**",
+          "texto": "precisa ser relido, e o arquivo está indicado em cada item"
+        }
+      ]
+    },
+    {
+      "tipo": "lista",
+      "segundos": 1174.4,
+      "rotulo": "Por que você quer essa vaga",
+      "titulo": "A mais importante de todas",
+      "elementos": [
+        {
+          "segundos": 1174.4,
+          "rotulo": "O formato",
+          "titulo": "A resposta é o pitch inteiro, não uma frase",
+          "texto": "é a pergunta mais importante da conversa, então não resuma"
+        },
+        {
+          "segundos": 1181.2,
+          "rotulo": "O que você fez",
+          "titulo": "Um assistente sobre um registro que o usuário já tem",
+          "texto": "não é um chat em cima de um modelo, é assistente sobre o registro dele"
+        },
+        {
+          "segundos": 1196.7,
+          "rotulo": "A ponte",
+          "titulo": "Mesma classe de sistema que o Coach, em outro domínio",
+          "texto": "e está em produção, não é demonstração"
+        }
+      ]
+    },
+    {
+      "tipo": "lista",
+      "segundos": 1200.7,
+      "rotulo": "Porque está em produção",
+      "titulo": "Você já bateu nos problemas deles",
+      "elementos": [
+        {
+          "segundos": 1200.7,
+          "rotulo": "não é demo",
+          "titulo": "É produção, e por isso os problemas já apareceram"
+        },
+        {
+          "segundos": 1207.5,
+          "rotulo": "1",
+          "titulo": "Impedir o modelo de encerrar antes de o dado estar válido"
+        },
+        {
+          "segundos": 1212.3,
+          "rotulo": "2",
+          "titulo": "Garantir que a ferramenta não age no registro de outro"
+        },
+        {
+          "segundos": 1217.4,
+          "rotulo": "3",
+          "titulo": "O que acontece ao trocar o celular pelo navegador no meio"
+        },
+        {
+          "segundos": 1221.3,
+          "rotulo": "4",
+          "titulo": "Como descobrir a conversa que falhou sem ninguém reportar"
+        }
+      ]
+    },
+    {
+      "tipo": "contraste",
+      "segundos": 1228.6,
+      "rotulo": "Se o entrevistador for de produto",
+      "titulo": "Troque o fecho",
+      "elementos": [
+        {
+          "segundos": 1228.6,
+          "rotulo": "Antes",
+          "titulo": "Medir taxa de abandono",
+          "texto": "o número que diz que alguém saiu, e não diz por quê"
+        },
+        {
+          "segundos": 1237.2,
+          "rotulo": "Agora",
+          "titulo": "Medir causa, por conversa",
+          "texto": "com o trecho que sustenta a leitura, e já separando bug de decisão de produto"
+        }
+      ]
+    },
+    {
+      "tipo": "meme",
+      "formato": "recusa_aceita",
+      "segundos": 1243.1,
+      "rotulo": "O limite da comparação",
+      "titulo": "Nunca diga que já construiu o Coach deles",
+      "elementos": [
+        {
+          "segundos": 1243.1,
+          "reacao": "recusa",
+          "titulo": "Eu já construí o Coach de vocês",
+          "texto": "são 280 milhões de membros e dado de saúde"
+        },
+        {
+          "segundos": 1250.7,
+          "reacao": "aceita",
+          "titulo": "A comparação é de natureza, nunca de tamanho"
+        }
+      ]
+    },
+    {
+      "tipo": "placa",
+      "segundos": 1255.1,
+      "rotulo": "Me conta sobre você",
+      "titulo": "Dois cortes obrigatórios",
+      "elementos": [
+        {
+          "segundos": 1255.1,
+          "titulo": "Não diga que o OND está finalizado e dando renda passiva"
+        },
+        {
+          "segundos": 1264.2,
+          "titulo": "Nem que está aberto a empresa com estrutura e escala"
+        },
+        {
+          "segundos": 1271.6,
+          "titulo": "O resto serve: formação, indústrias, fundador e a patente"
+        }
+      ]
+    },
+    {
+      "tipo": "lista",
+      "segundos": 1278.1,
+      "rotulo": "Duas que sempre vêm",
+      "titulo": "Por que contractor, e as datas",
+      "elementos": [
+        {
+          "segundos": 1278.1,
+          "rotulo": "Contractor",
+          "titulo": "Por que contractor e não CLT",
+          "texto": "está no Storytelling, na parte de over-employment"
+        },
+        {
+          "segundos": 1283.7,
+          "rotulo": "O regime",
+          "titulo": "CNPJ, nunca dois CLT, e horário americano hoje",
+          "texto": "não é tentativa, é regime"
+        },
+        {
+          "segundos": 1292.5,
+          "rotulo": "Datas",
+          "titulo": "As datas que se sobrepõem, e a mesma página",
+          "texto": "use a resposta inteira, inclusive o fecho sobre o histórico transparente"
+        }
+      ]
+    },
+    {
+      "tipo": "lista",
+      "segundos": 1302.8,
+      "rotulo": "Onde está cada resposta",
+      "titulo": "O resto do bloco, item a item",
+      "elementos": [
+        {
+          "segundos": 1302.8,
+          "rotulo": "desacordo",
+          "titulo": "Arquivo de conflito: o tech lead e o processo de deploy"
+        },
+        {
+          "segundos": 1308.7,
+          "rotulo": "mentoria",
+          "titulo": "Arquivo de mentoria: o Alex, em 2018"
+        },
+        {
+          "segundos": 1316.2,
+          "rotulo": "cross-functional",
+          "titulo": "Os sete pontos, com QA como parceiro estratégico"
+        },
+        {
+          "segundos": 1323.3,
+          "rotulo": "fraqueza",
+          "titulo": "A resposta em alemão: perfeccionismo e delegar"
+        },
+        {
+          "segundos": 1330.7,
+          "rotulo": "negócio",
+          "titulo": "Accountfy, com Google Launchpad e Seffi Cohen"
+        },
+        {
+          "segundos": 1337.7,
+          "rotulo": "prazo",
+          "titulo": "O método, com Anatel e cancelamento de planos"
+        },
+        {
+          "segundos": 1344.5,
+          "rotulo": "legado",
+          "titulo": "A Claro, e legado paga as contas"
+        }
+      ]
+    },
+    {
+      "tipo": "lista",
+      "segundos": 1349.4,
+      "rotulo": "As duas últimas",
+      "titulo": "Como se organiza, e como se mantém atualizado",
+      "elementos": [
+        {
+          "segundos": 1349.4,
+          "rotulo": "Sozinho",
+          "titulo": "Fácil Pay: equipe pequena, autonomia real, criar do zero"
+        },
+        {
+          "segundos": 1354.8,
+          "rotulo": "Atualizado",
+          "titulo": "Anthropic, as três nuvens, AgentForce e o MBA"
+        },
+        {
+          "segundos": 1361.7,
+          "rotulo": "E o ambiente",
+          "titulo": "O seu ambiente de desenvolvimento é construído por você",
+          "texto": "é o argumento que fecha a resposta"
+        }
+      ]
+    },
+    {
+      "tipo": "destaque",
+      "segundos": 1366.3,
+      "rotulo": "Bloco oito",
+      "titulo": "A maior parte já está anotada",
+      "elementos": [
+        {
+          "segundos": 1366.3,
+          "titulo": "Principalmente nas notas da **Acorns**, de fevereiro",
+          "texto": "e nas notas de Node"
+        },
+        {
+          "segundos": 1379.9,
+          "titulo": "Três conceitos, escritos com as suas palavras",
+          "texto": "e eles são a base de quase toda pergunta de desenho"
+        }
+      ]
+    },
+    {
+      "tipo": "lista",
+      "segundos": 1389.3,
+      "rotulo": "Saga",
+      "titulo": "Da página da Acorns",
+      "elementos": [
+        {
+          "segundos": 1389.3,
+          "rotulo": "o que é",
+          "titulo": "Consistência entre serviços sem uma transação única",
+          "texto": "passos pequenos, e se um falha, ações compensatórias desfazem os anteriores"
+        },
+        {
+          "segundos": 1402.8,
+          "rotulo": "exemplo",
+          "titulo": "Compra de ação: saldo, reserva, compra, carteira"
+        },
+        {
+          "segundos": 1409.2,
+          "rotulo": "duas formas",
+          "titulo": "Orquestração com controlador, ou coreografia por evento"
+        },
+        {
+          "segundos": 1417.6,
+          "rotulo": "quando não usar",
+          "titulo": "Consistência forte pede ACID, e o simples não compensa"
+        }
+      ]
+    },
+    {
+      "tipo": "fluxo",
+      "segundos": 1427.2,
+      "rotulo": "Outbox",
+      "titulo": "Da mesma página",
+      "elementos": [
+        {
+          "segundos": 1427.2,
+          "titulo": "Salva o dado e o evento",
+          "texto": "numa tabela de saída, na mesma transação"
+        },
+        {
+          "segundos": 1440.6,
+          "titulo": "Um processo separado publica",
+          "texto": "e a publicação deixa de depender do envio"
+        },
+        {
+          "segundos": 1445.7,
+          "titulo": "Com Saga, usados juntos",
+          "texto": "Outbox garante a publicação, Saga gerencia a transação"
+        }
+      ]
+    },
+    {
+      "tipo": "lista",
+      "segundos": 1454.5,
+      "rotulo": "Idempotência",
+      "titulo": "Nessa vaga, a sua melhor carta",
+      "elementos": [
+        {
+          "segundos": 1454.5,
+          "rotulo": "definição",
+          "titulo": "Mesma requisição várias vezes, mesmo resultado final",
+          "texto": "get, put e delete tipicamente idempotentes. Post, não, a menos que projete"
+        },
+        {
+          "segundos": 1469.2,
+          "rotulo": "implementação",
+          "titulo": "Chave no header, reenviada pelo cliente no retry"
+        },
+        {
+          "segundos": 1476.5,
+          "rotulo": "o servidor",
+          "titulo": "Guarda o resultado da chave e devolve a mesma resposta",
+          "texto": "com a impressão da requisição, status, resposta e prazo de validade"
+        },
+        {
+          "segundos": 1488.1,
+          "rotulo": "o detalhe",
+          "titulo": "A chave é escopada por cliente, para dois não colidirem"
+        }
+      ]
+    },
+    {
+      "tipo": "contraste",
+      "segundos": 1494.7,
+      "rotulo": "Agora costure",
+      "titulo": "Cinco anos, e o mesmo critério",
+      "elementos": [
+        {
+          "segundos": 1494.7,
+          "rotulo": "Fácil Pay",
+          "titulo": "Idempotência em webhook de adquirente",
+          "texto": "lambda, fila e worker que não aplica duas vezes"
+        },
+        {
+          "segundos": 1501.1,
+          "rotulo": "OND",
+          "titulo": "A mesma ideia aplicada a modelo de linguagem",
+          "texto": "pendente vira confirmada por compare-and-set, então confirmar duas vezes não aplica duas"
+        }
+      ]
+    },
+    {
+      "tipo": "destaque",
+      "segundos": 1512.4,
+      "rotulo": "O critério, em uma linha",
+      "titulo": "Entrada que você não controla",
+      "elementos": [
+        {
+          "segundos": 1512.4,
+          "titulo": "Efeito que **não pode duplicar**",
+          "texto": "cinco anos separando as duas, e o mesmo critério"
+        }
+      ]
+    },
+    {
+      "tipo": "cartoes",
+      "colunas": 3,
+      "segundos": 1520.4,
+      "rotulo": "Se perguntarem de Node",
+      "titulo": "A sua analogia já é melhor que a média",
+      "elementos": [
+        {
+          "segundos": 1520.4,
+          "rotulo": "Java",
+          "titulo": "Thread por requisição",
+          "texto": "cada cliente ganha um garçom dedicado, parado ao lado da mesa"
+        },
+        {
+          "segundos": 1537.3,
+          "rotulo": "A conta",
+          "titulo": "Duzentos clientes, duzentos garçons",
+          "texto": "quase todos esperando a cozinha"
+        },
+        {
+          "segundos": 1542.4,
+          "rotulo": "Node",
+          "titulo": "Um garçom só, nunca parado",
+          "texto": "anota, entrega na cozinha, vai para a próxima mesa e serve ao sino"
+        }
+      ]
+    },
+    {
+      "tipo": "fala",
+      "desenho": "fogo",
+      "segundos": 1551.9,
+      "rotulo": "O complemento certo",
+      "titulo": "A mesa quatro trava o salão",
+      "elementos": [
+        {
+          "segundos": 1551.9,
+          "titulo": "Se esse garçom parar na matemática da mesa quatro",
+          "texto": "tarefa intensiva de CPU: todas as outras mesas travam"
+        },
+        {
+          "segundos": 1561.6,
+          "titulo": "E você tem callback, promise e async await com analogia própria",
+          "texto": "mais NestJS, arquiteturalmente idêntico ao Spring Boot. É a ponte exata"
+        }
+      ]
+    },
+    {
+      "tipo": "lista",
+      "segundos": 1574.9,
+      "rotulo": "Do lado de IA",
+      "titulo": "Aqui o material é novo",
+      "elementos": [
+        {
+          "segundos": 1574.9,
+          "rotulo": "ensaiar",
+          "titulo": "Não há manuscrito: é o que você precisa ensaiar"
+        },
+        {
+          "segundos": 1581.1,
+          "rotulo": "1",
+          "titulo": "Agente com ferramenta, ou cadeia fixa"
+        },
+        {
+          "segundos": 1584.7,
+          "rotulo": "2",
+          "titulo": "Saída estruturada: schema por turno, campo em enum"
+        },
+        {
+          "segundos": 1590.8,
+          "rotulo": "3",
+          "titulo": "Alucinação: cidade inexistente é descartada em silêncio",
+          "texto": "degradação, e não queda"
+        },
+        {
+          "segundos": 1600.2,
+          "rotulo": "4",
+          "titulo": "Mudança de prompt: o classificador, e a confissão honesta"
+        },
+        {
+          "segundos": 1611.4,
+          "rotulo": "5",
+          "titulo": "Testar o não determinístico, memória, MCP e custo"
+        }
+      ]
+    },
+    {
+      "tipo": "destaque",
+      "segundos": 1616.9,
+      "rotulo": "A que resume tudo",
+      "titulo": "Onde fica o limite",
+      "elementos": [
+        {
+          "segundos": 1616.9,
+          "titulo": "Entre o que o **modelo** decide",
+          "texto": "e o que o __código__ decide"
+        }
+      ]
+    },
+    {
+      "tipo": "lista",
+      "segundos": 1624.3,
+      "rotulo": "Backend tradicional",
+      "titulo": "O que eles vão desenhar com você",
+      "elementos": [
+        {
+          "segundos": 1624.3,
+          "rotulo": "desenho",
+          "titulo": "O serviço que serve o Coach para milhões de usuários",
+          "texto": "onde entra cache, e o que acontece quando ele cai: aqui você entrega o Valkey"
+        },
+        {
+          "segundos": 1635.0,
+          "rotulo": "dados",
+          "titulo": "Postgres, chamada externa lenta e rate limit de terceiro"
+        },
+        {
+          "segundos": 1643.7,
+          "rotulo": "instrumentação",
+          "titulo": "O que você instrumenta",
+          "texto": "Datadog é diferencial no anúncio, e você tem Datadog na Globant"
+        },
+        {
+          "segundos": 1650.4,
+          "rotulo": "legado",
+          "titulo": "A SulAmérica, com Spring Batch sobre base em SQL Server",
+          "texto": "exposta por REST, consumida por app terceiro e pelo Salesforce"
+        }
+      ]
+    },
+    {
+      "tipo": "placa",
+      "segundos": 1671.3,
+      "rotulo": "Desenvolvimento assistido",
+      "titulo": "Três perguntas, e a última é a reveladora",
+      "elementos": [
+        {
+          "segundos": 1671.3,
+          "titulo": "Como você usa o Claude Code no dia a dia"
+        },
+        {
+          "segundos": 1676.9,
+          "titulo": "Como você verifica o que o agente escreveu"
+        },
+        {
+          "segundos": 1686.6,
+          "titulo": "Nunca editar sem aprovação, nunca rodar comando destrutivo"
+        }
+      ]
+    },
+    {
+      "tipo": "lista",
+      "segundos": 1694.9,
+      "rotulo": "Bloco nove",
+      "titulo": "As perguntas para a Richelle",
+      "elementos": [
+        {
+          "segundos": 1694.9,
+          "rotulo": "1",
+          "titulo": "Quantas pessoas a X-Team vai apresentar para essa posição"
+        },
+        {
+          "segundos": 1700.2,
+          "rotulo": "2",
+          "titulo": "Prazo do cliente, e o contrato é contra o CNPJ ou a pessoa"
+        },
+        {
+          "segundos": 1707.1,
+          "rotulo": "3",
+          "titulo": "Como é o pagamento, e quem paga a taxa"
+        },
+        {
+          "segundos": 1713.9,
+          "rotulo": "4",
+          "titulo": "Terminando o contrato, como funciona a realocação",
+          "texto": "e quanto tempo, em média, alguém fica entre projetos"
+        },
+        {
+          "segundos": 1720.7,
+          "rotulo": "o aviso",
+          "titulo": "Essa última é a do Thales, e é absolutamente justa"
+        }
+      ]
+    },
+    {
+      "tipo": "lista",
+      "segundos": 1725.8,
+      "rotulo": "Na terceira etapa",
+      "titulo": "As perguntas para o cliente",
+      "elementos": [
+        {
+          "segundos": 1725.8,
+          "rotulo": "time",
+          "titulo": "Quantas pessoas já trabalham no Coach, e como se divide"
+        },
+        {
+          "segundos": 1731.7,
+          "rotulo": "maturidade",
+          "titulo": "O que é protótipo, o que é produção, e como medem qualidade"
+        },
+        {
+          "segundos": 1737.9,
+          "rotulo": "risco",
+          "titulo": "Recomendação de nutrição errada: quem é o dono do risco"
+        },
+        {
+          "segundos": 1743.2,
+          "rotulo": "stack",
+          "titulo": "A stack de verdade, já que o anúncio cita Ruby e Scala"
+        },
+        {
+          "segundos": 1749.1,
+          "rotulo": "gargalo",
+          "titulo": "O maior hoje: custo, latência ou qualidade"
+        }
+      ]
+    },
+    {
+      "tipo": "placa",
+      "segundos": 1756.5,
+      "rotulo": "Bloco dez",
+      "titulo": "Armadilhas suas, específicas",
+      "elementos": [
+        {
+          "segundos": 1756.5,
+          "titulo": "Go você não tem. Uma frase, e siga. Não construa ponte"
+        },
+        {
+          "segundos": 1761.7,
+          "titulo": "Datas sobrepostas: só reler na terça, não decidir"
+        },
+        {
+          "segundos": 1773.5,
+          "titulo": "A taxa está declarada. Não negocie contra você mesmo"
+        },
+        {
+          "segundos": 1781.6,
+          "titulo": "Não cite Dexian nem Polanov na primeira conversa"
+        }
+      ]
+    },
+    {
+      "tipo": "fala",
+      "desenho": "escudo",
+      "segundos": 1788.6,
+      "rotulo": "O seu produto próprio",
+      "titulo": "Fale do OND como engenharia",
+      "elementos": [
+        {
+          "segundos": 1788.6,
+          "titulo": "Não como empresa",
+          "texto": "empreendedor com empresa em paralelo às vezes assusta contratante"
+        },
+        {
+          "segundos": 1799.0,
+          "titulo": "A patente e o sistema em produção são o que interessa"
+        }
+      ]
+    },
+    {
+      "tipo": "lista",
+      "segundos": 1803.5,
+      "rotulo": "Bloco onze",
+      "titulo": "O que catalogar, no mesmo dia",
+      "elementos": [
+        {
+          "segundos": 1803.5,
+          "rotulo": "enquanto fresco",
+          "titulo": "Anote logo depois da call, não no dia seguinte"
+        },
+        {
+          "segundos": 1809.6,
+          "rotulo": "1",
+          "titulo": "A pergunta que te pegou, e quem apareceu, com o cargo"
+        },
+        {
+          "segundos": 1815.8,
+          "rotulo": "2",
+          "titulo": "Qual exemplo funcionou, e a reação se perguntaram a taxa"
+        },
+        {
+          "segundos": 1821.0,
+          "rotulo": "3",
+          "titulo": "O que disseram do cliente que não estava no anúncio"
+        },
+        {
+          "segundos": 1827.1,
+          "rotulo": "onde",
+          "titulo": "Vai para o tracker, entrada 210"
+        }
+      ]
+    },
+    {
+      "tipo": "placa",
+      "segundos": 1830.9,
+      "rotulo": "Ainda em aberto",
+      "titulo": "Três coisas para confirmar",
+      "elementos": [
+        {
+          "segundos": 1830.9,
+          "titulo": "O número de avaliações do seu LLM como juiz"
+        },
+        {
+          "segundos": 1840.1,
+          "titulo": "Se houve incidente de dados na MyFitnessPal"
+        },
+        {
+          "segundos": 1845.3,
+          "titulo": "Citar coisa não confirmada é risco desnecessário"
+        },
+        {
+          "segundos": 1852.6,
+          "titulo": "E qual narrativa de datas do currículo passa a valer"
+        }
+      ]
+    },
+    {
+      "tipo": "contraste",
+      "segundos": 1857.9,
+      "rotulo": "Fechamento",
+      "titulo": "O resumo é esse",
+      "elementos": [
+        {
+          "segundos": 1857.9,
+          "rotulo": "O encaixe",
+          "titulo": "A vaga mais aderente do funil de 2026",
+          "texto": "eles precisam de quem já operou agente em produção, e isso é pouca gente"
+        },
+        {
+          "segundos": 1874.1,
+          "rotulo": "O risco",
+          "titulo": "Não é técnico, é de processo",
+          "texto": "a X-Team tem gente parada, e a primeira etapa é de encaixe, não de código"
+        }
+      ]
+    },
+    {
+      "tipo": "fala",
+      "desenho": "calendario",
+      "segundos": 1881.9,
+      "rotulo": "O objetivo de quarta",
+      "titulo": "Um só, e nada além disso",
+      "elementos": [
+        {
+          "segundos": 1881.9,
+          "titulo": "Sair da call com data marcada da segunda etapa",
+          "texto": "e com o formato dela escrito. Nada mais"
+        }
+      ]
+    }
+  ]
+}

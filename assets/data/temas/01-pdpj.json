@@ -281,8 +281,8 @@
     }
   ],
   "video": {
-    "url": "https://firebasestorage.googleapis.com/v0/b/agama-tec.appspot.com/o/estudos%2Ftrf3%2Faulas%2Faula01-pdpj.mp4?alt=media&token=e0aeb5a9-045b-4fcd-9139-12891c393638",
-    "poster": "https://firebasestorage.googleapis.com/v0/b/agama-tec.appspot.com/o/estudos%2Ftrf3%2Faulas%2Faula01-pdpj.jpg?alt=media&token=e0aeb5a9-045b-4fcd-9139-12891c393638",
+    "url": "https://firebasestorage.googleapis.com/v0/b/agama-tec.appspot.com/o/estudos%2Ftrf3%2Faulas%2Faula01-pdpj.mp4?alt=media&token=ddcfcc8f-a13e-4958-be9b-b8a2184ea775",
+    "poster": "https://firebasestorage.googleapis.com/v0/b/agama-tec.appspot.com/o/estudos%2Ftrf3%2Faulas%2Faula01-pdpj.jpg?alt=media&token=ddcfcc8f-a13e-4958-be9b-b8a2184ea775",
     "duracao": "19 min",
     "capitulos": [
       {
@@ -294,8 +294,8 @@
         "t": 16
       },
       {
-        "titulo": "Quatro instâncias",
-        "t": 50
+        "titulo": "Quatro instâncias para a mesma briga",
+        "t": 49
       },
       {
         "titulo": "Com quem se briga na Justiça Federal",
@@ -322,7 +322,7 @@
         "t": 228
       },
       {
-        "titulo": "De cada um com o seu para a loja única",
+        "titulo": "Vinte anos assim, e ninguém se incomodou",
         "t": 290
       },
       {
@@ -330,12 +330,16 @@
         "t": 333
       },
       {
-        "titulo": "Prioritário",
+        "titulo": "O PJe é prioritário",
         "t": 357
       },
       {
         "titulo": "Os quatro objetivos",
         "t": 392
+      },
+      {
+        "titulo": "O Estado descobriu o código aberto",
+        "t": 427
       },
       {
         "titulo": "Duas palavras para guardar",
@@ -344,6 +348,10 @@
       {
         "titulo": "Dezenove conceitos viraram norma jurídica",
         "t": 470
+      },
+      {
+        "titulo": "Princípio de engenharia como obrigação legal",
+        "t": 513
       },
       {
         "titulo": "Preferencial, não obrigatória",
@@ -366,12 +374,24 @@
         "t": 737
       },
       {
+        "titulo": "Quem regulamentou a governança",
+        "t": 762
+      },
+      {
         "titulo": "Rede de Governança, cinco integrantes",
         "t": 783
       },
       {
+        "titulo": "O que custa publicar um módulo",
+        "t": 811
+      },
+      {
         "titulo": "Quem senta na mesa",
         "t": 859
+      },
+      {
+        "titulo": "A mesa que escolhe a tecnologia",
+        "t": 887
       },
       {
         "titulo": "Quem conserta e quem pede",
@@ -382,8 +402,12 @@
         "t": 994
       },
       {
-        "titulo": "O que levar da caminhada",
+        "titulo": "As quatro trocas que derrubam a questão",
         "t": 1044
+      },
+      {
+        "titulo": "Releia o 4º e o 5º",
+        "t": 1100
       }
     ]
   }

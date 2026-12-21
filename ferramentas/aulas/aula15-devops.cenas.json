@@ -1,0 +1,1098 @@
+{
+  "nome": "aula15-devops",
+  "cabecalho": "Aula 15, DevOps, DevSecOps e testes",
+  "roteiro": "/Users/renanrodrigues/Documents/Carreira/Estudo-TRF3/aulas/Aula15_roteiro.txt",
+  "audio": "/Users/renanrodrigues/Documents/Carreira/Estudo-TRF3/aulas/Aula15_DevOps_DevSecOps_e_Testes.mp3",
+  "saida": "/Users/renanrodrigues/Documents/Carreira/Estudo-TRF3/aulas/Aula15_DevOps.mp4",
+  "cenas": [
+    {
+      "tipo": "capa",
+      "titulo": "DevOps, DevSecOps e testes de software",
+      "nota": "Conhecimentos específicos, peso 2. Vinte e três minutos."
+    },
+    {
+      "tipo": "fala",
+      "desenho": "pessoa_feliz",
+      "marca": "É a sua aula mais confortável e vou ser rápido.",
+      "rotulo": "O combinado",
+      "titulo": "Sua aula mais confortável",
+      "elementos": [
+        {
+          "titulo": "Só nomenclatura, números e pegadinha",
+          "marca": "Só nomenclatura, números e pegadinha."
+        },
+        {
+          "titulo": "Onde você já sabe, eu não explico",
+          "marca": "Onde você já sabe, eu não explico."
+        }
+      ]
+    },
+    {
+      "tipo": "lista",
+      "marca": "O termo nasceu em dois mil e nove, com o belga Patrick Debois",
+      "rotulo": "DevOps como cultura",
+      "titulo": "Patrick Debois e 2009, decore os dois",
+      "elementos": [
+        {
+          "rotulo": "2009",
+          "titulo": "Patrick Debois organizou o primeiro DevOpsDays",
+          "texto": "é o nome que a banca cobra junto com o ano",
+          "marca": "que organizou o primeiro evento chamado DevOpsDays"
+        },
+        {
+          "rotulo": "Palestra",
+          "titulo": "No mesmo ano, a palestra que virou marco",
+          "texto": "John Allspaw e Paul Hammond, do Flickr",
+          "marca": "de John Allspaw e Paul Hammond, do Flickr"
+        },
+        {
+          "rotulo": "Título",
+          "titulo": "Dez ou mais implantações por dia",
+          "texto": "guarde Patrick Debois e dois mil e nove",
+          "marca": "chamada Dez ou mais implantações por dia"
+        }
+      ]
+    },
+    {
+      "tipo": "vinheta",
+      "marca": "O problema que DevOps resolve é organizacional",
+      "rotulo": "O muro de confusão",
+      "titulo": "Duas áreas medidas por metas opostas",
+      "legenda": "Desenvolvimento joga o pacote por cima do muro, operação se recusa a implantar, e cada lado culpa o outro",
+      "elementos": [
+        {
+          "desenho": "foguete",
+          "titulo": "Desenvolvimento entrega mudança",
+          "marca": "Desenvolvimento é medido por entregar mudança."
+        },
+        {
+          "desenho": "escudo",
+          "titulo": "Operação mantém estabilidade",
+          "texto": "e mudança é a principal causa de instabilidade",
+          "marca": "Operação é medida por manter estabilidade."
+        },
+        {
+          "desenho": "ponte",
+          "titulo": "DevOps alinha as duas ao fluxo",
+          "texto": "é a proposta de eliminar o muro",
+          "marca": "DevOps é a proposta de eliminar o muro"
+        }
+      ]
+    },
+    {
+      "tipo": "lista",
+      "marca": "CALMS, que são os cinco pilares",
+      "rotulo": "CALMS",
+      "titulo": "Cinco pilares, e a ordem importa",
+      "elementos": [
+        {
+          "titulo": "Cultura, e vem primeiro",
+          "marca": "Cultura, Automação, Lean, Medição e Compartilhamento.",
+          "rotulo": "C"
+        },
+        {
+          "titulo": "Automação, e vem segundo",
+          "marca": "Em inglês, Culture, Automation, Lean, Measurement, Sharing.",
+          "rotulo": "A"
+        },
+        {
+          "titulo": "Lean",
+          "marca": "Decore as cinco letras e repare que cultura vem primeiro",
+          "rotulo": "L"
+        },
+        {
+          "titulo": "Medição e Compartilhamento",
+          "marca": "pelo mesmo motivo que o princípio sete do ITIL manda otimizar antes de automatizar",
+          "rotulo": "M e S"
+        }
+      ]
+    },
+    {
+      "tipo": "fluxo",
+      "marca": "E os Três Caminhos, de Gene Kim",
+      "rotulo": "Três Caminhos",
+      "titulo": "Fluxo, feedback, aprendizado",
+      "elementos": [
+        {
+          "titulo": "Fluxo",
+          "texto": "da esquerda para a direita, até o cliente",
+          "marca": "Primeiro caminho: fluxo, da esquerda para a direita"
+        },
+        {
+          "titulo": "Feedback",
+          "texto": "da direita para a esquerda, rápido e constante",
+          "marca": "Segundo caminho: feedback, da direita para a esquerda"
+        },
+        {
+          "titulo": "Aprendizado",
+          "texto": "cultura de aprendizado e experimentação contínuos",
+          "marca": "Terceiro caminho: cultura de aprendizado"
+        }
+      ]
+    },
+    {
+      "tipo": "lista",
+      "marca": "E as quatro métricas chave, que vêm da pesquisa DORA",
+      "rotulo": "Métricas DORA",
+      "titulo": "As quatro que mais caem desta aula",
+      "elementos": [
+        {
+          "rotulo": "1",
+          "titulo": "Frequência de implantação: quantas vezes você coloca em produção",
+          "marca": "Frequência de implantação: quantas vezes você coloca em produção."
+        },
+        {
+          "rotulo": "2",
+          "titulo": "Tempo de atravessamento: do commit até estar em produção",
+          "marca": "Tempo de atravessamento de mudanças: quanto tempo leva de um commit"
+        },
+        {
+          "rotulo": "3",
+          "titulo": "Taxa de falha: percentual de implantações que exige correção",
+          "marca": "Taxa de falha de mudanças: qual percentual das implantações"
+        },
+        {
+          "rotulo": "4",
+          "titulo": "Tempo médio para restaurar: quanto leva para voltar do ar",
+          "marca": "Tempo médio para restaurar o serviço: quanto tempo leva para voltar"
+        }
+      ]
+    },
+    {
+      "tipo": "meme",
+      "formato": "cerebro",
+      "marca": "Decore as quatro e decore o achado contraintuitivo da pesquisa",
+      "rotulo": "O achado da DORA",
+      "titulo": "Velocidade e estabilidade não são opostas",
+      "elementos": [
+        {
+          "titulo": "Quem implanta mais falha menos e volta mais rápido",
+          "texto": "as duas coisas vêm juntas, não em troca uma da outra",
+          "marca": "As organizações que implantam com mais frequência também têm menor taxa de falha"
+        },
+        {
+          "titulo": "Entregar devagar é mais seguro",
+          "texto": "é o que a intuição diz, e a pesquisa mostrou que está errado",
+          "marca": "A intuição de que entregar devagar é mais seguro está empiricamente errada"
+        },
+        {
+          "titulo": "Lote pequeno é fácil de testar, revisar e reverter",
+          "texto": "entregar uma vez por trimestre é colocar três meses de mudança de uma vez",
+          "marca": "lote pequeno é mais fácil de testar, de revisar e de reverter"
+        }
+      ]
+    },
+    {
+      "tipo": "placa",
+      "marca": "Guarde isso porque é a melhor munição que você vai ter",
+      "rotulo": "A munição",
+      "titulo": "Lento não é prudente, lento é instável",
+      "elementos": [
+        {
+          "titulo": "Dizem que o setor público precisa ser lento por prudência",
+          "texto": "ele é lento, e por isso é instável",
+          "marca": "contra o argumento de que o setor público precisa ser lento por prudência"
+        },
+        {
+          "titulo": "As duas coisas são a mesma coisa",
+          "marca": "As duas coisas são a mesma coisa."
+        }
+      ]
+    },
+    {
+      "tipo": "destaque",
+      "marca": "Segundo, DevSecOps. É a extensão do mesmo raciocínio para segurança.",
+      "rotulo": "DevSecOps",
+      "titulo": "Deslocar para a esquerda",
+      "elementos": [
+        {
+          "titulo": "Verificação de segurança no __início__ do fluxo",
+          "texto": "em vez de um portão no fim, na véspera da implantação",
+          "marca": "trazer a verificação de segurança para o início do fluxo"
+        },
+        {
+          "titulo": "O argumento é de custo, e vem de Barry Boehm",
+          "texto": "o custo de corrigir cresce ordens de magnitude conforme a fase avança",
+          "marca": "que vem do estudo clássico de Barry Boehm"
+        }
+      ]
+    },
+    {
+      "tipo": "cartoes",
+      "colunas": 2,
+      "marca": "E os tipos de análise automatizada, que são siglas",
+      "rotulo": "Análise automatizada",
+      "titulo": "Quatro siglas, e a banca cobra o que cada uma faz",
+      "elementos": [
+        {
+          "titulo": "SAST: analisa o código sem executar",
+          "texto": "teste estático, encontra cedo e gera muito falso positivo",
+          "marca": "SAST, Static Application Security Testing"
+        },
+        {
+          "titulo": "DAST: ataca a aplicação em execução, de fora",
+          "texto": "teste dinâmico, encontra o que é real e encontra tarde",
+          "marca": "DAST, Dynamic Application Security Testing"
+        },
+        {
+          "titulo": "IAST: combina os dois, instrumentando a aplicação",
+          "texto": "roda por dentro, com a aplicação de pé",
+          "marca": "IAST, Interactive Application Security Testing"
+        },
+        {
+          "titulo": "SCA: verifica a dependência de terceiros",
+          "texto": "vulnerabilidade conhecida e problema de licença, e é a mais importante na prática",
+          "marca": "SCA, Software Composition Analysis"
+        }
+      ]
+    },
+    {
+      "tipo": "rotulado",
+      "desenho": "lupa",
+      "marca": "Mais três práticas de DevSecOps que vale nomear",
+      "rotulo": "Varreduras e ameaças",
+      "titulo": "Três varreduras e o STRIDE",
+      "elementos": [
+        {
+          "titulo": "Três varreduras",
+          "texto": "segredo no repositório, imagem de contêiner e código de infra",
+          "marca": "varredura de segredo no repositório, varredura de imagem de contêiner"
+        },
+        {
+          "titulo": "Modelagem de ameaças",
+          "texto": "análise de como o sistema pode ser atacado, feita no projeto",
+          "marca": "E a modelagem de ameaças, em inglês threat modeling"
+        },
+        {
+          "titulo": "STRIDE, da Microsoft",
+          "texto": "seis categorias de ameaça, e é o método mais citado",
+          "marca": "O método mais citado é o STRIDE, da Microsoft, com seis categorias"
+        }
+      ]
+    },
+    {
+      "tipo": "destaque",
+      "marca": "Terceiro, infraestrutura como código.",
+      "rotulo": "Infraestrutura como código",
+      "titulo": "A definição, do jeito que a banca escreve",
+      "elementos": [
+        {
+          "titulo": "Provisionar por arquivo de definição versionado",
+          "texto": "em vez de configuração manual no console ou no servidor",
+          "marca": "A definição: gerenciar e provisionar infraestrutura por meio de arquivos"
+        },
+        {
+          "titulo": "E daqui saem três conceitos que caem",
+          "texto": "declarativo contra imperativo, idempotência e desvio",
+          "marca": "Três conceitos que caem."
+        }
+      ]
+    },
+    {
+      "tipo": "contraste",
+      "marca": "Declarativo contra imperativo.",
+      "rotulo": "Infraestrutura como código",
+      "titulo": "Estado desejado ou passos a executar",
+      "elementos": [
+        {
+          "rotulo": "Declarativo",
+          "titulo": "Descreve o estado desejado, e a ferramenta se vira",
+          "texto": "Terraform e CloudFormation",
+          "marca": "Declarativo descreve o estado desejado"
+        },
+        {
+          "rotulo": "Imperativo",
+          "titulo": "Descreve os passos a executar",
+          "texto": "script de shell, e o Ansible fica no meio: declarativo no formato, imperativo na ordem",
+          "marca": "Imperativo descreve os passos a executar."
+        }
+      ]
+    },
+    {
+      "tipo": "placa",
+      "marca": "Idempotência, que é a propriedade essencial",
+      "rotulo": "Idempotência e desvio",
+      "titulo": "Aplicar de novo tem que dar no mesmo",
+      "elementos": [
+        {
+          "titulo": "Sem ela você não sabe o que acontece ao rodar de novo",
+          "marca": "porque você nunca sabe o que acontece ao rodar de novo"
+        },
+        {
+          "titulo": "Desvio é o que se acumula porque alguém mexeu na mão",
+          "texto": "é o inimigo número um da prática",
+          "marca": "E desvio de configuração, em inglês configuration drift"
+        },
+        {
+          "titulo": "A resposta é infraestrutura imutável: destrói e cria outro",
+          "texto": "em vez de alterar um servidor existente",
+          "marca": "e a resposta para ele é a infraestrutura imutável"
+        }
+      ]
+    },
+    {
+      "tipo": "destaque",
+      "marca": "Git foi criado por Linus Torvalds em dois mil e cinco",
+      "rotulo": "Git",
+      "titulo": "Linus Torvalds, 2005, e distribuído",
+      "elementos": [
+        {
+          "titulo": "Cada clone contém o histórico __completo__",
+          "texto": "não existe dependência de um servidor central para operar",
+          "marca": "cada clone contém o histórico completo"
+        },
+        {
+          "titulo": "Em oposição aos centralizados, como Subversion e CVS",
+          "texto": "distribuído é a palavra que a banca cobra",
+          "marca": "Em oposição aos centralizados, como Subversion e CVS."
+        }
+      ]
+    },
+    {
+      "tipo": "fala",
+      "desenho": "pessoa_cansada",
+      "marca": "Git Flow, de Vincent Driessen.",
+      "rotulo": "Git Flow",
+      "titulo": "O autor do Git Flow desaconselhou o Git Flow",
+      "elementos": [
+        {
+          "titulo": "Main e develop de longa duração, mais feature, release e hotfix",
+          "marca": "E ramos de apoio: feature, release e hotfix."
+        },
+        {
+          "titulo": "Para aplicação web em entrega contínua, é excesso de cerimônia",
+          "marca": "O próprio autor publicou depois uma nota"
+        }
+      ]
+    },
+    {
+      "tipo": "lista",
+      "marca": "GitHub Flow. Simples: um ramo principal sempre implantável",
+      "rotulo": "As outras três",
+      "titulo": "Do mais simples ao de maior desempenho",
+      "elementos": [
+        {
+          "titulo": "GitHub Flow: principal implantável e ramo curto",
+          "texto": "vira pull request e volta para o principal, com implantação imediata",
+          "marca": "e ramos curtos de funcionalidade que viram pull request",
+          "rotulo": "GitHub"
+        },
+        {
+          "titulo": "GitLab Flow: acrescenta ramos de ambiente",
+          "texto": "do tipo produção e homologação, sobre o modelo do GitHub Flow",
+          "marca": "GitLab Flow. Intermediário: acrescenta ramos de ambiente",
+          "rotulo": "GitLab"
+        },
+        {
+          "titulo": "Baseado em tronco: todos integram todo dia",
+          "texto": "é o que a DORA associa ao desempenho mais alto",
+          "marca": "Desenvolvimento baseado em tronco, em inglês trunk-based development.",
+          "rotulo": "Tronco"
+        }
+      ]
+    },
+    {
+      "tipo": "placa",
+      "marca": "E a pegadinha clássica: mesclagem contra rebase.",
+      "rotulo": "Mesclagem e rebase",
+      "titulo": "Nunca faça rebase de histórico publicado",
+      "elementos": [
+        {
+          "titulo": "Mesclagem cria commit de junção e preserva o histórico",
+          "texto": "com a topologia das ramificações",
+          "marca": "cria um commit de junção e preserva o histórico real"
+        },
+        {
+          "titulo": "Rebase reescreve os commits sobre uma nova base",
+          "texto": "histórico linear, e descarta a topologia original",
+          "marca": "O rebase reescreve os commits sobre uma nova base"
+        },
+        {
+          "titulo": "Compartilhado não se reescreve, outros já têm os commits",
+          "texto": "essa é a regra de ouro, e decore ela",
+          "marca": "porque você reescreve commits que outros já têm"
+        }
+      ]
+    },
+    {
+      "tipo": "camadas",
+      "marca": "Integração contínua, em inglês Continuous Integration",
+      "rotulo": "CI e CD",
+      "titulo": "Três práticas que a sigla embaralha",
+      "elementos": [
+        {
+          "titulo": "Integração contínua",
+          "texto": "integra no principal pelo menos todo dia, com construção e testes automatizados",
+          "marca": "no mínimo diária, com construção e bateria de testes automatizados"
+        },
+        {
+          "titulo": "Entrega contínua",
+          "texto": "o artefato está sempre implantável, e implantar é decisão de negócio",
+          "marca": "Entrega contínua, em inglês Continuous Delivery"
+        },
+        {
+          "titulo": "Implantação contínua",
+          "texto": "o que passa no pipeline vai para produção sem intervenção humana",
+          "marca": "Implantação contínua, em inglês Continuous Deployment"
+        }
+      ]
+    },
+    {
+      "tipo": "placa",
+      "marca": "A fronteira, e decore exatamente assim",
+      "rotulo": "A fronteira",
+      "titulo": "Entrega tem portão manual, implantação não tem",
+      "elementos": [
+        {
+          "titulo": "As duas se abreviam CD",
+          "texto": "e é por isso que a sigla CI barra CD é ambígua",
+          "marca": "As duas se abreviam CD"
+        },
+        {
+          "titulo": "A banca explora essa ambiguidade com frequência",
+          "marca": "A banca explora essa ambiguidade com frequência."
+        }
+      ]
+    },
+    {
+      "tipo": "cartoes",
+      "colunas": 2,
+      "marca": "E as estratégias de implantação, que caem como lista.",
+      "rotulo": "Implantação",
+      "titulo": "Quatro formas de colocar no ar",
+      "elementos": [
+        {
+          "titulo": "Azul-verde: dois ambientes, troca o tráfego de uma vez",
+          "texto": "implanta no inativo, redireciona, e o retorno é instantâneo",
+          "marca": "Azul-verde, em inglês blue-green"
+        },
+        {
+          "titulo": "Canário: libera para uma fração, mede, e amplia",
+          "texto": "gradualmente, conforme o número vai dizendo",
+          "marca": "Canário, em inglês canary"
+        },
+        {
+          "titulo": "Progressiva: substitui as instâncias aos poucos",
+          "texto": "em inglês rolling",
+          "marca": "Progressiva, em inglês rolling: substitui as instâncias aos poucos."
+        },
+        {
+          "titulo": "Interruptor: vai desligado e liga por configuração",
+          "texto": "desacopla a implantação da liberação",
+          "marca": "E interruptor de funcionalidade, em inglês feature flag"
+        }
+      ]
+    },
+    {
+      "tipo": "fala",
+      "desenho": "botao",
+      "marca": "Guarde o interruptor de funcionalidade com atenção",
+      "rotulo": "O destrave político",
+      "titulo": "Implantar deixa de significar liberar",
+      "elementos": [
+        {
+          "titulo": "Dá para entregar continuamente sem que nada mude para o usuário",
+          "marca": "você pode entregar continuamente sem que nada mude para o usuário"
+        },
+        {
+          "titulo": "Até que alguém com autoridade decida ligar",
+          "texto": "é a técnica que reconcilia entrega contínua com aprovação hierárquica",
+          "marca": "até que alguém com autoridade decida ligar"
+        }
+      ]
+    },
+    {
+      "tipo": "lista",
+      "marca": "Imagem é o modelo imutável, somente leitura, construído em camadas.",
+      "rotulo": "Docker",
+      "titulo": "Imagem é o molde, contêiner é a instância",
+      "elementos": [
+        {
+          "titulo": "Contêiner é a instância, com camada de escrita por cima",
+          "texto": "a imagem é somente leitura, construída em camadas",
+          "marca": "Contêiner é a instância em execução de uma imagem",
+          "rotulo": "Instância"
+        },
+        {
+          "titulo": "Dockerfile define a construção, registro guarda a imagem",
+          "texto": "o Dockerfile é declarativo",
+          "marca": "Dockerfile é o arquivo declarativo que define como a imagem é construída.",
+          "rotulo": "Dockerfile"
+        },
+        {
+          "titulo": "Volume persiste dado, rede conecta contêineres",
+          "texto": "o sistema de arquivos do contêiner é efêmero",
+          "marca": "Volume é o armazenamento persistente",
+          "rotulo": "Volume"
+        }
+      ]
+    },
+    {
+      "tipo": "contraste",
+      "marca": "E a diferença entre contêiner e máquina virtual",
+      "rotulo": "Contêiner e máquina virtual",
+      "titulo": "O que cada um virtualiza",
+      "elementos": [
+        {
+          "rotulo": "Máquina virtual",
+          "titulo": "Virtualiza o hardware, com sistema convidado próprio",
+          "texto": "rodando sobre um hipervisor",
+          "marca": "A máquina virtual virtualiza o hardware"
+        },
+        {
+          "rotulo": "Contêiner",
+          "titulo": "Virtualiza o sistema operacional e compartilha o núcleo",
+          "texto": "isolado pelos namespaces e cgroups do próprio núcleo, no Linux",
+          "marca": "O contêiner virtualiza o sistema operacional"
+        }
+      ]
+    },
+    {
+      "tipo": "placa",
+      "marca": "A consequência prática, que é o que a banca quer",
+      "rotulo": "A troca",
+      "titulo": "Leveza contra isolamento",
+      "elementos": [
+        {
+          "titulo": "Contêiner é mais leve, inicia em segundos, isola menos",
+          "marca": "contêiner é mais leve, inicia em segundos e tem menor isolamento"
+        },
+        {
+          "titulo": "Máquina virtual é mais pesada, sobe em minutos, isola mais",
+          "marca": "Máquina virtual é mais pesada, inicia em minutos"
+        }
+      ]
+    },
+    {
+      "tipo": "lista",
+      "marca": "Kubernetes. Orquestrador de contêineres, originado no Google",
+      "rotulo": "Kubernetes",
+      "titulo": "Os objetos, cada um numa frase",
+      "elementos": [
+        {
+          "rotulo": "Pod",
+          "titulo": "A menor unidade implantável, com um ou mais contêineres",
+          "texto": "compartilhando rede e armazenamento. A menor unidade é o pod, não o contêiner",
+          "marca": "Pod: a menor unidade implantável"
+        },
+        {
+          "rotulo": "Deploy",
+          "titulo": "Declara o estado desejado dos pods e cuida de atualização e reversão",
+          "texto": "através de um ReplicaSet, que garante o número de réplicas em execução",
+          "marca": "Deployment: declara o estado desejado de um conjunto de pods"
+        },
+        {
+          "rotulo": "Service",
+          "titulo": "Endereço estável e balanceamento para pods que são efêmeros",
+          "texto": "e o Ingress gerencia o acesso externo por HTTP, por caminho e por nome de host",
+          "marca": "Service: fornece um endereço estável e balanceamento"
+        },
+        {
+          "rotulo": "Config",
+          "titulo": "ConfigMap e Secret injetam configuração em vez de embutir na imagem",
+          "texto": "e Namespace é a divisão lógica do cluster",
+          "marca": "ConfigMap e Secret: configuração e dado sensível"
+        },
+        {
+          "rotulo": "Mais 4",
+          "titulo": "StatefulSet, DaemonSet, Job e CronJob",
+          "texto": "estado com identidade estável, um pod por nó, execução finita e agendada",
+          "marca": "E mais quatro objetos que vale nomear: StatefulSet"
+        }
+      ]
+    },
+    {
+      "tipo": "organograma",
+      "marca": "A arquitetura: o plano de controle, com servidor de API",
+      "rotulo": "Arquitetura",
+      "titulo": "Plano de controle e nós de trabalho",
+      "elementos": [
+        {
+          "titulo": "Plano de controle",
+          "texto": "servidor de API, agendador e gerenciadores de controlador",
+          "marca": "A arquitetura: o plano de controle"
+        },
+        {
+          "titulo": "Nós de trabalho",
+          "texto": "com kubelet e kube-proxy",
+          "marca": "E os nós de trabalho, com kubelet e kube-proxy."
+        },
+        {
+          "titulo": "etcd",
+          "texto": "o estado do cluster vive aqui, e é a pergunta mais específica",
+          "marca": "Decore que o estado do cluster vive no etcd"
+        }
+      ]
+    },
+    {
+      "tipo": "fluxo",
+      "marca": "Comece pelo trio que a banca adora, porque quase todo candidato troca.",
+      "rotulo": "Testes de software",
+      "titulo": "Erro, defeito, falha, nessa ordem",
+      "elementos": [
+        {
+          "titulo": "Erro",
+          "texto": "a ação humana que produz resultado incorreto",
+          "marca": "Erro é a ação humana que produz um resultado incorreto."
+        },
+        {
+          "titulo": "Defeito",
+          "texto": "a imperfeição no artefato. É o bug no código",
+          "marca": "Defeito é a imperfeição no artefato"
+        },
+        {
+          "titulo": "Falha",
+          "texto": "a manifestação do defeito na execução",
+          "marca": "Falha é a manifestação do defeito durante a execução."
+        }
+      ]
+    },
+    {
+      "tipo": "placa",
+      "marca": "A cadeia: a pessoa comete um erro",
+      "rotulo": "A pegadinha do trio",
+      "titulo": "Defeito pode existir sem nunca causar falha",
+      "elementos": [
+        {
+          "titulo": "Erro vira defeito, defeito executado vira falha",
+          "texto": "decore nessa ordem, porque a banca inverte",
+          "marca": "que introduz um defeito, que quando executado causa uma falha"
+        },
+        {
+          "titulo": "E defeito pode existir sem nunca causar falha",
+          "texto": "basta que o caminho que o contém nunca seja executado",
+          "marca": "se o caminho que o contém nunca for executado"
+        }
+      ]
+    },
+    {
+      "tipo": "piramide",
+      "marca": "Níveis de teste, quatro, decore na ordem crescente de escopo.",
+      "rotulo": "Níveis de teste",
+      "titulo": "Unitário na base, aceitação no topo",
+      "elementos": [
+        {
+          "titulo": "Unitário",
+          "texto": "testa a menor unidade isoladamente",
+          "marca": "Unitário, que testa a menor unidade isoladamente."
+        },
+        {
+          "titulo": "Integração",
+          "texto": "testa a interação entre unidades ou componentes",
+          "marca": "Integração, que testa a interação entre unidades"
+        },
+        {
+          "titulo": "Sistema",
+          "texto": "testa o sistema inteiro contra os requisitos",
+          "marca": "Sistema, que testa o sistema inteiro contra os requisitos."
+        },
+        {
+          "titulo": "Aceitação",
+          "texto": "alfa no ambiente do dev, beta com o usuário no dele",
+          "marca": "E aceitação, que verifica se o sistema atende à necessidade"
+        }
+      ]
+    },
+    {
+      "tipo": "contraste",
+      "marca": "A pirâmide de testes, atribuída a Mike Cohn.",
+      "rotulo": "Pirâmide e cone",
+      "titulo": "A pirâmide de Cohn e o cone de sorvete",
+      "elementos": [
+        {
+          "rotulo": "Pirâmide",
+          "titulo": "Base larga de unitários, topo estreito de ponta a ponta",
+          "texto": "unitário é rápido, barato e preciso no diagnóstico",
+          "marca": "Base larga de testes unitários"
+        },
+        {
+          "rotulo": "Cone",
+          "titulo": "Invertida: muito teste manual, pouquíssimo unitário",
+          "texto": "é o antipadrão, e ponta a ponta é lento, caro e instável",
+          "marca": "E o antipadrão correspondente é o cone de sorvete"
+        }
+      ]
+    },
+    {
+      "tipo": "lista",
+      "marca": "Caixa branca, também chamada estrutural",
+      "rotulo": "Caixa branca",
+      "titulo": "Os critérios de cobertura, em ordem de rigor",
+      "elementos": [
+        {
+          "rotulo": "Comando",
+          "titulo": "Toda linha executada ao menos uma vez",
+          "marca": "Cobertura de instrução ou de comando: toda linha executada"
+        },
+        {
+          "rotulo": "Decisão",
+          "titulo": "Todo verdadeiro e todo falso de cada decisão exercitado",
+          "marca": "Cobertura de decisão ou de ramo: todo resultado verdadeiro e falso"
+        },
+        {
+          "rotulo": "Condição",
+          "titulo": "Todo resultado de cada condição atômica dentro da decisão",
+          "texto": "e depois condição e decisão combinadas",
+          "marca": "Cobertura de condição: todo resultado de cada condição atômica"
+        },
+        {
+          "rotulo": "Caminho",
+          "titulo": "Todos os caminhos possíveis, normalmente impraticável",
+          "marca": "E cobertura de caminho: todos os caminhos possíveis"
+        }
+      ]
+    },
+    {
+      "tipo": "placa",
+      "marca": "Decore que cobertura de decisão é mais forte que cobertura de comando",
+      "rotulo": "Por que decisão é mais forte",
+      "titulo": "Por que decisão é mais forte que comando",
+      "elementos": [
+        {
+          "titulo": "Um condicional sem cláusula senão executa todas as linhas",
+          "texto": "sem que o caso falso tenha sido testado nenhuma vez",
+          "marca": "um comando condicional sem cláusula senão pode ter todas as linhas executadas"
+        },
+        {
+          "titulo": "Cem por cento de linha não garante cem por cento de ramo",
+          "texto": "é essa frase que a banca copia na alternativa",
+          "marca": "Cobertura de cem por cento de linha não garante cobertura"
+        }
+      ]
+    },
+    {
+      "tipo": "destaque",
+      "marca": "E a complexidade ciclomática, de Thomas McCabe",
+      "rotulo": "Complexidade ciclomática",
+      "titulo": "McCabe, 1976, e para que ela serve",
+      "elementos": [
+        {
+          "titulo": "A fórmula prática é número de decisões mais um",
+          "texto": "a formal é arestas menos nós mais duas vezes os componentes conexos",
+          "marca": "a fórmula que cai é arestas menos nós"
+        },
+        {
+          "titulo": "Indica o __mínimo__ de casos para cobrir decisão",
+          "texto": "é essa interpretação que a banca cobra, não a conta",
+          "marca": "a complexidade ciclomática indica o número mínimo de casos de teste"
+        }
+      ]
+    },
+    {
+      "tipo": "lista",
+      "marca": "Caixa preta, também chamada funcional",
+      "rotulo": "Caixa preta",
+      "titulo": "Cinco técnicas baseadas na especificação",
+      "elementos": [
+        {
+          "rotulo": "Classes",
+          "titulo": "Particionamento de equivalência: um representante por classe",
+          "texto": "divide a entrada em classes de mesmo comportamento esperado",
+          "marca": "Particionamento de equivalência: divide o domínio de entrada"
+        },
+        {
+          "rotulo": "Limite",
+          "titulo": "Valor limite: testa as fronteiras, onde os defeitos se concentram",
+          "texto": "zero, um, cem e cento e um, porque maior contra maior ou igual é erro comum",
+          "marca": "Análise de valor limite: testa os valores nas fronteiras"
+        },
+        {
+          "rotulo": "Tabela",
+          "titulo": "Tabela de decisão: enumera combinações de condições e ações",
+          "marca": "Tabela de decisão: enumera as combinações de condições"
+        },
+        {
+          "rotulo": "Estado",
+          "titulo": "Transição de estado: transições válidas e inválidas",
+          "marca": "Transição de estado: testa as transições válidas e inválidas"
+        },
+        {
+          "rotulo": "Pares",
+          "titulo": "Causa e efeito, e teste por pares, que corta muito caso",
+          "texto": "e a caixa cinza é funcional com algum conhecimento da estrutura interna",
+          "marca": "Grafo de causa e efeito, e teste por pares"
+        }
+      ]
+    },
+    {
+      "tipo": "placa",
+      "marca": "Teste estático contra dinâmico.",
+      "rotulo": "Estático e revisão",
+      "titulo": "Revisão de código é teste estático",
+      "elementos": [
+        {
+          "titulo": "Estático não executa: revisão, inspeção e análise",
+          "texto": "dinâmico executa, e essa é a fronteira",
+          "marca": "Estático não executa o código: inclui revisão, inspeção"
+        },
+        {
+          "titulo": "Informal, acompanhamento, técnica e inspeção",
+          "texto": "o acompanhamento é do autor, e a inspeção de Fagan é a mais formal",
+          "marca": "revisão informal; acompanhamento, em inglês walkthrough"
+        }
+      ]
+    },
+    {
+      "tipo": "lista",
+      "marca": "Tipos de teste por objetivo, decore os que caem",
+      "rotulo": "Tipos por objetivo",
+      "titulo": "Os que caem, pelo nome",
+      "elementos": [
+        {
+          "titulo": "Regressão",
+          "marca": "regressão, que verifica se o que funcionava continua funcionando",
+          "rotulo": "Regress"
+        },
+        {
+          "titulo": "Fumaça e sanidade",
+          "marca": "fumaça, em inglês smoke",
+          "rotulo": "Fumaça"
+        },
+        {
+          "titulo": "Carga e estresse",
+          "marca": "carga, que mede o comportamento sob volume esperado",
+          "rotulo": "Carga"
+        },
+        {
+          "titulo": "Desempenho e segurança",
+          "marca": "desempenho; segurança; usabilidade",
+          "rotulo": "Perf"
+        },
+        {
+          "titulo": "Exploratório, não roteirizado",
+          "marca": "e exploratório, que é não roteirizado",
+          "rotulo": "Explor"
+        }
+      ]
+    },
+    {
+      "tipo": "placa",
+      "marca": "Guarde a diferença entre carga e estresse, porque é perguntada",
+      "rotulo": "Carga e estresse",
+      "titulo": "Dentro do esperado ou além dele",
+      "elementos": [
+        {
+          "titulo": "Carga testa dentro do esperado",
+          "marca": "carga testa dentro do esperado"
+        },
+        {
+          "titulo": "Estresse vai além, para achar o ponto de ruptura",
+          "marca": "estresse testa além do esperado para encontrar o ponto de ruptura"
+        }
+      ]
+    },
+    {
+      "tipo": "fluxo",
+      "marca": "TDD, Test Driven Development, desenvolvimento guiado por testes",
+      "rotulo": "TDD",
+      "titulo": "Vermelho, verde, refatorar",
+      "elementos": [
+        {
+          "titulo": "Vermelho",
+          "texto": "escreva um teste que falha",
+          "marca": "Escreva um teste que falha."
+        },
+        {
+          "titulo": "Verde",
+          "texto": "escreva o código mínimo para fazê-lo passar",
+          "marca": "Escreva o código mínimo para fazê-lo passar."
+        },
+        {
+          "titulo": "Refatorar",
+          "texto": "refatore mantendo o teste passando",
+          "marca": "Refatore mantendo o teste passando."
+        }
+      ]
+    },
+    {
+      "tipo": "fala",
+      "desenho": "bussola",
+      "marca": "E decore a propriedade que define TDD e que a banca testa",
+      "rotulo": "O que define TDD",
+      "titulo": "TDD é técnica de projeto, não de verificação",
+      "elementos": [
+        {
+          "titulo": "O teste é escrito antes do código de produção, e é só isso que define TDD",
+          "marca": "o teste é escrito antes do código de produção"
+        },
+        {
+          "titulo": "Se a questão disser que o teste vem depois da implementação, está errada",
+          "marca": "Se a questão disser que no TDD os testes são escritos depois da implementação"
+        },
+        {
+          "titulo": "Escrever o teste primeiro força uma interface utilizável e desacoplada",
+          "texto": "porque código difícil de testar é código acoplado",
+          "marca": "porque código difícil de testar é código acoplado"
+        }
+      ]
+    },
+    {
+      "tipo": "lista",
+      "marca": "BDD, Behavior Driven Development",
+      "rotulo": "BDD e ATDD",
+      "titulo": "Dado, quando, então",
+      "elementos": [
+        {
+          "rotulo": "BDD",
+          "titulo": "De Dan North, em linguagem próxima do negócio",
+          "texto": "descreve o comportamento esperado, não a implementação",
+          "marca": "Descreve o comportamento esperado em linguagem próxima do negócio"
+        },
+        {
+          "rotulo": "Tríade",
+          "titulo": "Dado, quando, então, em inglês given, when, then",
+          "texto": "decore a tríade do jeito que está",
+          "marca": "com a estrutura dado, quando, então"
+        },
+        {
+          "rotulo": "ATDD",
+          "titulo": "Define o critério de aceite com o cliente antes do código",
+          "marca": "E ATDD, desenvolvimento guiado por testes de aceitação"
+        }
+      ]
+    },
+    {
+      "tipo": "lista",
+      "marca": "Por último, os dublês de teste, em inglês test doubles",
+      "rotulo": "Dublês de teste",
+      "titulo": "Cinco, e quase ninguém sabe os cinco",
+      "elementos": [
+        {
+          "rotulo": "Dummy",
+          "titulo": "Manequim: só preenche parâmetro, nunca é usado de fato",
+          "marca": "Dummy, ou manequim: objeto passado apenas para preencher parâmetro"
+        },
+        {
+          "rotulo": "Stub",
+          "titulo": "Esboço: fornece respostas prontas às chamadas do teste",
+          "marca": "Stub, ou esboço: fornece respostas prontas"
+        },
+        {
+          "rotulo": "Spy",
+          "titulo": "Espião: é um esboço que também registra como foi chamado",
+          "marca": "Spy, ou espião: é um esboço que também registra"
+        },
+        {
+          "rotulo": "Mock",
+          "titulo": "Simulado: tem expectativas, e falha o teste se não forem cumpridas",
+          "marca": "Mock, ou objeto simulado: é pré-programado com expectativas"
+        },
+        {
+          "rotulo": "Fake",
+          "titulo": "Falso: funciona, mas simplificado, como um banco em memória",
+          "marca": "Fake, ou falso: tem implementação funcional"
+        }
+      ]
+    },
+    {
+      "tipo": "placa",
+      "marca": "A distinção que mais cai é entre esboço e simulado",
+      "rotulo": "Esboço e simulado",
+      "titulo": "Esboço verifica estado, simulado verifica comportamento",
+      "elementos": [
+        {
+          "titulo": "Esboço dá o dado de entrada, e você confere o estado",
+          "marca": "esboço serve para fornecer dado de entrada"
+        },
+        {
+          "titulo": "Simulado verifica as chamadas que ocorreram",
+          "marca": "simulado serve para verificar a interação"
+        }
+      ]
+    },
+    {
+      "tipo": "lista",
+      "marca": "DevOps: Patrick Debois, dois mil e nove.",
+      "rotulo": "Fechamento",
+      "titulo": "O que levar desta caminhada",
+      "elementos": [
+        {
+          "rotulo": "DORA",
+          "titulo": "Frequência, atravessamento, taxa de falha e tempo para restaurar",
+          "texto": "e velocidade e estabilidade andam juntas",
+          "marca": "Quatro métricas DORA: frequência de implantação"
+        },
+        {
+          "rotulo": "Sec",
+          "titulo": "SAST não executa, DAST ataca, IAST instrumenta, SCA vê dependência",
+          "texto": "e STRIDE tem seis categorias de ameaça",
+          "marca": "DevSecOps: deslocar para a esquerda."
+        },
+        {
+          "rotulo": "IaC",
+          "titulo": "Declarativo descreve estado, imperativo descreve passos",
+          "texto": "idempotência é essencial, e desvio se combate com infraestrutura imutável",
+          "marca": "Infraestrutura como código: declarativo descreve estado"
+        },
+        {
+          "rotulo": "Git",
+          "titulo": "Torvalds, 2005, distribuído, e nunca rebase de histórico publicado",
+          "texto": "Git Flow é pesado, baseado em tronco é o de maior desempenho",
+          "marca": "Git é de Linus Torvalds, dois mil e cinco, e é distribuído."
+        },
+        {
+          "rotulo": "CD",
+          "titulo": "Entrega contínua tem portão manual, implantação contínua não tem",
+          "texto": "azul-verde troca o tráfego, canário libera por fração",
+          "marca": "Integração contínua integra no principal com teste automatizado."
+        },
+        {
+          "rotulo": "Pod",
+          "titulo": "Imagem é o molde, e a menor unidade do Kubernetes é o pod",
+          "texto": "o estado do cluster vive no etcd, e o contêiner troca isolamento por leveza",
+          "marca": "Imagem é o molde, contêiner é a instância."
+        }
+      ]
+    },
+    {
+      "tipo": "lista",
+      "marca": "Erro é humano, defeito é no artefato, falha é na execução.",
+      "rotulo": "Fechamento",
+      "titulo": "E o que levar dos testes",
+      "elementos": [
+        {
+          "rotulo": "Cobre",
+          "titulo": "Comando, decisão, condição, caminho, e decisão é a mais forte",
+          "texto": "e a pirâmide tem base de unitários, com o cone de sorvete como antipadrão",
+          "marca": "Caixa branca cobre comando, decisão, condição e caminho"
+        },
+        {
+          "rotulo": "McCabe",
+          "titulo": "Indica o número mínimo de casos para cobertura de decisão",
+          "marca": "Complexidade ciclomática é de McCabe"
+        },
+        {
+          "rotulo": "Preta",
+          "titulo": "Equivalência, valor limite, tabela, estado e teste por pares",
+          "texto": "revisão é teste estático, e a inspeção de Fagan é a mais formal",
+          "marca": "Caixa preta tem particionamento de equivalência, valor limite"
+        },
+        {
+          "rotulo": "TDD",
+          "titulo": "Vermelho, verde, refatorar, com teste antes do código",
+          "texto": "e BDD é dado, quando, então",
+          "marca": "TDD é vermelho, verde, refatorar, com teste antes do código."
+        },
+        {
+          "rotulo": "Dublê",
+          "titulo": "Manequim, esboço, espião, simulado e falso",
+          "texto": "esboço verifica estado, simulado verifica comportamento",
+          "marca": "Dublês são manequim, esboço, espião, simulado e falso"
+        }
+      ]
+    },
+    {
+      "tipo": "fala",
+      "desenho": "foguete",
+      "marca": "Na próxima, o último tema das específicas",
+      "rotulo": "Próxima aula",
+      "titulo": "Transformação digital, IA e segurança da informação",
+      "elementos": [
+        {
+          "titulo": "É o último tema das específicas, e depois dela entramos nas gerais",
+          "marca": "Depois dela, entramos nas gerais."
+        }
+      ]
+    }
+  ]
+}

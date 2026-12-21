@@ -1,0 +1,1521 @@
+{
+  "nome": "aula22-direitos",
+  "cabecalho": "Aula 22, direitos humanos e acessibilidade",
+  "roteiro": "/Users/renanrodrigues/Documents/Carreira/Estudo-TRF3/aulas/Aula22_roteiro.txt",
+  "audio": "/Users/renanrodrigues/Documents/Carreira/Estudo-TRF3/aulas/Aula22_Direitos_Humanos_e_Acessibilidade.mp3",
+  "saida": "/Users/renanrodrigues/Documents/Carreira/Estudo-TRF3/aulas/Aula22_Direitos.mp4",
+  "cenas": [
+    {
+      "tipo": "capa",
+      "titulo": "Direitos humanos e acessibilidade",
+      "nota": "Conhecimentos gerais, peso 1. A última da série."
+    },
+    {
+      "tipo": "cartoes",
+      "marca": "Olhe o tamanho deste bloco no edital.",
+      "rotulo": "O bloco no edital",
+      "titulo": "Tudo isto, para três ou quatro questões",
+      "elementos": [
+        {
+          "titulo": "Teoria geral",
+          "marca": "Teoria geral dos direitos fundamentais.",
+          "texto": "o que é direito fundamental, e como ele se classifica"
+        },
+        {
+          "titulo": "Declaração Universal",
+          "marca": "Declaração Universal dos Direitos Humanos. Agenda",
+          "texto": "trinta artigos, de 1948, e não é tratado"
+        },
+        {
+          "titulo": "Agenda 2030",
+          "marca": "Agenda dois mil e trinta. Decreto",
+          "texto": "dezessete objetivos, e o ODS 16 é o da justiça"
+        },
+        {
+          "titulo": "Resolução CNJ 401",
+          "marca": "Resolução CNJ quatrocentos e um. Lei",
+          "texto": "acessibilidade dentro do Judiciário"
+        },
+        {
+          "titulo": "Lei 13.146",
+          "marca": "Lei treze mil cento e quarenta e seis. Lei",
+          "texto": "o Estatuto da Pessoa com Deficiência"
+        },
+        {
+          "titulo": "Constituição Federal",
+          "marca": "Constituição Federal. Lei dez mil e noventa e oito",
+          "texto": "artigo 5º, artigo 37 e o rito do parágrafo terceiro"
+        },
+        {
+          "titulo": "Lei 7.853 e Decreto 5.296",
+          "marca": "Lei sete mil oitocentos e cinquenta e três. Decreto",
+          "texto": "a ação civil pública, o crime, e o decreto técnico"
+        },
+        {
+          "titulo": "Decreto 3.298",
+          "marca": "Decreto três mil duzentos e noventa e oito.",
+          "texto": "a classificação antiga, do modelo médico"
+        }
+      ],
+      "colunas": 4
+    },
+    {
+      "tipo": "contraste",
+      "marca": "Doze leis e decretos, mais a Constituição",
+      "rotulo": "A conta",
+      "titulo": "Volume enorme, peso minúsculo",
+      "elementos": [
+        {
+          "rotulo": "O que você lê",
+          "titulo": "Doze normas, a Constituição, uma declaração e uma agenda",
+          "texto": "é o maior volume de texto por questão de todo o edital",
+          "marca": "mais uma declaração internacional, mais uma agenda da ONU"
+        },
+        {
+          "rotulo": "O que você ganha",
+          "titulo": "Três ou quatro questões, de peso um",
+          "texto": "esse é o pior custo por ponto de todo o seu edital",
+          "marca": "Provavelmente três ou quatro, de peso um."
+        }
+      ]
+    },
+    {
+      "tipo": "meme",
+      "formato": "tudo_bem",
+      "marca": "É a armadilha clássica de concurso",
+      "rotulo": "A armadilha",
+      "titulo": "O bloco que parece produtivo",
+      "elementos": [
+        {
+          "titulo": "Volume de texto enorme e peso minúsculo",
+          "marca": "um bloco com volume de texto enorme e peso minúsculo"
+        },
+        {
+          "titulo": "Consome dezenas de horas e devolve um ponto",
+          "marca": "que consome dezenas de horas e devolve um ponto"
+        },
+        {
+          "titulo": "E ainda é psicologicamente atraente",
+          "marca": "ele é psicologicamente atraente"
+        },
+        {
+          "remate": true,
+          "titulo": "É onde você se sente produtivo lendo lei nova",
+          "marca": "porque é o único bloco em que você se sente produtivo lendo lei nova"
+        }
+      ]
+    },
+    {
+      "tipo": "fala",
+      "desenho": "ampulheta",
+      "marca": "Então a recomendação é explícita e eu assumo a responsabilidade por ela",
+      "rotulo": "A recomendação",
+      "titulo": "Não tente dominar este bloco",
+      "elementos": [
+        {
+          "titulo": "Ouça uma ou duas vezes, fixe o núcleo, aceite perder uma questão",
+          "texto": "a responsabilidade por essa recomendação é de quem está falando",
+          "marca": "Ouça esta aula uma ou duas vezes, fixe o núcleo que eu vou marcar"
+        },
+        {
+          "titulo": "O tempo poupado vale mais em lógica, ética e governança",
+          "texto": "é lá que a hora de estudo devolve ponto",
+          "marca": "O tempo que você economizar vale muito mais investido em raciocínio lógico"
+        }
+      ]
+    },
+    {
+      "tipo": "cartoes",
+      "marca": "E o núcleo é pequeno",
+      "rotulo": "O núcleo",
+      "titulo": "O que vale fixar, e só isso",
+      "elementos": [
+        {
+          "titulo": "Humanos e fundamentais",
+          "marca": "a distinção entre direitos humanos e direitos fundamentais",
+          "texto": "internacional contra constitucional"
+        },
+        {
+          "titulo": "Gerações de direitos",
+          "marca": "as gerações de direitos",
+          "texto": "liberdade, igualdade e fraternidade"
+        },
+        {
+          "titulo": "Quatro fatos da Declaração",
+          "marca": "quatro fatos sobre a Declaração Universal",
+          "texto": "data, artigos, natureza e contexto"
+        },
+        {
+          "titulo": "Status da Convenção",
+          "marca": "o status constitucional da Convenção sobre os Direitos das Pessoas",
+          "texto": "status de emenda, pelo rito do artigo 5º"
+        },
+        {
+          "titulo": "Modelo social",
+          "marca": "o modelo social de deficiência, as definições",
+          "texto": "impedimento mais barreira, não só a pessoa"
+        },
+        {
+          "titulo": "Definições e barreiras",
+          "marca": "as definições e as barreiras da Lei treze mil cento e quarenta e seis",
+          "texto": "o artigo 2º, o artigo 3º e as seis barreiras"
+        },
+        {
+          "titulo": "Atendimento prioritário",
+          "marca": "a lista do atendimento prioritário",
+          "texto": "quem tem direito, e como ele é prestado"
+        },
+        {
+          "titulo": "Resolução CNJ 401",
+          "marca": "e a resolução do CNJ sobre acessibilidade no Judiciário",
+          "texto": "comissão, plano e acessibilidade digital"
+        }
+      ],
+      "colunas": 4
+    },
+    {
+      "tipo": "contraste",
+      "marca": "Primeiro bloco: teoria geral dos direitos fundamentais.",
+      "rotulo": "A questão mais frequente do bloco",
+      "titulo": "Humanos e fundamentais não são sinônimos",
+      "elementos": [
+        {
+          "rotulo": "Direitos humanos",
+          "titulo": "Plano internacional",
+          "texto": "declarações e tratados, com pretensão de validade universal, independentemente de positivação",
+          "marca": "Direitos humanos são os direitos reconhecidos no plano internacional"
+        },
+        {
+          "rotulo": "Direitos fundamentais",
+          "titulo": "Plano constitucional interno",
+          "texto": "os mesmos direitos positivados na Constituição de um Estado determinado",
+          "marca": "Direitos fundamentais são os direitos humanos positivados na Constituição"
+        }
+      ]
+    },
+    {
+      "tipo": "destaque",
+      "marca": "A frase que resolve: direitos humanos são do plano internacional",
+      "rotulo": "A frase que resolve",
+      "titulo": "Dois níveis de positivação",
+      "elementos": [
+        {
+          "titulo": "Internacional e __constitucional__",
+          "texto": "é o mesmo conteúdo moral, em dois níveis",
+          "marca": "É o mesmo conteúdo moral em dois níveis de positivação."
+        },
+        {
+          "titulo": "Abre praticamente **toda prova** do tema",
+          "texto": "costuma ser a primeira questão",
+          "marca": "porque ela abre praticamente toda prova sobre o tema"
+        }
+      ]
+    },
+    {
+      "tipo": "placa",
+      "marca": "As gerações, ou dimensões, de direitos.",
+      "rotulo": "Gerações ou dimensões",
+      "titulo": "A doutrina moderna prefere dimensões",
+      "elementos": [
+        {
+          "titulo": "A classificação é atribuída a Karel Vasak",
+          "marca": "Classificação atribuída a Karel Vasak"
+        },
+        {
+          "titulo": "A doutrina moderna prefere dimensões",
+          "marca": "a doutrina moderna prefere a palavra dimensões"
+        },
+        {
+          "titulo": "Geração sugere substituição, e direitos se acumulam",
+          "marca": "porque gerações sugere substituição"
+        }
+      ]
+    },
+    {
+      "tipo": "lista",
+      "marca": "Primeira dimensão: direitos civis e políticos.",
+      "rotulo": "As três dimensões",
+      "titulo": "Liberdade, igualdade, fraternidade",
+      "elementos": [
+        {
+          "rotulo": "1ª",
+          "titulo": "Civis e políticos, o valor liberdade",
+          "texto": "direitos de defesa contra o Estado, que exigem dele uma abstenção",
+          "marca": "Correspondem ao valor liberdade."
+        },
+        {
+          "rotulo": "1ª",
+          "titulo": "Vida, liberdade, propriedade, devido processo, voto",
+          "texto": "contexto: as revoluções liberais do século dezoito",
+          "marca": "Vida, liberdade, propriedade, igualdade formal, devido processo, voto."
+        },
+        {
+          "rotulo": "2ª",
+          "titulo": "Sociais, econômicos e culturais, o valor igualdade",
+          "texto": "igualdade material, e exigem do Estado uma prestação positiva",
+          "marca": "Segunda dimensão: direitos sociais, econômicos e culturais."
+        },
+        {
+          "rotulo": "2ª",
+          "titulo": "Saúde, educação, trabalho, previdência, moradia",
+          "texto": "contexto: a questão social do século dezenove, México de 1917 e Weimar de 1919",
+          "marca": "Saúde, educação, trabalho, previdência, moradia."
+        },
+        {
+          "rotulo": "3ª",
+          "titulo": "Solidariedade, de titularidade difusa",
+          "texto": "meio ambiente, paz, autodeterminação dos povos, patrimônio comum da humanidade",
+          "marca": "Terceira dimensão: direitos de solidariedade ou fraternidade."
+        }
+      ]
+    },
+    {
+      "tipo": "destaque",
+      "marca": "Decore a correspondência das três com o lema da Revolução Francesa",
+      "rotulo": "O jeito de nunca trocar",
+      "titulo": "O lema da Revolução Francesa",
+      "elementos": [
+        {
+          "titulo": "__Liberdade__, **igualdade**, __fraternidade__",
+          "texto": "primeira, segunda e terceira, nessa ordem",
+          "marca": "liberdade é a primeira, igualdade é a segunda, fraternidade é a terceira."
+        }
+      ]
+    },
+    {
+      "tipo": "placa",
+      "marca": "E guarde que existem propostas de quarta e quinta dimensões",
+      "rotulo": "Quarta e quinta",
+      "titulo": "Sem consenso doutrinário",
+      "elementos": [
+        {
+          "titulo": "Quarta: democracia, informação e pluralismo",
+          "marca": "a quarta costuma ser associada à democracia"
+        },
+        {
+          "titulo": "Ou biotecnologia e engenharia genética",
+          "marca": "ou aos direitos ligados à biotecnologia"
+        },
+        {
+          "titulo": "Quinta: o direito à paz",
+          "marca": "a quinta, ao direito à paz."
+        },
+        {
+          "titulo": "Se a questão disser que há consenso, desconfie",
+          "marca": "Se a questão afirmar que há consenso sobre a quarta, desconfie."
+        }
+      ]
+    },
+    {
+      "tipo": "lista",
+      "marca": "As características dos direitos fundamentais, que é uma lista decorável",
+      "rotulo": "Características",
+      "titulo": "As cinco diretas da lista de sete",
+      "elementos": [
+        {
+          "rotulo": "histórica",
+          "titulo": "Não nasceram prontos, e continuam mudando",
+          "marca": "Historicidade: eles não nasceram prontos"
+        },
+        {
+          "rotulo": "universal",
+          "titulo": "Destinam-se a todos, independentemente de condição",
+          "marca": "Universalidade: destinam-se a todos"
+        },
+        {
+          "rotulo": "inalienável",
+          "titulo": "Não podem ser transferidos nem vendidos",
+          "marca": "Inalienabilidade: não podem ser transferidos"
+        },
+        {
+          "rotulo": "imprescritível",
+          "titulo": "Não se perdem pelo tempo nem pelo desuso",
+          "marca": "Imprescritibilidade: não se perdem pelo tempo"
+        },
+        {
+          "rotulo": "irrenunciável",
+          "titulo": "Não se renuncia, embora se admita o não exercício",
+          "marca": "Irrenunciabilidade: não se pode renunciar a eles"
+        }
+      ]
+    },
+    {
+      "tipo": "destaque",
+      "marca": "Relatividade ou limitabilidade: e essa é a mais importante",
+      "rotulo": "A mais cobrada",
+      "titulo": "Relatividade",
+      "elementos": [
+        {
+          "titulo": "Nenhum direito é **absoluto**",
+          "texto": "eles colidem, e a colisão se resolve por ponderação no caso",
+          "marca": "Nenhum direito fundamental é absoluto."
+        },
+        {
+          "titulo": "Questão que diz __absoluto__ está errada",
+          "texto": "expressão colide com honra, informação colide com privacidade",
+          "marca": "Se a questão afirmar que algum direito fundamental é absoluto"
+        }
+      ]
+    },
+    {
+      "tipo": "lista",
+      "marca": "E a doutrina costuma apontar uma única exceção prática",
+      "rotulo": "Duas regras finais",
+      "titulo": "A exceção da tortura e a aplicação imediata",
+      "elementos": [
+        {
+          "rotulo": "Única exceção",
+          "titulo": "Proibição absoluta da tortura e do tratamento degradante",
+          "texto": "é a ressalva que a doutrina faz à relatividade",
+          "marca": "a proibição absoluta da tortura e do tratamento degradante"
+        },
+        {
+          "rotulo": "Art. 5º, § 1º",
+          "titulo": "Aplicabilidade imediata, no parágrafo primeiro do artigo quinto",
+          "texto": "é o parágrafo que a banca cobra pelo número",
+          "marca": "Aplicabilidade imediata: o parágrafo primeiro do artigo quinto"
+        },
+        {
+          "rotulo": "Decore",
+          "titulo": "Normas definidoras de direitos e garantias têm aplicação imediata",
+          "texto": "está escrito assim na Constituição",
+          "marca": "da Constituição diz que as normas definidoras dos direitos e garantias"
+        }
+      ]
+    },
+    {
+      "tipo": "cartoes",
+      "colunas": 3,
+      "marca": "E dois conceitos finais de teoria.",
+      "rotulo": "Três nomes para decorar",
+      "titulo": "Vertical, horizontal e vedação ao retrocesso",
+      "elementos": [
+        {
+          "rotulo": "Eficácia vertical",
+          "titulo": "Indivíduo contra o Estado",
+          "texto": "é a função original dos direitos fundamentais",
+          "marca": "Eficácia vertical é a aplicação dos direitos fundamentais na relação"
+        },
+        {
+          "rotulo": "Eficácia horizontal",
+          "titulo": "Entre particulares",
+          "texto": "entre indivíduos, e entre empresa e indivíduo. É recente e consolidada",
+          "marca": "Eficácia horizontal é a aplicação na relação entre particulares"
+        },
+        {
+          "rotulo": "Vedação ao retrocesso",
+          "titulo": "O que já foi alcançado não cai",
+          "texto": "o nível de proteção social não pode ser suprimido arbitrariamente",
+          "marca": "E a vedação ao retrocesso, segundo a qual o nível de proteção social"
+        }
+      ]
+    },
+    {
+      "tipo": "lista",
+      "marca": "Segundo bloco: a Declaração Universal dos Direitos Humanos.",
+      "rotulo": "Declaração Universal",
+      "titulo": "Quatro fatos, e só isso",
+      "elementos": [
+        {
+          "rotulo": "1948",
+          "titulo": "10 de dezembro, Assembleia Geral da ONU, em Paris",
+          "texto": "pela Resolução duzentos e dezessete A, terceira",
+          "marca": "foi adotada em dez de dezembro de mil novecentos e quarenta e oito"
+        },
+        {
+          "rotulo": "10/12",
+          "titulo": "É o Dia Internacional dos Direitos Humanos por causa dela",
+          "marca": "porque dez de dezembro é o Dia Internacional dos Direitos Humanos"
+        },
+        {
+          "rotulo": "30",
+          "titulo": "Trinta artigos",
+          "marca": "Fato dois: tem trinta artigos."
+        },
+        {
+          "rotulo": "!",
+          "titulo": "Não é tratado. É resolução da Assembleia Geral",
+          "marca": "Fato três, e esse é a pegadinha: a Declaração não é um tratado."
+        }
+      ]
+    },
+    {
+      "tipo": "placa",
+      "marca": "e portanto não tem, formalmente, força jurídica vinculante",
+      "rotulo": "A questão mais provável",
+      "titulo": "Não vincula formalmente, mas vale",
+      "elementos": [
+        {
+          "titulo": "Não é tratado e não vincula formalmente",
+          "marca": "Decore isso, porque é a questão mais provável."
+        },
+        {
+          "titulo": "Mas o conteúdo é reconhecido como costume internacional",
+          "marca": "o seu conteúdo é largamente reconhecido como direito internacional costumeiro"
+        },
+        {
+          "titulo": "Resposta técnica: não vincula, e tem eficácia de costume",
+          "marca": "Então a resposta técnica é: não é tratado e não vincula formalmente"
+        }
+      ]
+    },
+    {
+      "tipo": "lista",
+      "marca": "Fato quatro: o contexto.",
+      "rotulo": "Fato quatro",
+      "titulo": "Resposta à Segunda Guerra e ao Holocausto",
+      "elementos": [
+        {
+          "rotulo": "Contexto",
+          "titulo": "Resposta direta à Segunda Guerra e ao Holocausto",
+          "texto": "é dessa resposta que a Declaração nasce",
+          "marca": "Ela é a resposta direta à Segunda Guerra Mundial e ao Holocausto"
+        },
+        {
+          "rotulo": "Artigo 1º",
+          "titulo": "Todos nascem livres e iguais em dignidade e direitos",
+          "texto": "é a formulação central da Declaração inteira",
+          "marca": "todos os seres humanos nascem livres e iguais em dignidade e direitos"
+        },
+        {
+          "rotulo": "Dignidade",
+          "titulo": "Na Constituição, artigo 1º, inciso III",
+          "texto": "a dignidade da pessoa humana é fundamento da República",
+          "marca": "é a dignidade da pessoa humana que, na Constituição brasileira"
+        }
+      ]
+    },
+    {
+      "tipo": "vinheta",
+      "marca": "E guarde que a Declaração, junto com o Pacto Internacional",
+      "rotulo": "Carta Internacional",
+      "titulo": "A declaração e os dois pactos",
+      "legenda": "Declaração não vincula, pacto vincula",
+      "elementos": [
+        {
+          "desenho": "documento",
+          "titulo": "Declaração, 1948",
+          "texto": "resolução da Assembleia, sem força vinculante formal",
+          "marca": "junto com o Pacto Internacional dos Direitos Civis e Políticos"
+        },
+        {
+          "desenho": "assinatura",
+          "titulo": "Dois pactos, 1966",
+          "texto": "civis e políticos, e econômicos, sociais e culturais",
+          "marca": "ambos de mil novecentos e sessenta e seis"
+        },
+        {
+          "desenho": "livro",
+          "titulo": "Carta Internacional",
+          "texto": "os três juntos formam a Carta Internacional dos Direitos Humanos",
+          "marca": "Esses dois pactos sim são tratados e vinculam."
+        }
+      ]
+    },
+    {
+      "tipo": "lista",
+      "marca": "A Agenda dois mil e trinta já foi coberta na aula passada",
+      "rotulo": "Agenda 2030",
+      "titulo": "Isso já foi na aula passada",
+      "elementos": [
+        {
+          "rotulo": "Números",
+          "titulo": "Dezessete objetivos e cento e sessenta e nove metas",
+          "texto": "é o tamanho da Agenda 2030",
+          "marca": "dezessete objetivos, cento e sessenta e nove metas"
+        },
+        {
+          "rotulo": "2015",
+          "titulo": "Adotada em dois mil e quinze, e não é vinculante",
+          "texto": "é compromisso político, não é tratado",
+          "marca": "adotada em dois mil e quinze, não vinculante"
+        },
+        {
+          "rotulo": "ODS 16",
+          "titulo": "O ODS dezesseis é o da justiça",
+          "texto": "paz, justiça e instituições eficazes",
+          "marca": "e o ODS dezesseis é o da justiça."
+        }
+      ]
+    },
+    {
+      "tipo": "destaque",
+      "marca": "Terceiro bloco: o Decreto seis mil novecentos e quarenta e nove",
+      "rotulo": "Decreto 6.949, de 2009",
+      "titulo": "O ponto mais importante da aula",
+      "elementos": [
+        {
+          "titulo": "Promulga a **Convenção**",
+          "texto": "sobre os Direitos das Pessoas com Deficiência e seu Protocolo",
+          "marca": "O decreto promulga a Convenção Internacional sobre os Direitos"
+        },
+        {
+          "titulo": "Nova York, __30 de março de 2007__",
+          "texto": "assinados lá, promulgados aqui em dois mil e nove",
+          "marca": "assinados em Nova York em trinta de março de dois mil e sete."
+        }
+      ]
+    },
+    {
+      "tipo": "fluxo",
+      "marca": "E o que faz esse decreto ser a questão mais garantida",
+      "rotulo": "O rito do artigo 5º, § 3º",
+      "titulo": "Por que ela vale mais que lei",
+      "elementos": [
+        {
+          "titulo": "Dois turnos, nas duas Casas",
+          "texto": "é o rito do parágrafo terceiro do artigo quinto",
+          "marca": "ou seja, em dois turnos, em cada uma das Casas"
+        },
+        {
+          "titulo": "Três quintos dos votos",
+          "texto": "o mesmo quórum de uma emenda",
+          "marca": "por três quintos dos votos."
+        },
+        {
+          "titulo": "Status de emenda",
+          "texto": "e por isso entra no bloco de constitucionalidade",
+          "marca": "é que ela tem status de emenda constitucional."
+        }
+      ]
+    },
+    {
+      "tipo": "placa",
+      "marca": "Leia de novo.",
+      "rotulo": "Leia de novo",
+      "titulo": "Não é lei ordinária, nem supralegal",
+      "elementos": [
+        {
+          "titulo": "Tem hierarquia de emenda constitucional",
+          "marca": "Ela tem hierarquia de emenda constitucional"
+        },
+        {
+          "titulo": "É parte do bloco de constitucionalidade brasileiro",
+          "marca": "e é parte do bloco de constitucionalidade brasileiro."
+        },
+        {
+          "titulo": "Primeiro tratado aprovado por esse rito no Brasil",
+          "marca": "ela foi o primeiro tratado internacional de direitos humanos"
+        },
+        {
+          "titulo": "O segundo foi o Tratado de Marraqueche, de 2018",
+          "marca": "O segundo foi o Tratado de Marraqueche"
+        }
+      ]
+    },
+    {
+      "tipo": "contraste",
+      "marca": "Entenda a diferença entre os dois modelos",
+      "rotulo": "A base de todas as conceituais",
+      "titulo": "Modelo médico e modelo social",
+      "elementos": [
+        {
+          "rotulo": "Modelo médico",
+          "titulo": "A deficiência está na pessoa",
+          "texto": "a resposta social é tratar, reabilitar ou proteger. O problema é do corpo",
+          "marca": "No modelo médico, que era o anterior, a deficiência está na pessoa."
+        },
+        {
+          "rotulo": "Modelo social",
+          "titulo": "A deficiência está na interação",
+          "texto": "entre o impedimento da pessoa e as barreiras de um mundo construído para um padrão de corpo",
+          "marca": "a deficiência resulta da interação entre o impedimento da pessoa"
+        }
+      ]
+    },
+    {
+      "tipo": "meme",
+      "formato": "dois_botoes",
+      "marca": "E essa não é uma diferença de retórica, é de consequência.",
+      "rotulo": "A consequência prática",
+      "titulo": "O problema é a cadeira ou a escada",
+      "elementos": [
+        {
+          "desenho": "pessoa_sentada",
+          "titulo": "No modelo médico, a cadeira resolve",
+          "texto": "a solução é oferecida para o problema que seria da pessoa",
+          "marca": "No modelo médico, a cadeira de rodas é a solução"
+        },
+        {
+          "desenho": "escada",
+          "titulo": "No modelo social, a escada é o problema",
+          "texto": "ela não está impedida de entrar no fórum pela cadeira, está impedida pelos degraus",
+          "marca": "No modelo social, a escada é parte do problema."
+        },
+        {
+          "titulo": "Trocar o sujeito muda quem tem que agir",
+          "marca": "Trocar o sujeito do problema muda quem tem a obrigação de agir."
+        }
+      ]
+    },
+    {
+      "tipo": "destaque",
+      "marca": "Decore o modelo social com essa formulação",
+      "rotulo": "A frase que a banca cobra",
+      "titulo": "A formulação que a lei copiou",
+      "elementos": [
+        {
+          "titulo": "Interação entre **impedimentos** e __barreiras__",
+          "texto": "é a frase que a lei brasileira copiou inteira",
+          "marca": "É a frase que a lei brasileira copiou"
+        }
+      ]
+    },
+    {
+      "tipo": "contraste",
+      "marca": "E três conceitos da Convenção que caem pelo nome.",
+      "rotulo": "Questão clássica",
+      "titulo": "Desenho universal e adaptação razoável",
+      "elementos": [
+        {
+          "rotulo": "Desenho universal",
+          "titulo": "Antes, e para todos",
+          "texto": "produtos, ambientes, programas e serviços usados por todas as pessoas, sem necessidade de adaptação",
+          "marca": "Desenho universal: a concepção de produtos, ambientes"
+        },
+        {
+          "rotulo": "Adaptação razoável",
+          "titulo": "Depois, e para o caso concreto",
+          "texto": "modificação necessária e adequada, desde que não acarrete ônus desproporcional ou indevido",
+          "marca": "Adaptação razoável: a modificação necessária e adequada"
+        }
+      ]
+    },
+    {
+      "tipo": "vinheta",
+      "marca": "A diferença entre os dois, que é a questão clássica",
+      "rotulo": "O jeito de não trocar",
+      "titulo": "A rampa e o horário",
+      "legenda": "A rampa nasce no projeto, o horário muda por um servidor",
+      "elementos": [
+        {
+          "desenho": "ponte",
+          "titulo": "Desenho universal",
+          "texto": "a rampa que já nasce no projeto do prédio",
+          "marca": "O desenho universal é a rampa que já nasce no projeto do prédio"
+        },
+        {
+          "desenho": "calendario",
+          "titulo": "Adaptação razoável",
+          "texto": "a mudança de horário concedida a um servidor específico",
+          "marca": "a adaptação razoável é a mudança de horário concedida"
+        }
+      ]
+    },
+    {
+      "tipo": "lista",
+      "marca": "E discriminação por motivo de deficiência",
+      "rotulo": "Terceiro conceito",
+      "titulo": "Discriminação por motivo de deficiência",
+      "elementos": [
+        {
+          "rotulo": "O que inclui",
+          "titulo": "A recusa de adaptação razoável, expressamente",
+          "texto": "negar a adaptação é discriminar, e isso está escrito",
+          "marca": "que inclui, expressamente, a recusa de adaptação razoável"
+        },
+        {
+          "rotulo": "Já viu",
+          "titulo": "Você encontrou essa fórmula na aula dezoito",
+          "texto": "na definição de discriminação da Resolução CNJ 351",
+          "marca": "Você já encontrou essa fórmula na aula dezoito"
+        },
+        {
+          "rotulo": "Origem",
+          "titulo": "É a mesma origem conceitual",
+          "texto": "a Convenção escreveu a fórmula, e a resolução do CNJ repetiu",
+          "marca": "É a mesma origem conceitual."
+        }
+      ]
+    },
+    {
+      "tipo": "lista",
+      "marca": "Quarto bloco: Lei treze mil cento e quarenta e seis",
+      "rotulo": "Lei 13.146, de 2015",
+      "titulo": "A Lei Brasileira de Inclusão",
+      "elementos": [
+        {
+          "rotulo": "nome",
+          "titulo": "Também chamada Estatuto da Pessoa com Deficiência",
+          "marca": "também chamada Estatuto da Pessoa com Deficiência."
+        },
+        {
+          "rotulo": "vigência",
+          "titulo": "Entrou em vigor em janeiro de 2016",
+          "marca": "Entrou em vigor em janeiro de dois mil e dezesseis."
+        },
+        {
+          "rotulo": "prioridade",
+          "titulo": "Se for estudar uma lei deste bloco, estude esta",
+          "texto": "é a que mais cai, e consolidou o conteúdo das outras",
+          "marca": "Se você só estudar uma lei deste bloco, estude esta"
+        }
+      ]
+    },
+    {
+      "tipo": "destaque",
+      "marca": "O artigo segundo traz a definição de pessoa com deficiência",
+      "rotulo": "Artigo 2º",
+      "titulo": "A definição legal",
+      "elementos": [
+        {
+          "titulo": "Impedimento que, com __barreiras__, obstrui",
+          "texto": "a participação plena e efetiva, em igualdade de condições",
+          "marca": "considera-se pessoa com deficiência aquela que tem impedimento de longo prazo"
+        },
+        {
+          "titulo": "Física, mental, intelectual ou __sensorial__",
+          "texto": "quatro naturezas, e o impedimento tem que ser de longo prazo",
+          "marca": "o qual, em interação com uma ou mais barreiras"
+        }
+      ]
+    },
+    {
+      "tipo": "rotulado",
+      "desenho": "pessoa",
+      "marca": "Quatro elementos para marcar nessa definição.",
+      "rotulo": "Artigo 2º",
+      "titulo": "Os quatro elementos da definição",
+      "elementos": [
+        {
+          "titulo": "Impedimento de longo prazo",
+          "texto": "o que exclui a condição temporária",
+          "marca": "Impedimento de longo prazo, o que exclui a condição temporária."
+        },
+        {
+          "titulo": "Quatro naturezas",
+          "texto": "física, mental, intelectual e sensorial. Lista fechada",
+          "marca": "Quatro naturezas: física, mental, intelectual e sensorial."
+        },
+        {
+          "titulo": "Interação com barreiras",
+          "texto": "é o modelo social dentro da lei brasileira",
+          "marca": "A interação com barreiras, que é o modelo social."
+        },
+        {
+          "titulo": "Igualdade de condições",
+          "texto": "a obstrução da participação plena e efetiva",
+          "marca": "E a obstrução da participação em igualdade de condições."
+        }
+      ]
+    },
+    {
+      "tipo": "cartoes",
+      "colunas": 3,
+      "marca": "Eu vou dar as que importam.",
+      "rotulo": "Artigo 3º",
+      "titulo": "Acessibilidade, a definição legal",
+      "elementos": [
+        {
+          "rotulo": "O alcance",
+          "titulo": "Utilização com segurança e autonomia",
+          "texto": "de espaços, mobiliário, edificações, transportes, informação e comunicação",
+          "marca": "Acessibilidade: a possibilidade e a condição de alcance para utilização"
+        },
+        {
+          "rotulo": "A parte que é sua",
+          "titulo": "Inclusive sistemas e tecnologias de informação",
+          "texto": "acessibilidade digital é acessibilidade legal, com a mesma força da rampa",
+          "marca": "Marque a expressão inclusive sistemas e tecnologias"
+        },
+        {
+          "rotulo": "Barreira",
+          "titulo": "Entrave, obstáculo, atitude ou comportamento",
+          "texto": "que limite a participação social, o gozo, a fruição e o exercício de direitos",
+          "marca": "Barreira é qualquer entrave, obstáculo, atitude ou comportamento"
+        }
+      ]
+    },
+    {
+      "tipo": "lista",
+      "marca": "E a lei classifica as barreiras em seis tipos.",
+      "rotulo": "Artigo 3º",
+      "titulo": "As seis barreiras, em ordem",
+      "elementos": [
+        {
+          "rotulo": "1",
+          "titulo": "Urbanísticas: vias e espaços abertos ao público",
+          "marca": "Barreiras urbanísticas: as existentes nas vias"
+        },
+        {
+          "rotulo": "2",
+          "titulo": "Arquitetônicas: edifícios públicos e privados",
+          "marca": "Barreiras arquitetônicas: as existentes nos edifícios"
+        },
+        {
+          "rotulo": "3",
+          "titulo": "Nos transportes: sistemas e meios de transporte",
+          "marca": "Barreiras nos transportes: as existentes nos sistemas"
+        },
+        {
+          "rotulo": "4",
+          "titulo": "Nas comunicações: entrave a expressar ou receber mensagem",
+          "marca": "Barreiras nas comunicações e na informação"
+        },
+        {
+          "rotulo": "5",
+          "titulo": "Atitudinais: atitudes e comportamentos que prejudicam",
+          "marca": "Barreiras atitudinais: atitudes ou comportamentos"
+        },
+        {
+          "rotulo": "6",
+          "titulo": "Tecnológicas: dificultam o acesso às tecnologias",
+          "marca": "Barreiras tecnológicas: as que dificultam o acesso"
+        }
+      ]
+    },
+    {
+      "tipo": "fala",
+      "desenho": "cerebro",
+      "marca": "E destaque as barreiras atitudinais",
+      "rotulo": "A mais perguntada",
+      "titulo": "A barreira atitudinal",
+      "elementos": [
+        {
+          "titulo": "São as únicas que não têm natureza física",
+          "texto": "preconceito, presunção de incapacidade, tratamento infantilizado, decisão de não contratar",
+          "marca": "Elas são as únicas que não têm natureza física."
+        },
+        {
+          "titulo": "A maior barreira não é a escada, é a cabeça de quem decide",
+          "texto": "e não existe orçamento que remova isso, porque não se resolve com obra",
+          "marca": "É a lei reconhecendo que a maior barreira não é a escada"
+        }
+      ]
+    },
+    {
+      "tipo": "cartoes",
+      "colunas": 3,
+      "marca": "Mais três definições do artigo terceiro que caem.",
+      "rotulo": "Artigo 3º",
+      "titulo": "Três definições que caem",
+      "elementos": [
+        {
+          "rotulo": "Tecnologia assistiva",
+          "titulo": "Produtos, equipamentos, metodologias e serviços",
+          "texto": "para promover funcionalidade, atividade e participação",
+          "marca": "Tecnologia assistiva ou ajuda técnica"
+        },
+        {
+          "rotulo": "Comunicação",
+          "titulo": "Libras, Braille, tátil, legenda e audiodescrição",
+          "texto": "a definição é ampla e inclui tecnologia da informação",
+          "marca": "Comunicação, numa definição ampla que inclui Libras"
+        },
+        {
+          "rotulo": "Papéis de apoio",
+          "titulo": "Atendente, profissional de apoio escolar e acompanhante",
+          "texto": "são distintos, e a banca gosta de trocar um pelo outro",
+          "marca": "E atendente pessoal, profissional de apoio escolar e acompanhante"
+        }
+      ]
+    },
+    {
+      "tipo": "lista",
+      "marca": "Agora cinco pontos do restante da lei que valem a atenção.",
+      "rotulo": "Ponto um",
+      "titulo": "A curatela virou medida extraordinária",
+      "elementos": [
+        {
+          "rotulo": "capacidade",
+          "titulo": "A deficiência não afeta a plena capacidade civil",
+          "texto": "a lei alterou o Código Civil para dizer isso",
+          "marca": "para estabelecer que a deficiência não afeta a plena capacidade civil"
+        },
+        {
+          "rotulo": "curatela",
+          "titulo": "Medida protetiva extraordinária e proporcional",
+          "texto": "pelo menor tempo possível",
+          "marca": "A curatela passou a ser medida protetiva extraordinária"
+        },
+        {
+          "rotulo": "restrição",
+          "titulo": "Só atos patrimoniais e negociais",
+          "texto": "não alcança corpo, sexualidade, matrimônio, privacidade, educação, saúde, trabalho e voto",
+          "marca": "Decore essa restrição: a curatela não alcança o direito ao próprio corpo"
+        },
+        {
+          "rotulo": "apoiada",
+          "titulo": "Tomada de decisão apoiada, com no mínimo duas pessoas",
+          "texto": "a pessoa elege apoiadores idôneos e mantém a própria capacidade",
+          "marca": "E a lei criou a tomada de decisão apoiada"
+        }
+      ]
+    },
+    {
+      "tipo": "placa",
+      "marca": "Ponto dois: educação inclusiva.",
+      "rotulo": "Pontos dois e três",
+      "titulo": "Uma vedação e três números",
+      "elementos": [
+        {
+          "titulo": "Escola privada não pode cobrar a mais pela deficiência",
+          "marca": "É vedada a cobrança de valores adicionais de qualquer natureza"
+        },
+        {
+          "titulo": "2% das vagas de estacionamento, no mínimo uma",
+          "marca": "Em estacionamentos, dois por cento do total de vagas"
+        },
+        {
+          "titulo": "3% das unidades em habitação pública",
+          "marca": "no mínimo três por cento das unidades"
+        },
+        {
+          "titulo": "10% dos dormitórios em hotel, no mínimo um",
+          "marca": "pelo menos dez por cento dos dormitórios acessíveis"
+        }
+      ]
+    },
+    {
+      "tipo": "lista",
+      "marca": "Ponto quatro: no serviço público",
+      "rotulo": "Pontos quatro e cinco",
+      "titulo": "Reserva de cargos e auxílio-inclusão",
+      "elementos": [
+        {
+          "rotulo": "Art. 37, VIII",
+          "titulo": "A lei reservará percentual de cargos e empregos públicos",
+          "texto": "e definirá os critérios de admissão",
+          "marca": "tem base no artigo trinta e sete, inciso oitavo"
+        },
+        {
+          "rotulo": "Na prática",
+          "titulo": "O seu próprio edital tem reserva",
+          "texto": "você já viu isso funcionando na hora da inscrição",
+          "marca": "E o seu próprio edital tem reserva"
+        },
+        {
+          "rotulo": "Auxílio-inclusão",
+          "titulo": "Para quem tem deficiência moderada ou grave",
+          "texto": "e passa a exercer atividade remunerada. Vale saber o nome",
+          "marca": "Ponto cinco: o auxílio-inclusão"
+        }
+      ]
+    },
+    {
+      "tipo": "lista",
+      "marca": "Lei dez mil e quarenta e oito, de dois mil: atendimento prioritário.",
+      "rotulo": "Lei 10.048, de 2000",
+      "titulo": "Atendimento prioritário, a lista que cai",
+      "elementos": [
+        {
+          "rotulo": "quem",
+          "titulo": "Pessoas com deficiência, idosos de 60 anos ou mais, gestantes",
+          "marca": "Pessoas com deficiência, idosos com idade igual ou superior a sessenta anos"
+        },
+        {
+          "rotulo": "e mais",
+          "titulo": "Lactantes, pessoas com criança de colo, obesos, mobilidade reduzida",
+          "marca": "lactantes, pessoas com crianças de colo, obesos"
+        },
+        {
+          "rotulo": "como",
+          "titulo": "Serviços individualizados nas repartições e concessionárias",
+          "texto": "e assentos reservados nos veículos de transporte coletivo",
+          "marca": "devem dispensar atendimento prioritário por meio de serviços individualizados"
+        },
+        {
+          "rotulo": "14.364",
+          "titulo": "A lei de 2022 amplia as hipóteses de prioridade",
+          "texto": "guarde que ela existe e que o objeto dela é essa ampliação",
+          "marca": "A Lei quatorze mil trezentos e sessenta e quatro, de dois mil e vinte e dois"
+        }
+      ]
+    },
+    {
+      "tipo": "lista",
+      "marca": "Lei dez mil e noventa e oito, de dois mil: estabelece normas gerais",
+      "rotulo": "Acessibilidade física",
+      "titulo": "Lei 10.098 e Decreto 5.296",
+      "elementos": [
+        {
+          "rotulo": "10.098",
+          "titulo": "Normas gerais e critérios básicos de acessibilidade",
+          "texto": "para pessoas com deficiência ou com mobilidade reduzida",
+          "marca": "para a promoção da acessibilidade das pessoas com deficiência"
+        },
+        {
+          "rotulo": "lei-mãe",
+          "titulo": "A lei-mãe da acessibilidade física",
+          "texto": "em boa parte absorvida pela Lei treze mil cento e quarenta e seis",
+          "marca": "É a lei-mãe da acessibilidade física"
+        },
+        {
+          "rotulo": "5.296",
+          "titulo": "O decreto técnico, de 2004, com prazos e parâmetros",
+          "texto": "regulamenta a 10.048 e a 10.098, e é a referência regulamentar do país",
+          "marca": "regulamenta as Leis dez mil e quarenta e oito e dez mil e noventa e oito"
+        },
+        {
+          "rotulo": "referência",
+          "titulo": "É a referência regulamentar da acessibilidade no Brasil",
+          "marca": "ele é a referência regulamentar da acessibilidade no Brasil"
+        },
+        {
+          "rotulo": "NBR 9050",
+          "titulo": "A norma da ABNT para edificações e espaços urbanos",
+          "texto": "e o decreto trata de ajudas técnicas e do direito ao cão-guia",
+          "marca": "que é a NBR nove mil e cinquenta"
+        }
+      ]
+    },
+    {
+      "tipo": "placa",
+      "marca": "Lei sete mil oitocentos e cinquenta e três, de mil novecentos e oitenta e nove",
+      "rotulo": "Lei 7.853, de 1989",
+      "titulo": "A mais antiga, e a única com crime",
+      "elementos": [
+        {
+          "titulo": "Ação civil pública pelo Ministério Público",
+          "marca": "ela atribuiu ao Ministério Público legitimidade para a ação civil pública"
+        },
+        {
+          "titulo": "Crime recusar emprego, matrícula ou cargo",
+          "marca": "ela tipificou como crime a recusa, sem justa causa"
+        },
+        {
+          "titulo": "É o único tipo penal de todo o bloco",
+          "marca": "Decore principalmente o crime, porque é o único tipo penal do bloco."
+        }
+      ]
+    },
+    {
+      "tipo": "lista",
+      "marca": "Decreto três mil duzentos e noventa e oito, de mil novecentos e noventa e nove",
+      "rotulo": "Decreto 3.298, de 1999",
+      "titulo": "A classificação do modelo médico",
+      "elementos": [
+        {
+          "rotulo": "O que institui",
+          "titulo": "Política Nacional para a Integração",
+          "texto": "e regulamenta a Lei sete mil oitocentos e cinquenta e três",
+          "marca": "institui a Política Nacional para a Integração"
+        },
+        {
+          "rotulo": "O que cai",
+          "titulo": "Física, auditiva, visual, mental e múltipla",
+          "texto": "é a classificação das deficiências, na lógica do modelo médico",
+          "marca": "O que cai dele é a classificação das deficiências"
+        },
+        {
+          "rotulo": "Contraste",
+          "titulo": "Classificação por categorias, anterior ao modelo social",
+          "texto": "e é por aí que a banca contrasta as duas lógicas",
+          "marca": "Decore que essa classificação por categorias é desse decreto"
+        }
+      ]
+    },
+    {
+      "tipo": "fala",
+      "desenho": "megafone",
+      "marca": "E repare na linguagem do decreto, porque isso rende questão",
+      "rotulo": "Terminologia",
+      "titulo": "Portador foi abandonado",
+      "elementos": [
+        {
+          "titulo": "Deficiência não se porta, como um objeto que se deixa em casa",
+          "texto": "o decreto antigo ainda diz pessoa portadora de deficiência",
+          "marca": "Portador foi abandonado porque deficiência não se porta"
+        },
+        {
+          "titulo": "A terminologia atual é pessoa com deficiência",
+          "texto": "é a da Convenção, a da Lei 13.146 e a da resolução do CNJ",
+          "marca": "Decore a terminologia correta, porque a banca testa isso"
+        }
+      ]
+    },
+    {
+      "tipo": "lista",
+      "marca": "Lei onze mil cento e vinte e seis, de dois mil e cinco",
+      "rotulo": "Lei 11.126, de 2005",
+      "titulo": "Cão-guia",
+      "elementos": [
+        {
+          "rotulo": "O objeto",
+          "titulo": "Pessoa com deficiência visual, acompanhada de cão-guia",
+          "texto": "direito de ingressar e permanecer em ambientes de uso coletivo",
+          "marca": "garante o direito da pessoa com deficiência visual de ingressar"
+        },
+        {
+          "rotulo": "Por que cai",
+          "titulo": "É uma lei de um assunto só, e por isso é fácil de perguntar",
+          "texto": "não sobra onde a banca complicar",
+          "marca": "É uma lei de um assunto só, e é por isso que ela cai"
+        },
+        {
+          "rotulo": "Decore",
+          "titulo": "Cão-guia, deficiência visual, ambientes de uso coletivo",
+          "texto": "decore o objeto e siga adiante",
+          "marca": "Decore o objeto: cão-guia, pessoa com deficiência visual"
+        }
+      ]
+    },
+    {
+      "tipo": "lista",
+      "marca": "Essa é a norma da sua casa sobre acessibilidade",
+      "rotulo": "Resolução CNJ 401, de 2021",
+      "titulo": "A norma da sua casa, primeiros pontos",
+      "elementos": [
+        {
+          "rotulo": "o que é",
+          "titulo": "Diretrizes e procedimentos de acessibilidade no Judiciário",
+          "texto": "para a promoção de acessibilidade e de inclusão de pessoas com deficiência",
+          "marca": "Ela dispõe sobre as diretrizes e os procedimentos"
+        },
+        {
+          "rotulo": "1",
+          "titulo": "Unidade ou comissão permanente de acessibilidade por órgão",
+          "texto": "com atribuição de planejar, implementar e monitorar as ações",
+          "marca": "ela determina a criação, em cada órgão, de unidade ou comissão permanente"
+        },
+        {
+          "rotulo": "2",
+          "titulo": "Plano de acessibilidade, com diagnóstico e metas",
+          "texto": "o mesmo modelo de planejamento que você já viu três vezes na série",
+          "marca": "ela exige plano de acessibilidade, com diagnóstico"
+        },
+        {
+          "rotulo": "3",
+          "titulo": "Acessibilidade digital dos sistemas e dos sítios",
+          "texto": "e esse ponto é literalmente a sua futura atribuição",
+          "marca": "ela trata da acessibilidade digital dos sistemas"
+        }
+      ]
+    },
+    {
+      "tipo": "lista",
+      "marca": "Um sistema judicial acessível significa",
+      "rotulo": "Na prática",
+      "titulo": "O que é um sistema judicial acessível",
+      "elementos": [
+        {
+          "titulo": "Peticionar com leitor de tela",
+          "marca": "consegue peticionar com leitor de tela",
+          "rotulo": "petição"
+        },
+        {
+          "titulo": "Contraste e tamanho de fonte ajustáveis",
+          "marca": "que o contraste e o tamanho da fonte são ajustáveis",
+          "rotulo": "leitura"
+        },
+        {
+          "titulo": "Todo elemento interativo alcançável por teclado",
+          "marca": "que todo elemento interativo é alcançável por teclado",
+          "rotulo": "teclado"
+        },
+        {
+          "titulo": "Imagem com texto alternativo",
+          "marca": "que imagem tem texto alternativo",
+          "rotulo": "imagem"
+        },
+        {
+          "titulo": "Audiência com legenda e audiodescrição",
+          "marca": "que vídeo de audiência tem legenda",
+          "rotulo": "vídeo"
+        },
+        {
+          "titulo": "Estrutura semântica, e não só visual",
+          "marca": "que a estrutura da página é semântica",
+          "rotulo": "página"
+        }
+      ]
+    },
+    {
+      "tipo": "lista",
+      "marca": "E repare na articulação com tudo o que você estudou.",
+      "rotulo": "A articulação",
+      "titulo": "Isso já apareceu três vezes nesta série",
+      "elementos": [
+        {
+          "rotulo": "MoReq Jus, aula 3",
+          "titulo": "Capítulo de requisito não funcional de usabilidade",
+          "marca": "O MoReq Jus, da aula três, tem um capítulo de requisito não funcional",
+          "texto": "acessibilidade entra no modelo de requisitos, não na boa vontade"
+        },
+        {
+          "rotulo": "Resolução 335, aula 1",
+          "titulo": "Acessibilidade e usabilidade entre os dezenove conceitos",
+          "marca": "lista acessibilidade e usabilidade entre os dezenove conceitos",
+          "texto": "é o artigo quarto, com os conceitos obrigatórios da plataforma"
+        },
+        {
+          "rotulo": "Lei 13.146",
+          "titulo": "Barreira nas comunicações e barreira tecnológica",
+          "marca": "E a Lei treze mil cento e quarenta e seis define barreira",
+          "texto": "barreira nas comunicações e na informação, e barreira tecnológica"
+        }
+      ]
+    },
+    {
+      "tipo": "destaque",
+      "marca": "Ou seja: acessibilidade digital, no Judiciário, não é boa prática",
+      "rotulo": "A conclusão",
+      "titulo": "Nem boa prática, nem gentileza",
+      "elementos": [
+        {
+          "titulo": "Requisito __não funcional__ com base em lei",
+          "texto": "em convenção com status de emenda, em resolução do CNJ e no MoReq",
+          "marca": "É requisito não funcional com fundamento em lei"
+        },
+        {
+          "titulo": "Sistema inacessível está **fora de conformidade**",
+          "texto": "serve para questão, estudo de caso e para a sua vida profissional",
+          "marca": "Um sistema inacessível é um sistema fora de conformidade."
+        }
+      ]
+    },
+    {
+      "tipo": "lista",
+      "marca": "Quatro: a resolução trata da adequação dos espaços físicos",
+      "rotulo": "Pontos quatro e cinco",
+      "titulo": "Espaços, capacitação e terminologia",
+      "elementos": [
+        {
+          "rotulo": "4",
+          "titulo": "Espaços físicos, edificações e atendimento",
+          "texto": "é o que a resolução manda adequar",
+          "marca": "a resolução trata da adequação dos espaços físicos"
+        },
+        {
+          "rotulo": "Capacitação",
+          "titulo": "Capacitação continuada de magistrados e servidores",
+          "texto": "continuada, não é treinamento de uma vez só",
+          "marca": "e da capacitação continuada de magistrados e servidores."
+        },
+        {
+          "rotulo": "5",
+          "titulo": "Terminologia correta e linguagem simples",
+          "texto": "comunicação acessível nos atos e nas informações ao público",
+          "marca": "Cinco: ela consolida a terminologia correta"
+        }
+      ]
+    },
+    {
+      "tipo": "lista",
+      "marca": "E para fechar esta aula e esta série, um último comentário.",
+      "rotulo": "Para fechar",
+      "titulo": "Aqui a norma é boa",
+      "elementos": [
+        {
+          "rotulo": "modelo social",
+          "titulo": "Uma ideia correta e difícil",
+          "marca": "O modelo social de deficiência é uma ideia correta e difícil."
+        },
+        {
+          "rotulo": "atitudinal",
+          "titulo": "Observação precisa sobre comportamento humano",
+          "marca": "A definição de barreira atitudinal é uma observação precisa"
+        },
+        {
+          "rotulo": "curatela",
+          "titulo": "Correção madura de um erro antigo",
+          "marca": "A restrição da curatela a atos patrimoniais é uma correção madura"
+        },
+        {
+          "rotulo": "digital",
+          "titulo": "Requisito com consequência prática real",
+          "marca": "E a inclusão da acessibilidade digital como requisito"
+        }
+      ]
+    },
+    {
+      "tipo": "contraste",
+      "marca": "E, ao mesmo tempo, você vai chegar no fórum",
+      "rotulo": "A distância",
+      "titulo": "Entre a norma e a entrega",
+      "elementos": [
+        {
+          "rotulo": "No papel",
+          "titulo": "Status de emenda e fundamento sofisticado",
+          "texto": "é o melhor texto normativo de todo o seu edital",
+          "marca": "você vai chegar no fórum e encontrar o balcão alto"
+        },
+        {
+          "rotulo": "No fórum",
+          "titulo": "Balcão alto, site sem leitor de tela, elevador quebrado",
+          "texto": "e audiência sem intérprete de Libras. É a maior distância de todo o edital",
+          "marca": "o elevador quebrado e a audiência sem intérprete de Libras"
+        }
+      ]
+    },
+    {
+      "tipo": "fala",
+      "desenho": "pilha_de_papel",
+      "marca": "Então eu encerro esta série com a mesma tese",
+      "rotulo": "A tese da série",
+      "titulo": "Escrever rende crédito, cumprir rende silêncio",
+      "elementos": [
+        {
+          "titulo": "Excelente em escrever a regra, incapaz de se cobrar por ela",
+          "texto": "a escrita tem autor e prazo curto, o cumprimento tem responsabilidade difusa",
+          "marca": "o Estado brasileiro é excelente em escrever a regra"
+        },
+        {
+          "titulo": "A norma rende ato publicado. Cumprir rende silêncio",
+          "texto": "é a mesma frase das vinte e duas caminhadas",
+          "marca": "Escrever a norma rende ato publicado"
+        }
+      ]
+    },
+    {
+      "tipo": "destaque",
+      "marca": "Se você for nomeado, você vai trabalhar exatamente nessa distância.",
+      "rotulo": "Se você for nomeado",
+      "titulo": "Onde está a sua utilidade",
+      "elementos": [
+        {
+          "titulo": "Conhecer a norma lá dentro é **abundante**",
+          "texto": "a sua utilidade não está aí",
+          "marca": "A sua utilidade ali não vai estar em conhecer a norma"
+        },
+        {
+          "titulo": "Virar __sistema que funciona__",
+          "texto": "pequeno em visibilidade, grande em efeito, e é o melhor do cargo",
+          "marca": "Vai estar em ser uma das poucas pessoas capazes de transformá-la"
+        }
+      ]
+    },
+    {
+      "tipo": "lista",
+      "marca": "Fechando, o que levar desta última caminhada.",
+      "rotulo": "Fechamento",
+      "titulo": "Teoria geral",
+      "elementos": [
+        {
+          "rotulo": "distinção",
+          "titulo": "Humanos são internacionais, fundamentais são da Constituição",
+          "marca": "Direitos humanos são do plano internacional"
+        },
+        {
+          "rotulo": "dimensões",
+          "titulo": "Liberdade, igualdade e fraternidade, nessa ordem",
+          "marca": "Primeira dimensão é liberdade, segunda é igualdade"
+        },
+        {
+          "rotulo": "relatividade",
+          "titulo": "Nenhum é absoluto, e a aplicação é imediata",
+          "texto": "pelo parágrafo primeiro do artigo quinto",
+          "marca": "Nenhum direito fundamental é absoluto, e a aplicação é imediata"
+        },
+        {
+          "rotulo": "eficácia",
+          "titulo": "Vertical é contra o Estado, horizontal é entre particulares",
+          "marca": "Eficácia vertical é contra o Estado, horizontal é entre particulares."
+        }
+      ]
+    },
+    {
+      "tipo": "lista",
+      "marca": "Declaração Universal: dez de dezembro de mil novecentos e quarenta e oito",
+      "rotulo": "Fechamento",
+      "titulo": "Declaração e Convenção",
+      "elementos": [
+        {
+          "rotulo": "1948",
+          "titulo": "Trinta artigos, não é tratado, vale como costume",
+          "marca": "trinta artigos, não é tratado e não vincula formalmente"
+        },
+        {
+          "rotulo": "Carta",
+          "titulo": "Com os dois pactos de 1966, forma a Carta Internacional",
+          "marca": "forma a Carta Internacional dos Direitos Humanos."
+        },
+        {
+          "rotulo": "6.949",
+          "titulo": "Convenção de Nova York, com status de emenda",
+          "texto": "aprovada pelo rito do parágrafo terceiro do artigo quinto",
+          "marca": "aprovada pelo rito do parágrafo terceiro do artigo quinto"
+        },
+        {
+          "rotulo": "conceitos",
+          "titulo": "Desenho universal é antes e para todos",
+          "texto": "adaptação razoável é depois, para o caso concreto, limitada pelo ônus",
+          "marca": "Desenho universal é antes e para todos"
+        }
+      ]
+    },
+    {
+      "tipo": "lista",
+      "marca": "Lei treze mil cento e quarenta e seis, de dois mil e quinze: impedimento",
+      "rotulo": "Fechamento",
+      "titulo": "Lei 13.146",
+      "elementos": [
+        {
+          "rotulo": "barreiras",
+          "titulo": "Seis: urbanísticas, arquitetônicas, transportes",
+          "texto": "comunicações e informação, atitudinais e tecnológicas",
+          "marca": "Seis barreiras: urbanísticas, arquitetônicas, nos transportes, nas comunicações e na informação, atitudinais e tecnológicas. Acessibilidade"
+        },
+        {
+          "rotulo": "digital",
+          "titulo": "Acessibilidade inclui sistemas e tecnologias",
+          "marca": "Acessibilidade inclui expressamente sistemas e tecnologias de informação."
+        },
+        {
+          "rotulo": "curatela",
+          "titulo": "Restrita a atos patrimoniais e negociais",
+          "texto": "e tomada de decisão apoiada com no mínimo duas pessoas",
+          "marca": "Curatela restrita a atos patrimoniais e negociais"
+        },
+        {
+          "rotulo": "números",
+          "titulo": "2% estacionamento, 3% habitação, 10% dormitórios",
+          "marca": "Dois por cento de vagas de estacionamento"
+        }
+      ]
+    },
+    {
+      "tipo": "lista",
+      "marca": "Lei dez mil e quarenta e oito: atendimento prioritário",
+      "rotulo": "Fechamento",
+      "titulo": "As demais normas",
+      "elementos": [
+        {
+          "rotulo": "10.098",
+          "titulo": "Acessibilidade física, com a NBR 9050",
+          "texto": "junto com o Decreto cinco mil duzentos e noventa e seis",
+          "marca": "Lei dez mil e noventa e oito e Decreto cinco mil duzentos e noventa e seis"
+        },
+        {
+          "rotulo": "7.853",
+          "titulo": "Ação civil pública pelo MP, e o crime de recusa",
+          "marca": "ação civil pública pelo Ministério Público e crime de recusa"
+        },
+        {
+          "rotulo": "3.298",
+          "titulo": "Classificação antiga, e terminologia antiga",
+          "marca": "Política Nacional de Integração e a classificação em física"
+        },
+        {
+          "rotulo": "11.126",
+          "titulo": "Cão-guia",
+          "marca": "Lei onze mil cento e vinte e seis: cão-guia."
+        },
+        {
+          "rotulo": "CNJ 401",
+          "titulo": "Comissão, plano, acessibilidade digital e terminologia",
+          "marca": "comissão permanente de acessibilidade, plano de acessibilidade"
+        }
+      ]
+    },
+    {
+      "tipo": "fala",
+      "desenho": "trofeu",
+      "marca": "E a orientação final sobre este bloco, repetida porque importa",
+      "rotulo": "O fim da série",
+      "titulo": "Leia uma vez, fixe o núcleo, e não volte",
+      "elementos": [
+        {
+          "titulo": "O custo por ponto aqui é o pior do edital",
+          "texto": "e o seu tempo tem destino melhor",
+          "marca": "O custo por ponto aqui é o pior do edital"
+        },
+        {
+          "titulo": "As vinte e duas aulas cobrem o programa inteiro",
+          "texto": "gerais e específicas. Boa viagem, e estude só nos trens",
+          "marca": "Com isso, as vinte e duas aulas cobrem o conteúdo programático inteiro"
+        }
+      ]
+    }
+  ]
+}

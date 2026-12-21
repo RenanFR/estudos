@@ -1,0 +1,1025 @@
+{
+  "nome": "aula13-arquitetura",
+  "cabecalho": "Aula 13, arquitetura de sistemas",
+  "roteiro": "/Users/renanrodrigues/Documents/Carreira/Estudo-TRF3/aulas/Aula13_roteiro.txt",
+  "audio": "/Users/renanrodrigues/Documents/Carreira/Estudo-TRF3/aulas/Aula13_Arquitetura_SOLID_Clean_REST_Patterns_Nuvem.mp3",
+  "saida": "/Users/renanrodrigues/Documents/Carreira/Estudo-TRF3/aulas/Aula13_Arquitetura.mp4",
+  "cenas": [
+    {
+      "tipo": "capa",
+      "titulo": "Arquitetura de sistemas",
+      "nota": "SOLID, SOA, Clean, REST, padrões e nuvem. Vinte e dois minutos."
+    },
+    {
+      "tipo": "fala",
+      "desenho": "pessoa_feliz",
+      "marca": "Esta é a aula mais confortável do seu edital",
+      "rotulo": "A aula confortável",
+      "titulo": "Aqui é literalmente o seu trabalho",
+      "elementos": [
+        {
+          "titulo": "Onde você já sabe, eu não explico, só nomeio",
+          "marca": "Onde você já sabe, eu não explico, só nomeio."
+        }
+      ]
+    },
+    {
+      "tipo": "cartoes",
+      "colunas": 3,
+      "marca": "Primeiro, SOLID. Cinco princípios de projeto orientado a objetos",
+      "rotulo": "SOLID, do Uncle Bob",
+      "titulo": "S e O, as duas primeiras letras",
+      "elementos": [
+        {
+          "titulo": "Cinco princípios do Uncle Bob",
+          "texto": "decore a correspondência de cada letra, porque a banca pede a sigla e o nome",
+          "marca": "consolidados por Robert Cecil Martin, o Uncle Bob"
+        },
+        {
+          "titulo": "S de responsabilidade única",
+          "texto": "uma classe deve ter uma única razão para mudar",
+          "marca": "S de Single Responsibility Principle"
+        },
+        {
+          "titulo": "Não é fazer uma coisa só, é ter um motivo só",
+          "texto": "um módulo responde a um único ator, e muda por causa dele",
+          "marca": "não é fazer uma única coisa, é ter um único motivo para ser alterada"
+        },
+        {
+          "titulo": "O de aberto fechado",
+          "texto": "aberto para extensão e fechado para modificação",
+          "marca": "O de Open Closed Principle"
+        },
+        {
+          "titulo": "Acrescenta comportamento sem editar o que existe",
+          "texto": "essa frase é citada literalmente em prova, decore inteira",
+          "marca": "Você acrescenta comportamento sem editar o código existente."
+        }
+      ]
+    },
+    {
+      "tipo": "vinheta",
+      "marca": "L de Liskov Substitution Principle",
+      "rotulo": "Substituição de Liskov",
+      "titulo": "O quadrado que não serve de retângulo",
+      "legenda": "Se trocar a subclasse quebra quem esperava a superclasse, Liskov foi violada",
+      "elementos": [
+        {
+          "desenho": "quebra_cabeca",
+          "titulo": "A regra",
+          "texto": "a subclasse substitui a superclasse sem alterar a correção",
+          "marca": "devem poder substituir objetos da superclasse"
+        },
+        {
+          "desenho": "pessoa",
+          "titulo": "Barbara Liskov",
+          "texto": "a banca pergunta autoria, então guarde o nome",
+          "marca": "Guarde o nome de Barbara Liskov"
+        },
+        {
+          "desenho": "papel_rasgado",
+          "titulo": "O quadrado herdando do retângulo",
+          "texto": "mudar a largura muda a altura, e quem esperava retângulo quebra",
+          "marca": "o quadrado herdando do retângulo"
+        }
+      ]
+    },
+    {
+      "tipo": "lista",
+      "marca": "I de Interface Segregation Principle",
+      "rotulo": "I e D",
+      "titulo": "Segregação de interfaces e inversão de dependência",
+      "elementos": [
+        {
+          "titulo": "Ninguém depende de método que não usa",
+          "texto": "interface pequena e específica ganha da interface grande",
+          "marca": "Nenhum cliente deve ser forçado a depender de métodos que não usa.",
+          "rotulo": "I"
+        },
+        {
+          "titulo": "Alto nível não depende de baixo nível",
+          "texto": "os dois dependem de abstrações",
+          "marca": "Módulos de alto nível não devem depender de módulos de baixo nível",
+          "rotulo": "D"
+        },
+        {
+          "titulo": "E a segunda parte, que é a mais importante",
+          "texto": "abstração não depende de detalhe, detalhe depende de abstração",
+          "marca": "abstrações não devem depender de detalhes",
+          "rotulo": "A chave"
+        }
+      ]
+    },
+    {
+      "tipo": "placa",
+      "marca": "E a pegadinha de nomenclatura que cai muito",
+      "rotulo": "Pegadinha de sigla",
+      "titulo": "Inversão não é injeção",
+      "elementos": [
+        {
+          "titulo": "Inversão de dependência é o princípio",
+          "texto": "a regra sobre a direção das dependências",
+          "marca": "Inversão é o princípio, a regra sobre a direção das dependências."
+        },
+        {
+          "titulo": "Injeção de dependência é a técnica",
+          "texto": "a dependência chega de fora em vez de ser instanciada por dentro",
+          "marca": "em que a dependência é fornecida de fora"
+        },
+        {
+          "titulo": "Inversão de controle é o conceito mais amplo",
+          "texto": "é sobre quem detém o controle do fluxo",
+          "marca": "Inversão de controle é um conceito mais amplo"
+        }
+      ]
+    },
+    {
+      "tipo": "cartoes",
+      "colunas": 2,
+      "marca": "Segundo, SOA e microsserviços",
+      "rotulo": "SOA",
+      "titulo": "Serviços reutilizáveis e um barramento no meio",
+      "elementos": [
+        {
+          "titulo": "Arquitetura orientada a serviços, dos anos 2000",
+          "texto": "serviços reutilizáveis, contrato definido, baixo acoplamento, registro",
+          "marca": "SOA é Service Oriented Architecture"
+        },
+        {
+          "titulo": "SOAP, WSDL, UDDI e o ESB",
+          "texto": "WSDL descreve o contrato, UDDI é o registro, e o ESB é o barramento",
+          "marca": "As tecnologias associadas são SOAP, WSDL"
+        },
+        {
+          "titulo": "O ESB é um componente central inteligente",
+          "texto": "todo tráfego passa por ele: roteamento, transformação, orquestração",
+          "marca": "O ESB é o que define o SOA na prática"
+        },
+        {
+          "titulo": "Microsserviços vieram na década de 2010",
+          "texto": "pequenos, autônomos, por capacidade de negócio, com implantação própria",
+          "marca": "Microsserviços são a arquitetura que surgiu na década de dois mil e dez"
+        }
+      ]
+    },
+    {
+      "tipo": "cartoes",
+      "colunas": 3,
+      "marca": "A comparação, que é a resposta de prova. Decore os cinco eixos.",
+      "rotulo": "SOA contra microsserviços",
+      "titulo": "Os cinco eixos da comparação",
+      "elementos": [
+        {
+          "titulo": "Granularidade: grosso contra fino",
+          "texto": "SOA tem serviço de escopo amplo, microsserviço tem escopo estreito",
+          "marca": "Granularidade: SOA tem serviços grossos"
+        },
+        {
+          "titulo": "Comunicação: barramento contra pontas",
+          "texto": "pontas inteligentes e canos burros, com a lógica dentro do serviço",
+          "marca": "Comunicação: SOA concentra inteligência no barramento."
+        },
+        {
+          "titulo": "Dados: banco compartilhado contra banco por serviço",
+          "texto": "é o item mais cobrado, e o mais difícil de cumprir na prática",
+          "marca": "Dados: no SOA é comum compartilhar o banco de dados"
+        },
+        {
+          "titulo": "Implantação: coordenada contra independente",
+          "texto": "cada microsserviço sobe sozinho, na hora que quiser",
+          "marca": "Implantação: no SOA, a implantação tende a ser coordenada."
+        },
+        {
+          "titulo": "Governança: centralizada contra descentralizada",
+          "texto": "no microsserviço cada time escolhe a própria pilha",
+          "marca": "Governança: SOA tem governança centralizada"
+        }
+      ]
+    },
+    {
+      "tipo": "meme",
+      "formato": "tudo_bem",
+      "desenho": "pessoa_sentada",
+      "marca": "E uma nota honesta que vale ponto: microsserviço não é gratuito.",
+      "rotulo": "A conta do microsserviço",
+      "titulo": "Troca complexidade de código por complexidade de operação",
+      "elementos": [
+        {
+          "titulo": "Consistência eventual no lugar da transação",
+          "marca": "passa a ter consistência eventual"
+        },
+        {
+          "titulo": "Transação distribuída",
+          "marca": "consistência eventual, transação distribuída"
+        },
+        {
+          "titulo": "Rastreamento distribuído e versão de contrato",
+          "marca": "transação distribuída, rastreamento distribuído"
+        },
+        {
+          "titulo": "E falha parcial, que agora é rotina",
+          "marca": "versionamento de contrato entre serviços e falha parcial"
+        },
+        {
+          "remate": true,
+          "titulo": "Ótimo com automação madura, desastre com operação manual",
+          "marca": "É uma troca excelente para uma organização grande"
+        }
+      ]
+    },
+    {
+      "tipo": "fala",
+      "desenho": "tribunal",
+      "marca": "Agora amarre com a aula um, porque a banca cruza temas",
+      "rotulo": "O argumento que vale ponto",
+      "titulo": "O Judiciário tornou microsserviço obrigação normativa",
+      "elementos": [
+        {
+          "titulo": "O artigo quarto da Resolução 335 lista microsserviços como adoção obrigatória",
+          "marca": "lista microsserviços, baixo acoplamento e alta coesão"
+        },
+        {
+          "titulo": "E isso exige automação, observabilidade e autonomia de time",
+          "marca": "E microsserviço exige automação de implantação, observabilidade e autonomia de time"
+        },
+        {
+          "titulo": "A norma decretou a arquitetura e não decretou as condições",
+          "marca": "A norma decretou a arquitetura e não decretou as condições que a arquitetura exige."
+        }
+      ]
+    },
+    {
+      "tipo": "camadas",
+      "marca": "Clean Architecture, também do Uncle Bob.",
+      "rotulo": "Clean Architecture",
+      "titulo": "Círculos concêntricos, de dentro para fora",
+      "elementos": [
+        {
+          "titulo": "Entidades",
+          "texto": "as regras de negócio do domínio, que valem com ou sem software",
+          "marca": "entidades, que são as regras de negócio do domínio"
+        },
+        {
+          "titulo": "Casos de uso",
+          "texto": "as regras de negócio da aplicação",
+          "marca": "casos de uso, que são as regras de negócio da aplicação"
+        },
+        {
+          "titulo": "Adaptadores de interface",
+          "texto": "controladores, apresentadores e gateways",
+          "marca": "adaptadores de interface, que são controladores"
+        },
+        {
+          "titulo": "Frameworks e drivers, na borda",
+          "texto": "o banco, a web, a interface gráfica e os dispositivos",
+          "marca": "frameworks e drivers, que são o banco, a web"
+        }
+      ]
+    },
+    {
+      "tipo": "destaque",
+      "marca": "E a regra única que define tudo, a regra da dependência",
+      "rotulo": "A regra da dependência",
+      "titulo": "As dependências apontam sempre para dentro",
+      "elementos": [
+        {
+          "titulo": "O caso de uso __não sabe__ que existe banco",
+          "texto": "e a entidade não sabe que existe HTTP",
+          "marca": "O caso de uso não sabe que existe banco de dados."
+        },
+        {
+          "titulo": "A entidade __não sabe__ que existe HTTP",
+          "texto": "camada interna nunca conhece nada de camada externa",
+          "marca": "A entidade não sabe que existe HTTP."
+        }
+      ]
+    },
+    {
+      "tipo": "placa",
+      "desenho": "bussola",
+      "marca": "Decore a regra da dependência, porque ela é a essência",
+      "rotulo": "A consequência prática",
+      "titulo": "O que a regra da dependência compra",
+      "elementos": [
+        {
+          "titulo": "Decore a regra: é o que a banca pergunta",
+          "texto": "a essência da arquitetura limpa é a direção em que a dependência aponta",
+          "marca": "porque ela é a essência e é o que a banca pergunta"
+        },
+        {
+          "titulo": "Troca o banco, o framework e a tela sem tocar na regra",
+          "texto": "é o que se ganha quando o domínio não conhece a infraestrutura",
+          "marca": "se o domínio não conhece a infraestrutura"
+        },
+        {
+          "titulo": "O framework vira detalhe, não fundação",
+          "texto": "e é isso que justifica toda a arrumação de camadas",
+          "marca": "O framework passa a ser detalhe, e não fundação."
+        }
+      ]
+    },
+    {
+      "tipo": "vinheta",
+      "marca": "Duas arquiteturas parentes que caem junto.",
+      "rotulo": "Quem assina o quê",
+      "titulo": "Três concêntricas e uma empilhada",
+      "legenda": "Na empilhada o negócio depende dos dados, nas concêntricas é o contrário",
+      "elementos": [
+        {
+          "desenho": "tomada",
+          "titulo": "Hexagonal, do Cockburn",
+          "texto": "o núcleo define portas, a infraestrutura traz os adaptadores",
+          "marca": "Arquitetura Hexagonal, também chamada Portas e Adaptadores"
+        },
+        {
+          "desenho": "cofre",
+          "titulo": "Onion, do Palermo",
+          "texto": "domínio no centro e camadas em volta",
+          "marca": "E Arquitetura Onion, de Jeffrey Palermo"
+        },
+        {
+          "desenho": "livro",
+          "titulo": "Clean, do Uncle Bob",
+          "texto": "mesma ideia em três vocabulários, e a prova pergunta o sobrenome",
+          "marca": "Clean é do Uncle Bob, Hexagonal é do Cockburn"
+        },
+        {
+          "desenho": "pilha_de_papel",
+          "titulo": "Empilhada, a clássica",
+          "texto": "apresentação, negócio e dados, cada uma apoiada na de baixo",
+          "marca": "a arquitetura em camadas tradicional, com apresentação, negócio e dados"
+        }
+      ]
+    },
+    {
+      "tipo": "lista",
+      "marca": "Quarto, APIs REST.",
+      "rotulo": "REST",
+      "titulo": "Fielding, ano 2000, e nada de protocolo",
+      "elementos": [
+        {
+          "titulo": "Representational State Transfer",
+          "texto": "definido por Roy Fielding na tese de doutorado, em 2000",
+          "marca": "Foi definido por Roy Fielding na tese de doutorado dele",
+          "rotulo": "Nome"
+        },
+        {
+          "titulo": "Não é protocolo, é estilo arquitetural",
+          "texto": "é a primeira coisa que cai sobre REST",
+          "marca": "REST não é protocolo, é estilo arquitetural",
+          "rotulo": "Não é"
+        },
+        {
+          "titulo": "E nem exige HTTP",
+          "texto": "embora na prática seja sempre HTTP",
+          "marca": "E ele não exige HTTP, embora na prática seja sempre HTTP.",
+          "rotulo": "Nem"
+        }
+      ]
+    },
+    {
+      "tipo": "lista",
+      "marca": "Segunda coisa, e é a mais cobrada: as restrições do REST.",
+      "rotulo": "As restrições",
+      "titulo": "Seis restrições, cinco obrigatórias e uma opcional",
+      "elementos": [
+        {
+          "rotulo": "1",
+          "titulo": "Cliente servidor",
+          "texto": "separação entre quem pede e quem serve",
+          "marca": "Cliente servidor: separação de responsabilidades"
+        },
+        {
+          "rotulo": "2",
+          "titulo": "Sem estado, o stateless",
+          "texto": "cada requisição traz tudo, e o servidor não guarda sessão. É a mais cobrada e a mais violada",
+          "marca": "Sem estado, em inglês stateless"
+        },
+        {
+          "rotulo": "3",
+          "titulo": "Cacheável",
+          "texto": "a resposta se declara cacheável ou não",
+          "marca": "Cacheável: as respostas devem se declarar cacheáveis ou não."
+        },
+        {
+          "rotulo": "4",
+          "titulo": "Interface uniforme",
+          "texto": "como os recursos são identificados e manipulados",
+          "marca": "Interface uniforme: o conjunto de restrições"
+        },
+        {
+          "rotulo": "5",
+          "titulo": "Sistema em camadas",
+          "texto": "proxy e balanceador no meio sem o cliente saber",
+          "marca": "Sistema em camadas: pode haver intermediários"
+        },
+        {
+          "rotulo": "6",
+          "titulo": "Código sob demanda, a única opcional",
+          "texto": "o servidor pode mandar código executável para o cliente",
+          "marca": "E a sexta, opcional: código sob demanda"
+        }
+      ]
+    },
+    {
+      "tipo": "tempo",
+      "marca": "Terceira coisa: o Modelo de Maturidade de Richardson",
+      "rotulo": "Maturidade de Richardson",
+      "titulo": "Quatro níveis, e HATEOAS é o três",
+      "elementos": [
+        {
+          "rotulo": "0",
+          "titulo": "Pântano de XML sobre HTTP",
+          "marca": "Nível zero é o pântano de XML sobre HTTP"
+        },
+        {
+          "rotulo": "1",
+          "titulo": "Recursos, URLs distintas",
+          "marca": "Nível um introduz recursos"
+        },
+        {
+          "rotulo": "2",
+          "titulo": "Verbos e códigos de status",
+          "marca": "Nível dois usa os verbos HTTP corretamente"
+        },
+        {
+          "rotulo": "3",
+          "titulo": "HATEOAS, links na resposta",
+          "marca": "Nível três acrescenta HATEOAS"
+        }
+      ]
+    },
+    {
+      "tipo": "fala",
+      "desenho": "pessoa_cansada",
+      "marca": "Decore os quatro níveis e decore que HATEOAS é o nível três.",
+      "rotulo": "O fato honesto",
+      "titulo": "Quase nenhuma API do mundo chega ao nível três",
+      "elementos": [
+        {
+          "titulo": "A maioria para no nível dois e segue feliz",
+          "marca": "e a maioria para no dois"
+        },
+        {
+          "titulo": "Quase tudo que o mercado chama de REST não é REST pelo critério de Fielding",
+          "marca": "pelo critério de Fielding, não totalmente REST"
+        }
+      ]
+    },
+    {
+      "tipo": "cartoes",
+      "colunas": 2,
+      "marca": "Quarta coisa: idempotência e segurança dos métodos HTTP.",
+      "rotulo": "Métodos HTTP",
+      "titulo": "Seguro e idempotente não são a mesma coisa",
+      "elementos": [
+        {
+          "titulo": "Seguro é o que não altera o estado do servidor",
+          "texto": "ler não muda nada do outro lado",
+          "marca": "Método seguro é o que não altera o estado do servidor."
+        },
+        {
+          "titulo": "Seguros: GET, HEAD, OPTIONS e TRACE",
+          "texto": "quatro, e só esses quatro",
+          "marca": "São seguros: GET, HEAD, OPTIONS e TRACE."
+        },
+        {
+          "titulo": "Idempotente é o que dá o mesmo estado final",
+          "texto": "mandar dez vezes termina igual a mandar uma",
+          "marca": "produz o mesmo estado final que executado uma vez"
+        },
+        {
+          "titulo": "Idempotentes: os quatro seguros mais PUT e DELETE",
+          "texto": "POST não é, e PATCH não é por definição",
+          "marca": "São idempotentes: GET, HEAD, OPTIONS, TRACE, PUT e DELETE."
+        }
+      ]
+    },
+    {
+      "tipo": "placa",
+      "marca": "Decore a fronteira que mais cai: PUT é idempotente e POST não é.",
+      "rotulo": "PUT contra POST",
+      "titulo": "Mandar dez vezes dá no mesmo, ou cria dez?",
+      "elementos": [
+        {
+          "titulo": "PUT substitui o recurso inteiro num endereço conhecido",
+          "texto": "mandar dez vezes deixa o recurso no mesmo estado",
+          "marca": "PUT substitui o recurso inteiro num endereço conhecido"
+        },
+        {
+          "titulo": "POST cria um recurso novo a cada chamada",
+          "texto": "mandar dez vezes cria dez",
+          "marca": "POST cria um recurso novo a cada chamada"
+        },
+        {
+          "titulo": "DELETE é idempotente mesmo dando erro na segunda vez",
+          "texto": "o que importa é o estado final, não o código de resposta",
+          "marca": "DELETE é idempotente mesmo retornando erro na segunda chamada"
+        }
+      ]
+    },
+    {
+      "tipo": "lista",
+      "marca": "Quinta coisa: os códigos de status, por faixa.",
+      "rotulo": "Códigos de status",
+      "titulo": "As faixas, e os números que caem",
+      "elementos": [
+        {
+          "rotulo": "1xx e 2xx",
+          "titulo": "Informativo e sucesso",
+          "marca": "Um xx é informativo. Dois xx é sucesso."
+        },
+        {
+          "rotulo": "3xx",
+          "titulo": "Redirecionamento",
+          "marca": "Três xx é redirecionamento."
+        },
+        {
+          "rotulo": "4xx",
+          "titulo": "Erro do cliente",
+          "marca": "Quatro xx é erro do cliente."
+        },
+        {
+          "rotulo": "5xx",
+          "titulo": "Erro do servidor",
+          "marca": "Cinco xx é erro do servidor."
+        },
+        {
+          "rotulo": "2xx",
+          "titulo": "200 OK, 201 criado, 204 sem conteúdo",
+          "marca": "duzentos é OK, duzentos e um é criado",
+          "texto": "os três que mais aparecem em resposta certa"
+        },
+        {
+          "rotulo": "3xx e 4xx",
+          "titulo": "301 movido, 400 inválida, 401, 403, 404, 409 conflito",
+          "marca": "trezentos e um é movido permanentemente",
+          "texto": "401 é não provou quem é, 403 é provou e não pode"
+        },
+        {
+          "rotulo": "4xx e 5xx",
+          "titulo": "422 não processável, 500 interno, 503 indisponível",
+          "marca": "quatrocentos e vinte e dois é entidade não processável"
+        }
+      ]
+    },
+    {
+      "tipo": "contraste",
+      "marca": "Guarde a diferença entre quatrocentos e um e quatrocentos e três",
+      "rotulo": "401 e 403",
+      "titulo": "Autenticação contra autorização",
+      "elementos": [
+        {
+          "rotulo": "401",
+          "titulo": "Você não provou quem é",
+          "texto": "falta autenticação, o servidor nem sabe com quem está falando",
+          "marca": "quatrocentos e um é você não provou quem é"
+        },
+        {
+          "rotulo": "403",
+          "titulo": "Você provou quem é e não pode",
+          "texto": "falta autorização, e insistir não resolve",
+          "marca": "quatrocentos e três é você provou quem é e não pode"
+        }
+      ]
+    },
+    {
+      "tipo": "lista",
+      "marca": "E guarde interoperabilidade, porque o seu edital usa essa palavra",
+      "rotulo": "Interoperabilidade",
+      "titulo": "A palavra que o edital usa",
+      "elementos": [
+        {
+          "titulo": "Sistemas trocando informação de forma automatizada",
+          "texto": "é a definição que vale no contexto do Judiciário",
+          "marca": "interoperabilidade é a capacidade de sistemas trocarem informação",
+          "rotulo": "Hoje"
+        },
+        {
+          "titulo": "Já apareceu na Resolução 335 e no MoReq Jus",
+          "texto": "lá como conceito obrigatório, aqui como requisito não funcional",
+          "marca": "como capítulo de requisito não funcional no MoReq Jus",
+          "rotulo": "Norma"
+        },
+        {
+          "titulo": "O Modelo Nacional de Interoperabilidade",
+          "texto": "é o padrão do processo judicial, e é baseado em serviços web",
+          "marca": "o Modelo Nacional de Interoperabilidade",
+          "rotulo": "MNI"
+        }
+      ]
+    },
+    {
+      "tipo": "cartoes",
+      "colunas": 3,
+      "marca": "Quinto, padrões de projeto.",
+      "rotulo": "GoF, 1994",
+      "titulo": "Vinte e três padrões em três categorias",
+      "elementos": [
+        {
+          "titulo": "A Gangue dos Quatro",
+          "texto": "Gamma, Helm, Johnson e Vlissides, no livro Design Patterns de 1994",
+          "marca": "publicados em mil novecentos e noventa e quatro no livro Design Patterns"
+        },
+        {
+          "titulo": "Cinco mais sete mais onze dá vinte e três",
+          "texto": "decore a aritmética, porque é a pergunta mais fácil de toda a matéria",
+          "marca": "Decore a aritmética, porque é a pergunta mais fácil"
+        },
+        {
+          "titulo": "Cinco criacionais, como objetos são criados",
+          "texto": "Factory Method, Abstract Factory, Builder, Prototype e Singleton",
+          "marca": "Os cinco criacionais, que tratam de como objetos são criados"
+        },
+        {
+          "titulo": "Sete estruturais, como objetos se compõem",
+          "texto": "Adapter, Bridge, Composite, Decorator, Facade, Flyweight e Proxy",
+          "marca": "Os sete estruturais, que tratam de como objetos se compõem"
+        },
+        {
+          "titulo": "Onze comportamentais, como objetos interagem",
+          "texto": "Chain of Responsibility, Command, Iterator, Observer, State, Strategy",
+          "marca": "Os onze comportamentais, que tratam de como objetos interagem"
+        },
+        {
+          "titulo": "Se decorar só uma coisa, decore cinco, sete e onze",
+          "texto": "com a contagem você recupera a categoria por eliminação",
+          "marca": "decore a contagem cinco, sete e onze"
+        }
+      ]
+    },
+    {
+      "tipo": "placa",
+      "desenho": "cadeado",
+      "marca": "E seis padrões que caem com mais frequência, cada um em uma frase.",
+      "rotulo": "O primeiro dos seis",
+      "titulo": "Singleton, e a crítica que cai junto",
+      "elementos": [
+        {
+          "titulo": "Uma instância só, com ponto global de acesso",
+          "texto": "é a definição que a banca pede, e ela vem sempre com a crítica atrás",
+          "marca": "Singleton: garante uma única instância da classe"
+        },
+        {
+          "titulo": "É considerado antipadrão: estado global e teste difícil",
+          "texto": "e isso pode ser perguntado tanto quanto a definição",
+          "marca": "Singleton é frequentemente considerado antipadrão"
+        },
+        {
+          "titulo": "No seu projeto, injeção no lugar de instância estática",
+          "texto": "é exatamente por causa dessa crítica que a regra existe",
+          "marca": "no seu projeto a regra é nunca usar instância estática"
+        }
+      ]
+    },
+    {
+      "tipo": "lista",
+      "marca": "Factory Method: define uma interface para criar objetos",
+      "rotulo": "Os seis que caem",
+      "titulo": "Cinco padrões, cinco frases",
+      "elementos": [
+        {
+          "rotulo": "1",
+          "titulo": "Factory Method: a subclasse decide qual classe instanciar",
+          "marca": "e deixa as subclasses decidirem qual classe instanciar"
+        },
+        {
+          "rotulo": "2",
+          "titulo": "Strategy: algoritmos em classes separadas, trocáveis em execução",
+          "texto": "é o padrão que substitui cadeia de condicional",
+          "marca": "Strategy: encapsula algoritmos em classes separadas"
+        },
+        {
+          "rotulo": "3",
+          "titulo": "Observer: um muda e os dependentes são avisados",
+          "texto": "está por baixo de todo mecanismo de evento e de notificação",
+          "marca": "Observer: define uma dependência um para muitos"
+        },
+        {
+          "rotulo": "4",
+          "titulo": "Decorator: envolve o objeto e acrescenta responsabilidade",
+          "texto": "é a implementação canônica do princípio aberto fechado",
+          "marca": "Decorator: acrescenta responsabilidade a um objeto dinamicamente"
+        },
+        {
+          "rotulo": "5",
+          "titulo": "Adapter: converte a interface na que o cliente espera",
+          "texto": "é o padrão da integração com legado",
+          "marca": "Adapter: converte a interface de uma classe em outra"
+        }
+      ]
+    },
+    {
+      "tipo": "vinheta",
+      "marca": "E guarde a distinção entre os três que confundem",
+      "rotulo": "Os três que confundem",
+      "titulo": "Converter, acrescentar, controlar",
+      "legenda": "Os três envolvem o mesmo objeto, e o que muda é a intenção",
+      "elementos": [
+        {
+          "desenho": "tomada",
+          "titulo": "Adapter converte a interface",
+          "texto": "entra uma interface e sai outra",
+          "marca": "Adapter converte interface"
+        },
+        {
+          "desenho": "coroa",
+          "titulo": "Decorator acrescenta comportamento",
+          "texto": "mantém a interface e põe coisa em cima",
+          "marca": "Decorator acrescenta comportamento mantendo a interface"
+        },
+        {
+          "desenho": "cadeado",
+          "titulo": "Proxy controla o acesso",
+          "texto": "mantém a interface e decide quem passa",
+          "marca": "Proxy controla o acesso mantendo a interface"
+        }
+      ]
+    },
+    {
+      "tipo": "lista",
+      "marca": "Sexto, Clean Code, do mesmo Uncle Bob.",
+      "rotulo": "Clean Code",
+      "titulo": "O que uma banca consegue cobrar daqui",
+      "elementos": [
+        {
+          "rotulo": "1",
+          "titulo": "Nomes significativos e pronunciáveis, que revelem a intenção",
+          "marca": "Nomes significativos e pronunciáveis, que revelem a intenção."
+        },
+        {
+          "rotulo": "2",
+          "titulo": "Funções pequenas, com poucos parâmetros e sem efeito colateral",
+          "texto": "uma coisa só, e num único nível de abstração",
+          "marca": "Funções pequenas, que fazem uma coisa só"
+        },
+        {
+          "rotulo": "3",
+          "titulo": "Comentário é sinal de código que não se explica",
+          "texto": "a regra é refatorar em vez de comentar, e tratar erro com exceção",
+          "marca": "Comentário é sinal de código que não se explica"
+        },
+        {
+          "rotulo": "4",
+          "titulo": "Regra do escoteiro: deixe o código mais limpo do que encontrou",
+          "marca": "a regra do escoteiro, em inglês boy scout rule"
+        },
+        {
+          "rotulo": "DRY",
+          "titulo": "Don't Repeat Yourself, não se repita",
+          "marca": "DRY, Don't Repeat Yourself"
+        },
+        {
+          "rotulo": "KISS",
+          "titulo": "Keep It Simple, Stupid, mantenha simples",
+          "marca": "KISS, Keep It Simple, Stupid"
+        },
+        {
+          "rotulo": "YAGNI",
+          "titulo": "You Aren't Gonna Need It, não construa o que talvez sirva",
+          "texto": "é a mesma ideia do Lean da aula oito, postergar o compromisso",
+          "marca": "YAGNI, You Aren't Gonna Need It"
+        }
+      ]
+    },
+    {
+      "tipo": "destaque",
+      "marca": "Sétimo, computação em nuvem.",
+      "rotulo": "NIST SP 800-145",
+      "titulo": "A tríade de números que cai",
+      "elementos": [
+        {
+          "titulo": "A definição canônica é a do __NIST__",
+          "texto": "e a referência é citada em edital, então decore a publicação",
+          "marca": "A definição canônica é a do NIST"
+        },
+        {
+          "titulo": "Cinco, três e quatro",
+          "texto": "cinco características, três modelos de serviço, quatro de implantação",
+          "marca": "Ela estabelece cinco características essenciais"
+        }
+      ]
+    },
+    {
+      "tipo": "lista",
+      "marca": "As cinco características essenciais",
+      "rotulo": "As cinco essenciais",
+      "titulo": "O que faz uma nuvem ser nuvem",
+      "elementos": [
+        {
+          "titulo": "Autoatendimento sob demanda",
+          "marca": "autoatendimento sob demanda, amplo acesso",
+          "rotulo": "1",
+          "texto": "o usuário provisiona sozinho, sem interação humana com o provedor"
+        },
+        {
+          "titulo": "Amplo acesso à rede",
+          "marca": "amplo acesso à rede, agrupamento",
+          "rotulo": "2",
+          "texto": "disponível pela rede, por mecanismos padronizados"
+        },
+        {
+          "titulo": "Agrupamento de recursos",
+          "marca": "agrupamento de recursos, elasticidade",
+          "rotulo": "3",
+          "texto": "recurso físico compartilhado entre clientes, em modelo multi-inquilino"
+        },
+        {
+          "titulo": "Elasticidade e serviço medido",
+          "marca": "elasticidade rápida, e serviço medido.",
+          "rotulo": "4 e 5",
+          "texto": "escala conforme a demanda, e o uso é medido e cobrado"
+        }
+      ]
+    },
+    {
+      "tipo": "lista",
+      "marca": "Duas delas merecem uma frase.",
+      "rotulo": "As duas que importam",
+      "titulo": "Agrupamento de recursos e serviço medido",
+      "elementos": [
+        {
+          "titulo": "Agrupamento é o que torna nuvem viável",
+          "texto": "recurso físico compartilhado entre clientes, em modelo multi-inquilino",
+          "marca": "Agrupamento de recursos, em inglês resource pooling",
+          "rotulo": "Pool"
+        },
+        {
+          "titulo": "E é justamente isso que o artigo 14 restringe",
+          "texto": "a Resolução 335 exige datacenter em território nacional",
+          "marca": "o artigo décimo quarto da Resolução trezentos e trinta e cinco restringe",
+          "rotulo": "Art. 14"
+        },
+        {
+          "titulo": "Serviço medido é o que permite cobrar por uso",
+          "texto": "e o mesmo artigo exige medir o uso individualizado por cliente",
+          "marca": "E serviço medido é o que permite cobrar por uso",
+          "rotulo": "Medido"
+        }
+      ]
+    },
+    {
+      "tipo": "piramide",
+      "marca": "Os três modelos de serviço, e decore a fronteira de responsabilidade",
+      "rotulo": "IaaS, PaaS, SaaS",
+      "titulo": "Quanto mais sobe, menos você administra",
+      "elementos": [
+        {
+          "titulo": "IaaS, infraestrutura",
+          "texto": "processamento, armazenamento e rede, e o SO é com você",
+          "marca": "IaaS, Infraestrutura como Serviço: o provedor entrega capacidade"
+        },
+        {
+          "titulo": "PaaS, plataforma",
+          "texto": "vem também SO, tempo de execução e middleware",
+          "marca": "PaaS, Plataforma como Serviço: o provedor entrega também"
+        },
+        {
+          "titulo": "SaaS, software",
+          "texto": "aplicação pronta, e você cuida só da configuração",
+          "marca": "SaaS, Software como Serviço: o provedor entrega a aplicação pronta."
+        },
+        {
+          "titulo": "Sobe a sigla, cai o controle",
+          "texto": "IaaS o sistema, PaaS a aplicação, SaaS a configuração",
+          "marca": "A regra mnemônica da escada"
+        },
+        {
+          "titulo": "CaaS e FaaS vieram depois",
+          "texto": "sem servidor não é sem servidor, é sem a gestão dele",
+          "marca": "CaaS, Contêiner como Serviço"
+        }
+      ]
+    },
+    {
+      "tipo": "cartoes",
+      "colunas": 2,
+      "marca": "Os quatro modelos de implantação",
+      "rotulo": "Modelos de implantação",
+      "titulo": "Quatro modelos, e um deles é a PDPJ",
+      "elementos": [
+        {
+          "titulo": "Privada",
+          "texto": "uso exclusivo de uma organização",
+          "marca": "privada, de uso exclusivo de uma organização"
+        },
+        {
+          "titulo": "Comunitária",
+          "texto": "compartilhada por organizações com interesse comum",
+          "marca": "comunitária, compartilhada por organizações com interesse comum"
+        },
+        {
+          "titulo": "Pública e híbrida",
+          "texto": "uma é aberta ao público geral, a outra combina duas ou mais",
+          "marca": "pública, aberta ao público geral"
+        },
+        {
+          "titulo": "A comunitária é a menos conhecida e a mais perguntada",
+          "texto": "e é exatamente o modelo da PDPJ, com rateio por volumetria",
+          "marca": "ela é exatamente o modelo da PDPJ Brasil"
+        }
+      ]
+    },
+    {
+      "tipo": "contraste",
+      "marca": "o modelo de responsabilidade compartilhada",
+      "rotulo": "Responsabilidade compartilhada",
+      "titulo": "Segurança da nuvem e segurança na nuvem",
+      "elementos": [
+        {
+          "rotulo": "Provedor",
+          "titulo": "Responde pela segurança __da__ nuvem",
+          "texto": "infraestrutura física, rede e hipervisor",
+          "marca": "O provedor é responsável pela segurança da nuvem"
+        },
+        {
+          "rotulo": "Cliente",
+          "titulo": "Responde pela segurança __na__ nuvem",
+          "texto": "os seus dados, as suas permissões, as suas configurações e o seu código",
+          "marca": "O cliente é responsável pela segurança na nuvem"
+        }
+      ]
+    },
+    {
+      "tipo": "fala",
+      "desenho": "balde_furado",
+      "marca": "Decore a formulação, porque ela é elegante e é citada",
+      "rotulo": "De onde vêm os vazamentos",
+      "titulo": "Quase nenhum incidente grande é falha do provedor",
+      "elementos": [
+        {
+          "titulo": "É configuração errada do cliente, quase sempre um repositório com permissão pública",
+          "marca": "tipicamente um repositório de dados com permissão pública"
+        },
+        {
+          "titulo": "A nuvem é segura e a configuração é humana",
+          "marca": "A nuvem é segura e a configuração é humana."
+        }
+      ]
+    },
+    {
+      "tipo": "lista",
+      "marca": "SOLID: responsabilidade única é um único motivo para mudar",
+      "rotulo": "Fechamento",
+      "titulo": "O que levar desta caminhada",
+      "elementos": [
+        {
+          "rotulo": "SOLID",
+          "titulo": "Inversão de dependência é princípio, injeção é técnica",
+          "marca": "e não é a mesma coisa que injeção de dependência."
+        },
+        {
+          "rotulo": "SOA",
+          "titulo": "Grosso contra fino, barramento contra pontas, banco por serviço",
+          "marca": "SOA versus microsserviços: grosso contra fino"
+        },
+        {
+          "rotulo": "Clean",
+          "titulo": "Uncle Bob, Cockburn e Palermo, e a dependência aponta para dentro",
+          "marca": "Clean Architecture do Uncle Bob, Hexagonal do Cockburn"
+        },
+        {
+          "rotulo": "REST",
+          "titulo": "Fielding em 2000, seis restrições, HATEOAS é o nível três",
+          "texto": "seguros são GET, HEAD, OPTIONS e TRACE, e POST não é idempotente",
+          "marca": "REST é de Roy Fielding, dois mil"
+        },
+        {
+          "rotulo": "GoF",
+          "titulo": "Vinte e três padrões: cinco, sete e onze",
+          "texto": "Adapter converte, Decorator acrescenta, Proxy controla",
+          "marca": "GoF: vinte e três padrões, cinco criacionais"
+        },
+        {
+          "rotulo": "Nuvem",
+          "titulo": "Cinco características, três modelos de serviço, quatro de implantação",
+          "texto": "e o provedor responde pela segurança da nuvem, o cliente pela segurança na nuvem",
+          "marca": "Nuvem pelo NIST SP oitocentos e quarenta e cinco"
+        },
+        {
+          "rotulo": "Escada",
+          "titulo": "IaaS o sistema operacional, PaaS a aplicação, SaaS a configuração",
+          "texto": "e a comunitária, que é o modelo da PDPJ, é a mais perguntada",
+          "marca": "IaaS você administra o sistema operacional, PaaS a aplicação"
+        }
+      ]
+    },
+    {
+      "tipo": "fala",
+      "desenho": "banco_de_dados",
+      "marca": "Na próxima, banco de dados e engenharia de dados.",
+      "rotulo": "Próxima aula",
+      "titulo": "Banco de dados e engenharia de dados",
+      "elementos": [
+        {
+          "titulo": "Você sabe fazer tudo e não sabe o nome de quase nada",
+          "marca": "É o tema em que você sabe fazer tudo e não sabe o nome de quase nada"
+        },
+        {
+          "titulo": "Vale atenção, apesar de parecer fácil",
+          "marca": "Vale atenção, apesar de parecer fácil."
+        }
+      ]
+    }
+  ]
+}

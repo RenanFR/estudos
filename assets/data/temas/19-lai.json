@@ -279,8 +279,8 @@
     }
   ],
   "video": {
-    "url": "https://firebasestorage.googleapis.com/v0/b/agama-tec.appspot.com/o/estudos%2Ftrf3%2Faulas%2Faula18-lai.mp4?alt=media&token=adfc86c1-6c13-4268-b88f-69145ca9a1dc",
-    "poster": "https://firebasestorage.googleapis.com/v0/b/agama-tec.appspot.com/o/estudos%2Ftrf3%2Faulas%2Faula18-lai.jpg?alt=media&token=adfc86c1-6c13-4268-b88f-69145ca9a1dc",
+    "url": "https://firebasestorage.googleapis.com/v0/b/agama-tec.appspot.com/o/estudos%2Ftrf3%2Faulas%2Faula18-lai.mp4?alt=media&token=c372ab00-0329-42c1-9e12-318492f3caf8",
+    "poster": "https://firebasestorage.googleapis.com/v0/b/agama-tec.appspot.com/o/estudos%2Ftrf3%2Faulas%2Faula18-lai.jpg?alt=media&token=c372ab00-0329-42c1-9e12-318492f3caf8",
     "duracao": "35 min",
     "capitulos": [
       {
@@ -288,52 +288,268 @@
         "t": 0
       },
       {
-        "titulo": "Publicidade é o preceito geral",
-        "t": 108
+        "titulo": "O nicho que ninguém estuda",
+        "t": 18
       },
       {
-        "titulo": "Não se pergunta o motivo",
-        "t": 146
+        "titulo": "Os três dispositivos que a LAI regulamenta",
+        "t": 40
       },
       {
-        "titulo": "Vinte mais dez",
-        "t": 231
+        "titulo": "Quem tem que obedecer à LAI",
+        "t": 70
       },
       {
-        "titulo": "Vinte e cinco, quinze, cinco",
-        "t": 286
+        "titulo": "Publicidade é a regra",
+        "t": 107
       },
       {
-        "titulo": "O que nunca é sigiloso, e os cem anos",
-        "t": 370
+        "titulo": "A pergunta mudou de lado",
+        "t": 134
       },
       {
-        "titulo": "Cinco palavras",
-        "t": 594
+        "titulo": "Ninguém pode perguntar o motivo",
+        "t": 139
       },
       {
-        "titulo": "Os quatro eixos da integridade",
-        "t": 1100
+        "titulo": "As duas formas de transparência",
+        "t": 191
       },
       {
-        "titulo": "Quem é alta administração",
+        "titulo": "O canal obrigatório em cada órgão",
+        "t": 216
+      },
+      {
+        "titulo": "Vinte mais dez, dez e cinco",
+        "t": 232
+      },
+      {
+        "titulo": "O que é grátis e o que pode ser cobrado",
+        "t": 268
+      },
+      {
+        "titulo": "Três graus, três prazos",
+        "t": 285
+      },
+      {
+        "titulo": "Quanto mais grave, mais alta a autoridade",
+        "t": 314
+      },
+      {
+        "titulo": "O que não pode ser negado nem classificado",
+        "t": 368
+      },
+      {
+        "titulo": "Informação pessoal tem regime próprio",
+        "t": 410
+      },
+      {
+        "titulo": "Os dois regimes que não se misturam",
+        "t": 449
+      },
+      {
+        "titulo": "As condutas que responsabilizam o agente",
+        "t": 475
+      },
+      {
+        "titulo": "A norma mais decorável do bloco",
+        "t": 505
+      },
+      {
+        "titulo": "A quem o código se dirige",
+        "t": 529
+      },
+      {
+        "titulo": "O alcance pelo gestor e pelo contrato",
+        "t": 567
+      },
+      {
+        "titulo": "Cinco palavras, ponto quase garantido",
+        "t": 591
+      },
+      {
+        "titulo": "Com o que a casa não é tolerante",
+        "t": 618
+      },
+      {
+        "titulo": "Conflito de interesses",
+        "t": 647
+      },
+      {
+        "titulo": "Presente é vedado, brinde não é presente",
+        "t": 677
+      },
+      {
+        "titulo": "O artigo que é o seu",
+        "t": 721
+      },
+      {
+        "titulo": "A norma que ninguém aplica",
+        "t": 764
+      },
+      {
+        "titulo": "O que conta como patrimônio",
+        "t": 795
+      },
+      {
+        "titulo": "Comunicação e imprensa",
+        "t": 820
+      },
+      {
+        "titulo": "Erro e desídia não recebem o mesmo tratamento",
+        "t": 855
+      },
+      {
+        "titulo": "A distinção do artigo 16",
+        "t": 878
+      },
+      {
+        "titulo": "Socioambiental e comitê gestor",
+        "t": 898
+      },
+      {
+        "titulo": "As três que só valem na sua casa",
+        "t": 944
+      },
+      {
+        "titulo": "Por que a norma nova é alvo de banca",
+        "t": 978
+      },
+      {
+        "titulo": "O verbo que decide a questão",
+        "t": 1030
+      },
+      {
+        "titulo": "O quarteto que a norma persegue",
+        "t": 1077
+      },
+      {
+        "titulo": "A lista mais cobrada desta norma",
+        "t": 1099
+      },
+      {
+        "titulo": "O que a norma manda fazer",
+        "t": 1130
+      },
+      {
+        "titulo": "Até onde a integridade não vai",
+        "t": 1157
+      },
+      {
+        "titulo": "Onde a integridade para",
+        "t": 1179
+      },
+      {
+        "titulo": "Os cinco elementos incomuns",
+        "t": 1214
+      },
+      {
+        "titulo": "Cargo de confiança perpétuo é risco",
+        "t": 1234
+      },
+      {
+        "titulo": "As quatro definições que a banca cobra",
         "t": 1265
       },
       {
-        "titulo": "Três objetos, não um",
-        "t": 1398
+        "titulo": "Segurança razoável",
+        "t": 1324
       },
       {
-        "titulo": "Contínuo, reiterado e sem exigir intenção",
+        "titulo": "O Comitê de Integridade do Judiciário",
+        "t": 1335
+      },
+      {
+        "titulo": "O nome completo é parte da questão",
+        "t": 1382
+      },
+      {
+        "titulo": "Quem a política protege",
+        "t": 1435
+      },
+      {
+        "titulo": "A definição de assédio moral",
         "t": 1502
       },
       {
-        "titulo": "Não exige reiteração",
-        "t": 1687
+        "titulo": "O que a definição exige e o que dispensa",
+        "t": 1529
       },
       {
-        "titulo": "Os pontos que pagam",
-        "t": 1959
+        "titulo": "A norma tirou a intenção do centro",
+        "t": 1562
+      },
+      {
+        "titulo": "Quando a intenção importa",
+        "t": 1577
+      },
+      {
+        "titulo": "O bem protegido decide a regra",
+        "t": 1590
+      },
+      {
+        "titulo": "A definição de assédio organizacional",
+        "t": 1621
+      },
+      {
+        "titulo": "De quem parte o assédio",
+        "t": 1639
+      },
+      {
+        "titulo": "A definição do artigo 2º",
+        "t": 1664
+      },
+      {
+        "titulo": "Um exige repetição, o outro não",
+        "t": 1686
+      },
+      {
+        "titulo": "O que a norma chama de discriminação",
+        "t": 1720
+      },
+      {
+        "titulo": "Os nomes que vale conhecer",
+        "t": 1766
+      },
+      {
+        "titulo": "Princípios, comissão e acolhimento",
+        "t": 1795
+      },
+      {
+        "titulo": "O erro de boa-fé tem tratamento próprio",
+        "t": 1846
+      },
+      {
+        "titulo": "O antídoto que existe no papel",
+        "t": 1866
+      },
+      {
+        "titulo": "A norma de dentro não alcança quem pune",
+        "t": 1889
+      },
+      {
+        "titulo": "Quando a norma de conduta funciona",
+        "t": 1937
+      },
+      {
+        "titulo": "O que levar da Lei de Acesso",
+        "t": 1962
+      },
+      {
+        "titulo": "O que levar do código",
+        "t": 1995
+      },
+      {
+        "titulo": "O que levar da integridade",
+        "t": 2033
+      },
+      {
+        "titulo": "O que levar do assédio",
+        "t": 2067
+      },
+      {
+        "titulo": "Muda completamente de natureza",
+        "t": 2097
       }
     ]
   }

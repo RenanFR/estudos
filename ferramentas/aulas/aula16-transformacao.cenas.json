@@ -1,0 +1,1742 @@
+{
+  "nome": "aula16-transformacao",
+  "cabecalho": "Aula 16, transformação digital, IA e segurança",
+  "roteiro": "/Users/renanrodrigues/Documents/Carreira/Estudo-TRF3/aulas/Aula16_roteiro.txt",
+  "audio": "/Users/renanrodrigues/Documents/Carreira/Estudo-TRF3/aulas/Aula16_Transformacao_Digital_IA_e_Seguranca.mp3",
+  "saida": "/Users/renanrodrigues/Documents/Carreira/Estudo-TRF3/aulas/Aula16_Transformacao.mp4",
+  "cenas": [
+    {
+      "tipo": "capa",
+      "titulo": "Transformação digital, IA e segurança",
+      "nota": "A última das específicas. Quatro assuntos em trinta e dois minutos."
+    },
+    {
+      "tipo": "cartoes",
+      "colunas": 2,
+      "marca": "Tema: transformação digital no Judiciário",
+      "rotulo": "O que cabe nesta aula",
+      "titulo": "Quatro assuntos numa aula só",
+      "elementos": [
+        {
+          "rotulo": "1",
+          "titulo": "Transformação digital e inovação aberta",
+          "texto": "é o único trecho de decoreba de nome próprio",
+          "marca": "inteligência artificial, e segurança da informação com criptografia"
+        },
+        {
+          "rotulo": "2",
+          "titulo": "Inteligência artificial e aprendizado de máquina",
+          "texto": "território seu, aqui eu acelero",
+          "marca": "OWASP e protocolos de identidade."
+        },
+        {
+          "rotulo": "3",
+          "titulo": "Segurança da informação, criptografia e OWASP",
+          "texto": "conteúdo formal que você nunca estudou, então eu vou com calma",
+          "marca": "É a última aula das específicas. Depois dela, só gerais."
+        },
+        {
+          "rotulo": "4",
+          "titulo": "Identidade federada, com OAuth 2, OIDC e SAML",
+          "texto": "a última das específicas, e depois dela só gerais",
+          "marca": "E é uma aula longa porque junta quatro assuntos"
+        }
+      ]
+    },
+    {
+      "tipo": "fala",
+      "desenho": "livro",
+      "marca": "Primeiro bloco: transformação digital e inovação aberta no Judiciário.",
+      "rotulo": "Aviso do bloco",
+      "titulo": "O único pedaço desta aula que é decoreba",
+      "elementos": [
+        {
+          "titulo": "É curto, e é o único trecho da aula que é decoreba de nome próprio",
+          "marca": "É curto e é o único trecho desta aula que é decoreba de nome próprio."
+        }
+      ]
+    },
+    {
+      "tipo": "lista",
+      "marca": "O programa guarda-chuva chama Justiça quatro ponto zero.",
+      "rotulo": "Justiça 4.0",
+      "titulo": "As iniciativas que caem pelo nome",
+      "elementos": [
+        {
+          "rotulo": "4.0",
+          "titulo": "Justiça 4.0 é o guarda-chuva, feito com o PNUD",
+          "texto": "é o nome que o Judiciário deu para a própria digitalização",
+          "marca": "Você já ouviu essa expressão na aula três"
+        },
+        {
+          "rotulo": "Nomear",
+          "titulo": "As iniciativas que vale saber nomear",
+          "texto": "é exatamente o tipo de coisa que uma banca local cobra",
+          "marca": "As iniciativas que vale saber nomear"
+        },
+        {
+          "rotulo": "100%",
+          "titulo": "Juízo 100% digital, tudo eletrônico por opção das partes",
+          "texto": "inclusive os atos por videoconferência",
+          "marca": "Juízo cem por cento digital: a possibilidade"
+        },
+        {
+          "rotulo": "Balcão",
+          "titulo": "Balcão virtual, atendimento por vídeo no expediente",
+          "texto": "no lugar do balcão físico da secretaria",
+          "marca": "Balcão virtual: o atendimento por videoconferência"
+        },
+        {
+          "rotulo": "Núcleos",
+          "titulo": "Núcleos de Justiça 4.0, competência sem território",
+          "texto": "concentram processo de competência específica",
+          "marca": "Núcleos de Justiça quatro ponto zero: unidades que concentram"
+        },
+        {
+          "rotulo": "DJEN",
+          "titulo": "Diário e Domicílio Judicial Eletrônico",
+          "texto": "a comunicação processual sai do diário de cada tribunal e vai para uma só",
+          "marca": "Diário de Justiça Eletrônico Nacional e Domicílio Judicial Eletrônico"
+        },
+        {
+          "rotulo": "PDPJ",
+          "titulo": "PDPJ Brasil, que você já conhece da aula um",
+          "marca": "Plataforma Digital do Poder Judiciário, a PDPJ Brasil"
+        }
+      ]
+    },
+    {
+      "tipo": "destaque",
+      "marca": "E a plataforma Sinapses, que é a que mais importa para você",
+      "rotulo": "A que mais importa para você",
+      "titulo": "Sinapses",
+      "elementos": [
+        {
+          "titulo": "**Sinapses**",
+          "texto": "repositório nacional de modelos de IA, compartilhado entre tribunais",
+          "marca": "é a plataforma nacional do CNJ para desenvolvimento"
+        },
+        {
+          "titulo": "É do seu domínio técnico, por isso é pergunta boa",
+          "texto": "guarde o nome, ele é específico demais para ser ignorado",
+          "marca": "Guarde o nome Sinapses, porque é específico"
+        }
+      ]
+    },
+    {
+      "tipo": "tempo",
+      "marca": "E a parte normativa da inteligência artificial no Judiciário",
+      "rotulo": "IA normativa no CNJ",
+      "titulo": "Qual resolução vale hoje",
+      "elementos": [
+        {
+          "rotulo": "2020",
+          "titulo": "Resolução CNJ 332, a primeira",
+          "marca": "A primeira norma foi a Resolução CNJ trezentos e trinta e dois"
+        },
+        {
+          "rotulo": "2025",
+          "titulo": "Resolução 615 substitui a 332",
+          "marca": "Ela foi substituída pela Resolução CNJ seiscentos e quinze"
+        },
+        {
+          "rotulo": "2026",
+          "titulo": "Resolução 674 altera a 615",
+          "marca": "com alterações da seiscentos e setenta e quatro"
+        }
+      ]
+    },
+    {
+      "tipo": "placa",
+      "marca": "E guarde o princípio central que atravessa todas elas",
+      "rotulo": "O princípio que atravessa tudo",
+      "titulo": "A decisão continua humana",
+      "elementos": [
+        {
+          "titulo": "Decisão judicial não sai de sistema de IA",
+          "texto": "a IA é ferramenta de apoio, e o magistrado continua respondendo por ela",
+          "marca": "a decisão judicial não pode ser tomada por sistema de inteligência artificial"
+        },
+        {
+          "titulo": "Se a questão disser que a IA decide, está errada",
+          "texto": "vale para a 332, para a 615 e para a 674",
+          "marca": "e o magistrado permanece responsável."
+        }
+      ]
+    },
+    {
+      "tipo": "cartoes",
+      "colunas": 2,
+      "marca": "Inovação aberta, em inglês open innovation.",
+      "rotulo": "Inovação aberta",
+      "titulo": "O nome, o ano e o método",
+      "elementos": [
+        {
+          "rotulo": "2003",
+          "titulo": "Henry Chesbrough nomeou a ideia",
+          "texto": "a casa para de depender só da pesquisa interna",
+          "marca": "O conceito é de Henry Chesbrough, de dois mil e três"
+        },
+        {
+          "rotulo": "Fluxo",
+          "titulo": "Conhecimento entra e sai da organização",
+          "texto": "de dentro para fora e de fora para dentro",
+          "marca": "passa a combinar fluxos de conhecimento"
+        },
+        {
+          "rotulo": "No Judiciário",
+          "titulo": "Laboratório, rede, hackathon e desafio público",
+          "texto": "é assim que o conceito aparece nos editais",
+          "marca": "No Judiciário isso aparece como laboratório de inovação"
+        },
+        {
+          "rotulo": "Método",
+          "titulo": "Design thinking, centrado no usuário e iterativo",
+          "texto": "imersão, definição, ideação, prototipação e teste",
+          "marca": "E a metodologia nomeada nos editais é o design thinking"
+        }
+      ]
+    },
+    {
+      "tipo": "meme",
+      "formato": "tudo_bem",
+      "marca": "E aqui vale um comentário honesto",
+      "rotulo": "O funil da inovação pública",
+      "titulo": "Nasce fora em três dias, morre dentro em dois anos",
+      "elementos": [
+        {
+          "titulo": "O laboratório entrega o protótipo",
+          "marca": "O Judiciário criou laboratórios de inovação"
+        },
+        {
+          "titulo": "Adotar o protótipo exige contratação",
+          "marca": "Mas a adoção do protótipo exige contratação"
+        },
+        {
+          "titulo": "Contratação exige plano, licitação e orçamento",
+          "marca": "e contratação exige previsão no plano"
+        },
+        {
+          "titulo": "Dois anos de processo administrativo depois",
+          "marca": "a ideia nasce fora em três dias e morre dentro"
+        },
+        {
+          "titulo": "O gargalo não é ter ideia, é conseguir comprar",
+          "remate": true,
+          "marca": "O gargalo da inovação pública não é a geração de ideia"
+        }
+      ]
+    },
+    {
+      "tipo": "cartoes",
+      "colunas": 2,
+      "marca": "Segundo bloco: inteligência artificial e aprendizado de máquina.",
+      "rotulo": "Os três tipos",
+      "titulo": "Como o modelo aprende",
+      "elementos": [
+        {
+          "rotulo": "Supervisionado",
+          "titulo": "Dado rotulado, com a resposta correta junto",
+          "texto": "ou seja, com a resposta correta fornecida junto do exemplo",
+          "marca": "Aprendizado supervisionado: o modelo aprende a partir de dados rotulados"
+        },
+        {
+          "rotulo": "Duas tarefas",
+          "titulo": "Classificação devolve categoria, regressão devolve valor",
+          "texto": "são as duas tarefas do supervisionado, e a banca troca uma pela outra",
+          "marca": "Duas tarefas: classificação, quando a saída é uma categoria"
+        },
+        {
+          "rotulo": "Não supervisionado",
+          "titulo": "Dado sem rótulo, procurando estrutura",
+          "texto": "agrupamento, redução de dimensionalidade e regras de associação",
+          "marca": "Aprendizado não supervisionado: o modelo aprende a partir de dados sem rótulo"
+        },
+        {
+          "rotulo": "Por reforço",
+          "titulo": "Tentativa e erro, com recompensa e punição",
+          "texto": "não tem conjunto rotulado, tem política, recompensa e ambiente",
+          "marca": "Aprendizado por reforço: o agente aprende por tentativa e erro"
+        }
+      ]
+    },
+    {
+      "tipo": "contraste",
+      "marca": "E duas categorias intermediárias que caem",
+      "rotulo": "As duas do meio",
+      "titulo": "Semissupervisionado e autossupervisionado",
+      "elementos": [
+        {
+          "rotulo": "Semissupervisionado",
+          "titulo": "Pouco dado rotulado e muito dado sem rótulo",
+          "texto": "é o meio do caminho entre os dois primeiros",
+          "marca": "semissupervisionado, com pouco dado rotulado"
+        },
+        {
+          "rotulo": "Autossupervisionado",
+          "titulo": "O rótulo sai do próprio dado, sozinho",
+          "texto": "é a técnica por trás dos modelos de linguagem que você usa todo dia",
+          "marca": "em que o rótulo é derivado automaticamente do próprio dado"
+        }
+      ]
+    },
+    {
+      "tipo": "contraste",
+      "marca": "Agora os conceitos de avaliação, que é onde a banca pega",
+      "rotulo": "Viés e variância",
+      "titulo": "Sobreajuste e subajuste",
+      "elementos": [
+        {
+          "rotulo": "Sobreajuste",
+          "titulo": "Decora o treino e erra no dado novo",
+          "texto": "overfitting, desempenho excelente no treinamento e ruim na vida real, variância alta",
+          "marca": "Sobreajuste, em inglês overfitting: o modelo decora o conjunto de treinamento"
+        },
+        {
+          "rotulo": "Subajuste",
+          "titulo": "Simples demais, vai mal nos dois",
+          "texto": "underfitting, e aqui o viés é que está alto",
+          "marca": "Subajuste, em inglês underfitting: o modelo é simples demais"
+        }
+      ]
+    },
+    {
+      "tipo": "fluxo",
+      "marca": "Divisão dos dados: conjunto de treinamento",
+      "rotulo": "Divisão dos dados",
+      "titulo": "Treino, validação e teste",
+      "elementos": [
+        {
+          "titulo": "Treinamento",
+          "texto": "é aqui que o modelo aprende",
+          "marca": "conjunto de validação, usado para ajustar hiperparâmetros"
+        },
+        {
+          "titulo": "Validação",
+          "texto": "é aqui que se ajusta hiperparâmetro",
+          "marca": "e conjunto de teste, usado uma única vez"
+        },
+        {
+          "titulo": "Teste, uma vez só",
+          "texto": "a avaliação final, e nada além disso",
+          "marca": "E validação cruzada, em inglês cross validation"
+        }
+      ]
+    },
+    {
+      "tipo": "rotulado",
+      "desenho": "alvo",
+      "marca": "A matriz de confusão tem quatro células",
+      "rotulo": "Matriz de confusão",
+      "titulo": "As métricas que saem das quatro células",
+      "elementos": [
+        {
+          "titulo": "Acurácia",
+          "texto": "acertos sobre o total, e só isso",
+          "marca": "Acurácia é a proporção de acertos sobre o total."
+        },
+        {
+          "titulo": "Precisão",
+          "texto": "quando ele diz sim, ele acerta?",
+          "marca": "Responde: quando ele diz sim, ele acerta?"
+        },
+        {
+          "titulo": "Revocação, ou sensibilidade",
+          "texto": "ele encontra tudo?",
+          "marca": "Responde: ele encontra tudo?"
+        },
+        {
+          "titulo": "Medida F1",
+          "texto": "média harmônica entre precisão e revocação",
+          "marca": "Medida F um é a média harmônica"
+        }
+      ]
+    },
+    {
+      "tipo": "meme",
+      "formato": "recusa_aceita",
+      "marca": "Decore a diferença entre precisão e revocação",
+      "rotulo": "A armadilha da acurácia",
+      "titulo": "Noventa e nove por cento e completamente inútil",
+      "elementos": [
+        {
+          "reacao": "aceita",
+          "titulo": "99% de acurácia, que modelo excelente",
+          "texto": "o número é alto, a alternativa parece certa, e o candidato marca",
+          "marca": "e decore o problema da acurácia em dado desbalanceado"
+        },
+        {
+          "reacao": "recusa",
+          "titulo": "Ele respondeu não para tudo",
+          "texto": "um por cento dos processos tinha a característica, e ele não achou nenhum",
+          "marca": "um modelo que responde não para tudo"
+        },
+        {
+          "reacao": "recusa",
+          "titulo": "Acurácia engana em classe desbalanceada",
+          "texto": "é exatamente por isso que precisão, revocação e F um existem",
+          "marca": "Acurácia é enganosa quando as classes são desbalanceadas"
+        }
+      ]
+    },
+    {
+      "tipo": "meme",
+      "formato": "dois_botoes",
+      "marca": "E o compromisso entre as duas, que é decisão de negócio",
+      "rotulo": "O compromisso",
+      "titulo": "Qual erro você prefere cometer",
+      "elementos": [
+        {
+          "desenho": "funil",
+          "titulo": "Revocação alta",
+          "texto": "não deixa passar nenhum caso relevante, e enche a fila de falso positivo para revisão humana",
+          "marca": "revocação alta significa não deixar passar nenhum caso relevante"
+        },
+        {
+          "desenho": "lupa",
+          "titulo": "Precisão alta",
+          "texto": "poucos falsos alarmes, ao custo de deixar casos passarem sem ninguém olhar",
+          "marca": "Precisão alta significa poucos falsos alarmes"
+        },
+        {
+          "titulo": "A escolha é institucional, não é técnica",
+          "marca": "Qual erro é pior é uma escolha institucional"
+        }
+      ]
+    },
+    {
+      "tipo": "cartoes",
+      "colunas": 2,
+      "marca": "Aprendizado profundo. Rede neural com muitas camadas.",
+      "rotulo": "Aprendizado profundo",
+      "titulo": "As arquiteturas que caem pelo nome",
+      "elementos": [
+        {
+          "rotulo": "CNN",
+          "titulo": "Rede neural convolucional, para imagem",
+          "marca": "rede neural convolucional, para imagem",
+          "texto": "é a que aparece em visão computacional"
+        },
+        {
+          "rotulo": "RNN e LSTM",
+          "titulo": "Rede recorrente e LSTM, para sequência",
+          "marca": "rede neural recorrente e LSTM, para sequência",
+          "texto": "texto e série temporal, antes do Transformer"
+        },
+        {
+          "rotulo": "2017",
+          "titulo": "Transformer, do Attention Is All You Need",
+          "texto": "artigo de pesquisadores do Google",
+          "marca": "e Transformer, apresentado no artigo Attention Is All You Need"
+        },
+        {
+          "rotulo": "Decore",
+          "titulo": "O nome e o ano",
+          "texto": "é a arquitetura de tudo que veio depois",
+          "marca": "Decore o Transformer e o ano"
+        }
+      ]
+    },
+    {
+      "tipo": "lista",
+      "marca": "Terceiro, modelos de linguagem de larga escala",
+      "rotulo": "Vocabulário de LLM",
+      "titulo": "O que a banca cobra pelo nome",
+      "elementos": [
+        {
+          "rotulo": "Token",
+          "titulo": "A unidade em que o texto é fragmentado",
+          "texto": "tipicamente um pedaço de palavra",
+          "marca": "Token é a unidade em que o texto é fragmentado"
+        },
+        {
+          "rotulo": "Embedding",
+          "titulo": "Vetor de incorporação, a representação numérica do texto",
+          "texto": "num espaço vetorial em que proximidade geométrica aproxima significado",
+          "marca": "Vetor de incorporação, em inglês embedding"
+        },
+        {
+          "rotulo": "Contexto",
+          "titulo": "Janela de contexto, o volume máximo de token de uma vez",
+          "texto": "é o quanto o modelo consegue considerar numa única passada",
+          "marca": "Janela de contexto é o volume máximo de token"
+        },
+        {
+          "rotulo": "Pesos",
+          "titulo": "Parâmetros são os pesos aprendidos",
+          "marca": "Parâmetros são os pesos aprendidos."
+        },
+        {
+          "rotulo": "Temp",
+          "titulo": "Temperatura, o controle de aleatoriedade da geração",
+          "texto": "baixa é determinística, alta é criativa",
+          "marca": "Temperatura é o controle de aleatoriedade"
+        }
+      ]
+    },
+    {
+      "tipo": "fala",
+      "desenho": "robo",
+      "marca": "Alucinação é a geração de conteúdo fluente, plausível e falso.",
+      "rotulo": "Alucinação",
+      "titulo": "Por que ela não tem conserto",
+      "elementos": [
+        {
+          "titulo": "Ele não consulta base de fato nenhuma, ele prevê a continuação mais provável",
+          "marca": "o modelo não consulta uma base de fatos"
+        },
+        {
+          "titulo": "Lembrar e inventar são a mesma operação para ele",
+          "texto": "por isso ele não distingue uma coisa da outra",
+          "marca": "Portanto ele não distingue lembrar de inventar"
+        },
+        {
+          "titulo": "Não é defeito a corrigir, é propriedade do mecanismo",
+          "texto": "a mitigação é arquitetural, não é ajuste de configuração",
+          "marca": "Alucinação não é defeito a ser corrigido"
+        }
+      ]
+    },
+    {
+      "tipo": "contraste",
+      "marca": "As duas formas de especializar um modelo, e esse par cai",
+      "rotulo": "Ajuste fino e RAG",
+      "titulo": "Duas formas de especializar o modelo",
+      "elementos": [
+        {
+          "rotulo": "Ajuste fino",
+          "titulo": "Continua o treinamento e altera os pesos",
+          "texto": "caro, demorado, e o conhecimento fica embutido e desatualiza junto com o modelo",
+          "marca": "Ajuste fino, em inglês fine tuning"
+        },
+        {
+          "rotulo": "RAG",
+          "titulo": "Mantém o modelo e busca o documento na hora",
+          "texto": "barato, atualizável em tempo real, e ainda cita a fonte de onde tirou",
+          "marca": "você mantém o modelo intacto e, a cada pergunta"
+        }
+      ]
+    },
+    {
+      "tipo": "placa",
+      "marca": "Decore a distinção: ajuste fino altera o modelo, RAG altera o contexto.",
+      "rotulo": "Por que RAG ganha no jurídico",
+      "titulo": "O que muda é o contexto, não o modelo",
+      "elementos": [
+        {
+          "titulo": "Ajuste fino mexe no modelo, RAG mexe no contexto",
+          "texto": "é a frase que resolve a questão",
+          "marca": "E decore por que RAG é a escolha dominante no setor jurídico"
+        },
+        {
+          "titulo": "A norma muda e a jurisprudência muda",
+          "texto": "modelo com conhecimento embutido passa a errar em silêncio",
+          "marca": "a norma muda, a jurisprudência muda"
+        },
+        {
+          "titulo": "Base recuperada atualiza no mesmo dia",
+          "texto": "e ainda aponta o artigo de onde a resposta saiu",
+          "marca": "enquanto uma base recuperada é atualizada no mesmo dia"
+        }
+      ]
+    },
+    {
+      "tipo": "fluxo",
+      "marca": "Engenharia de prompt, com os termos que caem",
+      "rotulo": "Engenharia de prompt",
+      "titulo": "Três termos, nessa ordem",
+      "elementos": [
+        {
+          "titulo": "Zero-shot",
+          "texto": "sem exemplo nenhum",
+          "marca": "zero-shot, sem exemplo; few-shot"
+        },
+        {
+          "titulo": "Few-shot",
+          "texto": "poucos exemplos no próprio pedido",
+          "marca": "com poucos exemplos no próprio pedido"
+        },
+        {
+          "titulo": "Cadeia de pensamento",
+          "texto": "pedindo o raciocínio passo a passo",
+          "marca": "e cadeia de pensamento, em inglês chain of thought"
+        }
+      ]
+    },
+    {
+      "tipo": "lista",
+      "marca": "E os riscos, que vale listar porque é o tipo de coisa que cai",
+      "rotulo": "Riscos da IA generativa",
+      "titulo": "Os seis que caem em múltipla escolha",
+      "elementos": [
+        {
+          "rotulo": "1",
+          "titulo": "Alucinação",
+          "marca": "alucinação, viés algorítmico herdado dos dados",
+          "texto": "geração de conteúdo fluente, plausível e falso"
+        },
+        {
+          "rotulo": "2",
+          "titulo": "Viés algorítmico",
+          "marca": "vazamento de dado sensível quando o usuário cola",
+          "texto": "herdado dos dados de treinamento"
+        },
+        {
+          "rotulo": "3",
+          "titulo": "Vazamento de dado sensível",
+          "marca": "informação confidencial num serviço de terceiro",
+          "texto": "quando o usuário cola informação confidencial num serviço de terceiro"
+        },
+        {
+          "rotulo": "4",
+          "titulo": "Violação de direitos autorais",
+          "marca": "violação de direitos autorais, desinformação em escala"
+        },
+        {
+          "rotulo": "5",
+          "titulo": "Desinformação em escala",
+          "marca": "e impacto no trabalho."
+        },
+        {
+          "rotulo": "6",
+          "titulo": "Impacto no trabalho",
+          "marca": "O viés merece uma frase a mais"
+        }
+      ]
+    },
+    {
+      "tipo": "fala",
+      "desenho": "balanca",
+      "marca": "porque é o risco mais relevante no Judiciário",
+      "rotulo": "Viés algorítmico",
+      "titulo": "O erro humano com cara de número",
+      "elementos": [
+        {
+          "titulo": "Modelo treinado em decisão histórica aprende o padrão histórico, inclusive o injusto",
+          "marca": "Modelo treinado em decisão histórica aprende o padrão histórico"
+        },
+        {
+          "titulo": "O risco não é o modelo errar, é ele acertar na reprodução de um erro humano",
+          "texto": "e entregar esse erro com a autoridade de um número",
+          "marca": "O risco não é o modelo errar"
+        },
+        {
+          "titulo": "Por isso a norma do CNJ insiste que a decisão continua humana",
+          "marca": "É por isso que a norma do CNJ insiste"
+        }
+      ]
+    },
+    {
+      "tipo": "vinheta",
+      "marca": "RPA, automação robótica de processos.",
+      "rotulo": "RPA",
+      "titulo": "O robô que usa a tela como gente",
+      "legenda": "Ele não recebeu uma integração, recebeu um teclado",
+      "elementos": [
+        {
+          "desenho": "terminal",
+          "titulo": "Abre tela, preenche campo, clica",
+          "texto": "software imitando a interação humana com outro sistema",
+          "marca": "É software que replica a interação humana"
+        },
+        {
+          "desenho": "robo",
+          "titulo": "Robô atendido",
+          "texto": "roda na estação, com o usuário presente",
+          "marca": "robô atendido, que roda na estação com o usuário presente"
+        },
+        {
+          "desenho": "servidor",
+          "titulo": "Robô não atendido",
+          "texto": "roda sozinho no servidor, sem ninguém por perto",
+          "marca": "e robô não atendido, que roda sozinho em servidor"
+        }
+      ]
+    },
+    {
+      "tipo": "contraste",
+      "marca": "Qual é a diferença entre RPA e integração por API?",
+      "rotulo": "RPA e integração",
+      "titulo": "Com quem cada um conversa",
+      "elementos": [
+        {
+          "rotulo": "Integração",
+          "titulo": "Conversa pelo contrato projetado para isso",
+          "texto": "a API existe justamente para ser chamada por outro sistema",
+          "marca": "A integração conversa com o sistema por um contrato"
+        },
+        {
+          "rotulo": "RPA",
+          "titulo": "Conversa com a tela, que não foi feita para isso",
+          "texto": "qualquer mudança de interface quebra o robô, e qualquer lentidão atrasa tudo",
+          "marca": "O RPA conversa com a tela, que não foi projetada para isso"
+        }
+      ]
+    },
+    {
+      "tipo": "meme",
+      "formato": "tudo_bem",
+      "marca": "Então por que o RPA é a tecnologia mais adotada no setor público",
+      "rotulo": "Por que todo mundo adota",
+      "titulo": "A única que não precisa pedir licença",
+      "elementos": [
+        {
+          "titulo": "Não exige alterar o sistema legado",
+          "marca": "Porque ele é a única que não exige alterar o sistema legado"
+        },
+        {
+          "titulo": "Não exige contrato com o fornecedor do legado",
+          "marca": "não exige contrato com o fornecedor do legado"
+        },
+        {
+          "titulo": "Não exige mudar norma nem autorização de ninguém",
+          "marca": "não exige mudar a norma e não exige a autorização"
+        },
+        {
+          "titulo": "Integração exige negociar com o dono do sistema",
+          "marca": "Integração exige negociar com o dono do sistema."
+        },
+        {
+          "titulo": "O RPA só precisa de uma licença",
+          "remate": true,
+          "marca": "RPA exige apenas uma licença."
+        }
+      ]
+    },
+    {
+      "tipo": "destaque",
+      "marca": "Em linguagem de ITIL, da aula sete, o RPA é uma solução de contorno automatizada.",
+      "rotulo": "Amarração com a aula 7",
+      "titulo": "Contorno automatizado",
+      "elementos": [
+        {
+          "titulo": "Não trata a **causa**",
+          "texto": "e a causa é a ausência de integração",
+          "marca": "Ele não trata a causa, que é a ausência de integração"
+        },
+        {
+          "titulo": "Reduz o __sintoma__, que é o trabalho manual",
+          "texto": "é um erro conhecido com orçamento próprio",
+          "marca": "ele reduz o impacto do sintoma"
+        }
+      ]
+    },
+    {
+      "tipo": "contraste",
+      "marca": "Quarto bloco: segurança da informação.",
+      "rotulo": "As propriedades",
+      "titulo": "Três na tríade, sete nas normas",
+      "elementos": [
+        {
+          "rotulo": "Tríade CID",
+          "titulo": "Confidencialidade, integridade e disponibilidade",
+          "texto": "são as três clássicas, e é isso que a prova chama de tríade",
+          "marca": "As três clássicas, que formam a tríade CID"
+        },
+        {
+          "rotulo": "Sete",
+          "titulo": "Mais autenticidade, não repúdio e irretratabilidade",
+          "texto": "com legalidade junto, as normas do Judiciário trabalham com sete",
+          "marca": "Mais autenticidade, não repúdio, legalidade e irretratabilidade"
+        }
+      ]
+    },
+    {
+      "tipo": "lista",
+      "marca": "Criptografia simétrica. Uma única chave, usada para cifrar e para decifrar.",
+      "rotulo": "Criptografia simétrica",
+      "titulo": "Uma chave só, e muito volume",
+      "elementos": [
+        {
+          "rotulo": "1 chave",
+          "titulo": "A mesma chave cifra e decifra",
+          "texto": "rápida e eficiente, serve para grande volume de dado",
+          "marca": "Rápida, eficiente, adequada para grande volume de dado."
+        },
+        {
+          "rotulo": "AES",
+          "titulo": "O padrão atual, com chaves de 128, 192 e 256 bits",
+          "marca": "AES, que é o padrão atual, com chaves de cento e vinte e oito"
+        },
+        {
+          "rotulo": "DES",
+          "titulo": "Obsoleto, 56 bits efetivos, e o 3DES também em desuso",
+          "marca": "DES, obsoleto, com chave de cinquenta e seis bits efetivos"
+        },
+        {
+          "rotulo": "RC4",
+          "titulo": "Quebrado, e o ChaCha20 é o moderno da turma",
+          "marca": "RC quatro, quebrado; e ChaCha vinte, moderno."
+        }
+      ]
+    },
+    {
+      "tipo": "fala",
+      "desenho": "chave",
+      "marca": "E o problema da simétrica, que é o problema que organiza toda a criptografia moderna",
+      "rotulo": "A distribuição da chave",
+      "titulo": "O paradoxo que travou a área por séculos",
+      "elementos": [
+        {
+          "titulo": "Como eu te entrego a chave pela internet sem que alguém a intercepte?",
+          "marca": "Como eu te entrego a chave pela internet"
+        },
+        {
+          "titulo": "Se eu tivesse um canal seguro para entregar a chave, eu não precisaria da criptografia",
+          "texto": "é um paradoxo, e ele travou a área por séculos",
+          "marca": "Se eu tivesse um canal seguro para entregar a chave"
+        }
+      ]
+    },
+    {
+      "tipo": "cartoes",
+      "colunas": 2,
+      "marca": "Criptografia assimétrica. Duas chaves matematicamente relacionadas",
+      "rotulo": "Criptografia assimétrica",
+      "titulo": "Duas chaves, e cada uma com seu serviço",
+      "elementos": [
+        {
+          "rotulo": "O par",
+          "titulo": "Pública se distribui, privada nunca sai do dono",
+          "texto": "o que uma cifra, só a outra decifra",
+          "marca": "uma pública, que se distribui livremente"
+        },
+        {
+          "rotulo": "Custo",
+          "titulo": "Lenta e cara, não serve para grande volume",
+          "marca": "Lenta, computacionalmente caro, inadequada para grande volume.",
+          "texto": "por isso ela nunca cifra o tráfego inteiro"
+        },
+        {
+          "rotulo": "RSA e ECC",
+          "titulo": "RSA é o conhecido, ECC protege com chave menor",
+          "texto": "segurança equivalente com chave muito menor",
+          "marca": "RSA, o mais conhecido; curvas elípticas"
+        },
+        {
+          "rotulo": "DH e DSA",
+          "titulo": "Diffie Hellman faz acordo de chave, DSA assina",
+          "marca": "Diffie Hellman, que serve especificamente para acordo de chave",
+          "texto": "cada algoritmo com um serviço só dele"
+        }
+      ]
+    },
+    {
+      "tipo": "contraste",
+      "marca": "qual chave eu uso para quê?",
+      "rotulo": "A pergunta de três formas",
+      "titulo": "Qual chave eu uso para quê",
+      "elementos": [
+        {
+          "rotulo": "Para esconder",
+          "titulo": "Cifro com a chave pública do destinatário",
+          "texto": "só ele tem a privada, então só ele lê, e repare que eu uso a chave dele",
+          "marca": "eu cifro com a chave pública do destinatário"
+        },
+        {
+          "rotulo": "Para provar que fui eu",
+          "titulo": "Cifro com a minha chave privada",
+          "texto": "qualquer um decifra com a minha pública, e ter funcionado já prova a origem",
+          "marca": "eu cifro com a minha chave privada"
+        }
+      ]
+    },
+    {
+      "tipo": "destaque",
+      "marca": "A regra de bolso que resolve tudo",
+      "rotulo": "A regra de bolso",
+      "titulo": "Duas linhas que resolvem a questão",
+      "elementos": [
+        {
+          "titulo": "Para esconder, a **pública do outro**",
+          "marca": "para esconder, use a pública do outro"
+        },
+        {
+          "titulo": "Para assinar, a __sua privada__",
+          "texto": "decore essa frase, ela resolve três formatos de questão",
+          "marca": "Para assinar, use a sua privada. Decore essa frase."
+        }
+      ]
+    },
+    {
+      "tipo": "fluxo",
+      "marca": "E a solução prática, que é o modelo híbrido e é o que o TLS faz",
+      "rotulo": "TLS é híbrido",
+      "titulo": "A assimétrica abre a porta, a simétrica trabalha",
+      "elementos": [
+        {
+          "titulo": "Assimétrica, uma vez só",
+          "texto": "lenta, mas usada só para combinar",
+          "marca": "usa-se a criptografia assimétrica apenas para combinar"
+        },
+        {
+          "titulo": "Chave simétrica de sessão",
+          "texto": "combinada dentro do canal seguro",
+          "marca": "uma chave simétrica de sessão"
+        },
+        {
+          "titulo": "Todo o tráfego, simétrico",
+          "texto": "resolve o volume, porque é rápida",
+          "marca": "Decore que TLS é híbrido"
+        }
+      ]
+    },
+    {
+      "tipo": "lista",
+      "marca": "Função de resumo criptográfico, o hash.",
+      "rotulo": "Hash",
+      "titulo": "As quatro propriedades",
+      "elementos": [
+        {
+          "rotulo": "1",
+          "titulo": "Unidirecional, não existe caminho de volta",
+          "texto": "do resumo não se chega ao conteúdo",
+          "marca": "é unidirecional, ou seja, não existe caminho de volta"
+        },
+        {
+          "rotulo": "2",
+          "titulo": "Saída de tamanho fixo, não importa o tamanho da entrada",
+          "marca": "produz saída de tamanho fixo"
+        },
+        {
+          "rotulo": "3",
+          "titulo": "Efeito avalanche, um bit muda a saída inteira",
+          "marca": "tem efeito avalanche, em que a alteração de um único bit"
+        },
+        {
+          "rotulo": "4",
+          "titulo": "Resistente a colisão",
+          "texto": "é inviável achar duas entradas com o mesmo resumo",
+          "marca": "e é resistente a colisão"
+        },
+        {
+          "rotulo": "Hoje",
+          "titulo": "MD5 e SHA-1 quebrados, SHA-256 e SHA-3 atuais",
+          "marca": "Algoritmos: MD cinco e SHA um estão quebrados"
+        }
+      ]
+    },
+    {
+      "tipo": "placa",
+      "marca": "Agora a pegadinha: hash não é criptografia.",
+      "rotulo": "A pegadinha mais comum da matéria",
+      "titulo": "Hash não é criptografia",
+      "elementos": [
+        {
+          "titulo": "Criptografar é reversível por quem tem a chave",
+          "texto": "é a razão de existir da criptografia",
+          "marca": "Criptografar é reversível por quem tem a chave"
+        },
+        {
+          "titulo": "Resumir não é reversível por ninguém",
+          "texto": "nem com chave, nem sem chave",
+          "marca": "Resumir não é reversível por ninguém."
+        },
+        {
+          "titulo": "Se a questão disser que o hash recupera o original",
+          "texto": "a questão está errada, e é essa a troca que a banca faz",
+          "marca": "Se a questão disser que o hash é um método de criptografia"
+        }
+      ]
+    },
+    {
+      "tipo": "vinheta",
+      "marca": "E dois conceitos vizinhos.",
+      "rotulo": "Vizinhos do hash",
+      "titulo": "Sal e HMAC",
+      "elementos": [
+        {
+          "rotulo": "Sal",
+          "titulo": "Sal, valor aleatório na senha",
+          "texto": "senhas iguais viram resumos diferentes, e tabela pronta não serve",
+          "marca": "valor aleatório acrescentado antes de resumir uma senha",
+          "desenho": "mascara"
+        },
+        {
+          "rotulo": "HMAC",
+          "titulo": "HMAC, resumo com chave secreta",
+          "texto": "garante integridade e autenticidade de origem",
+          "marca": "código de autenticação de mensagem baseado em hash",
+          "desenho": "cadeado"
+        }
+      ],
+      "legenda": "Um esconde que as senhas são iguais, o outro prova quem mandou"
+    },
+    {
+      "tipo": "fluxo",
+      "marca": "Assinatura digital. E agora junte as duas coisas",
+      "rotulo": "Assinatura digital",
+      "titulo": "Hash mais chave privada, em três passos",
+      "elementos": [
+        {
+          "titulo": "Resume o documento",
+          "texto": "o hash entra primeiro",
+          "marca": "Primeiro, calcula-se o resumo do documento."
+        },
+        {
+          "titulo": "Cifra o resumo com a privada",
+          "texto": "esse resultado é a assinatura",
+          "marca": "cifra-se esse resumo com a chave privada do signatário"
+        },
+        {
+          "titulo": "O destino decifra e compara",
+          "texto": "resumos iguais, documento íntegro e de quem assinou",
+          "marca": "o destinatário decifra a assinatura com a chave pública"
+        },
+        {
+          "titulo": "Assina o resumo por desempenho",
+          "texto": "a assimétrica é lenta, o resumo é pequeno e fixo",
+          "marca": "Por desempenho. Criptografia assimétrica é lenta"
+        }
+      ]
+    },
+    {
+      "tipo": "placa",
+      "marca": "E a pegadinha de ouro: a assinatura digital garante autenticidade",
+      "rotulo": "A pegadinha de ouro",
+      "titulo": "Assinatura não é sigilo",
+      "elementos": [
+        {
+          "titulo": "Garante autenticidade, integridade e não repúdio",
+          "texto": "três coisas, e só essas três",
+          "marca": "integridade e não repúdio. Ela não garante confidencialidade."
+        },
+        {
+          "titulo": "O documento assinado continua legível por qualquer um",
+          "texto": "a chave que verifica é pública, então não há sigilo nenhum ali",
+          "marca": "O documento assinado continua legível por qualquer pessoa"
+        },
+        {
+          "titulo": "Para ter os dois, assina e depois cifra",
+          "texto": "são duas operações distintas, e a banca junta as duas numa só",
+          "marca": "você assina e depois cifra"
+        }
+      ]
+    },
+    {
+      "tipo": "rotulado",
+      "desenho": "selo",
+      "marca": "A solução é um terceiro de confiança.",
+      "rotulo": "Certificado digital",
+      "titulo": "Como eu sei que essa chave é mesmo sua",
+      "elementos": [
+        {
+          "titulo": "Vincula identidade e chave pública",
+          "texto": "é esse o serviço que ele presta",
+          "marca": "O certificado digital é um documento eletrônico que vincula uma identidade"
+        },
+        {
+          "titulo": "Assinado por uma Autoridade Certificadora",
+          "texto": "o terceiro de confiança que carimba",
+          "marca": "e é assinado digitalmente por uma Autoridade Certificadora."
+        },
+        {
+          "titulo": "Formato X.509",
+          "texto": "decore o padrão, ele cai pelo número",
+          "marca": "O padrão de formato é o X ponto quinhentos e nove."
+        }
+      ]
+    },
+    {
+      "tipo": "organograma",
+      "marca": "A infraestrutura que organiza isso é a ICP",
+      "rotulo": "ICP-Brasil",
+      "titulo": "Quem assina acima de quem",
+      "elementos": [
+        {
+          "rotulo": "Raiz",
+          "titulo": "ITI, a Autoridade Certificadora Raiz",
+          "texto": "ICP-Brasil, da Medida Provisória 2.200-2, de 2001",
+          "marca": "No Brasil, a ICP Brasil, instituída pela Medida Provisória"
+        },
+        {
+          "rotulo": "AC",
+          "titulo": "Autoridades Certificadoras",
+          "texto": "emitem o certificado abaixo da raiz",
+          "marca": "Abaixo dela vêm as autoridades certificadoras"
+        },
+        {
+          "rotulo": "AR",
+          "titulo": "Autoridades de Registro",
+          "texto": "fazem a conferência presencial da identidade",
+          "marca": "e as autoridades de registro, que fazem a conferência"
+        }
+      ]
+    },
+    {
+      "tipo": "contraste",
+      "marca": "E os tipos de certificado: A um e A três para assinatura",
+      "rotulo": "A1, A3, S1 e S3",
+      "titulo": "O número diz onde a chave mora",
+      "elementos": [
+        {
+          "rotulo": "A1 e S1",
+          "titulo": "Número um, em arquivo no computador",
+          "texto": "A é para assinatura, S é para sigilo, e arquivo pode ser copiado",
+          "marca": "sendo que os de número um são armazenados em arquivo"
+        },
+        {
+          "rotulo": "A3 e S3",
+          "titulo": "Número três, em token ou cartão criptográfico",
+          "texto": "mais seguro porque a chave privada não pode ser copiada de lá",
+          "marca": "Decore a distinção: três é em hardware"
+        }
+      ]
+    },
+    {
+      "tipo": "destaque",
+      "marca": "Carimbo do tempo, em inglês timestamp, é a atestação",
+      "rotulo": "Carimbo do tempo",
+      "titulo": "A prova de anterioridade",
+      "elementos": [
+        {
+          "titulo": "__Existia naquele instante__",
+          "texto": "atestado por um terceiro de confiança",
+          "marca": "de que um documento existia em determinado instante"
+        },
+        {
+          "titulo": "É peticionar no prazo ou perder o direito",
+          "texto": "num processo judicial isso não é detalhe",
+          "marca": "é a diferença entre peticionar no prazo e perder o direito"
+        }
+      ]
+    },
+    {
+      "tipo": "destaque",
+      "marca": "Quinto bloco: OWASP Top Dez.",
+      "rotulo": "OWASP",
+      "titulo": "A lista de dez riscos",
+      "elementos": [
+        {
+          "titulo": "Dez categorias de risco em aplicação web",
+          "texto": "de uma fundação sem fins lucrativos, revisada de tempos em tempos",
+          "marca": "O Top Dez é a lista das dez categorias de risco mais críticas"
+        },
+        {
+          "titulo": "A edição cobrada é a de **2021**",
+          "texto": "é a referência de praticamente todo material de concurso",
+          "marca": "A edição mais consolidada e mais cobrada é a de dois mil e vinte e um"
+        }
+      ]
+    },
+    {
+      "tipo": "chips",
+      "marca": "A lista, da primeira à décima.",
+      "rotulo": "OWASP Top 10, edição 2021",
+      "titulo": "Da primeira à décima",
+      "elementos": [
+        {
+          "titulo": "A1 Controle de acesso quebrado",
+          "marca": "A um, controle de acesso quebrado."
+        },
+        {
+          "titulo": "A2 Falhas criptográficas",
+          "marca": "A dois, falhas criptográficas."
+        },
+        {
+          "titulo": "A3 Injeção",
+          "marca": "A três, injeção. Dado não confiável interpretado como comando."
+        },
+        {
+          "titulo": "A4 Projeto inseguro",
+          "marca": "A quatro, projeto inseguro."
+        },
+        {
+          "titulo": "A5 Configuração incorreta",
+          "marca": "A cinco, configuração incorreta de segurança."
+        },
+        {
+          "titulo": "A6 Componentes vulneráveis",
+          "marca": "A seis, componentes vulneráveis e desatualizados."
+        },
+        {
+          "titulo": "A7 Identificação e autenticação",
+          "marca": "A sete, falhas de identificação e autenticação."
+        },
+        {
+          "titulo": "A8 Integridade de software",
+          "marca": "A oito, falhas de integridade de software"
+        },
+        {
+          "titulo": "A9 Registro e monitoramento",
+          "marca": "A nove, falhas de registro e monitoramento"
+        },
+        {
+          "titulo": "A10 SSRF",
+          "marca": "A dez, falsificação de requisição no lado do servidor"
+        }
+      ]
+    },
+    {
+      "tipo": "contraste",
+      "marca": "Agora o fato histórico que cai, porque é a comparação entre edições",
+      "rotulo": "A troca de primeiro lugar",
+      "titulo": "O que mudou de 2017 para 2021",
+      "elementos": [
+        {
+          "rotulo": "2017",
+          "titulo": "Injeção em primeiro lugar",
+          "texto": "era a campeã da lista anterior",
+          "marca": "na lista de dois mil e dezessete, injeção era o primeiro lugar"
+        },
+        {
+          "rotulo": "2021",
+          "titulo": "Controle de acesso quebrado assumiu o topo",
+          "texto": "e injeção caiu para o terceiro, decore essa troca",
+          "marca": "controle de acesso quebrado assumiu o primeiro lugar"
+        }
+      ]
+    },
+    {
+      "tipo": "fala",
+      "desenho": "engrenagem",
+      "marca": "E entenda por que ela aconteceu",
+      "rotulo": "Por que a troca aconteceu",
+      "titulo": "A ferramenta resolve, o humano esquece",
+      "elementos": [
+        {
+          "titulo": "Injeção caiu porque a ferramenta resolveu, sem exigir disciplina de ninguém",
+          "texto": "consulta parametrizada e mapeamento objeto-relacional mataram a injeção de SQL",
+          "marca": "Injeção caiu porque a indústria resolveu o problema com ferramenta"
+        },
+        {
+          "titulo": "Nenhum framework sabe que o usuário A não pode ver o processo do usuário B",
+          "texto": "isso é regra de negócio, escrita à mão, caso a caso, por alguém que pode esquecer",
+          "marca": "Nenhum framework sabe que o usuário A não pode ver o processo"
+        },
+        {
+          "titulo": "O que a ferramenta resolve some, o que depende de humano fica para sempre",
+          "texto": "foi exatamente o caso das suas regras abertas do Firestore",
+          "marca": "as vulnerabilidades que a ferramenta resolve desaparecem"
+        }
+      ]
+    },
+    {
+      "tipo": "vinheta",
+      "marca": "As vulnerabilidades específicas que caem pelo nome.",
+      "rotulo": "Pelo nome e pela sigla",
+      "titulo": "As quatro que a banca chama pela sigla",
+      "legenda": "Trocar o número na URL ainda é o campeão de vazamento",
+      "elementos": [
+        {
+          "desenho": "banco_de_dados",
+          "titulo": "Injeção de SQL",
+          "texto": "dado não confiável interpretado como comando",
+          "marca": "Scripting entre sítios, em inglês Cross-Site Scripting"
+        },
+        {
+          "desenho": "terminal",
+          "titulo": "XSS, com três tipos",
+          "texto": "armazenado, refletido e baseado em DOM",
+          "marca": "com três tipos: armazenado, refletido e baseado em DOM"
+        },
+        {
+          "desenho": "email_isca",
+          "titulo": "CSRF",
+          "texto": "o navegador autenticado da vítima é induzido a pedir",
+          "marca": "em que o navegador autenticado da vítima é induzido"
+        },
+        {
+          "desenho": "cadeado_aberto",
+          "titulo": "IDOR",
+          "texto": "troca o número na URL e vê o registro do vizinho",
+          "marca": "trocar o número na URL e ver o registro de outra pessoa"
+        }
+      ]
+    },
+    {
+      "tipo": "contraste",
+      "marca": "Guarde a diferença entre XSS e CSRF",
+      "rotulo": "O par mais confundido",
+      "titulo": "Quem executa o código",
+      "elementos": [
+        {
+          "rotulo": "XSS",
+          "titulo": "O atacante executa código no navegador da vítima",
+          "texto": "o script roda na página, com a sessão dela aberta",
+          "marca": "no XSS o atacante executa código no navegador da vítima"
+        },
+        {
+          "rotulo": "CSRF",
+          "titulo": "O atacante não executa código nenhum",
+          "texto": "ele só faz o navegador da vítima enviar uma requisição que ela não pretendia",
+          "marca": "ele apenas faz o navegador da vítima enviar uma requisição"
+        }
+      ]
+    },
+    {
+      "tipo": "contraste",
+      "marca": "Comece pela distinção fundamental, que é a pegadinha central deste tema.",
+      "rotulo": "401 e 403",
+      "titulo": "Autenticação e autorização",
+      "elementos": [
+        {
+          "rotulo": "401",
+          "titulo": "Autenticação responde quem é você",
+          "texto": "é a porta de entrada, e o código HTTP é quatrocentos e um",
+          "marca": "Autenticação responde quem é você."
+        },
+        {
+          "rotulo": "403",
+          "titulo": "Autorização responde o que você pode fazer",
+          "texto": "entrou, mas isso aí não pode, e o código é quatrocentos e três",
+          "marca": "quatrocentos e um é autenticação, quatrocentos e três é autorização"
+        }
+      ]
+    },
+    {
+      "tipo": "placa",
+      "marca": "OAuth dois ponto zero. Definido na RFC seis mil setecentos e quarenta e nove.",
+      "rotulo": "OAuth 2.0",
+      "titulo": "A questão mais frequente do tema",
+      "elementos": [
+        {
+          "titulo": "OAuth 2 é framework de autorização",
+          "texto": "não é de autenticação, e é aqui que quase todo mundo cai",
+          "marca": "OAuth dois é um framework de autorização, não de autenticação"
+        },
+        {
+          "titulo": "Serve para acessar recurso em nome do usuário",
+          "texto": "sem que a aplicação conheça a senha dele",
+          "marca": "permitir que uma aplicação acesse um recurso em nome do usuário"
+        }
+      ]
+    },
+    {
+      "tipo": "vinheta",
+      "marca": "Os quatro papéis, decore os quatro.",
+      "rotulo": "Os quatro papéis",
+      "titulo": "Quem é quem no OAuth 2",
+      "legenda": "Quem guarda o dado não conhece o usuário, só confere o token",
+      "elementos": [
+        {
+          "desenho": "pessoa",
+          "titulo": "Dono do recurso",
+          "texto": "é o usuário, o dono do dado",
+          "marca": "Dono do recurso, que é o usuário."
+        },
+        {
+          "desenho": "celular",
+          "titulo": "Cliente",
+          "texto": "a aplicação que quer acessar",
+          "marca": "Cliente, que é a aplicação que quer acessar."
+        },
+        {
+          "desenho": "carimbo",
+          "titulo": "Servidor de autorização",
+          "texto": "emite o token",
+          "marca": "Servidor de autorização, que emite o token."
+        },
+        {
+          "desenho": "cofre",
+          "titulo": "Servidor de recurso",
+          "texto": "guarda o dado e aceita o token",
+          "marca": "E servidor de recurso, que guarda o dado"
+        }
+      ]
+    },
+    {
+      "tipo": "lista",
+      "marca": "Os fluxos de concessão, decore os principais.",
+      "rotulo": "Fluxos de concessão",
+      "titulo": "Qual fluxo para qual situação",
+      "elementos": [
+        {
+          "rotulo": "Padrão",
+          "titulo": "Código de autorização, com PKCE para cliente público",
+          "texto": "é o recomendado para aplicação com usuário na frente",
+          "marca": "Código de autorização, em inglês authorization code"
+        },
+        {
+          "rotulo": "Serviço",
+          "titulo": "Credenciais de cliente, sem usuário envolvido",
+          "texto": "comunicação entre serviços",
+          "marca": "Credenciais de cliente, para comunicação entre serviços"
+        },
+        {
+          "rotulo": "TV",
+          "titulo": "Código de dispositivo, para aparelho sem navegador",
+          "marca": "Código de dispositivo, para aparelho sem navegador"
+        },
+        {
+          "rotulo": "Renova",
+          "titulo": "Token de atualização, renova sem nova autenticação",
+          "marca": "E token de atualização, para renovar o acesso"
+        }
+      ]
+    },
+    {
+      "tipo": "placa",
+      "marca": "E decore os dois fluxos depreciados, porque é pegadinha",
+      "rotulo": "Depreciados",
+      "titulo": "Os dois que não se recomenda mais",
+      "elementos": [
+        {
+          "titulo": "Fluxo implícito, fora de recomendação",
+          "texto": "era o atalho das aplicações de navegador",
+          "marca": "o fluxo implícito e o fluxo de senha do dono do recurso"
+        },
+        {
+          "titulo": "Fluxo de senha do dono do recurso, também fora",
+          "texto": "a aplicação pedia a senha, que é justamente o que o OAuth veio evitar",
+          "marca": "não são mais recomendados."
+        }
+      ]
+    },
+    {
+      "tipo": "cartoes",
+      "colunas": 3,
+      "marca": "Os tokens: token de acesso, que é de curta duração",
+      "rotulo": "Tokens e escopos",
+      "titulo": "Quem apresenta o quê, e para quem",
+      "elementos": [
+        {
+          "rotulo": "Acesso",
+          "titulo": "Token de acesso, curto, vai ao servidor de recurso",
+          "marca": "e é apresentado ao servidor de recurso",
+          "texto": "é ele que a aplicação apresenta para pegar o dado"
+        },
+        {
+          "rotulo": "Atualização",
+          "titulo": "Token de atualização só fala com o de autorização",
+          "marca": "e token de atualização, de longa duração",
+          "texto": "longa duração, e nunca vai ao servidor de recurso"
+        },
+        {
+          "rotulo": "Escopo",
+          "titulo": "Escopos delimitam o que o token permite",
+          "marca": "E escopos, que delimitam o que o token permite.",
+          "texto": "é o recorte da permissão dentro do token"
+        }
+      ]
+    },
+    {
+      "tipo": "camadas",
+      "marca": "OIDC, OpenID Connect. É uma camada de identidade",
+      "rotulo": "OIDC",
+      "titulo": "A camada de identidade sobre o OAuth 2",
+      "elementos": [
+        {
+          "titulo": "Token de identidade, um JWT com as afirmações",
+          "texto": "é o que o OIDC acrescenta por cima do OAuth dois",
+          "marca": "o token de identidade, que é um JWT contendo as afirmações"
+        },
+        {
+          "titulo": "Ponto de informação do usuário",
+          "texto": "o UserInfo endpoint",
+          "marca": "o ponto de informação do usuário, em inglês UserInfo endpoint"
+        },
+        {
+          "titulo": "Afirmações padronizadas",
+          "texto": "nome, e-mail e identificador do usuário",
+          "marca": "como nome, e-mail e identificador do usuário"
+        }
+      ]
+    },
+    {
+      "tipo": "destaque",
+      "marca": "A regra mecânica para a prova, e ela é limpa",
+      "rotulo": "A regra mecânica",
+      "titulo": "Quem autoriza e quem autentica",
+      "elementos": [
+        {
+          "titulo": "OAuth 2 **autoriza**, OIDC __autentica__",
+          "texto": "se a questão disser que o OAuth dois autentica, está errada",
+          "marca": "Se a questão disser que o OAuth dois serve para autenticar"
+        }
+      ]
+    },
+    {
+      "tipo": "cartoes",
+      "colunas": 2,
+      "marca": "SAML dois ponto zero. Security Assertion Markup Language.",
+      "rotulo": "SAML 2.0",
+      "titulo": "O ano, o formato e os dois papéis",
+      "elementos": [
+        {
+          "rotulo": "2005",
+          "titulo": "Padrão da OASIS, versão 2.0, em XML",
+          "texto": "decore o ano e decore que é XML",
+          "marca": "Padrão da OASIS, versão dois ponto zero de dois mil e cinco"
+        },
+        {
+          "rotulo": "IdP",
+          "titulo": "Provedor de Identidade autentica o usuário",
+          "marca": "Provedor de Identidade, o IdP, que autentica o usuário",
+          "texto": "é quem checa quem você é"
+        },
+        {
+          "rotulo": "SP",
+          "titulo": "Provedor de Serviço consome a afirmação",
+          "marca": "e Provedor de Serviço, o SP, que consome a afirmação",
+          "texto": "é quem recebe a afirmação e libera o acesso"
+        },
+        {
+          "rotulo": "Assertion",
+          "titulo": "A afirmação é XML assinado com identidade e atributos",
+          "texto": "e o perfil mais usado é o de autenticação única pelo navegador",
+          "marca": "é o documento XML assinado que atesta a identidade"
+        }
+      ]
+    },
+    {
+      "tipo": "contraste",
+      "marca": "A comparação que cai: SAML é mais antigo",
+      "rotulo": "SAML e OIDC",
+      "titulo": "Os dois fazem federação, muda o peso",
+      "elementos": [
+        {
+          "rotulo": "SAML",
+          "titulo": "XML, pesado e antigo",
+          "texto": "domina o ambiente corporativo e governamental",
+          "marca": "é XML, é pesado, e domina o ambiente corporativo"
+        },
+        {
+          "rotulo": "OIDC",
+          "titulo": "JSON, leve e moderno",
+          "texto": "domina aplicação móvel e web pública, e os dois autenticam de forma federada",
+          "marca": "OIDC é moderno, é JSON, é leve"
+        }
+      ]
+    },
+    {
+      "tipo": "rotulado",
+      "desenho": "assinatura",
+      "marca": "JWT, JSON Web Token. Três partes separadas por ponto",
+      "rotulo": "JWT",
+      "titulo": "As três partes separadas por ponto",
+      "elementos": [
+        {
+          "titulo": "Cabeçalho",
+          "texto": "em base 64 para URL",
+          "marca": "codificadas em base sessenta e quatro para URL: cabeçalho"
+        },
+        {
+          "titulo": "Carga",
+          "texto": "as afirmações, legíveis por qualquer um",
+          "marca": "carga e assinatura."
+        },
+        {
+          "titulo": "Assinatura",
+          "texto": "garante que ninguém alterou",
+          "marca": "E a pegadinha mais importante deste tema, então memorize"
+        }
+      ]
+    },
+    {
+      "tipo": "placa",
+      "marca": "A carga é legível por qualquer pessoa que tenha o token",
+      "rotulo": "A pegadinha mais importante do tema",
+      "titulo": "JWT é assinado, não é cifrado",
+      "elementos": [
+        {
+          "titulo": "Base 64 não é criptografia, é codificação",
+          "texto": "basta decodificar para ler a carga inteira",
+          "marca": "bastando decodificar a base sessenta e quatro"
+        },
+        {
+          "titulo": "Prova que ninguém alterou, não que ninguém leu",
+          "texto": "por isso nunca se põe dado sensível na carga",
+          "marca": "A assinatura garante que ninguém alterou o conteúdo"
+        },
+        {
+          "titulo": "Para ter sigilo existe o JWE, o cifrado",
+          "texto": "em oposição ao JWS, que é o assinado",
+          "marca": "Para ter sigilo existe o JWE"
+        }
+      ]
+    },
+    {
+      "tipo": "contraste",
+      "marca": "Federação de identidade é o arranjo em que a identidade mantida em um domínio",
+      "rotulo": "Federação e SSO",
+      "titulo": "O arranjo e a experiência",
+      "elementos": [
+        {
+          "rotulo": "Federação",
+          "titulo": "O arranjo de confiança entre domínios",
+          "texto": "a identidade mantida em um domínio é aceita pelo outro",
+          "marca": "é aceita por outro, com base em confiança estabelecida"
+        },
+        {
+          "rotulo": "SSO",
+          "titulo": "A experiência de autenticar uma vez só",
+          "texto": "e acessar vários sistemas, é o resultado do arranjo, não o arranjo",
+          "marca": "é a experiência de autenticar uma vez e acessar vários sistemas"
+        }
+      ]
+    },
+    {
+      "tipo": "cartoes",
+      "colunas": 3,
+      "marca": "E para fechar, três conceitos de controle de acesso.",
+      "rotulo": "Controle de acesso",
+      "titulo": "RBAC, ABAC e privilégio mínimo",
+      "elementos": [
+        {
+          "rotulo": "RBAC",
+          "titulo": "Permissão no papel, e o usuário recebe papéis",
+          "marca": "Controle baseado em papel, o RBAC",
+          "texto": "a permissão mora no papel, e o usuário herda dele"
+        },
+        {
+          "rotulo": "ABAC",
+          "titulo": "Decide por atributo do usuário, do recurso e do contexto",
+          "texto": "horário e localização entram na conta, é mais flexível e mais complexo",
+          "marca": "Controle baseado em atributo, o ABAC"
+        },
+        {
+          "rotulo": "Mínimo",
+          "titulo": "Privilégio mínimo, só o estritamente necessário",
+          "texto": "é o princípio que o controle de acesso quebrado viola",
+          "marca": "E o princípio do privilégio mínimo"
+        }
+      ]
+    },
+    {
+      "tipo": "lista",
+      "marca": "Fechando, o que levar dessa caminhada.",
+      "rotulo": "Fechamento, parte 1",
+      "titulo": "Transformação digital e IA no Judiciário",
+      "elementos": [
+        {
+          "rotulo": "4.0",
+          "titulo": "Justiça 4.0, Juízo 100% digital, Balcão Virtual e Núcleos",
+          "marca": "Transformação digital: Justiça quatro ponto zero"
+        },
+        {
+          "rotulo": "Sinapses",
+          "titulo": "A plataforma de modelos de IA do CNJ",
+          "marca": "e a plataforma Sinapses para modelos de inteligência artificial"
+        },
+        {
+          "rotulo": "615",
+          "titulo": "A norma em vigor, sucessora da 332, e a decisão é humana",
+          "marca": "A norma de IA em vigor é a Resolução CNJ seiscentos e quinze"
+        },
+        {
+          "rotulo": "Aberta",
+          "titulo": "Inovação aberta é de Chesbrough, e o método é design thinking",
+          "marca": "Inovação aberta é de Chesbrough"
+        }
+      ]
+    },
+    {
+      "tipo": "lista",
+      "marca": "Aprendizado supervisionado usa rótulo, não supervisionado busca estrutura",
+      "rotulo": "Fechamento, parte 2",
+      "titulo": "Aprendizado, métricas e geração",
+      "elementos": [
+        {
+          "rotulo": "3",
+          "titulo": "Rótulo, estrutura e recompensa, nessa ordem",
+          "marca": "por reforço usa recompensa. Sobreajuste é decorar o treino."
+        },
+        {
+          "rotulo": "Métrica",
+          "titulo": "Precisão acerta quando diz sim, revocação encontra tudo",
+          "marca": "Precisão é acerto quando diz sim, revocação é encontrar tudo"
+        },
+        {
+          "rotulo": "2017",
+          "titulo": "Acurácia engana em dado desbalanceado, Transformer é de 2017",
+          "marca": "e acurácia engana em dado desbalanceado. Transformer é de dois mil e dezessete."
+        },
+        {
+          "rotulo": "RAG",
+          "titulo": "Alucinação é do mecanismo, e RAG altera o contexto",
+          "marca": "Alucinação é propriedade do mecanismo."
+        },
+        {
+          "rotulo": "RPA",
+          "titulo": "Contorno automatizado, adotado por não mexer no legado",
+          "marca": "RPA é solução de contorno automatizada"
+        }
+      ]
+    },
+    {
+      "tipo": "lista",
+      "marca": "Criptografia simétrica tem uma chave e é rápida",
+      "rotulo": "Fechamento, parte 3",
+      "titulo": "Criptografia, hash e certificado",
+      "elementos": [
+        {
+          "rotulo": "Par",
+          "titulo": "Assimétrica tem par de chaves e é lenta",
+          "marca": "Assimétrica tem par de chaves e é lenta."
+        },
+        {
+          "rotulo": "Regra",
+          "titulo": "Esconder, a pública do outro. Assinar, a sua privada",
+          "marca": "Para esconder, use a pública do outro; para assinar"
+        },
+        {
+          "rotulo": "Hash",
+          "titulo": "Unidirecional, tamanho fixo, avalanche, e não é criptografia",
+          "marca": "Hash é unidirecional, de tamanho fixo, com efeito avalanche"
+        },
+        {
+          "rotulo": "Assina",
+          "titulo": "Resumo cifrado com a privada, e sem confidencialidade",
+          "marca": "Assinatura digital é o resumo cifrado com a privada"
+        },
+        {
+          "rotulo": "X.509",
+          "titulo": "ICP-Brasil vem da MP 2.200-2, e a raiz é o ITI",
+          "marca": "Certificado é X ponto quinhentos e nove"
+        }
+      ]
+    },
+    {
+      "tipo": "lista",
+      "marca": "OWASP de dois mil e vinte e um: controle de acesso quebrado em primeiro",
+      "rotulo": "Fechamento, parte 4",
+      "titulo": "OWASP e identidade",
+      "elementos": [
+        {
+          "rotulo": "2017",
+          "titulo": "Em 2017 injeção era a primeira, em 2021 é a terceira",
+          "marca": "Em dois mil e dezessete injeção era o primeiro."
+        },
+        {
+          "rotulo": "XSS",
+          "titulo": "XSS executa código, CSRF faz o navegador enviar requisição",
+          "marca": "XSS executa código no navegador, CSRF faz o navegador enviar requisição."
+        },
+        {
+          "rotulo": "OAuth",
+          "titulo": "OAuth 2 autoriza, OIDC autentica e traz o token de identidade",
+          "marca": "OIDC é autenticação e acrescenta o token de identidade."
+        },
+        {
+          "rotulo": "SAML",
+          "titulo": "SAML é de 2005 e é XML, com IdP e SP",
+          "marca": "SAML é de dois mil e cinco, é XML"
+        },
+        {
+          "rotulo": "JWT",
+          "titulo": "JWT é assinado e não cifrado, e privilégio mínimo é o princípio",
+          "marca": "JWT é assinado e não cifrado."
+        }
+      ]
+    },
+    {
+      "tipo": "destaque",
+      "marca": "Com esta aula as específicas estão inteiras.",
+      "rotulo": "Fim das específicas",
+      "titulo": "O que vem agora",
+      "elementos": [
+        {
+          "titulo": "36 questões, peso 2, **75% da nota**",
+          "texto": "os seis blocos do edital, percorridos",
+          "marca": "São trinta e seis questões de peso dois"
+        },
+        {
+          "titulo": "Nas gerais a lógica muda",
+          "texto": "lá não se maximiza nota, bate-se um piso de doze em vinte e quatro",
+          "marca": "lá não se maximiza nota, se bate um piso de doze acertos"
+        }
+      ]
+    }
+  ]
+}

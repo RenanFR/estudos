@@ -534,8 +534,8 @@
     "Tudo isso vai para o tracker no mesmo dia, enquanto está fresco."
   ],
   "aula": {
-    "url": "https://firebasestorage.googleapis.com/v0/b/agama-tec.appspot.com/o/estudos%2Fentrevistas%2Fpreparacao-mfp-3240.mp4?alt=media&token=aac80458-59d4-4ad6-9868-fdd6a43c6846",
-    "poster": "https://firebasestorage.googleapis.com/v0/b/agama-tec.appspot.com/o/estudos%2Fentrevistas%2Fpreparacao-mfp-3240.jpg?alt=media&token=aac80458-59d4-4ad6-9868-fdd6a43c6846",
+    "url": "https://firebasestorage.googleapis.com/v0/b/agama-tec.appspot.com/o/estudos%2Fentrevistas%2Fentrevista-mfp.mp4?alt=media&token=75dda8dc-d53e-43f3-af12-3b99637a3292",
+    "poster": "https://firebasestorage.googleapis.com/v0/b/agama-tec.appspot.com/o/estudos%2Fentrevistas%2Fentrevista-mfp.jpg?alt=media&token=75dda8dc-d53e-43f3-af12-3b99637a3292",
     "duracao": "32 min",
     "capitulos": [
       {
@@ -543,68 +543,308 @@
         "t": 0
       },
       {
-        "titulo": "Por que essa vaga existe agora",
-        "t": 17
+        "titulo": "O que é, e o número que vale",
+        "t": 22
       },
       {
-        "titulo": "O que cada requisito está perguntando",
-        "t": 180
+        "titulo": "Isso importa mais do que parece",
+        "t": 42
       },
       {
-        "titulo": "Três etapas, e você está na primeira",
-        "t": 338
+        "titulo": "Janela de venda pede produto novo",
+        "t": 74
       },
       {
-        "titulo": "Comece pelo arco, não pela primeira empresa",
-        "t": 422
+        "titulo": "O ano de 2026 da MyFitnessPal",
+        "t": 88
+      },
+      {
+        "titulo": "A travessia que eles estão no meio",
+        "t": 128
+      },
+      {
+        "titulo": "Backend de IA ali não é laboratório",
+        "t": 146
+      },
+      {
+        "titulo": "Privacidade entra como engenharia",
+        "t": 158
+      },
+      {
+        "titulo": "Senior Backend AI Engineer",
+        "t": 185
+      },
+      {
+        "titulo": "O que cada um pergunta de verdade",
+        "t": 205
+      },
+      {
+        "titulo": "O resto do obrigatório",
+        "t": 245
+      },
+      {
+        "titulo": "Aqui é onde você mora",
+        "t": 289
+      },
+      {
+        "titulo": "A linguagem que você não domina",
+        "t": 308
+      },
+      {
+        "titulo": "Servidor MCP, subagentes, hooks e skills",
+        "t": 323
+      },
+      {
+        "titulo": "Três etapas, uma semana cada",
+        "t": 343
+      },
+      {
+        "titulo": "Encaixe, não código",
+        "t": 360
+      },
+      {
+        "titulo": "Duas coisas que você já declarou",
+        "t": 378
+      },
+      {
+        "titulo": "Leve em conta sem dizer em voz alta",
+        "t": 401
+      },
+      {
+        "titulo": "Por onde você começa",
+        "t": 423
+      },
+      {
+        "titulo": "Em inglês, mais ou menos assim",
+        "t": 433
+      },
+      {
+        "titulo": "Trinta e cinco segundos",
+        "t": 480
       },
       {
         "titulo": "Não reescreva o que você já escreveu",
-        "t": 485
+        "t": 487
+      },
+      {
+        "titulo": "Cinco respostas já fechadas",
+        "t": 509
+      },
+      {
+        "titulo": "A frase que vale ouro, e a âncora que morreu",
+        "t": 565
+      },
+      {
+        "titulo": "Over-employment, e a resposta já está pronta",
+        "t": 590
+      },
+      {
+        "titulo": "Diferenciais e desacordo",
+        "t": 632
+      },
+      {
+        "titulo": "Mentoria e ambiente cross-functional",
+        "t": 662
+      },
+      {
+        "titulo": "Escrita em alemão, e já com a correção",
+        "t": 695
+      },
+      {
+        "titulo": "A peça que eu não sabia que existia",
+        "t": 718
+      },
+      {
+        "titulo": "O seu melhor arco, e é totalmente seu",
+        "t": 756
+      },
+      {
+        "titulo": "A resposta não é que você leu um artigo",
+        "t": 779
+      },
+      {
+        "titulo": "A pasta do gestor da ADP",
+        "t": 790
+      },
+      {
+        "titulo": "O trabalho real desta semana",
+        "t": 827
       },
       {
         "titulo": "O agente em produção",
-        "t": 843
+        "t": 840
+      },
+      {
+        "titulo": "O que acontece a cada turno",
+        "t": 857
+      },
+      {
+        "titulo": "Passa por três portões, não um",
+        "t": 895
+      },
+      {
+        "titulo": "Vinte turnos difusos entram",
+        "t": 917
+      },
+      {
+        "titulo": "Até caber em noventa segundos",
+        "t": 930
       },
       {
         "titulo": "Como eu avalio o agente",
         "t": 935
       },
       {
-        "titulo": "Memória entre sessões",
-        "t": 1021
+        "titulo": "O limite dessa história",
+        "t": 989
+      },
+      {
+        "titulo": "O primeiro é a semente do segundo",
+        "t": 1001
+      },
+      {
+        "titulo": "Memória e continuidade entre sessões",
+        "t": 1022
+      },
+      {
+        "titulo": "A leitura é tolerante",
+        "t": 1054
+      },
+      {
+        "titulo": "Não é só o log de mensagens",
+        "t": 1072
+      },
+      {
+        "titulo": "Celular e navegador, o dia inteiro",
+        "t": 1087
       },
       {
         "titulo": "Quando o agente errou",
         "t": 1096
       },
       {
-        "titulo": "Custo por chamada",
-        "t": 1133
+        "titulo": "É a mesma coisa de sempre",
+        "t": 1116
       },
       {
-        "titulo": "Quase nada aqui é escrever, é reler",
-        "t": 1162
+        "titulo": "Custo e latência",
+        "t": 1134
       },
       {
-        "titulo": "Saga, outbox e idempotência costurados",
+        "titulo": "Quase nada aqui é escrever",
+        "t": 1163
+      },
+      {
+        "titulo": "A mais importante de todas",
+        "t": 1174
+      },
+      {
+        "titulo": "Você já bateu nos problemas deles",
+        "t": 1201
+      },
+      {
+        "titulo": "Troque o fecho",
+        "t": 1229
+      },
+      {
+        "titulo": "Nunca diga que já construiu o Coach deles",
+        "t": 1243
+      },
+      {
+        "titulo": "Dois cortes obrigatórios",
+        "t": 1255
+      },
+      {
+        "titulo": "Por que contractor, e as datas",
+        "t": 1278
+      },
+      {
+        "titulo": "O resto do bloco, item a item",
+        "t": 1303
+      },
+      {
+        "titulo": "Como se organiza, e como se mantém atualizado",
+        "t": 1349
+      },
+      {
+        "titulo": "A maior parte já está anotada",
         "t": 1366
       },
       {
-        "titulo": "O que perguntar, e para quem",
-        "t": 1692
+        "titulo": "Da página da Acorns",
+        "t": 1389
       },
       {
-        "titulo": "Cinco coisas suas, específicas",
-        "t": 1754
+        "titulo": "Da mesma página",
+        "t": 1427
       },
       {
-        "titulo": "Catalogar no mesmo dia",
-        "t": 1802
+        "titulo": "Nessa vaga, a sua melhor carta",
+        "t": 1454
+      },
+      {
+        "titulo": "Cinco anos, e o mesmo critério",
+        "t": 1495
+      },
+      {
+        "titulo": "Entrada que você não controla",
+        "t": 1512
+      },
+      {
+        "titulo": "A sua analogia já é melhor que a média",
+        "t": 1520
+      },
+      {
+        "titulo": "A mesa quatro trava o salão",
+        "t": 1552
+      },
+      {
+        "titulo": "Aqui o material é novo",
+        "t": 1575
+      },
+      {
+        "titulo": "Onde fica o limite",
+        "t": 1617
+      },
+      {
+        "titulo": "O que eles vão desenhar com você",
+        "t": 1624
+      },
+      {
+        "titulo": "Três perguntas, e a última é a reveladora",
+        "t": 1671
+      },
+      {
+        "titulo": "As perguntas para a Richelle",
+        "t": 1695
+      },
+      {
+        "titulo": "As perguntas para o cliente",
+        "t": 1726
+      },
+      {
+        "titulo": "Armadilhas suas, específicas",
+        "t": 1756
+      },
+      {
+        "titulo": "Fale do OND como engenharia",
+        "t": 1789
+      },
+      {
+        "titulo": "O que catalogar, no mesmo dia",
+        "t": 1804
+      },
+      {
+        "titulo": "Três coisas para confirmar",
+        "t": 1831
+      },
+      {
+        "titulo": "O resumo é esse",
+        "t": 1858
       },
       {
         "titulo": "Um só, e nada além disso",
-        "t": 1857
+        "t": 1882
       }
     ]
   }

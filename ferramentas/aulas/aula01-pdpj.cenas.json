@@ -39,42 +39,43 @@
       ]
     },
     {
-      "tipo": "destaque",
-      "marca": "quatro oportunidades de pagar advogado",
+      "tipo": "fala",
+      "desenho": "tribunal",
+      "marca": "Ou seja, quatro oportunidades de pagar advogado",
       "rotulo": "O produto",
-      "titulo": "Quatro instâncias",
+      "titulo": "Quatro instâncias para a mesma briga",
       "elementos": [
         {
-          "titulo": "__Quatro chances__ de discutir a mesma coisa",
-          "texto": "isso não é um bug, é o produto",
+          "titulo": "Isso não é um bug, é o produto",
+          "texto": "são quatro chances de discutir a mesma coisa, e advogado em cada uma delas",
           "marca": "Isso não é um bug, é o produto."
         }
       ]
     },
     {
-      "tipo": "cartoes",
-      "colunas": 3,
+      "tipo": "vinheta",
       "marca": "E Justiça Federal julga o quê?",
       "rotulo": "Competência",
       "titulo": "Com quem se briga na Justiça Federal",
+      "legenda": "O Estado cobra, o Estado nega, e o Estado julga a reclamação",
       "elementos": [
         {
-          "rotulo": "Regra",
-          "titulo": "Tudo em que o governo federal é parte",
-          "texto": "União, autarquias e empresas públicas",
+          "desenho": "tribunal",
+          "titulo": "Quem julga",
+          "texto": "tudo em que o governo federal é parte, com autarquia e empresa pública",
           "marca": "Tudo em que o próprio governo federal é parte."
         },
         {
-          "rotulo": "Na prática",
-          "titulo": "INSS, Receita, Caixa e FGTS, Banco Central",
-          "texto": "é onde se discute benefício, tributo e fundo",
-          "marca": "Traduzindo para a sua vida"
+          "desenho": "moeda",
+          "titulo": "Contra quem se briga",
+          "texto": "INSS, Receita Federal, Caixa sobre FGTS, Banco Central",
+          "marca": "é lá que se briga com o INSS"
         },
         {
-          "rotulo": "O arranjo",
-          "titulo": "Quem julga é o próprio Estado",
-          "texto": "o Estado cobra, nega, e também decide a reclamação",
-          "marca": "Repare na beleza do arranjo."
+          "desenho": "balanca",
+          "titulo": "Quem decide no fim",
+          "texto": "o mesmo Estado que cobrou e que negou o benefício",
+          "marca": "O Estado te cobra, o Estado te nega o benefício"
         }
       ]
     },
@@ -91,7 +92,7 @@
         },
         {
           "rotulo": "3ª",
-          "titulo": "Cobre São Paulo e Mato Grosso do Sul, com sede na capital paulista",
+          "titulo": "Cobre São Paulo e Mato Grosso do Sul, sede na capital paulista",
           "marca": "A terceira cobre São Paulo e Mato Grosso do Sul"
         },
         {
@@ -142,7 +143,7 @@
         },
         {
           "rotulo": "2",
-          "titulo": "Engenharia e arquitetura de software, plataformas, processos e metodologias",
+          "titulo": "Engenharia e arquitetura de software, plataformas e processos",
           "marca": "envolvendo engenharia e arquitetura de software"
         },
         {
@@ -159,27 +160,33 @@
       ]
     },
     {
-      "tipo": "cartoes",
-      "colunas": 3,
+      "tipo": "lista",
       "marca": "O primeiro tema do seu plano é o bloco de Normativos",
       "rotulo": "Por que esse bloco primeiro",
       "titulo": "O melhor retorno por hora do edital",
       "elementos": [
         {
-          "rotulo": "Retorno",
+          "rotulo": "1",
           "titulo": "Decoreba pura, cai sempre",
-          "texto": "e ninguém que vem do mercado sabe disso",
+          "texto": "e ninguém que vem do mercado sabe nada disso",
           "marca": "É o primeiro porque é o melhor retorno por hora"
         },
         {
-          "rotulo": "Zero",
-          "titulo": "Aqui você parte do zero absoluto",
-          "texto": "por isso cada hora rende três vezes mais",
+          "rotulo": "2",
+          "titulo": "Todo o resto das específicas você já domina em algum grau",
+          "texto": "só esse bloco começa do zero",
+          "marca": "Todo o resto das específicas você já domina"
+        },
+        {
+          "rotulo": "3",
+          "titulo": "Partindo do zero, cada hora rende três vezes mais",
+          "texto": "é onde o estudo novo vira nota, não revisão",
           "marca": "Aqui você parte de zero absoluto"
         },
         {
-          "rotulo": "Peso 2",
-          "titulo": "Específicas valem 75% da nota",
+          "rotulo": "!",
+          "titulo": "Específicas com peso dois, e 75% da nota",
+          "texto": "a conta de retorno por hora sai daqui",
           "marca": "Lembrando que as específicas têm peso dois"
         }
       ]
@@ -206,14 +213,9 @@
           "marca": "Três: a Resolução quinhentos e vinte e dois"
         },
         {
-          "rotulo": "4 e 5",
-          "titulo": "Portarias 252 e 253, de 2020",
+          "rotulo": "4 a 6",
+          "titulo": "Portarias 252 e 253 de 2020, e a 131 de 2021",
           "marca": "Quatro e cinco: as Portarias"
-        },
-        {
-          "rotulo": "6",
-          "titulo": "Portaria 131, de 2021",
-          "marca": "Seis: a Portaria cento e trinta e um"
         },
         {
           "rotulo": "Hoje",
@@ -224,21 +226,36 @@
       ]
     },
     {
-      "tipo": "contraste",
+      "tipo": "meme",
+      "formato": "tudo_bem",
+      "desenho": "pessoa_sentada",
       "marca": "Por décadas, cada tribunal do Brasil construiu o próprio sistema",
       "rotulo": "A comédia que motivou a norma",
-      "titulo": "De cada um com o seu para a loja única",
+      "titulo": "Vinte anos assim, e ninguém se incomodou",
       "elementos": [
         {
-          "rotulo": "Antes",
           "titulo": "Dezenas de sistemas, nenhum conversando",
-          "texto": "advogado aprendendo cinco interfaces, cada tribunal pagando fornecedor para fazer a mesma coisa",
           "marca": "Resultado: dezenas de sistemas diferentes"
         },
         {
-          "rotulo": "2020",
-          "titulo": "Todo mundo na mesma loja de aplicativos",
-          "texto": "essa loja é a PDPJ",
+          "titulo": "Advogado aprendendo cinco interfaces",
+          "marca": "advogado tendo que aprender cinco interfaces"
+        },
+        {
+          "titulo": "Cada tribunal pagando fornecedor diferente",
+          "marca": "cada tribunal pagando fornecedor diferente"
+        },
+        {
+          "titulo": "Numa empresa isso quebra em seis meses",
+          "marca": "Numa empresa isso quebra em seis meses."
+        },
+        {
+          "titulo": "No Estado durou vinte anos",
+          "marca": "No Estado isso durou vinte anos e virou política pública."
+        },
+        {
+          "titulo": "Aí virou política pública, com loja de aplicativos",
+          "remate": true,
           "marca": "a partir de agora todo mundo usa a mesma loja de aplicativos"
         }
       ]
@@ -267,19 +284,28 @@
       ]
     },
     {
-      "tipo": "destaque",
+      "tipo": "meme",
+      "formato": "recusa_aceita",
       "marca": "Grave essa palavra na testa: prioritário.",
       "rotulo": "A palavra da prova",
-      "titulo": "Prioritário",
+      "titulo": "O PJe é prioritário",
       "elementos": [
         {
-          "titulo": "__Prioritário__",
-          "texto": "não é único, não é exclusivo, não é obrigatório",
-          "marca": "Não é único, não é exclusivo, não é obrigatório."
+          "reacao": "recusa",
+          "titulo": "Único, exclusivo, obrigatório",
+          "texto": "é o que a cabeça do candidato completa sozinha",
+          "marca": "Não é único, não é exclusivo"
         },
         {
-          "titulo": "A banca troca por obrigatório",
-          "texto": "e metade dos candidatos cai",
+          "reacao": "aceita",
+          "titulo": "Prioritário",
+          "texto": "a palavra que agrada todo mundo e não obriga ninguém a largar o brinquedo",
+          "marca": "não é obrigatório. É prioritário."
+        },
+        {
+          "reacao": "recusa",
+          "titulo": "Trocar prioritário por obrigatório na prova",
+          "texto": "é onde metade dos candidatos cai",
           "marca": "A banca troca prioritário por obrigatório"
         }
       ]
@@ -318,20 +344,46 @@
       ]
     },
     {
-      "tipo": "cartoes",
-      "colunas": 2,
+      "tipo": "fala",
+      "desenho": "terminal",
+      "marca": "Repare no número dois. Desenvolvimento comunitário.",
+      "rotulo": "Desenvolvimento comunitário",
+      "titulo": "O Estado descobriu o código aberto",
+      "elementos": [
+        {
+          "titulo": "Descobriu em 2020 e escreveu numa resolução como se tivesse inventado",
+          "marca": "O Estado descobriu o código aberto em dois mil e vinte"
+        },
+        {
+          "titulo": "O resto do mundo fazia isso no GitHub de graça desde 2008",
+          "texto": "mas a palavra cai em prova, então decore, desenvolvimento comunitário",
+          "marca": "o resto do mundo fazia isso no GitHub de graça desde dois mil e oito"
+        }
+      ]
+    },
+    {
+      "tipo": "lista",
       "marca": "Artigo terceiro, a natureza da plataforma",
       "rotulo": "Artigo 3º",
       "titulo": "Duas palavras para guardar",
       "elementos": [
         {
+          "rotulo": "1",
           "titulo": "Modelo de convergência",
+          "texto": "cada tribunal deixa de fazer o seu e converge para a mesma base",
           "marca": "A PDPJ funciona como modelo de convergência"
         },
         {
+          "rotulo": "2",
           "titulo": "Repositório, um marketplace de soluções",
           "texto": "está escrito marketplace numa resolução do CNJ",
           "marca": "Sim, marketplace."
+        },
+        {
+          "rotulo": "!",
+          "titulo": "A App Store do Judiciário",
+          "texto": "com a diferença de que ninguém pode ser banido e nada nunca é removido",
+          "marca": "É a App Store do Judiciário"
         }
       ]
     },
@@ -342,7 +394,7 @@
       "titulo": "Dezenove conceitos viraram norma jurídica",
       "elementos": [
         {
-          "titulo": "processo eletrônico em plataforma pública",
+          "titulo": "processo em plataforma pública",
           "marca": "processo eletrônico em plataforma pública"
         },
         {
@@ -354,20 +406,12 @@
           "marca": "cobertura de testes, baixo"
         },
         {
-          "titulo": "baixo acoplamento",
+          "titulo": "baixo acoplamento e alta coesão",
           "marca": "baixo acoplamento, alta coesão, modularização"
         },
         {
-          "titulo": "alta coesão",
-          "marca": "alta coesão, modularização"
-        },
-        {
-          "titulo": "modularização",
+          "titulo": "modularização e microsserviços",
           "marca": "modularização, microsserviços"
-        },
-        {
-          "titulo": "microsserviços",
-          "marca": "microsserviços, computação em nuvem"
         },
         {
           "titulo": "computação em nuvem",
@@ -382,36 +426,42 @@
           "marca": "interoperabilidade, portabilidade"
         },
         {
-          "titulo": "portabilidade",
+          "titulo": "portabilidade e mobilidade",
           "marca": "portabilidade, mobilidade"
         },
         {
-          "titulo": "mobilidade",
-          "marca": "mobilidade, acessibilidade"
-        },
-        {
-          "titulo": "acessibilidade",
+          "titulo": "acessibilidade e usabilidade",
           "marca": "acessibilidade, usabilidade"
-        },
-        {
-          "titulo": "usabilidade",
-          "marca": "usabilidade, segurança da informação"
         },
         {
           "titulo": "segurança da informação",
           "marca": "segurança da informação, adequação"
         },
         {
-          "titulo": "adequação a IA e aprendizado de máquina",
+          "titulo": "adequação a IA e LGPD",
           "marca": "adequação a aprendizado de máquina"
-        },
-        {
-          "titulo": "adequação à LGPD",
-          "marca": "adequação à LGPD, e utilização"
         },
         {
           "titulo": "código aberto preferencial",
           "marca": "utilização preferencial de tecnologias com código aberto."
+        }
+      ]
+    },
+    {
+      "tipo": "fala",
+      "desenho": "bug",
+      "marca": "Pensa no absurdo delicioso disso.",
+      "rotulo": "Engenharia virou lei",
+      "titulo": "Princípio de engenharia como obrigação legal",
+      "elementos": [
+        {
+          "titulo": "Monolito acoplado agora viola resolução do CNJ",
+          "marca": "Se um tribunal fizer um monolito acoplado"
+        },
+        {
+          "titulo": "Em tese dá para processar o tribunal por má arquitetura",
+          "texto": "isso é, de longe, a coisa mais engraçada do seu edital",
+          "marca": "alguém poderia processar o tribunal por má arquitetura"
         }
       ]
     },
@@ -436,7 +486,7 @@
       "elementos": [
         {
           "rotulo": "1",
-          "titulo": "Proibida a contratação de sistema privado que cause dependência tecnológica",
+          "titulo": "Proibida a contratação de sistema privado que gere dependência",
           "marca": "fica proibida a contratação de qualquer novo sistema"
         },
         {
@@ -452,13 +502,24 @@
         },
         {
           "rotulo": "4",
-          "titulo": "Dependência é ficar sem propriedade, sem código-fonte e sem documentação",
+          "titulo": "Dependência é ficar sem propriedade, sem código e sem documentação",
           "marca": "O parágrafo primeiro define"
         },
         {
           "rotulo": "5",
-          "titulo": "Pena: improbidade do ordenador de despesas e disciplinar para a TI",
+          "titulo": "A punição vem no parágrafo terceiro, e são duas",
           "marca": "E qual a punição?"
+        },
+        {
+          "rotulo": "6",
+          "titulo": "Improbidade do ordenador de despesas, e disciplinar na TI",
+          "texto": "com comunicação ao Tribunal de Contas",
+          "marca": "Primeira: responsabilização do ordenador de despesas"
+        },
+        {
+          "rotulo": "7",
+          "titulo": "Guarde o par: ordenador de despesas, improbidade",
+          "marca": "Segunda: apuração de responsabilidade disciplinar"
         }
       ]
     },
@@ -496,7 +557,7 @@
         {
           "rotulo": "!",
           "titulo": "A que mais cai é a primeira",
-          "texto": "datacenter em território nacional",
+          "texto": "datacenter em território nacional, soberania de araque cobrada em prova",
           "marca": "A que mais cai é a primeira"
         }
       ]
@@ -538,18 +599,44 @@
       "elementos": [
         {
           "rotulo": "22",
-          "titulo": "Revoga dispositivos da Resolução 185/2013",
+          "titulo": "Revoga parte da Resolução 185",
           "marca": "Vigésimo segundo: revoga dispositivos"
         },
         {
           "rotulo": "23",
-          "titulo": "Não se aplica a solução fora do processo judicial eletrônico",
+          "titulo": "Fora do processo, não se aplica",
           "marca": "Vigésimo terceiro: a resolução não se aplica"
         },
         {
           "rotulo": "24",
-          "titulo": "Corregedorias fiscalizam o cumprimento",
+          "titulo": "Corregedoria fiscaliza",
           "marca": "Vigésimo quarto: as corregedorias"
+        }
+      ]
+    },
+    {
+      "tipo": "lista",
+      "marca": "Agora as portarias, e aqui é onde a coisa fica sublime.",
+      "rotulo": "De onde vem a governança",
+      "titulo": "Quem regulamentou a governança",
+      "elementos": [
+        {
+          "rotulo": "1",
+          "titulo": "Resolução 335, artigo sétimo",
+          "texto": "manda a governança para ato da Presidência do CNJ",
+          "marca": "A Resolução trezentos e trinta e cinco disse, no artigo sétimo"
+        },
+        {
+          "rotulo": "2",
+          "titulo": "Portaria 252, de 18 de novembro de 2020",
+          "texto": "é o ato que a resolução prometeu",
+          "marca": "Esse ato é a Portaria duzentos e cinquenta e dois"
+        },
+        {
+          "rotulo": "3",
+          "titulo": "Modelo de Governança e Gestão da plataforma",
+          "texto": "é o que a portaria dispõe",
+          "marca": "que dispõe sobre o Modelo de Governança e Gestão"
         }
       ]
     },
@@ -593,6 +680,29 @@
       ]
     },
     {
+      "tipo": "fala",
+      "desenho": "multidao",
+      "marca": "Pare e admire. Para publicar software numa loja de aplicativos",
+      "rotulo": "Cinco camadas de comitê",
+      "titulo": "O que custa publicar um módulo",
+      "elementos": [
+        {
+          "titulo": "Na Globant, deploy é um pull request aprovado por um colega",
+          "marca": "A sua equipe na Globant faz deploy com um pull request"
+        },
+        {
+          "titulo": "Aqui a mesma decisão atravessa cinco camadas de comitê",
+          "texto": "nenhum deles escreve uma linha de código, e todos são remunerados por isso",
+          "marca": "Nenhum deles escreve uma linha de código."
+        },
+        {
+          "titulo": "Cada camada existe para dar a alguém o direito de dizer não",
+          "texto": "sem lucro, a única forma de mostrar importância é ter poder de veto",
+          "marca": "cada camada existe para dar a alguém o direito de dizer não"
+        }
+      ]
+    },
+    {
       "tipo": "organograma",
       "marca": "O Comitê Gestor Nacional. Quem senta lá",
       "rotulo": "Comitê Gestor Nacional",
@@ -609,7 +719,7 @@
           "marca": "dois juízes auxiliares da Presidência"
         },
         {
-          "titulo": "Justiça Estadual, Federal, Militar, do Trabalho e Eleitoral",
+          "titulo": "Estadual, Federal, Militar, Trabalho, Eleitoral",
           "marca": "Tem representantes da Justiça Estadual"
         },
         {
@@ -625,6 +735,39 @@
       ]
     },
     {
+      "tipo": "vinheta",
+      "marca": "Guarde essa última com carinho, porque surpreende",
+      "rotulo": "Quem decide a arquitetura",
+      "titulo": "A mesa que escolhe a tecnologia",
+      "legenda": "Nenhuma dessas cadeiras é de engenheiro de software",
+      "elementos": [
+        {
+          "desenho": "pilha_de_papel",
+          "titulo": "A OAB está dentro",
+          "texto": "quem vive de litígio opina sobre o sistema que deveria reduzir litígio",
+          "marca": "a OAB tem cadeira no comitê que decide a arquitetura"
+        },
+        {
+          "desenho": "tribunal",
+          "titulo": "Conselheiro, juiz, juiz, juiz",
+          "texto": "mais promotor e advogado, todo mundo formado em Direito",
+          "marca": "Conselheiro, juiz, juiz, juiz, promotor, advogado."
+        },
+        {
+          "desenho": "engrenagem",
+          "titulo": "A Gerência Executiva",
+          "texto": "cabe aos juízes auxiliares que supervisionam o DTIC do CNJ",
+          "marca": "A Gerência Executiva, pelo artigo décimo, cabe aos juízes auxiliares"
+        },
+        {
+          "desenho": "terminal",
+          "titulo": "O diretor de TI do Judiciário",
+          "texto": "responde a dois juízes auxiliares da Presidência",
+          "marca": "o diretor de TI do Judiciário responde a dois juízes"
+        }
+      ]
+    },
+    {
       "tipo": "contraste",
       "marca": "E a Gerência Executiva mantém dois Grupos Nacionais",
       "rotulo": "Os dois grupos nacionais",
@@ -633,20 +776,14 @@
         {
           "rotulo": "Conserta",
           "titulo": "Gerenciamento, Desenvolvimento e Sustentação",
-          "texto": "presidido pelo Diretor de Divisão do PJe: corrige erro, zela pelo padrão de arquitetura e capacita multiplicador",
+          "texto": "presidido pelo Diretor de Divisão do PJe, corrige erro, zela pelo padrão de arquitetura e capacita",
           "marca": "O primeiro é o Grupo Nacional de Gerenciamento"
         },
         {
           "rotulo": "Pede",
           "titulo": "Requisitos de Negócio",
-          "texto": "presidido por Juiz Auxiliar da Presidência: avalia demanda de evolução e sugere prioridade",
+          "texto": "presidido por Juiz Auxiliar, avalia demanda e sugere prioridade. Quem pede manda em quem conserta",
           "marca": "O segundo é o Grupo Nacional de Requisitos de Negócio"
-        },
-        {
-          "rotulo": "Mnemônico",
-          "titulo": "Quem pede manda em quem conserta",
-          "texto": "técnico chefia o que conserta, juiz chefia o que pede",
-          "marca": "A regra mnemônica"
         }
       ]
     },
@@ -682,45 +819,39 @@
       ]
     },
     {
-      "tipo": "lista",
+      "tipo": "placa",
       "marca": "Fechando, o que levar dessa caminhada.",
-      "rotulo": "Fechamento",
-      "titulo": "O que levar da caminhada",
+      "rotulo": "O que a banca troca",
+      "titulo": "As quatro trocas que derrubam a questão",
       "elementos": [
         {
-          "rotulo": "1",
-          "titulo": "TRF é a segunda instância, e o 3 é São Paulo e Mato Grosso do Sul",
-          "marca": "TRF é a segunda instância da Justiça Federal"
-        },
-        {
-          "rotulo": "2",
-          "titulo": "CNJ administra e fiscaliza, não julga, e assina as resoluções",
-          "marca": "CNJ administra e fiscaliza, não julga"
-        },
-        {
-          "rotulo": "3",
-          "titulo": "A 335 cria a PDPJ e mantém o PJe prioritário, nunca obrigatório",
+          "titulo": "Prioritário, nunca obrigatório",
           "marca": "Resolução trezentos e trinta e cinco cria a PDPJ"
         },
         {
-          "rotulo": "4",
-          "titulo": "Artigo 4º: dezenove conceitos, com código aberto preferencial",
+          "titulo": "Código aberto é preferencial, não obrigatório",
           "marca": "Artigo quarto, dezenove conceitos"
         },
         {
-          "rotulo": "5",
-          "titulo": "Artigo 5º: dependência tecnológica, mesmo de graça, sob pena de improbidade",
+          "titulo": "Dependência tecnológica, mesmo de graça, dá improbidade",
           "marca": "Artigo quinto, proibida a contratação"
         },
         {
-          "rotulo": "6",
-          "titulo": "Artigo 14 datacenter no Brasil, artigo 15 rateio por volumetria",
+          "titulo": "Datacenter no Brasil, e rateio da nuvem por volumetria",
           "marca": "Artigo décimo quarto, nuvem com datacenter"
-        },
+        }
+      ]
+    },
+    {
+      "tipo": "destaque",
+      "marca": "Quando voltar, se sobrar dez minutos",
+      "rotulo": "Para a próxima",
+      "titulo": "Releia o 4º e o 5º",
+      "elementos": [
         {
-          "rotulo": "7",
-          "titulo": "252 governança, 253 técnica, 131 revisor de código",
-          "marca": "Portaria duzentos e cinquenta e dois, Rede de Governança"
+          "titulo": "Artigos __4º__ e __5º__",
+          "texto": "são os dois que mais pagam, o resto é organograma",
+          "marca": "São os dois que mais pagam."
         }
       ]
     }

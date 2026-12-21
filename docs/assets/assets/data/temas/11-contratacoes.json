@@ -292,8 +292,8 @@
   ],
   "diagrama": "contratacoes.svg",
   "video": {
-    "url": "https://firebasestorage.googleapis.com/v0/b/agama-tec.appspot.com/o/estudos%2Ftrf3%2Faulas%2Faula10-contratacoes.mp4?alt=media&token=0a05237b-4059-4ce1-b9ce-8a70e5eacba4",
-    "poster": "https://firebasestorage.googleapis.com/v0/b/agama-tec.appspot.com/o/estudos%2Ftrf3%2Faulas%2Faula10-contratacoes.jpg?alt=media&token=0a05237b-4059-4ce1-b9ce-8a70e5eacba4",
+    "url": "https://firebasestorage.googleapis.com/v0/b/agama-tec.appspot.com/o/estudos%2Ftrf3%2Faulas%2Faula10-contratacoes.mp4?alt=media&token=58a309cb-55c9-48fc-ade3-ecafb21f415e",
+    "poster": "https://firebasestorage.googleapis.com/v0/b/agama-tec.appspot.com/o/estudos%2Ftrf3%2Faulas%2Faula10-contratacoes.jpg?alt=media&token=58a309cb-55c9-48fc-ade3-ecafb21f415e",
     "duracao": "33 min",
     "capitulos": [
       {
@@ -301,52 +301,236 @@
         "t": 0
       },
       {
-        "titulo": "A lei nova e a transição",
-        "t": 187
+        "titulo": "A conta que volta inteira hoje",
+        "t": 18
+      },
+      {
+        "titulo": "Por que a tecnologia do Estado é ruim",
+        "t": 38
+      },
+      {
+        "titulo": "Dinheiro seu e dinheiro de todo mundo",
+        "t": 76
+      },
+      {
+        "titulo": "O auditor não consegue separar os dois",
+        "t": 100
+      },
+      {
+        "titulo": "Discricionariedade por previsibilidade",
+        "t": 119
+      },
+      {
+        "titulo": "Conformidade não é qualidade",
+        "t": 145
+      },
+      {
+        "titulo": "Impede o mau e impede o bom",
+        "t": 169
+      },
+      {
+        "titulo": "Três normas num artigo só",
+        "t": 193
+      },
+      {
+        "titulo": "Dois regimes ao mesmo tempo",
+        "t": 231
+      },
+      {
+        "titulo": "A lista de princípios não cai inteira",
+        "t": 281
       },
       {
         "titulo": "Os princípios em três famílias",
-        "t": 312
+        "t": 294
       },
       {
-        "titulo": "Sete fases, e a inversão",
-        "t": 470
+        "titulo": "Quatro princípios com comentário",
+        "t": 373
       },
       {
-        "titulo": "Cinco modalidades, e duas extintas",
-        "t": 595
+        "titulo": "As sete fases, na ordem",
+        "t": 465
       },
       {
-        "titulo": "Seis critérios de julgamento",
-        "t": 813
+        "titulo": "Conferir a pilha dos vinte",
+        "t": 488
       },
       {
-        "titulo": "Por que software vai a pregão mesmo assim",
+        "titulo": "Avaliação sob demanda",
+        "t": 530
+      },
+      {
+        "titulo": "Primeiro o preço, depois a certidão",
+        "t": 562
+      },
+      {
+        "titulo": "Cinco modalidades, e duas que morreram",
+        "t": 586
+      },
+      {
+        "titulo": "Convite morreu, e por quê",
+        "t": 610
+      },
+      {
+        "titulo": "Uma linha para cada modalidade",
+        "t": 643
+      },
+      {
+        "titulo": "O Estado descobrindo a descoberta",
+        "t": 718
+      },
+      {
+        "titulo": "A melhor modalidade é a que mais expõe",
+        "t": 766
+      },
+      {
+        "titulo": "Os seis critérios de julgamento",
+        "t": 808
+      },
+      {
+        "titulo": "A empresa ganha se o Estado gastar menos",
+        "t": 823
+      },
+      {
+        "titulo": "Onde o pregão é vedado",
+        "t": 846
+      },
+      {
+        "titulo": "Software é trabalho intelectual?",
         "t": 870
       },
       {
-        "titulo": "A primeira etapa do planejamento",
-        "t": 1031
+        "titulo": "Menor preço contra técnica e preço",
+        "t": 908
       },
       {
-        "titulo": "A questão mais provável do tema",
+        "titulo": "O que custa escolher técnica e preço",
+        "t": 938
+      },
+      {
+        "titulo": "A menos questionável, não a melhor",
+        "t": 970
+      },
+      {
+        "titulo": "O fornecedor que doa o sistema",
+        "t": 990
+      },
+      {
+        "titulo": "A fase preparatória e o plano do ano",
+        "t": 1030
+      },
+      {
+        "titulo": "A definição citável do ETP",
+        "t": 1077
+      },
+      {
+        "titulo": "Três coisas da definição caem",
+        "t": 1099
+      },
+      {
+        "titulo": "Uma frase que resolve a diferença",
+        "t": 1117
+      },
+      {
+        "titulo": "Treze incisos, cinco obrigatórios",
+        "t": 1127
+      },
+      {
+        "titulo": "Os cinco obrigatórios, na ordem",
         "t": 1151
       },
       {
-        "titulo": "Onde a contratação de TI vive ou morre",
-        "t": 1261
+        "titulo": "Cinco perguntas, cinco incisos",
+        "t": 1177
+      },
+      {
+        "titulo": "Os três que mais aparecem",
+        "t": 1200
+      },
+      {
+        "titulo": "Três preços e uma solução só",
+        "t": 1226
+      },
+      {
+        "titulo": "O que vai dentro do Termo de Referência",
+        "t": 1260
+      },
+      {
+        "titulo": "Onde a contratação de tecnologia vive ou morre",
+        "t": 1302
+      },
+      {
+        "titulo": "Execução e medição",
+        "t": 1312
+      },
+      {
+        "titulo": "Quatro medidas, quatro defeitos",
+        "t": 1344
+      },
+      {
+        "titulo": "O problema é metrológico",
+        "t": 1379
       },
       {
         "titulo": "Agente, gestor e fiscal",
-        "t": 1409
+        "t": 1410
       },
       {
-        "titulo": "Cinco, dez e quatro",
-        "t": 1648
+        "titulo": "Aceitar e pagar não moram juntos",
+        "t": 1464
       },
       {
-        "titulo": "Os pontos que pagam",
-        "t": 1746
+        "titulo": "Você vai ser fiscal técnico",
+        "t": 1499
+      },
+      {
+        "titulo": "O percurso inteiro de uma contratação",
+        "t": 1541
+      },
+      {
+        "titulo": "Cinco anos, prorrogáveis até dez",
+        "t": 1647
+      },
+      {
+        "titulo": "Quatro sanções e dois prazos",
+        "t": 1677
+      },
+      {
+        "titulo": "Três camadas para contratar um sistema",
+        "t": 1697
+      },
+      {
+        "titulo": "O essencial da aula",
+        "t": 1747
+      },
+      {
+        "titulo": "Modalidades e critérios de cor",
+        "t": 1788
+      },
+      {
+        "titulo": "Documentos, gestão e a tese",
+        "t": 1812
+      },
+      {
+        "titulo": "Se o enunciado disser isso",
+        "t": 1864
+      },
+      {
+        "titulo": "Bens comuns vão a pregão",
+        "t": 1892
+      },
+      {
+        "titulo": "E se disser documento",
+        "t": 1916
+      },
+      {
+        "titulo": "As últimas do treino",
+        "t": 1942
+      },
+      {
+        "titulo": "O processo é confiável ou é heroísmo?",
+        "t": 1962
       }
     ]
   }

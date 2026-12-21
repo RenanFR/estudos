@@ -290,65 +290,157 @@
     }
   ],
   "video": {
-    "url": "https://firebasestorage.googleapis.com/v0/b/agama-tec.appspot.com/o/estudos%2Ftrf3%2Faulas%2Faula13-arquitetura.mp4?alt=media&token=4c98ab4f-4456-4cfd-95d5-8ae4d6279cc9",
-    "poster": "https://firebasestorage.googleapis.com/v0/b/agama-tec.appspot.com/o/estudos%2Ftrf3%2Faulas%2Faula13-arquitetura.jpg?alt=media&token=4c98ab4f-4456-4cfd-95d5-8ae4d6279cc9",
+    "url": "https://firebasestorage.googleapis.com/v0/b/agama-tec.appspot.com/o/estudos%2Ftrf3%2Faulas%2Faula13-arquitetura.mp4?alt=media&token=3a5279f4-d6cf-4274-9e67-fba621ada13d",
+    "poster": "https://firebasestorage.googleapis.com/v0/b/agama-tec.appspot.com/o/estudos%2Ftrf3%2Faulas%2Faula13-arquitetura.jpg?alt=media&token=3a5279f4-d6cf-4274-9e67-fba621ada13d",
     "duracao": "22 min",
     "capitulos": [
       {
-        "titulo": "SOLID, microsserviços, REST e nuvem",
+        "titulo": "Arquitetura de sistemas",
         "t": 0
       },
       {
-        "titulo": "Cinco princípios, do Uncle Bob",
-        "t": 36
+        "titulo": "Aqui é literalmente o seu trabalho",
+        "t": 11
+      },
+      {
+        "titulo": "S e O, as duas primeiras letras",
+        "t": 22
+      },
+      {
+        "titulo": "O quadrado que não serve de retângulo",
+        "t": 76
+      },
+      {
+        "titulo": "Segregação de interfaces e inversão de dependência",
+        "t": 107
       },
       {
         "titulo": "Inversão não é injeção",
         "t": 141
       },
       {
-        "titulo": "Cinco eixos de comparação",
+        "titulo": "Serviços reutilizáveis e um barramento no meio",
+        "t": 169
+      },
+      {
+        "titulo": "Os cinco eixos da comparação",
         "t": 232
       },
       {
-        "titulo": "A regra da dependência",
-        "t": 358
+        "titulo": "Troca complexidade de código por complexidade de operação",
+        "t": 292
       },
       {
-        "titulo": "Roy Fielding, 2000",
-        "t": 486
+        "titulo": "O Judiciário tornou microsserviço obrigação normativa",
+        "t": 321
       },
       {
-        "titulo": "Quatro níveis, de zero a três",
-        "t": 559
+        "titulo": "Círculos concêntricos, de dentro para fora",
+        "t": 365
       },
       {
-        "titulo": "Seguro e idempotente",
-        "t": 613
+        "titulo": "As dependências apontam sempre para dentro",
+        "t": 389
       },
       {
-        "titulo": "Vinte e três padrões: 5, 7 e 11",
-        "t": 761
+        "titulo": "O que a regra da dependência compra",
+        "t": 405
       },
       {
-        "titulo": "Adapter, Decorator e Proxy",
-        "t": 885
+        "titulo": "Três concêntricas e uma empilhada",
+        "t": 424
       },
       {
-        "titulo": "Cinco características essenciais",
-        "t": 993
+        "titulo": "Fielding, ano 2000, e nada de protocolo",
+        "t": 480
       },
       {
-        "titulo": "A escada da responsabilidade",
+        "titulo": "Seis restrições, cinco obrigatórias e uma opcional",
+        "t": 504
+      },
+      {
+        "titulo": "Quatro níveis, e HATEOAS é o três",
+        "t": 560
+      },
+      {
+        "titulo": "Quase nenhuma API do mundo chega ao nível três",
+        "t": 589
+      },
+      {
+        "titulo": "Seguro e idempotente não são a mesma coisa",
+        "t": 609
+      },
+      {
+        "titulo": "Mandar dez vezes dá no mesmo, ou cria dez?",
+        "t": 640
+      },
+      {
+        "titulo": "As faixas, e os números que caem",
+        "t": 666
+      },
+      {
+        "titulo": "Autenticação contra autorização",
+        "t": 706
+      },
+      {
+        "titulo": "A palavra que o edital usa",
+        "t": 719
+      },
+      {
+        "titulo": "Vinte e três padrões em três categorias",
+        "t": 750
+      },
+      {
+        "titulo": "Singleton, e a crítica que cai junto",
+        "t": 810
+      },
+      {
+        "titulo": "Cinco padrões, cinco frases",
+        "t": 836
+      },
+      {
+        "titulo": "Converter, acrescentar, controlar",
+        "t": 884
+      },
+      {
+        "titulo": "O que uma banca consegue cobrar daqui",
+        "t": 902
+      },
+      {
+        "titulo": "A tríade de números que cai",
+        "t": 965
+      },
+      {
+        "titulo": "O que faz uma nuvem ser nuvem",
+        "t": 994
+      },
+      {
+        "titulo": "Agrupamento de recursos e serviço medido",
+        "t": 1003
+      },
+      {
+        "titulo": "Quanto mais sobe, menos você administra",
         "t": 1041
       },
       {
-        "titulo": "Privada, comunitária, pública e híbrida",
+        "titulo": "Quatro modelos, e um deles é a PDPJ",
         "t": 1117
       },
       {
-        "titulo": "Os pontos que pagam",
-        "t": 1213
+        "titulo": "Segurança da nuvem e segurança na nuvem",
+        "t": 1160
+      },
+      {
+        "titulo": "Quase nenhum incidente grande é falha do provedor",
+        "t": 1185
+      },
+      {
+        "titulo": "O que levar desta caminhada",
+        "t": 1215
+      },
+      {
+        "titulo": "Banco de dados e engenharia de dados",
+        "t": 1326
       }
     ]
   }

@@ -305,61 +305,277 @@
   ],
   "diagrama": "lgpd.svg",
   "video": {
-    "url": "https://firebasestorage.googleapis.com/v0/b/agama-tec.appspot.com/o/estudos%2Ftrf3%2Faulas%2Faula04-lgpd.mp4?alt=media&token=1a34f604-4ae9-4ea9-95fd-2ce2e2342f7f",
-    "poster": "https://firebasestorage.googleapis.com/v0/b/agama-tec.appspot.com/o/estudos%2Ftrf3%2Faulas%2Faula04-lgpd.jpg?alt=media&token=1a34f604-4ae9-4ea9-95fd-2ce2e2342f7f",
-    "duracao": "30 min",
+    "url": "https://firebasestorage.googleapis.com/v0/b/agama-tec.appspot.com/o/estudos%2Ftrf3%2Faulas%2Faula04-lgpd.mp4?alt=media&token=ad3b4c44-d2b0-4665-94bc-0f56a9ce10a3",
+    "poster": "https://firebasestorage.googleapis.com/v0/b/agama-tec.appspot.com/o/estudos%2Ftrf3%2Faulas%2Faula04-lgpd.jpg?alt=media&token=ad3b4c44-d2b0-4665-94bc-0f56a9ce10a3",
+    "duracao": "29 min",
     "capitulos": [
       {
-        "titulo": "LGPD no setor público",
+        "titulo": "LGPD aplicada ao setor público",
         "t": 0
       },
       {
-        "titulo": "Onde a lei não entra",
+        "titulo": "Por que esta aula paga mais que as outras",
+        "t": 6
+      },
+      {
+        "titulo": "Quando a lei passou a existir e quando passou a doer",
+        "t": 37
+      },
+      {
+        "titulo": "A lei valeu um ano inteiro sem poder punir ninguém",
+        "t": 53
+      },
+      {
+        "titulo": "A LGPD não nasceu de preocupação com você",
+        "t": 58
+      },
+      {
+        "titulo": "A privacidade veio de carona",
+        "t": 79
+      },
+      {
+        "titulo": "Quem é o maior coletor de dados do Brasil",
+        "t": 98
+      },
+      {
+        "titulo": "Quem escreveu a regra joga no campeonato",
+        "t": 124
+      },
+      {
+        "titulo": "As três proteções que o Estado escreveu para si",
+        "t": 137
+      },
+      {
+        "titulo": "A pegadinha do suporte",
         "t": 154
       },
       {
-        "titulo": "Identificável já basta",
+        "titulo": "Sete fundamentos, dois que a banca usa",
+        "t": 190
+      },
+      {
+        "titulo": "A lei declara como fundamento o interesse de quem explora dados",
+        "t": 239
+      },
+      {
+        "titulo": "Equilíbrio declarado, com todas as letras",
+        "t": 259
+      },
+      {
+        "titulo": "As quatro exceções, e a última é um buraco",
+        "t": 272
+      },
+      {
+        "titulo": "O que ficou de fora da lei geral",
+        "t": 305
+      },
+      {
+        "titulo": "Quem pode tratar o que saiu da lei",
+        "t": 340
+      },
+      {
+        "titulo": "A palavra que abre a lei é identificável",
         "t": 367
       },
       {
-        "titulo": "Controlador, operador, encarregado",
-        "t": 496
+        "titulo": "Dado sensível é lista fechada, decore os seis",
+        "t": 396
       },
       {
-        "titulo": "Dez princípios em três grupos",
+        "titulo": "A lista não é de pudor",
+        "t": 419
+      },
+      {
+        "titulo": "A pegadinha do dado anonimizado",
+        "t": 446
+      },
+      {
+        "titulo": "Esse par é questão clássica",
+        "t": 477
+      },
+      {
+        "titulo": "Os três que aparecem em toda prova",
+        "t": 497
+      },
+      {
+        "titulo": "Os mesmos três papéis no OND",
+        "t": 515
+      },
+      {
+        "titulo": "O núcleo da lei, e se guardar só três guarde esses",
         "t": 550
       },
       {
-        "titulo": "A LGPD não é a lei do consentimento",
-        "t": 667
+        "titulo": "O que o titular pode exigir",
+        "t": 574
       },
       {
-        "titulo": "Nove direitos: saber, consertar, mexer",
+        "titulo": "O dever de quem trata o dado",
+        "t": 596
+      },
+      {
+        "titulo": "O princípio que inverte o ônus",
+        "t": 629
+      },
+      {
+        "titulo": "A LGPD não é a lei do consentimento",
+        "t": 650
+      },
+      {
+        "titulo": "Em que sentido o cidadão consente livremente",
+        "t": 684
+      },
+      {
+        "titulo": "O que de fato autoriza um tribunal a tratar dado",
+        "t": 712
+      },
+      {
+        "titulo": "As outras bases, de passagem",
+        "t": 756
+      },
+      {
+        "titulo": "A base que o poder público não pode invocar",
+        "t": 773
+      },
+      {
+        "titulo": "Regime mais rígido e com menos portas",
+        "t": 793
+      },
+      {
+        "titulo": "Criança e adolescente, o detalhe que cai",
+        "t": 829
+      },
+      {
+        "titulo": "Nove direitos em três grupos",
         "t": 868
       },
       {
-        "titulo": "O tripé do poder público",
+        "titulo": "Revisão de decisão automatizada",
+        "t": 919
+      },
+      {
+        "titulo": "A lei garante revisão, e não garante revisor humano",
+        "t": 952
+      },
+      {
+        "titulo": "O tripé que autoriza o órgão a tratar",
+        "t": 978
+      },
+      {
+        "titulo": "O que não autoriza o órgão a coletar",
         "t": 1014
       },
       {
-        "titulo": "A regra é a vedação",
+        "titulo": "As duas obrigações do mesmo artigo",
+        "t": 1033
+      },
+      {
+        "titulo": "Empresa pública em concorrência",
+        "t": 1058
+      },
+      {
+        "titulo": "Empresa pública muda de regime conforme o que faz",
+        "t": 1079
+      },
+      {
+        "titulo": "A segunda proteção que o Estado escreveu para si",
         "t": 1088
       },
       {
-        "titulo": "Registro, relatório de impacto e encarregado",
-        "t": 1222
+        "titulo": "Quando a transferência é permitida",
+        "t": 1106
       },
       {
-        "titulo": "As sanções, e os números da multa",
-        "t": 1396
+        "titulo": "As duas formulações falsas do artigo 26",
+        "t": 1147
       },
       {
-        "titulo": "O poder público não leva multa",
-        "t": 1449
+        "titulo": "Comunicar dado de órgão público a ente privado",
+        "t": 1165
       },
       {
-        "titulo": "Os pontos que pagam",
-        "t": 1621
+        "titulo": "O que a autoridade nacional pode fazer com o poder público",
+        "t": 1185
+      },
+      {
+        "titulo": "Note o que não aparece em nenhum desses artigos",
+        "t": 1208
+      },
+      {
+        "titulo": "O registro das operações de tratamento",
+        "t": 1215
+      },
+      {
+        "titulo": "O que tem dentro de um RIPD",
+        "t": 1245
+      },
+      {
+        "titulo": "O que o encarregado faz",
+        "t": 1283
+      },
+      {
+        "titulo": "O único artigo com dever de contar que deu errado",
+        "t": 1314
+      },
+      {
+        "titulo": "Prazo razoável contra setenta e duas horas",
+        "t": 1357
+      },
+      {
+        "titulo": "O que a autoridade nacional pode aplicar",
+        "t": 1385
+      },
+      {
+        "titulo": "O par que a banca mais cobra",
+        "t": 1441
+      },
+      {
+        "titulo": "Quais incisos valem para órgão público",
+        "t": 1455
+      },
+      {
+        "titulo": "O maior tratador de dados do país",
+        "t": 1479
+      },
+      {
+        "titulo": "Sem prejuízo das Leis 8.112 e 8.429",
+        "t": 1506
+      },
+      {
+        "titulo": "Quem de fato responde quando vaza",
+        "t": 1518
+      },
+      {
+        "titulo": "Certo e errado sobre multa a órgão público",
+        "t": 1551
+      },
+      {
+        "titulo": "A trajetória da autoridade nacional, que também cai",
+        "t": 1573
+      },
+      {
+        "titulo": "Quem fiscaliza o Estado nasceu dentro do Estado",
+        "t": 1600
+      },
+      {
+        "titulo": "A lei e as datas",
+        "t": 1622
+      },
+      {
+        "titulo": "Definições e papéis, em quatro linhas",
+        "t": 1649
+      },
+      {
+        "titulo": "Direitos, poder público e operacional",
+        "t": 1681
+      },
+      {
+        "titulo": "O fecho das sanções",
+        "t": 1720
+      },
+      {
+        "titulo": "Cinco caminhadas e o bloco inteiro",
+        "t": 1744
       }
     ]
   }

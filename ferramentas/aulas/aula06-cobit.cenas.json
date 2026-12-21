@@ -1,0 +1,1546 @@
+{
+  "nome": "aula06-cobit",
+  "cabecalho": "Aula 06, COBIT 2019",
+  "roteiro": "/Users/renanrodrigues/Documents/Carreira/Estudo-TRF3/aulas/Aula06_roteiro.txt",
+  "audio": "/Users/renanrodrigues/Documents/Carreira/Estudo-TRF3/aulas/Aula06_COBIT_2019.mp3",
+  "saida": "/Users/renanrodrigues/Documents/Carreira/Estudo-TRF3/aulas/Aula06_COBIT_2019.mp4",
+  "cenas": [
+    {
+      "tipo": "capa",
+      "titulo": "COBIT 2019",
+      "nota": "A segunda pergunta do mapa: quem decide o quê, e como se prova que existe controle. Trinta e dois minutos."
+    },
+    {
+      "tipo": "destaque",
+      "marca": "Noventa segundos recuperando a aula passada",
+      "rotulo": "A pergunta de hoje",
+      "titulo": "A segunda das sete perguntas do bloco",
+      "elementos": [
+        {
+          "titulo": "Governança dirige e controla, __nunca executa__",
+          "texto": "é o que ficou da aula cinco",
+          "marca": "ela se resume a dirigir e controlar, nunca a executar"
+        },
+        {
+          "titulo": "Quem decide o quê, e como provo que existe controle",
+          "texto": "para alguém de fora, sobre o que a tecnologia faz",
+          "marca": "quem decide o quê, e como eu provo para alguém de fora"
+        }
+      ]
+    },
+    {
+      "tipo": "fala",
+      "desenho": "lupa",
+      "marca": "Essa é a pergunta do COBIT.",
+      "rotulo": "Para que ele serve",
+      "titulo": "É pergunta de prova, não de construção",
+      "elementos": [
+        {
+          "titulo": "O COBIT não foi escrito para te ajudar a fazer",
+          "texto": "foi escrito para alguém conferir se foi feito",
+          "marca": "O COBIT não foi escrito para te ajudar a fazer"
+        },
+        {
+          "titulo": "A banca cobra as listas numeradas, e não há atalho",
+          "marca": "a banca cobra as listas numeradas, e não existe atalho conceitual que substitua"
+        },
+        {
+          "titulo": "Esta é a aula em que eu vou te pedir para decorar lista",
+          "texto": "eu dou a lógica antes de cada lista, e você nunca decora no escuro",
+          "marca": "eu te dou a lógica antes de cada lista"
+        }
+      ]
+    },
+    {
+      "tipo": "cartoes",
+      "colunas": 3,
+      "marca": "Primeiro, o que é essa coisa e de onde ela vem.",
+      "rotulo": "Origem",
+      "titulo": "Quem publica e de onde veio",
+      "elementos": [
+        {
+          "rotulo": "Dono",
+          "titulo": "ISACA",
+          "texto": "a associação internacional de auditoria de sistemas",
+          "marca": "publicado pela ISACA"
+        },
+        {
+          "rotulo": "1996",
+          "titulo": "Nasceu como ferramenta de auditoria",
+          "texto": "não de engenharia e não de gestão",
+          "marca": "o COBIT nasceu em mil novecentos e noventa e seis como ferramenta de auditoria"
+        },
+        {
+          "rotulo": "A chave",
+          "titulo": "Isso explica a personalidade inteira do produto",
+          "marca": "Não de engenharia, não de gestão. De auditoria."
+        }
+      ]
+    },
+    {
+      "tipo": "vinheta",
+      "marca": "Pare e pense no que significa um framework ter sido escrito por auditores",
+      "rotulo": "A cabeça do auditor",
+      "titulo": "Por que ele nunca diz como fazer",
+      "legenda": "O técnico que construiu é exatamente quem não pode auditar",
+      "elementos": [
+        {
+          "desenho": "lupa",
+          "titulo": "O trabalho dele é verificar",
+          "texto": "ele chega numa casa que não construiu, de um negócio que não domina",
+          "marca": "O trabalho do auditor não é fazer. É verificar."
+        },
+        {
+          "desenho": "caixa_preta",
+          "titulo": "Não depende de entender a tecnologia",
+          "texto": "se dependesse disso, só um técnico poderia auditar",
+          "marca": "ele não pode depender de entender a tecnologia"
+        },
+        {
+          "desenho": "selo",
+          "titulo": "Então ele precisa de outra coisa",
+          "texto": "uma lista do que deveria existir, e um jeito de verificar se existe",
+          "marca": "uma lista do que deveria existir, e um jeito de verificar se existe"
+        }
+      ]
+    },
+    {
+      "tipo": "destaque",
+      "marca": "É isso que o COBIT é.",
+      "rotulo": "O que ele é",
+      "titulo": "Uma lista e uma régua",
+      "elementos": [
+        {
+          "titulo": "Organizado em __objetivos de controle__",
+          "texto": "com nível de capacidade medido numa escala numérica",
+          "marca": "Por isso ele é organizado em objetivos de controle."
+        },
+        {
+          "titulo": "E nunca, em momento nenhum, te diz como fazer",
+          "marca": "ele nunca, em momento nenhum, te diz como fazer"
+        }
+      ]
+    },
+    {
+      "tipo": "contraste",
+      "marca": "Decore esse ponto porque ele é meia questão de prova em qualquer banca",
+      "rotulo": "O par que vale meia questão",
+      "titulo": "O COBIT diz o quê, o ITIL diz o como",
+      "elementos": [
+        {
+          "rotulo": "COBIT",
+          "titulo": "Precisa existir gerenciamento de incidentes",
+          "texto": "com responsável definido e desempenho medido",
+          "marca": "O COBIT diz que precisa existir gerenciamento de incidentes"
+        },
+        {
+          "rotulo": "ITIL",
+          "titulo": "Como você estrutura a central, a fila e o prazo",
+          "texto": "e isso é a aula sete",
+          "marca": "qual a sua fila, qual o seu prazo"
+        }
+      ]
+    },
+    {
+      "tipo": "placa",
+      "marca": "A sigla original era Control Objectives for Information",
+      "rotulo": "A sigla que deixou de ser sigla",
+      "titulo": "O detalhe de prova sobre o nome",
+      "elementos": [
+        {
+          "titulo": "Objetivos de Controle para Informação e Tecnologia",
+          "marca": "Objetivos de Controle para Informação e Tecnologia Relacionada."
+        },
+        {
+          "titulo": "Em 2019 a ISACA declarou que COBIT não é mais sigla",
+          "texto": "é só o nome do produto, como Kodak",
+          "marca": "a ISACA declarou que COBIT não é mais uma sigla"
+        },
+        {
+          "titulo": "As bancas ainda cobram o significado histórico",
+          "texto": "saiba os dois e escolha pelo contexto da pergunta",
+          "marca": "na prática as bancas ainda cobram o significado histórico"
+        }
+      ]
+    },
+    {
+      "tipo": "tempo",
+      "marca": "Linha do tempo rápida, e ela cai.",
+      "rotulo": "As versões",
+      "titulo": "O que cada versão acrescentou",
+      "elementos": [
+        {
+          "rotulo": "4.1, 2007",
+          "titulo": "Controle e auditoria",
+          "marca": "era focado em controle e auditoria"
+        },
+        {
+          "rotulo": "5, 2012",
+          "titulo": "Habilitadores e a separação formal",
+          "marca": "trouxe os habilitadores e, principalmente, a separação formal"
+        },
+        {
+          "rotulo": "2019",
+          "titulo": "Customização e fatores de design",
+          "marca": "o que ela acrescentou de mais importante foi a customização"
+        },
+        {
+          "rotulo": "A direção",
+          "titulo": "Menos lista, mais ferramenta",
+          "marca": "Cada versão nova é um pouco menos lista fechada"
+        }
+      ]
+    },
+    {
+      "tipo": "vinheta",
+      "marca": "Vou dar primeiro com exemplo, depois com a definição",
+      "rotulo": "No OND",
+      "titulo": "A mesma decisão em dois papéis",
+      "legenda": "Governança decide a direção e cobra o resultado, gestão planeja, constrói, opera e monitora",
+      "elementos": [
+        {
+          "desenho": "chefe",
+          "titulo": "Governança",
+          "texto": "decidir viver de assinatura e cobrar a receita recorrente em um ano",
+          "marca": "a empresa vai investir em assinatura e não em venda avulsa"
+        },
+        {
+          "desenho": "engrenagem",
+          "titulo": "Gestão",
+          "texto": "escolher provedor, desenhar paywall, operar e medir conversão",
+          "marca": "Agora alguém precisa escolher o provedor de pagamento, desenhar o paywall"
+        }
+      ]
+    },
+    {
+      "tipo": "destaque",
+      "marca": "Agora a definição formal.",
+      "rotulo": "Governança",
+      "titulo": "Três verbos, e a sigla sai deles",
+      "elementos": [
+        {
+          "titulo": "Avaliar, dirigir e monitorar",
+          "texto": "evaluate, direct, monitor, e é daí que sai EDM",
+          "marca": "Governança tem três verbos: avaliar, dirigir e monitorar."
+        }
+      ]
+    },
+    {
+      "tipo": "contraste",
+      "marca": "Em inglês, evaluate, direct, monitor, e é daí que sai a sigla EDM.",
+      "rotulo": "Os verbos exatos do COBIT",
+      "titulo": "Três verbos de um lado, quatro do outro",
+      "elementos": [
+        {
+          "rotulo": "Governança, EDM",
+          "titulo": "Avaliar, dirigir e monitorar",
+          "texto": "avalia as partes interessadas, dirige por priorização e monitora desempenho e conformidade",
+          "marca": "Avalia as necessidades das partes interessadas"
+        },
+        {
+          "rotulo": "Gestão",
+          "titulo": "Planejar, construir, executar e monitorar",
+          "texto": "plan, build, run, monitor, e a responsabilidade é da direção executiva",
+          "marca": "Gestão tem quatro verbos: planejar, construir, executar e monitorar."
+        }
+      ]
+    },
+    {
+      "tipo": "fala",
+      "desenho": "olho",
+      "marca": "Repare que monitorar aparece nos dois",
+      "rotulo": "O verbo repetido",
+      "titulo": "Monitorar aparece nos dois de propósito",
+      "elementos": [
+        {
+          "titulo": "A gestão monitora a própria operação, a governança monitora a gestão",
+          "marca": "A gestão monitora a própria operação. A governança monitora a gestão."
+        },
+        {
+          "titulo": "Um olha para dentro da máquina, o outro olha para quem opera a máquina",
+          "marca": "Um olha para dentro da máquina, o outro olha para quem opera a máquina."
+        }
+      ]
+    },
+    {
+      "tipo": "placa",
+      "marca": "Para a prova, a regra é mecânica e vale ouro",
+      "rotulo": "A regra mecânica",
+      "titulo": "EDM é governança, todo o resto é gestão",
+      "elementos": [
+        {
+          "titulo": "Dizer que o domínio EDM é de gestão está errado",
+          "marca": "Se a questão disser que o domínio EDM é de gestão, está errada."
+        },
+        {
+          "titulo": "Dizer que governança avalia, dirige e monitora está certo",
+          "marca": "Se disser que governança avalia, dirige e monitora, está certa."
+        },
+        {
+          "titulo": "Dizer que a gestão é do conselho está errado",
+          "marca": "Se disser que a gestão é responsabilidade do conselho, está errada."
+        }
+      ]
+    },
+    {
+      "tipo": "meme",
+      "formato": "tudo_bem",
+      "desenho": "tribunal",
+      "marca": "O Comitê Gestor Nacional da PDPJ é presidido por um conselheiro do CNJ",
+      "rotulo": "O princípio mais violado",
+      "titulo": "Quando quem dirige é quem executa",
+      "elementos": [
+        {
+          "titulo": "O juiz auxiliar está nos dois órgãos ao mesmo tempo",
+          "marca": "a mesma pessoa, o juiz auxiliar da Presidência, está no órgão que dirige"
+        },
+        {
+          "titulo": "Ele define a direção e ele gerencia a execução",
+          "marca": "Ele define a direção e ele gerencia a execução."
+        },
+        {
+          "titulo": "Não sobra ninguém para dizer que a execução falhou",
+          "marca": "não sobra ninguém para dizer que a execução falhou"
+        },
+        {
+          "remate": true,
+          "titulo": "Fiscalizar a si mesmo é idêntico a não ser fiscalizado",
+          "marca": "fiscalizar a si mesmo é logicamente idêntico a não ser fiscalizado"
+        }
+      ]
+    },
+    {
+      "tipo": "destaque",
+      "marca": "O diagnóstico, que é um parágrafo pronto de estudo de caso",
+      "rotulo": "Para o estudo de caso",
+      "titulo": "O diagnóstico em uma frase",
+      "elementos": [
+        {
+          "titulo": "Linguagem da governança, estrutura da chefia",
+          "texto": "importa os nomes e não a separação que dá sentido a eles",
+          "marca": "adota a linguagem da governança e mantém a estrutura da chefia"
+        }
+      ]
+    },
+    {
+      "tipo": "contraste",
+      "marca": "Terceiro, os princípios.",
+      "rotulo": "Seis e três",
+      "titulo": "A separação que a banca tenta embaralhar",
+      "elementos": [
+        {
+          "rotulo": "Seis, para fora",
+          "titulo": "Sobre o sistema de governança da sua organização",
+          "texto": "ou seja, sobre o que a casa precisa montar",
+          "marca": "Os seis são sobre o sistema de governança da sua organização."
+        },
+        {
+          "rotulo": "Três, para dentro",
+          "titulo": "Sobre o COBIT como produto",
+          "texto": "ou seja, sobre como o framework foi feito",
+          "marca": "Os três são sobre o COBIT como produto."
+        }
+      ]
+    },
+    {
+      "tipo": "lista",
+      "marca": "Seis princípios do sistema de governança, na ordem oficial",
+      "rotulo": "Os seis do sistema",
+      "titulo": "Os seis princípios na ordem oficial",
+      "elementos": [
+        {
+          "rotulo": "1",
+          "titulo": "Prover valor para as partes interessadas",
+          "texto": "equilibrando benefício, risco e recurso, e é o princípio-mãe",
+          "marca": "Um: prover valor para as partes interessadas."
+        },
+        {
+          "rotulo": "2",
+          "titulo": "Abordagem holística",
+          "texto": "vários componentes funcionando juntos, não processo isolado",
+          "marca": "Dois: abordagem holística."
+        },
+        {
+          "rotulo": "3",
+          "titulo": "Sistema de governança dinâmico",
+          "texto": "quando um fator muda, o sistema precisa ser revisto",
+          "marca": "Três: sistema de governança dinâmico."
+        },
+        {
+          "rotulo": "4",
+          "titulo": "Governança distinta da gestão",
+          "texto": "o princípio do divórcio, e o mais cobrado dos seis",
+          "marca": "Quatro: governança distinta da gestão."
+        },
+        {
+          "rotulo": "5",
+          "titulo": "Adaptado às necessidades da empresa",
+          "texto": "customização, o grande tema da versão 2019",
+          "marca": "Cinco: adaptado às necessidades da empresa."
+        },
+        {
+          "rotulo": "6",
+          "titulo": "Sistema de governança de ponta a ponta",
+          "texto": "cobre a organização inteira, e tecnologia não é ilha com regra própria",
+          "marca": "Seis: sistema de governança de ponta a ponta."
+        }
+      ]
+    },
+    {
+      "tipo": "lista",
+      "marca": "Três princípios do framework de governança.",
+      "rotulo": "Os três do framework",
+      "titulo": "Os três que olham para dentro",
+      "elementos": [
+        {
+          "rotulo": "1",
+          "titulo": "Baseado em modelo conceitual",
+          "marca": "Um: baseado em modelo conceitual."
+        },
+        {
+          "rotulo": "2",
+          "titulo": "Aberto e flexível",
+          "marca": "Dois: aberto e flexível."
+        },
+        {
+          "rotulo": "3",
+          "titulo": "Alinhado aos principais padrões",
+          "texto": "conversa com ITIL, com as normas ISO, com PMBOK e com CMMI",
+          "marca": "Três: alinhado aos principais padrões"
+        }
+      ]
+    },
+    {
+      "tipo": "fala",
+      "desenho": "trofeu",
+      "marca": "E já que eu prometi não deixar passar nada",
+      "rotulo": "O deboche",
+      "titulo": "Três princípios para dizer que é um framework decente",
+      "elementos": [
+        {
+          "titulo": "Imagine se o Spring precisasse publicar três princípios dizendo que é modular",
+          "marca": "Imagine se o Spring precisasse publicar três princípios"
+        },
+        {
+          "titulo": "Mas decore, porque cai",
+          "texto": "é exatamente a diferença entre estudar e concordar",
+          "marca": "essa é exatamente a diferença entre estudar e concordar"
+        }
+      ]
+    },
+    {
+      "tipo": "destaque",
+      "marca": "Quarto, e o coração do COBIT",
+      "rotulo": "O coração do COBIT",
+      "titulo": "Quarenta objetivos em cinco domínios",
+      "elementos": [
+        {
+          "titulo": "São __quarenta__, e a banca adora trocar o número",
+          "texto": "por quarenta e dois ou trinta e sete, e esse erro você pega de olho",
+          "marca": "porque a banca adora trocar por quarenta e dois"
+        },
+        {
+          "titulo": "A ordem dos domínios é um ciclo de vida",
+          "texto": "não é alfabética nem aleatória",
+          "marca": "é um ciclo de vida"
+        }
+      ]
+    },
+    {
+      "tipo": "chips",
+      "marca": "Guarde os cinco verbos nessa ordem",
+      "rotulo": "Os cinco verbos",
+      "titulo": "O ciclo em cinco verbos",
+      "elementos": [
+        {
+          "titulo": "governar",
+          "marca": "governar, planejar"
+        },
+        {
+          "titulo": "planejar",
+          "marca": "E agora a frase que carrega as cinco siglas"
+        },
+        {
+          "titulo": "construir",
+          "marca": "na ordem certa, que é o que você vai usar na prova"
+        },
+        {
+          "titulo": "operar",
+          "marca": "Decora exatamente assim"
+        },
+        {
+          "titulo": "medir",
+          "marca": "Ele Avisou é o E de EDM, que avalia e dirige"
+        }
+      ]
+    },
+    {
+      "tipo": "lista",
+      "marca": "Botou é o A de APO, que bota no papel.",
+      "rotulo": "Ele Avisou, Botou, Deu e Mediu",
+      "titulo": "A frase que carrega as cinco siglas na ordem",
+      "elementos": [
+        {
+          "rotulo": "B de BAI",
+          "titulo": "Botar pra fazer, construir",
+          "marca": "O B de BAI é botar pra fazer, construir."
+        },
+        {
+          "rotulo": "D de DSS",
+          "titulo": "Dar, operar, entregar todo dia",
+          "marca": "O D de DSS é dar, operar, entregar todo dia."
+        },
+        {
+          "rotulo": "M de MEA",
+          "titulo": "Medir no fim",
+          "marca": "E o M de MEA é medir no fim."
+        },
+        {
+          "rotulo": "Vale a frase",
+          "titulo": "Metade do que a banca pergunta é a ordem e o dono do domínio",
+          "marca": "porque metade do que a banca pergunta de COBIT é a ordem"
+        }
+      ]
+    },
+    {
+      "tipo": "cartoes",
+      "colunas": 3,
+      "marca": "EDM, Avaliar, Dirigir e Monitorar, cinco objetivos.",
+      "rotulo": "EDM e APO",
+      "titulo": "O único de governança, e o maior de todos",
+      "elementos": [
+        {
+          "rotulo": "EDM, 5",
+          "titulo": "Avaliar, Dirigir e Monitorar",
+          "texto": "é o único domínio de governança, e o verbo dele é governar",
+          "marca": "É o único domínio de governança. Governar."
+        },
+        {
+          "rotulo": "APO, 14",
+          "titulo": "Alinhar, Planejar e Organizar",
+          "texto": "o maior de todos, porque é tudo que se decide antes de existir código",
+          "marca": "APO, Alinhar, Planejar e Organizar, catorze objetivos."
+        },
+        {
+          "rotulo": "É APO",
+          "titulo": "Estratégia, arquitetura, portfólio e orçamento",
+          "marca": "Estratégia de tecnologia, arquitetura, portfólio e orçamento são APO."
+        },
+        {
+          "rotulo": "É APO",
+          "titulo": "Contratação de fornecedor",
+          "texto": "porque a escolha acontece antes de existir obra",
+          "marca": "Contratação de fornecedor é APO, porque a escolha acontece antes."
+        },
+        {
+          "rotulo": "É APO",
+          "titulo": "Gestão de risco e de segurança",
+          "texto": "define-se a regra antes de construir sob ela",
+          "marca": "Gestão de risco e de segurança também"
+        },
+        {
+          "rotulo": "O critério",
+          "titulo": "APO é a decisão anterior à obra",
+          "texto": "estratégia, arquitetura, portfólio, orçamento, contratação, risco e segurança",
+          "marca": "APO é a decisão anterior à obra. Planejar."
+        }
+      ]
+    },
+    {
+      "tipo": "cartoes",
+      "colunas": 3,
+      "marca": "BAI, Construir, Adquirir e Implementar, onze objetivos.",
+      "rotulo": "BAI",
+      "titulo": "O domínio da obra e da mudança",
+      "elementos": [
+        {
+          "rotulo": "O que entra",
+          "titulo": "Requisito, construir ou comprar, testar, aceitar e subir",
+          "marca": "Levantar requisito é BAI."
+        },
+        {
+          "rotulo": "Surpreende",
+          "titulo": "Mudança organizacional e gestão de configuração",
+          "texto": "preparar quem vai usar faz parte de implementar, e o registro nasce junto com a coisa",
+          "marca": "gestão da mudança organizacional é BAI"
+        },
+        {
+          "rotulo": "O critério",
+          "titulo": "BAI é o caminho entre a decisão e o ar",
+          "marca": "BAI é o caminho entre a decisão e o ar. Construir."
+        }
+      ]
+    },
+    {
+      "tipo": "cartoes",
+      "colunas": 3,
+      "marca": "DSS, Entregar, Serviço e Suporte, seis objetivos.",
+      "rotulo": "DSS e MEA",
+      "titulo": "Quem opera e quem confere",
+      "elementos": [
+        {
+          "rotulo": "DSS, 6",
+          "titulo": "Operação, requisição, incidente, problema e continuidade",
+          "texto": "é o que acontece depois que está no ar e enquanto continuar no ar",
+          "marca": "DSS é o que acontece depois que está no ar"
+        },
+        {
+          "rotulo": "Sua vida",
+          "titulo": "É onde a maior parte da sua vida de servidor vai se passar",
+          "marca": "É também o domínio onde a maior parte da sua vida de servidor vai se passar."
+        },
+        {
+          "rotulo": "MEA, 4",
+          "titulo": "Monitorar, Avaliar e Analisar",
+          "texto": "desempenho, controle interno, conformidade externa e garantia independente",
+          "marca": "MEA, Monitorar, Avaliar e Analisar, quatro objetivos."
+        },
+        {
+          "rotulo": "O critério",
+          "titulo": "MEA é olhar para trás e dizer se valeu",
+          "texto": "e a garantia é o que entrega o resultado para a governança lá no EDM",
+          "marca": "MEA é olhar para trás e dizer se valeu. Medir."
+        }
+      ]
+    },
+    {
+      "tipo": "vinheta",
+      "marca": "E agora eu vou te dar esses cinco números por camisa de futebol",
+      "rotulo": "Por camisa",
+      "titulo": "Número solto não gruda, camisa gruda",
+      "legenda": "Cinco, catorze, onze, seis, quatro, e a soma é quarenta",
+      "elementos": [
+        {
+          "desenho": "cerebro",
+          "titulo": "APO é catorze, o Cruyff",
+          "texto": "planejava o jogo inteiro antes de a bola rolar, e pensa antes",
+          "marca": "A camisa do Cruyff."
+        },
+        {
+          "desenho": "multidao",
+          "titulo": "BAI é onze, o time em campo",
+          "texto": "onze caras construindo o jogo",
+          "marca": "É o time em campo."
+        },
+        {
+          "desenho": "fila",
+          "titulo": "DSS é seis, o lateral",
+          "texto": "corre os noventa minutos e ninguém nota, operação pura e sem glória",
+          "marca": "O lateral camisa seis"
+        },
+        {
+          "desenho": "escudo",
+          "titulo": "MEA é quatro, o zagueiro",
+          "texto": "não cria nada, só confere e corta",
+          "marca": "O zagueiro camisa quatro."
+        }
+      ]
+    },
+    {
+      "tipo": "destaque",
+      "marca": "E EDM é cinco.",
+      "rotulo": "O truque mais útil da aula",
+      "titulo": "O volante e a soma que salva",
+      "elementos": [
+        {
+          "titulo": "O camisa cinco manda e não corre atrás de ninguém",
+          "texto": "governança não executa",
+          "marca": "o volante que manda no time e não sai correndo atrás de ninguém"
+        },
+        {
+          "titulo": "Se fugir um número, você recupera pela soma",
+          "texto": "o total é quarenta, e os outros quatro somam vinte e nove",
+          "marca": "Se na hora da prova fugir um número, você recupera pela soma."
+        }
+      ]
+    },
+    {
+      "tipo": "destaque",
+      "marca": "Agora, o exemplo longo que eu prometi",
+      "rotulo": "O exemplo longo",
+      "titulo": "A contratação atravessando os cinco domínios",
+      "elementos": [
+        {
+          "titulo": "A única forma de as siglas virarem história",
+          "texto": "siga este com atenção",
+          "marca": "a única forma de os cinco domínios deixarem de ser sigla"
+        },
+        {
+          "titulo": "A classificação automática de petições",
+          "texto": "a mesma solução que serviu de exemplo na aula passada",
+          "marca": "Imagine que o tribunal vai contratar aquela solução de classificação automática"
+        }
+      ]
+    },
+    {
+      "tipo": "fluxo",
+      "marca": "Começa em EDM, governança.",
+      "rotulo": "EDM no exemplo",
+      "titulo": "A contratação passando pelo primeiro domínio",
+      "elementos": [
+        {
+          "titulo": "Avalia",
+          "texto": "faz sentido investir em triagem automática",
+          "marca": "O órgão colegiado avalia"
+        },
+        {
+          "titulo": "Dirige",
+          "texto": "faça, com esta prioridade e este limite",
+          "marca": "Ele dirige: sim, faça, com esta prioridade"
+        },
+        {
+          "titulo": "Combina o monitorar",
+          "texto": "sem escolher fornecedor nem requisito",
+          "marca": "E ele estabelece como vai monitorar depois."
+        }
+      ]
+    },
+    {
+      "tipo": "cartoes",
+      "colunas": 2,
+      "marca": "Desce para APO, planejar.",
+      "rotulo": "APO no exemplo",
+      "titulo": "Tudo que se decide antes do código",
+      "elementos": [
+        {
+          "rotulo": "Alinha",
+          "titulo": "Encaixa na arquitetura e no portfólio",
+          "texto": "junto com tudo o mais que está em andamento",
+          "marca": "alinha aquilo com a arquitetura que já existe"
+        },
+        {
+          "rotulo": "Reserva",
+          "titulo": "Orçamento e risco de depender de um fornecedor",
+          "marca": "reserva orçamento, avalia o risco de depender de um fornecedor"
+        },
+        {
+          "rotulo": "Define",
+          "titulo": "Exigências de segurança e de proteção de dados",
+          "texto": "e trata a relação com o fornecedor",
+          "marca": "define as exigências de segurança e de proteção de dados pessoais"
+        }
+      ]
+    },
+    {
+      "tipo": "cartoes",
+      "colunas": 2,
+      "marca": "Vai para BAI, construir.",
+      "rotulo": "BAI no exemplo",
+      "titulo": "É aqui que o projeto acontece",
+      "elementos": [
+        {
+          "rotulo": "Especifica",
+          "titulo": "Requisitos, solução, capacidade e disponibilidade",
+          "marca": "Levantamento de requisitos, especificação da solução"
+        },
+        {
+          "rotulo": "Prepara gente",
+          "titulo": "Mudança organizacional",
+          "texto": "é preparar o servidor que hoje faz a triagem à mão",
+          "marca": "gestão da mudança organizacional, que é preparar o servidor"
+        },
+        {
+          "rotulo": "Sobe",
+          "titulo": "Teste de aceitação, transição e registro de configuração",
+          "marca": "teste de aceitação, transição para produção"
+        }
+      ]
+    },
+    {
+      "tipo": "cartoes",
+      "colunas": 2,
+      "marca": "Entra em DSS, operar.",
+      "rotulo": "DSS no exemplo",
+      "titulo": "Depois que a solução está no ar",
+      "elementos": [
+        {
+          "rotulo": "Dia a dia",
+          "titulo": "Operação diária e requisição de usuário",
+          "marca": "Agora tem operação diária, tem requisição de usuário"
+        },
+        {
+          "rotulo": "Quando falha",
+          "titulo": "Incidente quando a classificação sai errada",
+          "texto": "e problema quando o incidente se repete",
+          "marca": "tem incidente quando a classificação sai errada"
+        },
+        {
+          "rotulo": "Sua vida",
+          "titulo": "É onde a maior parte da sua vida de servidor vai se passar",
+          "texto": "mais plano de continuidade e controle de segurança rodando",
+          "marca": "É o domínio onde a maior parte da sua vida de servidor vai se passar."
+        }
+      ]
+    },
+    {
+      "tipo": "cartoes",
+      "colunas": 3,
+      "marca": "E fecha em MEA, medir.",
+      "rotulo": "MEA no exemplo",
+      "titulo": "O ciclo fechando onde começou",
+      "elementos": [
+        {
+          "rotulo": "Mede",
+          "titulo": "Se a classificação reduziu mesmo o tempo de fila",
+          "marca": "Alguém mede se a classificação automática realmente reduziu o tempo de fila"
+        },
+        {
+          "rotulo": "Confere",
+          "titulo": "Controles internos e conformidade externa",
+          "texto": "e emite a garantia que a governança combinou receber",
+          "marca": "se os controles internos estão funcionando"
+        },
+        {
+          "rotulo": "Devolve",
+          "titulo": "O resultado de MEA volta para o EDM",
+          "texto": "que é exatamente o monitorar do avaliar, dirigir e monitorar",
+          "marca": "E o resultado de MEA volta para o EDM, fechando o ciclo"
+        }
+      ]
+    },
+    {
+      "tipo": "destaque",
+      "marca": "Essa volta de MEA para EDM é o desenho inteiro do COBIT em uma frase.",
+      "rotulo": "Guarde",
+      "titulo": "O desenho inteiro em uma frase",
+      "elementos": [
+        {
+          "titulo": "A mesma lista para um banco e para uma prefeitura",
+          "texto": "na versão cinco se chamavam habilitadores",
+          "marca": "Quinto, os sete componentes do sistema de governança."
+        },
+        {
+          "titulo": "A troca de nome é pergunta fácil, e já foi feita",
+          "marca": "Guarde a troca de nome, porque é pergunta fácil de fazer e já foi feita."
+        }
+      ]
+    },
+    {
+      "tipo": "cartoes",
+      "colunas": 3,
+      "marca": "A lógica antes da lista: um sistema de governança não é só processo.",
+      "rotulo": "O que se faz, quem faz, com o quê",
+      "titulo": "Um sistema de governança não é só processo",
+      "elementos": [
+        {
+          "rotulo": "O que se faz",
+          "titulo": "Processos",
+          "marca": "O que se faz: processos."
+        },
+        {
+          "rotulo": "Quem faz",
+          "titulo": "Estruturas organizacionais",
+          "marca": "Quem faz e como se organiza: estruturas organizacionais"
+        },
+        {
+          "rotulo": "Com o quê",
+          "titulo": "Princípios, políticas e procedimentos",
+          "marca": "Com o que se faz: princípios, políticas e procedimentos"
+        }
+      ]
+    },
+    {
+      "tipo": "cartoes",
+      "colunas": 2,
+      "marca": "Um, mais três, mais três. Sete.",
+      "rotulo": "Um, três e três",
+      "titulo": "Os sete componentes recuperados pelo agrupamento",
+      "elementos": [
+        {
+          "rotulo": "Quem faz",
+          "titulo": "Pessoas, habilidades e competências",
+          "texto": "e cultura, ética e comportamento",
+          "marca": "Três são sobre quem faz: estruturas organizacionais"
+        },
+        {
+          "rotulo": "Com o quê",
+          "titulo": "Informação, serviços, infraestrutura e aplicações",
+          "marca": "E três são sobre com o que se faz"
+        },
+        {
+          "rotulo": "Decore assim",
+          "titulo": "Um de processo, três de gente, três de recurso",
+          "marca": "Um de processo, três de gente, três de recurso."
+        }
+      ]
+    },
+    {
+      "tipo": "fala",
+      "desenho": "cerebro",
+      "marca": "cultura, ética e comportamento é um componente do sistema de governança",
+      "rotulo": "O ponto mais honesto",
+      "titulo": "Cultura está no mesmo nível de processo e de infraestrutura",
+      "elementos": [
+        {
+          "titulo": "Dá para ter processo, política e ferramenta e a coisa não funcionar",
+          "texto": "porque as pessoas não acreditam naquilo",
+          "marca": "ferramenta comprada e a coisa não funcionar"
+        },
+        {
+          "titulo": "Isso é raro num documento de controle, e é correto",
+          "marca": "Isso é raro num documento de controle, e é correto."
+        }
+      ]
+    },
+    {
+      "tipo": "destaque",
+      "marca": "Sexto, e o que mais diferencia a versão dois mil e dezenove",
+      "rotulo": "Fatores de design",
+      "titulo": "Os onze fatores e o problema que resolvem",
+      "elementos": [
+        {
+          "titulo": "Processo, política e ferramenta não bastam",
+          "texto": "obviamente não serve",
+          "marca": "aplicada igualmente a um banco, a uma startup de cinco pessoas"
+        },
+        {
+          "titulo": "Raro num documento de controle, e correto",
+          "marca": "dos quarenta objetivos, quais importam mais aqui, nesta casa?"
+        }
+      ]
+    },
+    {
+      "tipo": "lista",
+      "marca": "São quatro grupos: dois, quatro, quatro, um.",
+      "rotulo": "Quer, machuca, usa, tamanho",
+      "titulo": "Os onze fatores em quatro grupos",
+      "elementos": [
+        {
+          "rotulo": "Quer, 2",
+          "titulo": "Estratégia da empresa e metas da empresa",
+          "marca": "Dois fatores: estratégia da empresa e metas da empresa."
+        },
+        {
+          "rotulo": "Machuca, 4",
+          "titulo": "Risco, questões de tecnologia, ameaças e conformidade",
+          "marca": "Quatro fatores: perfil de risco, questões relacionadas a tecnologia"
+        },
+        {
+          "rotulo": "Usa, 4",
+          "titulo": "Papel da TI, fornecimento, métodos e adoção",
+          "marca": "papel da tecnologia da informação, modelo de fornecimento"
+        },
+        {
+          "rotulo": "Tamanho, 1",
+          "titulo": "Tamanho da empresa, e o tamanho sempre conta",
+          "texto": "dois, quatro, quatro, um, e dá onze",
+          "marca": "Um fator: tamanho da empresa."
+        }
+      ]
+    },
+    {
+      "tipo": "chips",
+      "marca": "Estratégia da empresa tem quatro arquétipos",
+      "rotulo": "Arquétipos de estratégia",
+      "titulo": "Os quatro arquétipos de estratégia da empresa",
+      "elementos": [
+        {
+          "titulo": "crescimento e aquisição",
+          "marca": "crescimento e aquisição"
+        },
+        {
+          "titulo": "inovação e diferenciação",
+          "marca": "inovação e diferenciação"
+        },
+        {
+          "titulo": "liderança em custo",
+          "marca": "liderança em custo"
+        },
+        {
+          "titulo": "serviço ao cliente",
+          "marca": "serviço ao cliente com estabilidade"
+        }
+      ]
+    },
+    {
+      "tipo": "cartoes",
+      "colunas": 2,
+      "marca": "Papel da tecnologia da informação tem quatro arquétipos",
+      "rotulo": "O mais perguntado",
+      "titulo": "Os quatro papéis da tecnologia",
+      "elementos": [
+        {
+          "rotulo": "Suporte",
+          "titulo": "A tecnologia não é crítica para o negócio",
+          "marca": "Suporte é quando a tecnologia não é crítica para o negócio."
+        },
+        {
+          "rotulo": "Fábrica",
+          "titulo": "A operação depende dela estar no ar",
+          "texto": "mas tecnologia nova não muda o negócio",
+          "marca": "Fábrica é quando a operação depende de a tecnologia estar no ar"
+        },
+        {
+          "rotulo": "Reviravolta",
+          "titulo": "Hoje é marginal, mas vai transformar o negócio em breve",
+          "marca": "Reviravolta é quando a tecnologia é hoje marginal"
+        },
+        {
+          "rotulo": "Estratégico",
+          "titulo": "Essencial para operar hoje e para crescer amanhã",
+          "marca": "Estratégico é quando a tecnologia é essencial"
+        }
+      ]
+    },
+    {
+      "tipo": "meme",
+      "formato": "dois_botoes",
+      "marca": "qual é o papel da tecnologia num tribunal?",
+      "rotulo": "A pergunta do tribunal",
+      "titulo": "Qual é o papel da tecnologia num tribunal",
+      "elementos": [
+        {
+          "desenho": "megafone",
+          "titulo": "No discurso: estratégico",
+          "texto": "Justiça 4.0, transformação digital, plataforma nacional",
+          "marca": "A resposta institucional, a que está no discurso"
+        },
+        {
+          "desenho": "engrenagem",
+          "titulo": "No orçamento: fábrica",
+          "texto": "se o PJe cai é crise na primeira página, se funciona ninguém elogia",
+          "marca": "é como a casa se comporta de verdade quando ninguém está escrevendo documento"
+        },
+        {
+          "titulo": "Operação crítica sem expectativa de transformação",
+          "marca": "Fábrica é exatamente isso, operação crítica sem expectativa de transformação."
+        }
+      ]
+    },
+    {
+      "tipo": "fala",
+      "desenho": "pessoa_cansada",
+      "marca": "E você vai sentir essa contradição na pele",
+      "rotulo": "O aviso",
+      "titulo": "Chamado de estratégico, tratado como fábrica",
+      "elementos": [
+        {
+          "titulo": "No discurso estratégico, no orçamento, no cargo e na autonomia fábrica",
+          "marca": "te tratar como fábrica no orçamento, no cargo e na autonomia"
+        },
+        {
+          "titulo": "É a distância entre o que a resolução declara e o que o organograma faz",
+          "marca": "É a distância entre o que a resolução declara e o que o organograma faz."
+        }
+      ]
+    },
+    {
+      "tipo": "cartoes",
+      "colunas": 3,
+      "marca": "Os outros dois com classificação.",
+      "rotulo": "As outras classificações",
+      "titulo": "Fornecimento, métodos e adoção",
+      "elementos": [
+        {
+          "rotulo": "Fornecimento",
+          "titulo": "Nuvem, terceirizado, interno e híbrido",
+          "marca": "Modelo de fornecimento tem quatro opções"
+        },
+        {
+          "rotulo": "Métodos",
+          "titulo": "Ágil, DevOps, tradicional e híbrido",
+          "marca": "Métodos de implementação tem quatro"
+        },
+        {
+          "rotulo": "Adoção",
+          "titulo": "Primeiro a aderir, seguidor e adotante tardio",
+          "marca": "estratégia de adoção de tecnologia tem três"
+        }
+      ]
+    },
+    {
+      "tipo": "placa",
+      "marca": "Num tribunal, essa última é sempre adotante tardio",
+      "rotulo": "Lentidão que é prudência",
+      "titulo": "Por que o tribunal é adotante tardio",
+      "elementos": [
+        {
+          "titulo": "O custo de errar com dado processual é alto e irreversível",
+          "texto": "processo perdido não volta e prazo perdido não volta",
+          "marca": "O custo de errar com dado processual é alto e é irreversível"
+        },
+        {
+          "titulo": "Nem toda lentidão do Estado é defeito",
+          "texto": "vale saber distinguir uma coisa da outra quando você estiver lá dentro",
+          "marca": "Nem toda lentidão do Estado é defeito."
+        }
+      ]
+    },
+    {
+      "tipo": "camadas",
+      "marca": "Sétimo, a cascata de objetivos.",
+      "rotulo": "Cascata de objetivos",
+      "titulo": "Os quatro degraus, de cima para baixo",
+      "elementos": [
+        {
+          "titulo": "Motivadores e necessidades das partes interessadas",
+          "marca": "Primeiro, motivadores e necessidades das partes interessadas."
+        },
+        {
+          "titulo": "Metas da empresa, que são treze",
+          "marca": "Segundo, metas da empresa, que são treze."
+        },
+        {
+          "titulo": "Metas de alinhamento, que também são treze",
+          "marca": "Terceiro, metas de alinhamento, que também são treze."
+        },
+        {
+          "titulo": "Objetivos de governança e gestão, os quarenta",
+          "marca": "Quarto, os objetivos de governança e gestão"
+        }
+      ]
+    },
+    {
+      "tipo": "cartoes",
+      "colunas": 3,
+      "marca": "Pare no terceiro degrau, porque o nome não se explica sozinho",
+      "rotulo": "Meta de alinhamento",
+      "titulo": "O degrau do meio, que quase ninguém sabe descrever",
+      "elementos": [
+        {
+          "rotulo": "O que é",
+          "titulo": "Meta de tecnologia que traduz meta de negócio",
+          "texto": "a função dela é alinhar os dois vocabulários",
+          "marca": "Meta de alinhamento é uma meta escrita na linguagem da tecnologia"
+        },
+        {
+          "rotulo": "Negócio diz",
+          "titulo": "Qualidade da informação para a tomada de decisão",
+          "texto": "nenhum técnico sabe o que fazer com isso na segunda de manhã",
+          "marca": "A meta da empresa diz qualidade da informação para a tomada de decisão."
+        },
+        {
+          "rotulo": "Traduz para",
+          "titulo": "Entrega de serviços em conformidade com o negócio",
+          "texto": "e aí dá para apontar um objetivo dos quarenta e um responsável",
+          "marca": "A meta de alinhamento correspondente diz entrega de serviços de tecnologia"
+        }
+      ]
+    },
+    {
+      "tipo": "placa",
+      "marca": "Decore treze e treze.",
+      "rotulo": "Treze e treze",
+      "titulo": "A mudança histórica dos números",
+      "elementos": [
+        {
+          "titulo": "No COBIT 5 eram dezessete e dezessete",
+          "marca": "no COBIT cinco eram dezessete metas corporativas"
+        },
+        {
+          "titulo": "No COBIT 2019 são treze e treze, reduziu dos dois lados",
+          "texto": "reduziu dos dois lados",
+          "marca": "No COBIT dois mil e dezenove são treze e treze."
+        },
+        {
+          "titulo": "Organizadas pelas quatro dimensões do BSC",
+          "texto": "financeira, cliente, interna e crescimento",
+          "marca": "as metas da empresa são organizadas pelas quatro dimensões do balanced scorecard"
+        },
+        {
+          "titulo": "O COBIT importou o BSC para organizar os objetivos",
+          "texto": "os frameworks se citam o tempo inteiro, e isso é bom para você",
+          "marca": "O COBIT importou o BSC para organizar os próprios objetivos."
+        }
+      ]
+    },
+    {
+      "tipo": "fluxo",
+      "marca": "Aplicando a cascata no nosso exemplo, rapidinho",
+      "rotulo": "A cascata no exemplo",
+      "titulo": "Do desejo difuso até o item de plano",
+      "elementos": [
+        {
+          "titulo": "Parte interessada",
+          "texto": "a sociedade querendo processo mais rápido",
+          "marca": "a necessidade da parte interessada é a sociedade querendo processo mais rápido"
+        },
+        {
+          "titulo": "Meta da empresa",
+          "texto": "prestação jurisdicional ágil",
+          "marca": "A meta da empresa é prestação jurisdicional ágil."
+        },
+        {
+          "titulo": "Meta de alinhamento",
+          "texto": "soluções de tecnologia alinhadas ao negócio e no prazo",
+          "marca": "A meta de alinhamento é entrega de soluções de tecnologia"
+        },
+        {
+          "titulo": "Objetivo de BAI",
+          "texto": "gerenciar requisitos e soluções",
+          "marca": "é um objetivo específico de BAI, de gerenciar requisitos e soluções"
+        }
+      ]
+    },
+    {
+      "tipo": "lista",
+      "marca": "A primeira é o nível de capacidade do processo, de zero a cinco.",
+      "rotulo": "Capacidade de processo",
+      "titulo": "Os seis níveis, de zero a cinco",
+      "elementos": [
+        {
+          "rotulo": "0",
+          "titulo": "Incompleto",
+          "texto": "não é executado, ou é executado e não atinge o propósito",
+          "marca": "Zero é incompleto"
+        },
+        {
+          "rotulo": "1",
+          "titulo": "Inicial",
+          "texto": "atinge o propósito, mas improvisado, dependendo de quem está no dia",
+          "marca": "Um é inicial"
+        },
+        {
+          "rotulo": "2",
+          "titulo": "Gerenciado",
+          "texto": "planejado, monitorado e ajustado",
+          "marca": "Dois é gerenciado: o processo é planejado"
+        },
+        {
+          "rotulo": "3",
+          "titulo": "Definido",
+          "texto": "existe processo padrão da organização, não só prática de uma equipe",
+          "marca": "Três é definido"
+        },
+        {
+          "rotulo": "4",
+          "titulo": "Quantitativo",
+          "texto": "medido com dado estatístico",
+          "marca": "Quatro é quantitativo"
+        },
+        {
+          "rotulo": "5",
+          "titulo": "Otimizante",
+          "texto": "continuamente melhorado a partir daquela medição",
+          "marca": "Cinco é otimizante"
+        }
+      ]
+    },
+    {
+      "tipo": "lista",
+      "marca": "Repare que a escada é de acumulação",
+      "rotulo": "A escada de acumulação",
+      "titulo": "O que cada degrau acrescenta",
+      "elementos": [
+        {
+          "rotulo": "0 para 1",
+          "titulo": "Aparece o resultado, o processo passa a atingir o propósito",
+          "marca": "Do zero para o um aparece o resultado"
+        },
+        {
+          "rotulo": "1 para 2",
+          "titulo": "Aparece a gestão, ou seja, plano e acompanhamento",
+          "marca": "Do um para o dois aparece a gestão"
+        },
+        {
+          "rotulo": "2 para 3",
+          "titulo": "A titularidade sai da equipe e passa para a organização",
+          "marca": "Do dois para o três a titularidade muda de lugar"
+        },
+        {
+          "rotulo": "3 para 4",
+          "titulo": "Aparece o número",
+          "marca": "Do três para o quatro aparece o número."
+        },
+        {
+          "rotulo": "4 para 5",
+          "titulo": "O número passa a ser usado para mudar o próprio processo",
+          "texto": "cada degrau acrescenta uma coisa e mantém tudo o que veio antes",
+          "marca": "passa a ser usado para mudar o próprio processo"
+        }
+      ]
+    },
+    {
+      "tipo": "contraste",
+      "marca": "Decore principalmente a fronteira entre dois e três",
+      "rotulo": "A fronteira mais cobrada",
+      "titulo": "Se a coisa sobrevive à saída de quem a inventou",
+      "elementos": [
+        {
+          "rotulo": "Nível 2",
+          "titulo": "Gerenciado no nível da instância",
+          "texto": "é o seu time ter um bom processo de deploy, ou seja, é o seu jeito",
+          "marca": "Dois é gerenciado no nível da instância"
+        },
+        {
+          "rotulo": "Nível 3",
+          "titulo": "Definido no nível da organização",
+          "texto": "a empresa inteira tem aquele processo e um time novo nasce dentro dele",
+          "marca": "três é definido no nível da organização"
+        }
+      ]
+    },
+    {
+      "tipo": "contraste",
+      "marca": "A segunda escala é o nível de maturidade",
+      "rotulo": "Quatro palavras que resolvem",
+      "titulo": "Capacidade é processo, maturidade é área",
+      "elementos": [
+        {
+          "rotulo": "Capacidade",
+          "titulo": "Mede processo",
+          "texto": "de zero a cinco, aplicada a um processo isolado",
+          "marca": "Capacidade mede processo."
+        },
+        {
+          "rotulo": "Maturidade",
+          "titulo": "Mede área",
+          "texto": "também de zero a cinco, mas aplicada a uma área de foco inteira",
+          "marca": "Maturidade mede área."
+        }
+      ]
+    },
+    {
+      "tipo": "cartoes",
+      "colunas": 2,
+      "marca": "E área de foco é o terceiro conceito novo da versão dois mil e dezenove",
+      "rotulo": "Área de foco e CPM",
+      "titulo": "O recorte temático e o nome do conjunto",
+      "elementos": [
+        {
+          "rotulo": "Área de foco",
+          "titulo": "Um recorte temático do COBIT",
+          "texto": "segurança cibernética, DevOps, nuvem, transformação digital, pequenas empresas",
+          "marca": "um recorte temático do COBIT para um assunto específico"
+        },
+        {
+          "rotulo": "A confissão",
+          "titulo": "Negócio diz qualidade da informação para decidir",
+          "texto": "a mesma confissão dos fatores de design, por outro caminho",
+          "marca": "É o COBIT admitindo, com elegância, que o modelo genérico não resolve sozinho"
+        },
+        {
+          "rotulo": "CPM",
+          "titulo": "COBIT Performance Management",
+          "texto": "é o nome do conjunto da medição, e a sigla é barata e cai",
+          "marca": "O conjunto dessa medição se chama COBIT Performance Management"
+        }
+      ]
+    },
+    {
+      "tipo": "cartoes",
+      "colunas": 2,
+      "marca": "Fechando, o que levar dessa caminhada.",
+      "rotulo": "Revisão",
+      "titulo": "Origem e a divisão de papéis",
+      "elementos": [
+        {
+          "rotulo": "Origem",
+          "titulo": "Da ISACA, de 1996, e em 2019 deixou de ser sigla",
+          "texto": "ele diz o quê, nunca o como",
+          "marca": "nasceu em mil novecentos e noventa e seis como ferramenta de auditoria, e na versão"
+        },
+        {
+          "rotulo": "Governança",
+          "titulo": "Avalia, dirige e monitora, e é da alta administração",
+          "marca": "Governança avalia, dirige e monitora, e é da alta administração."
+        },
+        {
+          "rotulo": "Gestão",
+          "titulo": "Planeja, constrói, executa e monitora",
+          "texto": "EDM é governança, os outros quatro domínios são gestão",
+          "marca": "EDM é governança, os outros quatro domínios são gestão."
+        },
+        {
+          "rotulo": "Princípios",
+          "titulo": "Seis para fora, três para dentro",
+          "marca": "que são sobre o COBIT. Seis para fora"
+        }
+      ]
+    },
+    {
+      "tipo": "cartoes",
+      "colunas": 2,
+      "marca": "Quarenta objetivos em cinco domínios: EDM cinco",
+      "rotulo": "Revisão",
+      "titulo": "Domínios, componentes e fatores",
+      "elementos": [
+        {
+          "rotulo": "Domínios",
+          "titulo": "EDM 5, APO 14, BAI 11, DSS 6, MEA 4",
+          "texto": "governar, planejar, construir, operar, medir, e MEA devolve para EDM",
+          "marca": "E MEA devolve para EDM, fechando o ciclo."
+        },
+        {
+          "rotulo": "Componentes",
+          "titulo": "Sete, antes chamados habilitadores",
+          "texto": "um de processo, três de gente e três de recurso",
+          "marca": "Sete componentes, antes chamados habilitadores"
+        },
+        {
+          "rotulo": "Fatores",
+          "titulo": "Onze, em grupos de dois, quatro, quatro e um",
+          "marca": "Onze fatores de design, em quatro grupos de dois, quatro, quatro e um"
+        },
+        {
+          "rotulo": "Papel da TI",
+          "titulo": "Suporte, fábrica, reviravolta e estratégico",
+          "marca": "que são suporte, fábrica, reviravolta e estratégico"
+        }
+      ]
+    },
+    {
+      "tipo": "cartoes",
+      "colunas": 2,
+      "marca": "Cascata de objetivos com quatro degraus",
+      "rotulo": "Revisão",
+      "titulo": "Cascata e medição",
+      "elementos": [
+        {
+          "rotulo": "Cascata",
+          "titulo": "Treze metas da empresa e treze de alinhamento",
+          "texto": "organizadas pelas quatro dimensões do BSC",
+          "marca": "treze metas da empresa e treze metas de alinhamento"
+        },
+        {
+          "rotulo": "Capacidade",
+          "titulo": "Sete componentes, antes habilitadores",
+          "marca": "Capacidade de processo de zero a cinco"
+        },
+        {
+          "rotulo": "Maturidade",
+          "titulo": "De zero a cinco, por área de foco",
+          "texto": "capacidade é processo, maturidade é área",
+          "marca": "Maturidade de zero a cinco por área de foco."
+        },
+        {
+          "rotulo": "O conjunto",
+          "titulo": "COBIT Performance Management",
+          "marca": "E o nome do conjunto é COBIT Performance Management."
+        }
+      ]
+    },
+    {
+      "tipo": "placa",
+      "marca": "E agora o treino do enunciado para a imagem.",
+      "rotulo": "Treino, parte 1",
+      "titulo": "Responda antes de mim, em voz alta",
+      "elementos": [
+        {
+          "titulo": "Avaliar, dirigir e monitorar",
+          "texto": "EDM, Ele Avisou, governança, alta administração, cinco objetivos",
+          "marca": "EDM. Ele Avisou. Governança, alta administração, cinco objetivos."
+        },
+        {
+          "titulo": "Planejar, construir, executar e monitorar",
+          "texto": "gestão, direção executiva, os outros quatro domínios",
+          "marca": "Gestão. Direção executiva. São os outros quatro domínios."
+        },
+        {
+          "titulo": "O domínio EDM é da direção executiva",
+          "texto": "errado, EDM é do conselho, do colegiado máximo",
+          "marca": "Errado. EDM é do conselho, do colegiado máximo."
+        }
+      ]
+    },
+    {
+      "tipo": "placa",
+      "marca": "Se disser alinhar, planejar e organizar.",
+      "rotulo": "Treino, parte 2",
+      "titulo": "Os três domínios de gestão",
+      "elementos": [
+        {
+          "titulo": "Alinhar, planejar e organizar",
+          "texto": "APO, a camisa catorze do Cruyff, o maior domínio",
+          "marca": "APO. A camisa catorze do Cruyff. Catorze objetivos, o maior domínio."
+        },
+        {
+          "titulo": "Construir, adquirir e implementar",
+          "texto": "BAI, o time em campo, onze",
+          "marca": "BAI. O time em campo, onze."
+        },
+        {
+          "titulo": "Entregar, serviço e suporte",
+          "texto": "DSS, o camisa seis que corre os noventa, seis objetivos",
+          "marca": "DSS. O camisa seis que corre os noventa. Seis objetivos."
+        }
+      ]
+    },
+    {
+      "tipo": "placa",
+      "marca": "Se disser monitorar, avaliar e analisar.",
+      "rotulo": "Treino, parte 3",
+      "titulo": "Números e princípios",
+      "elementos": [
+        {
+          "titulo": "Monitorar, avaliar e analisar",
+          "texto": "MEA, o zagueiro quatro, quatro objetivos",
+          "marca": "MEA. O zagueiro quatro. Quatro objetivos."
+        },
+        {
+          "titulo": "O COBIT tem quarenta e dois objetivos",
+          "texto": "errado, são quarenta: cinco, catorze, onze, seis, quatro",
+          "marca": "Errado. São quarenta. Cinco, catorze, onze, seis, quatro."
+        },
+        {
+          "titulo": "Princípios do sistema de governança",
+          "texto": "seis, e olham para fora, para a sua casa",
+          "marca": "Seis. Olham pra fora, pra sua casa."
+        }
+      ]
+    },
+    {
+      "tipo": "placa",
+      "marca": "Se disser princípios do framework de governança.",
+      "rotulo": "Treino, parte 4",
+      "titulo": "O que mudou do COBIT 5",
+      "elementos": [
+        {
+          "titulo": "Princípios do framework de governança",
+          "texto": "três, e olham para dentro, para o próprio COBIT",
+          "marca": "Três. Olham pra dentro, pro próprio COBIT."
+        },
+        {
+          "titulo": "Habilitadores",
+          "texto": "é palavra do COBIT 5, e em 2019 são componentes, e são sete",
+          "marca": "É palavra do COBIT cinco. Na versão dois mil e dezenove são componentes"
+        },
+        {
+          "titulo": "Nível de capacidade",
+          "texto": "é do processo, de zero a cinco, de incompleto a otimizante",
+          "marca": "É do processo, de zero a cinco. Incompleto, inicial, gerenciado, definido"
+        }
+      ]
+    },
+    {
+      "tipo": "placa",
+      "marca": "Se disser nível de maturidade.",
+      "rotulo": "Treino, parte 5",
+      "titulo": "Capacidade, maturidade e metas",
+      "elementos": [
+        {
+          "titulo": "Nível de maturidade",
+          "texto": "é da área de foco inteira: capacidade é processo, maturidade é área",
+          "marca": "É da área de foco inteira. Capacidade é processo, maturidade é área."
+        },
+        {
+          "titulo": "Processo padrão da organização, adaptado por projeto",
+          "texto": "nível três, definido, o jeito da casa",
+          "marca": "Nível três, definido. O jeito da casa."
+        },
+        {
+          "titulo": "Metas de alinhamento",
+          "texto": "são treze, e traduzem o que o negócio quer para a tecnologia",
+          "marca": "São treze, e traduzem o que o negócio quer para a linguagem da tecnologia."
+        }
+      ]
+    },
+    {
+      "tipo": "destaque",
+      "marca": "Na próxima caminhada, ITIL versão quatro",
+      "rotulo": "Próxima aula",
+      "titulo": "ITIL 4, o irmão operacional do COBIT",
+      "elementos": [
+        {
+          "titulo": "Como a casa entrega e sustenta serviço no dia a dia",
+          "marca": "como a casa entrega e sustenta serviço no dia a dia"
+        },
+        {
+          "titulo": "Está na parede de todo setor de suporte de tribunal",
+          "texto": "se o COBIT diz o quê, o ITIL diz o como",
+          "marca": "é o framework que você vai encontrar escrito na parede"
+        }
+      ]
+    }
+  ]
+}

@@ -270,8 +270,8 @@
     }
   ],
   "video": {
-    "url": "https://firebasestorage.googleapis.com/v0/b/agama-tec.appspot.com/o/estudos%2Ftrf3%2Faulas%2Faula19-rlm.mp4?alt=media&token=66bb29e8-50b2-46a1-ad7d-47ebfa1f6a07",
-    "poster": "https://firebasestorage.googleapis.com/v0/b/agama-tec.appspot.com/o/estudos%2Ftrf3%2Faulas%2Faula19-rlm.jpg?alt=media&token=66bb29e8-50b2-46a1-ad7d-47ebfa1f6a07",
+    "url": "https://firebasestorage.googleapis.com/v0/b/agama-tec.appspot.com/o/estudos%2Ftrf3%2Faulas%2Faula19-rlm.mp4?alt=media&token=651839b0-d182-4721-a29f-0bed6cb7aeae",
+    "poster": "https://firebasestorage.googleapis.com/v0/b/agama-tec.appspot.com/o/estudos%2Ftrf3%2Faulas%2Faula19-rlm.jpg?alt=media&token=651839b0-d182-4721-a29f-0bed6cb7aeae",
     "duracao": "19 min",
     "capitulos": [
       {
@@ -279,52 +279,176 @@
         "t": 0
       },
       {
-        "titulo": "Quando cada um é verdadeiro",
+        "titulo": "Procedimento a treinar, não conteúdo a decorar",
+        "t": 6
+      },
+      {
+        "titulo": "O manual e o laboratório",
+        "t": 32
+      },
+      {
+        "titulo": "A primeira questão fácil que a banca oferece",
+        "t": 66
+      },
+      {
+        "titulo": "A tabela de verdade de cada um",
         "t": 93
       },
       {
-        "titulo": "Um único caso de falsidade",
+        "titulo": "Quando a condicional é falsa",
         "t": 151
       },
       {
-        "titulo": "As duas da condicional",
-        "t": 271
+        "titulo": "Por que a frase absurda é verdadeira",
+        "t": 174
+      },
+      {
+        "titulo": "A última regra e os três nomes",
+        "t": 207
+      },
+      {
+        "titulo": "Dois elevado ao número de proposições",
+        "t": 235
+      },
+      {
+        "titulo": "A condicional vira disjunção",
+        "t": 270
+      },
+      {
+        "titulo": "Três movimentos e está feito",
+        "t": 294
+      },
+      {
+        "titulo": "A contrapositiva, em dois movimentos",
+        "t": 304
+      },
+      {
+        "titulo": "Meia inversão não equivale a nada",
+        "t": 318
+      },
+      {
+        "titulo": "Negar não é equivaler",
+        "t": 339
+      },
+      {
+        "titulo": "A negação de um se então",
+        "t": 354
       },
       {
         "titulo": "Nega tudo e inverte o conectivo",
-        "t": 373
+        "t": 372
       },
       {
-        "titulo": "A negação de todo não é nenhum",
-        "t": 419
+        "titulo": "Bloco curto e questão garantida",
+        "t": 404
       },
       {
-        "titulo": "As quatro formas",
-        "t": 534
+        "titulo": "Como se nega um todo",
+        "t": 423
       },
       {
-        "titulo": "Os dois erros que a banca arma",
+        "titulo": "Universal nega com particular",
+        "t": 440
+      },
+      {
+        "titulo": "Os três desenhos que resolvem a questão",
+        "t": 459
+      },
+      {
+        "titulo": "A definição que a banca cobra",
+        "t": 488
+      },
+      {
+        "titulo": "As duas combinações que surpreendem",
+        "t": 515
+      },
+      {
+        "titulo": "As quatro que você reconhece de imediato",
+        "t": 532
+      },
+      {
+        "titulo": "Os dois erros que a banca constrói",
         "t": 570
       },
       {
-        "titulo": "Quatro passos, e a tática",
-        "t": 654
+        "titulo": "O que mais paga nesta aula",
+        "t": 612
       },
       {
-        "titulo": "Primeiro as diferenças, depois a razão",
-        "t": 751
+        "titulo": "O carro-chefe da Vunesp",
+        "t": 629
       },
       {
-        "titulo": "Trabalhe com fator multiplicativo",
+        "titulo": "Método, não teoria",
+        "t": 653
+      },
+      {
+        "titulo": "O que você vai executar na prova",
+        "t": 663
+      },
+      {
+        "titulo": "Em que ordem fazer a prova",
+        "t": 724
+      },
+      {
+        "titulo": "Os cinco padrões que aparecem",
+        "t": 752
+      },
+      {
+        "titulo": "A ordem de ataque de uma sequência",
+        "t": 774
+      },
+      {
+        "titulo": "O que vale decorar aqui",
+        "t": 794
+      },
+      {
+        "titulo": "Direta ou inversa",
+        "t": 841
+      },
+      {
+        "titulo": "A pergunta que evita o erro clássico",
+        "t": 849
+      },
+      {
+        "titulo": "Nunca some, multiplique",
         "t": 881
       },
       {
-        "titulo": "A base e o ponto percentual",
-        "t": 971
+        "titulo": "Sobe dez e desce dez não dá empate",
+        "t": 920
       },
       {
-        "titulo": "As regras que pagam",
-        "t": 1014
+        "titulo": "Vinte mais trinta não é cinquenta",
+        "t": 947
+      },
+      {
+        "titulo": "A base é sempre o valor inicial",
+        "t": 972
+      },
+      {
+        "titulo": "Ponto percentual não é por cento",
+        "t": 997
+      },
+      {
+        "titulo": "As regras de verdade",
+        "t": 1015
+      },
+      {
+        "titulo": "As ferramentas",
+        "t": 1034
+      },
+      {
+        "titulo": "Formas, método e sequências",
+        "t": 1054
+      },
+      {
+        "titulo": "As quatro armadilhas",
+        "t": 1081
+      },
+      {
+        "titulo": "Sem treino, isto aqui vale zero",
+        "t": 1097
       }
     ]
   }

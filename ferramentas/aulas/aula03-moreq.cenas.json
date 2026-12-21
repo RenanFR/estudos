@@ -1,0 +1,1168 @@
+{
+  "nome": "aula03-moreq",
+  "cabecalho": "Aula 03, MoReq-Jus e Resolução 522",
+  "roteiro": "/Users/renanrodrigues/Documents/Carreira/Estudo-TRF3/aulas/Aula03_roteiro.txt",
+  "audio": "/Users/renanrodrigues/Documents/Carreira/Estudo-TRF3/aulas/Aula03_MoReq_Jus_Resolucao_522.mp3",
+  "saida": "/Users/renanrodrigues/Documents/Carreira/Estudo-TRF3/aulas/Aula03_MoReq.mp4",
+  "cenas": [
+    {
+      "tipo": "capa",
+      "titulo": "MoReq Jus e a Resolução 522",
+      "nota": "A última norma do bloco. Vinte e três minutos."
+    },
+    {
+      "tipo": "fala",
+      "desenho": "livro",
+      "marca": "Vou começar com a melhor piada do edital inteiro",
+      "rotulo": "Artigo 9º",
+      "titulo": "A norma que se auto-cobrou em prova",
+      "elementos": [
+        {
+          "titulo": "O MoReq Jus deverá ser incluído no conteúdo programático dos concursos",
+          "marca": "o MoReq Jus deverá ser incluído como conteúdo programático"
+        },
+        {
+          "titulo": "Você não estuda isso porque a banca escolheu",
+          "texto": "estuda porque a norma obrigou a banca a cobrar. O CNJ legislou sobre o seu sábado à noite",
+          "marca": "A norma determina, por escrito, que ela mesma seja cobrada em concurso."
+        }
+      ]
+    },
+    {
+      "tipo": "fala",
+      "desenho": "megafone",
+      "marca": "E pensa no mecanismo, porque ele explica muita coisa.",
+      "rotulo": "Por que isso existe",
+      "titulo": "Marketing por decreto",
+      "elementos": [
+        {
+          "titulo": "A norma não tem mercado, não tem cliente, não tem adoção espontânea",
+          "marca": "A norma não tem mercado, não tem cliente"
+        },
+        {
+          "titulo": "Então garante a sobrevivência tornando-se obrigatória para entrar",
+          "texto": "quem escreveu sabe que ninguém vai ler por vontade própria. Funcionou, aliás",
+          "marca": "É marketing por decreto."
+        }
+      ]
+    },
+    {
+      "tipo": "destaque",
+      "marca": "Primeiro: o que é gestão documental e por que um tribunal se importa",
+      "rotulo": "Por que um tribunal se importa",
+      "titulo": "O que um tribunal produz",
+      "elementos": [
+        {
+          "titulo": "O produto final é __documento__",
+          "texto": "petição, decisão, sentença, certidão, ata",
+          "marca": "O produto final de um tribunal é documento."
+        },
+        {
+          "titulo": "Perder documento é perder o produto",
+          "texto": "e processo tem valor jurídico por décadas, alguns para sempre",
+          "marca": "perder documento não é perder arquivo, é perder o produto"
+        }
+      ]
+    },
+    {
+      "tipo": "destaque",
+      "marca": "Pensa na sua vida.",
+      "rotulo": "A diferença de consequência",
+      "titulo": "O que acontece quando se perde",
+      "elementos": [
+        {
+          "titulo": "Alguém perde um __direito__",
+          "texto": "e não existe reprocessamento possível, como existe no seu banco",
+          "marca": "essa pessoa perde um direito e não existe reprocessamento possível"
+        }
+      ]
+    },
+    {
+      "tipo": "contraste",
+      "marca": "a palavra que governa essa norma inteira é preservação",
+      "rotulo": "A palavra que governa a norma",
+      "titulo": "Preservar não é armazenar",
+      "elementos": [
+        {
+          "rotulo": "Armazenar",
+          "titulo": "Guardar o arquivo",
+          "texto": "é o que o seu banco de dados já faz",
+          "marca": "Armazenar é guardar."
+        },
+        {
+          "rotulo": "Preservar",
+          "titulo": "Legível, íntegro e com prova de origem em cinquenta anos",
+          "texto": "num formato que ainda exista e num software que ainda abra",
+          "marca": "Preservar é garantir que daqui a cinquenta anos"
+        }
+      ]
+    },
+    {
+      "tipo": "fala",
+      "desenho": "tartaruga",
+      "marca": "E aqui vale reconhecer uma competência real",
+      "rotulo": "Escalas diferentes",
+      "titulo": "O horizonte de quem cuida de documento",
+      "elementos": [
+        {
+          "titulo": "Você escolhe banco de dados pensando em cinco anos",
+          "marca": "Você escolhe banco de dados pensando em cinco anos."
+        },
+        {
+          "titulo": "Eles escolhem formato de arquivo pensando em cinquenta",
+          "texto": "é um problema de engenharia legítimo, e difícil",
+          "marca": "Eles escolhem formato de arquivo pensando em cinquenta."
+        }
+      ]
+    },
+    {
+      "tipo": "tempo",
+      "marca": "Segundo: a história da norma",
+      "rotulo": "A história",
+      "titulo": "Catorze anos de atraso embutidos",
+      "elementos": [
+        {
+          "rotulo": "2009",
+          "titulo": "Resolução 91 cria o modelo",
+          "marca": "criado originalmente pela Resolução noventa e um"
+        },
+        {
+          "rotulo": "2006",
+          "titulo": "Lei 11.419 informatiza o processo",
+          "marca": "A Lei onze mil quatrocentos e dezenove"
+        },
+        {
+          "rotulo": "O mundo",
+          "titulo": "Nuvem ainda era meteorologia",
+          "marca": "documento digital era novidade e nuvem era meteorologia"
+        },
+        {
+          "rotulo": "2023",
+          "titulo": "Resolução 522 substitui",
+          "marca": "a Resolução quinhentos e vinte e dois substituiu a noventa e um"
+        },
+        {
+          "rotulo": "Rosa Weber",
+          "titulo": "Quem assinou a 522",
+          "marca": "Assinada pela ministra Rosa Weber."
+        }
+      ]
+    },
+    {
+      "tipo": "fala",
+      "desenho": "ampulheta",
+      "marca": "No seu ofício, catorze anos são três gerações de framework.",
+      "rotulo": "O que são catorze anos",
+      "titulo": "O relógio da norma e o relógio do código",
+      "elementos": [
+        {
+          "titulo": "O Angular teve seis versões maiores nesse intervalo",
+          "marca": "O Angular teve seis versões maiores nesse intervalo."
+        },
+        {
+          "titulo": "A norma ficou parada enquanto o software foi reconstruído duas vezes",
+          "texto": "e é ela que define os requisitos desse software",
+          "marca": "enquanto o software que ela regula foi reconstruído do zero duas vezes"
+        }
+      ]
+    },
+    {
+      "tipo": "destaque",
+      "marca": "Decore o par: noventa e um barra dois mil e nove criou",
+      "rotulo": "O par que a banca adora",
+      "titulo": "91 criou, 522 revogou",
+      "elementos": [
+        {
+          "titulo": "__91/2009__ criou, __522/2023__ revogou",
+          "texto": "está no artigo décimo, o último da resolução",
+          "marca": "Está no artigo décimo, o último"
+        }
+      ]
+    },
+    {
+      "tipo": "tempo",
+      "marca": "Terceiro: a base legal",
+      "rotulo": "Os considerandos",
+      "titulo": "Seis leis que desenham o território",
+      "elementos": [
+        {
+          "rotulo": "1991",
+          "titulo": "Lei de Arquivos",
+          "marca": "Lei oito mil cento e cinquenta e nove"
+        },
+        {
+          "rotulo": "2006",
+          "titulo": "Processo judicial eletrônico",
+          "marca": "Lei onze mil quatrocentos e dezenove, de dois mil e seis, do processo"
+        },
+        {
+          "rotulo": "2011",
+          "titulo": "Acesso à Informação",
+          "marca": "Lei doze mil quinhentos e vinte e sete"
+        },
+        {
+          "rotulo": "2012",
+          "titulo": "Lei da Digitalização",
+          "marca": "Lei doze mil seiscentos e oitenta e dois"
+        },
+        {
+          "rotulo": "2018",
+          "titulo": "LGPD",
+          "marca": "Lei treze mil setecentos e nove"
+        },
+        {
+          "rotulo": "2020",
+          "titulo": "Assinatura Eletrônica",
+          "marca": "E Lei quatorze mil e trinta e seis"
+        }
+      ]
+    },
+    {
+      "tipo": "meme",
+      "formato": "recusa_aceita",
+      "marca": "Repare na beleza da lista",
+      "rotulo": "Vinte e nove anos de lei",
+      "titulo": "A lei chega, o comportamento não muda",
+      "elementos": [
+        {
+          "reacao": "aceita",
+          "titulo": "Seis leis para o Brasil sair do papel",
+          "texto": "é a história contada em vinte e nove anos de legislação",
+          "marca": "ela é a história do Brasil tentando sair do papel"
+        },
+        {
+          "reacao": "recusa",
+          "titulo": "Servidor imprimindo PDF para assinar e escanear de volta",
+          "texto": "e esse ainda é o fluxo real em muito lugar",
+          "marca": "E ainda tem servidor imprimindo PDF para assinar e escanear de volta."
+        }
+      ]
+    },
+    {
+      "tipo": "lista",
+      "marca": "Dois programas também são citados e vale saber o nome.",
+      "rotulo": "Dois programas citados",
+      "titulo": "Proname e Justiça 4.0",
+      "elementos": [
+        {
+          "rotulo": "1",
+          "titulo": "Proname, Gestão Documental e Memória do Judiciário",
+          "texto": "instituído pela Resolução 324, de 2020",
+          "marca": "O Proname, Programa Nacional de Gestão Documental"
+        },
+        {
+          "rotulo": "2",
+          "titulo": "Programa Justiça 4.0",
+          "texto": "o nome que o Judiciário deu para a própria transformação digital",
+          "marca": "E o Programa Justiça quatro ponto zero"
+        },
+        {
+          "rotulo": "3",
+          "titulo": "Sim, quatro ponto zero, em 2020",
+          "texto": "quando o resto do mundo já tinha abandonado o sufixo",
+          "marca": "Em dois mil e vinte, quando o resto do mundo já tinha abandonado"
+        },
+        {
+          "rotulo": "!",
+          "titulo": "A buzzword congelada numa resolução por dez anos",
+          "texto": "o Estado adota no exato momento em que ela vira piada no mercado",
+          "marca": "O Estado adota a buzzword no exato momento em que ela vira piada"
+        }
+      ]
+    },
+    {
+      "tipo": "placa",
+      "marca": "Agora os artigos. São dez, são curtos, e cinco deles caem.",
+      "rotulo": "Artigo 1º",
+      "titulo": "O nome por extenso, e as trocas da banca",
+      "elementos": [
+        {
+          "titulo": "Modelo de Requisitos para Sistemas Informatizados",
+          "texto": "de Gestão de Processos e Documentos do Poder Judiciário",
+          "marca": "Guarde o nome por extenso, porque a banca gosta de trocar uma palavra."
+        },
+        {
+          "titulo": "É gestão de processos e documentos, nessa ordem",
+          "marca": "É gestão de processos e documentos, não gestão de documentos e processos"
+        },
+        {
+          "titulo": "E é do Poder Judiciário, não da administração pública",
+          "marca": "e é do Poder Judiciário, não da administração pública."
+        }
+      ]
+    },
+    {
+      "tipo": "destaque",
+      "marca": "Artigo segundo, e esse é o mais cobrado da resolução.",
+      "rotulo": "Artigo 2º",
+      "titulo": "A expressão cirúrgica",
+      "elementos": [
+        {
+          "titulo": "__Ainda que segmentados__",
+          "texto": "em aplicações, módulos e microsserviços, todos aderem",
+          "marca": "ainda que segmentados em aplicações, módulos e microsserviços"
+        }
+      ]
+    },
+    {
+      "tipo": "fala",
+      "desenho": "labirinto",
+      "marca": "é cirúrgica e você precisa entender por que ela existe",
+      "rotulo": "O escape que foi fechado",
+      "titulo": "O argumento que o arquiteto montaria",
+      "elementos": [
+        {
+          "titulo": "Quebra em quarenta microsserviços, e nenhum faz gestão documental sozinho",
+          "marca": "O tribunal quebra o sistema monolítico em quarenta microsserviços"
+        },
+        {
+          "titulo": "A norma fechou a porta antes",
+          "texto": "decore essa expressão, porque ela é a questão pronta",
+          "marca": "A norma fechou a porta antes."
+        }
+      ]
+    },
+    {
+      "tipo": "lista",
+      "marca": "A segunda parte do artigo segundo são as sete propriedades",
+      "rotulo": "Artigo 2º",
+      "titulo": "Sete propriedades, não quatro",
+      "elementos": [
+        {
+          "rotulo": "7",
+          "titulo": "A adesão tem que assegurar sete propriedades",
+          "texto": "sete, não quatro, e é aqui que a banca derruba",
+          "marca": "que a adesão deve assegurar. Sete, não quatro."
+        },
+        {
+          "rotulo": "Ordem",
+          "titulo": "Decore na ordem em que a norma lista",
+          "marca": "Decore as sete na ordem: confidencialidade"
+        },
+        {
+          "rotulo": "1 a 4",
+          "titulo": "Confidencialidade, integridade, disponibilidade, autenticidade",
+          "texto": "as quatro clássicas, as mesmas da aula dois",
+          "marca": "As quatro primeiras você já viu na aula dois."
+        },
+        {
+          "rotulo": "5 a 7",
+          "titulo": "Não repúdio, conformidade e preservação",
+          "texto": "as três que o mundo documental acrescentou",
+          "marca": "As três últimas são a contribuição do mundo documental"
+        }
+      ]
+    },
+    {
+      "tipo": "contraste",
+      "marca": "Autenticidade é eu conseguir provar que o documento veio de você.",
+      "rotulo": "A diferença que cai",
+      "titulo": "Autenticidade e não repúdio",
+      "elementos": [
+        {
+          "rotulo": "Autenticidade",
+          "titulo": "Eu provo que o documento veio de você",
+          "texto": "é uma afirmação minha",
+          "marca": "a primeira é uma afirmação minha"
+        },
+        {
+          "rotulo": "Não repúdio",
+          "titulo": "Você não consegue dizer que não foi você",
+          "texto": "é uma negação sua que o sistema derruba, e é o que a assinatura com certificado entrega",
+          "marca": "a segunda é uma negação sua que o sistema derruba"
+        }
+      ]
+    },
+    {
+      "tipo": "lista",
+      "marca": "Conformidade é o sistema cumprir norma e poder provar que cumpre.",
+      "rotulo": "As outras duas novas",
+      "titulo": "Conformidade e preservação",
+      "elementos": [
+        {
+          "rotulo": "6",
+          "titulo": "Conformidade: cumprir a norma e provar que cumpre",
+          "texto": "em inglês, compliance",
+          "marca": "Em inglês é compliance"
+        },
+        {
+          "rotulo": "!",
+          "titulo": "Cumprir é engenharia, provar é auditoria",
+          "texto": "a diferença entre as duas coisas é essa",
+          "marca": "a diferença entre cumprir e provar que cumpre"
+        },
+        {
+          "rotulo": "7",
+          "titulo": "Preservação: acessível e compreensível pelo prazo da lei",
+          "texto": "atravessando mudança de formato, de mídia e de software",
+          "marca": "o documento continuar acessível e compreensível pelo prazo"
+        }
+      ]
+    },
+    {
+      "tipo": "lista",
+      "marca": "Artigo terceiro, o artigo técnico.",
+      "rotulo": "Artigo 3º",
+      "titulo": "O que o artigo técnico pede",
+      "elementos": [
+        {
+          "rotulo": "1",
+          "titulo": "Requisitos funcionais, dados e metadados dos serviços ligados",
+          "marca": "os requisitos funcionais, os dados e os metadados tratados por serviços"
+        },
+        {
+          "rotulo": "2",
+          "titulo": "Referências ao requisito implementado e aos não funcionais",
+          "marca": "as referências ao requisito funcional implementado"
+        },
+        {
+          "rotulo": "3",
+          "titulo": "Traduzindo: rastreabilidade de requisito",
+          "texto": "toda funcionalidade aponta para o requisito do modelo, e aqui é obrigação jurídica",
+          "marca": "é rastreabilidade de requisito"
+        }
+      ]
+    },
+    {
+      "tipo": "meme",
+      "formato": "dois_botoes",
+      "marca": "Parágrafo primeiro: na especificação e no desenvolvimento de funcionalidade",
+      "rotulo": "Artigo 3º, parágrafo 1º",
+      "titulo": "A regra de desempate escrita em resolução",
+      "elementos": [
+        {
+          "desenho": "foguete",
+          "titulo": "Usabilidade e desempenho",
+          "texto": "a discussão que o seu time tem toda sprint",
+          "marca": "deverão ser aplicados os requisitos não funcionais relacionados à segurança"
+        },
+        {
+          "desenho": "escudo",
+          "titulo": "Segurança",
+          "texto": "a norma já escolheu, por antecipação e por escrito",
+          "marca": "Quando segurança briga com usabilidade, segurança ganha."
+        },
+        {
+          "titulo": "Em conflito, prevalece segurança",
+          "marca": "Decore: em conflito, prevalece segurança."
+        }
+      ]
+    },
+    {
+      "tipo": "fluxo",
+      "marca": "Parágrafo segundo: o ingresso dos sistemas, módulos, microsserviços",
+      "rotulo": "Artigo 3º, parágrafo 2º",
+      "titulo": "A costura entre as três aulas",
+      "elementos": [
+        {
+          "titulo": "Cumprir o MoReq Jus",
+          "texto": "o requisito de entrada",
+          "marca": "deverá observar os requisitos do MoReq Jus relacionados a eles"
+        },
+        {
+          "titulo": "Entrar na PDPJ Brasil",
+          "texto": "a loja de aplicativos da aula um",
+          "marca": "Guarde a ligação: MoReq Jus é porta de entrada da PDPJ."
+        }
+      ]
+    },
+    {
+      "tipo": "fala",
+      "desenho": "bug",
+      "marca": "Observação divertida: a norma escreveu PDBJ Brasil nesse parágrafo",
+      "rotulo": "Dívida técnica legislativa",
+      "titulo": "O erro de digitação que ficou para sempre",
+      "elementos": [
+        {
+          "titulo": "PDBJ com B, no parágrafo que define o ingresso na plataforma",
+          "marca": "Erro de digitação no Diário da Justiça"
+        },
+        {
+          "titulo": "Numa empresa é um pull request de trinta segundos",
+          "texto": "no Estado, corrigir vírgula exige novo ato normativo, então o erro fica",
+          "marca": "Numa empresa, isso é um pull request de trinta segundos."
+        }
+      ]
+    },
+    {
+      "tipo": "organograma",
+      "marca": "Artigo quarto, a governança.",
+      "rotulo": "Artigo 4º",
+      "titulo": "Quem manda é contraintuitivo",
+      "elementos": [
+        {
+          "rotulo": "Coordena",
+          "titulo": "Comissão de Gestão Documental e Memória",
+          "marca": "cabe à Comissão Permanente de Gestão Documental"
+        },
+        {
+          "titulo": "Comissão Permanente de TI e Inovação apoia",
+          "marca": "com o apoio da Comissão Permanente de Tecnologia da Informação e Inovação"
+        },
+        {
+          "titulo": "Quem manda é o arquivista, não o engenheiro",
+          "texto": "a banca inverte, e quem responde por instinto erra",
+          "marca": "quem manda é a comissão de gestão documental"
+        }
+      ]
+    },
+    {
+      "tipo": "lista",
+      "marca": "E o programa chama MoReq Aval.",
+      "rotulo": "MoReq Aval",
+      "titulo": "Quem pensa e quem trabalha",
+      "elementos": [
+        {
+          "rotulo": "1",
+          "titulo": "Avalia o grau de aderência dos sistemas ao modelo",
+          "texto": "e cuida da atualização permanente dele",
+          "marca": "É o programa de avaliação do grau de aderência"
+        },
+        {
+          "rotulo": "2",
+          "titulo": "Executado pelo Departamento de TI do CNJ",
+          "texto": "com apoio do Comitê do Proname",
+          "marca": "o Departamento de Tecnologia da Informação do CNJ, com apoio do Comitê"
+        },
+        {
+          "rotulo": "3",
+          "titulo": "A comissão de documentos coordena, a TI executa",
+          "texto": "note a inversão, porque aqui ela vira do avesso",
+          "marca": "Note a inversão agora: a comissão de documentos coordena"
+        },
+        {
+          "rotulo": "!",
+          "titulo": "Quem pensa é de uma área, quem trabalha é de outra",
+          "texto": "você vai reencontrar esse padrão a vida inteira",
+          "marca": "Quem pensa é de uma área, quem trabalha é de outra."
+        }
+      ]
+    },
+    {
+      "tipo": "lista",
+      "marca": "O programa tem cinco ações listadas",
+      "rotulo": "As ações do MoReq Aval",
+      "titulo": "Guarde as três que são reais",
+      "elementos": [
+        {
+          "rotulo": "1",
+          "titulo": "Avaliação de conformidade dos sistemas",
+          "marca": "avaliação de conformidade dos sistemas"
+        },
+        {
+          "rotulo": "2",
+          "titulo": "Relatórios, cartilhas, guias e boletins",
+          "marca": "elaboração de relatórios, cartilhas, guias e boletins"
+        },
+        {
+          "rotulo": "3",
+          "titulo": "Atualização permanente do modelo",
+          "texto": "as outras duas são suporte e capacitação",
+          "marca": "e atualização permanente do modelo"
+        }
+      ]
+    },
+    {
+      "tipo": "fala",
+      "desenho": "assinatura",
+      "marca": "Artigo quinto: o órgão desenvolvedor deverá informar a relação",
+      "rotulo": "Artigo 5º",
+      "titulo": "Como a aderência é verificada",
+      "elementos": [
+        {
+          "titulo": "A avaliação é uma autodeclaração: o tribunal informa o que cumpriu",
+          "marca": "a avaliação é uma autodeclaração"
+        },
+        {
+          "titulo": "Não tem auditor conferindo linha por linha",
+          "marca": "Não tem auditor que vá lá conferir linha por linha."
+        },
+        {
+          "titulo": "E usar sistema de outro tribunal não livra ninguém",
+          "texto": "quem usa declara por avaliação própria ou pela declaração do fornecedor",
+          "marca": "você não escapa dizendo que o sistema é de outro"
+        }
+      ]
+    },
+    {
+      "tipo": "tempo",
+      "marca": "Artigo sexto, os prazos de adequação",
+      "rotulo": "Artigo 6º",
+      "titulo": "Três prazos, em ordem crescente",
+      "elementos": [
+        {
+          "rotulo": "1 ano",
+          "titulo": "100% dos metadados",
+          "marca": "Até um ano, para recebimento, armazenamento e envio"
+        },
+        {
+          "rotulo": "2 anos",
+          "titulo": "Requisitos funcionais",
+          "marca": "Até dois anos, para os requisitos funcionais."
+        },
+        {
+          "rotulo": "3 anos",
+          "titulo": "Requisitos não funcionais",
+          "marca": "Até três anos, para os requisitos não funcionais."
+        }
+      ]
+    },
+    {
+      "tipo": "lista",
+      "marca": "Entenda a lógica da ordem, porque assim você não troca.",
+      "rotulo": "Por que nessa ordem",
+      "titulo": "Metadados, funcionais, não funcionais",
+      "elementos": [
+        {
+          "rotulo": "1",
+          "titulo": "Sem metadado você não sabe o que tem",
+          "texto": "dado sem metadado é lixo com volume",
+          "marca": "Metadado primeiro, porque sem metadado você não sabe o que tem"
+        },
+        {
+          "rotulo": "2",
+          "titulo": "Funcional depois, porque é o que o usuário vê",
+          "marca": "Funcional depois, porque é o que o usuário vê."
+        },
+        {
+          "rotulo": "3",
+          "titulo": "Não funcional por último, porque é o mais caro",
+          "texto": "desempenho e preservação exigem trocar infraestrutura, não trocar tela",
+          "marca": "Não funcional por último, porque é o mais caro"
+        }
+      ]
+    },
+    {
+      "tipo": "meme",
+      "formato": "tudo_bem",
+      "desenho": "servidor",
+      "marca": "Artigo sétimo, e esse é bom.",
+      "rotulo": "Artigo 7º",
+      "titulo": "Sistemas em desuso e descontinuados",
+      "elementos": [
+        {
+          "titulo": "Um servidor velho num canto",
+          "marca": "agora tem um servidor velho num canto"
+        },
+        {
+          "titulo": "Catorze anos de processos dentro",
+          "marca": "com catorze anos de processos dentro"
+        },
+        {
+          "titulo": "E ninguém sabe a senha",
+          "marca": "e ninguém sabe a senha"
+        },
+        {
+          "titulo": "O problema mais comum e menos discutido de TI pública",
+          "remate": true,
+          "marca": "Esse é o problema mais comum e menos discutido de TI pública."
+        }
+      ]
+    },
+    {
+      "tipo": "lista",
+      "marca": "A norma manda: preservar os dados e metadados",
+      "rotulo": "O que a norma manda fazer",
+      "titulo": "O destino do sistema aposentado",
+      "elementos": [
+        {
+          "rotulo": "1",
+          "titulo": "Garantir o direito de certidão e de acesso à informação",
+          "marca": "garantir o direito de certidão e de acesso à informação"
+        },
+        {
+          "rotulo": "2",
+          "titulo": "Classificar, avaliar e, cumprida a temporalidade, destinar",
+          "texto": "para eliminação ou guarda permanente, na forma do Proname",
+          "marca": "Ou submetê-los a classificação e avaliação"
+        },
+        {
+          "rotulo": "3",
+          "titulo": "Ou transferir e migrar para sistema que atenda ao MoReq Jus",
+          "marca": "Ou transferir e migrar para sistema que atenda ao MoReq Jus."
+        }
+      ]
+    },
+    {
+      "tipo": "placa",
+      "marca": "Parágrafo primeiro: é vedada a substituição de sistema",
+      "rotulo": "Artigo 7º, parágrafo 1º",
+      "titulo": "A trava de não regressão",
+      "elementos": [
+        {
+          "titulo": "Vedada a substituição por sistema menos aderente",
+          "marca": "por outro menos aderente ao MoReq Jus"
+        },
+        {
+          "titulo": "Exige estudo pormenorizado, assinado pelas duas áreas",
+          "texto": "gestão documental e tecnologia da informação do órgão",
+          "marca": "a decisão deve ser precedida de estudo pormenorizado"
+        },
+        {
+          "titulo": "No setor público a troca nem sempre é técnica",
+          "texto": "o sistema novo às vezes é pior em tudo menos no contrato",
+          "marca": "porque no setor público a troca nem sempre é técnica"
+        }
+      ]
+    },
+    {
+      "tipo": "destaque",
+      "marca": "Parágrafo segundo: os processos, dossiês e documentos de guarda longa",
+      "rotulo": "Artigo 7º, parágrafo 2º",
+      "titulo": "Onde fica a guarda permanente",
+      "elementos": [
+        {
+          "titulo": "__RDC Arq__",
+          "texto": "Repositório Arquivístico Digital Confiável, e não é qualquer storage",
+          "marca": "em Repositório Arquivístico Digital Confiável, o RDC Arq"
+        },
+        {
+          "titulo": "Cadeia de custódia e plano de migração",
+          "texto": "a diferença entre um bucket e um repositório com trilha e versão",
+          "marca": "com requisitos próprios de cadeia de custódia"
+        }
+      ]
+    },
+    {
+      "tipo": "fala",
+      "desenho": "sapo_panela",
+      "marca": "Artigo oitavo, e aqui está a piada que eu guardei para o final",
+      "rotulo": "Artigo 8º",
+      "titulo": "A piada que ficou para o fim",
+      "elementos": [
+        {
+          "titulo": "Essa é melhor que a piada do artigo nono",
+          "marca": "porque ela é melhor que a do artigo nono"
+        }
+      ]
+    },
+    {
+      "tipo": "placa",
+      "marca": "Caput: os instrumentos de avaliação da aderência",
+      "rotulo": "Artigo 8º",
+      "titulo": "O marco zero sem dono",
+      "elementos": [
+        {
+          "titulo": "Doze meses para o CNJ publicar os instrumentos",
+          "texto": "são eles que dizem se o sistema aderiu ao MoReq Jus",
+          "marca": "serão definidos em até doze meses pelo CNJ."
+        },
+        {
+          "titulo": "Os prazos de um, dois e três anos só começam depois",
+          "marca": "só começam a contar depois que o CNJ publicar os instrumentos"
+        },
+        {
+          "titulo": "Dependência sem dono na frente do cronograma",
+          "texto": "o atraso de quem segura o marco zero atrasa todo mundo, sem consequência",
+          "marca": "é uma dependência sem dono e sem data firme na frente de todo o cronograma"
+        }
+      ]
+    },
+    {
+      "tipo": "destaque",
+      "marca": "Se você entregasse esse plano na Globant",
+      "rotulo": "Sem fingimento",
+      "titulo": "O arranjo mais honesto do edital",
+      "elementos": [
+        {
+          "titulo": "O Estado se deu uma __folga por escrito__",
+          "texto": "e o prazo que ele se deu não tem sanção nenhuma",
+          "marca": "o Estado se deu uma folga por escrito"
+        }
+      ]
+    },
+    {
+      "tipo": "placa",
+      "marca": "Para a prova, o par mecânico é",
+      "rotulo": "Artigo 8º",
+      "titulo": "O par mecânico",
+      "elementos": [
+        {
+          "titulo": "Doze meses para os instrumentos",
+          "marca": "doze meses para os instrumentos"
+        },
+        {
+          "titulo": "Disse que o prazo conta da publicação da resolução? Errada",
+          "texto": "os prazos do artigo sexto só correm da publicação dos instrumentos",
+          "marca": "Se a questão disser que o prazo conta da publicação da resolução"
+        }
+      ]
+    },
+    {
+      "tipo": "destaque",
+      "marca": "Agora, por cima, o modelo em si.",
+      "rotulo": "O manual",
+      "titulo": "O que cai do manual",
+      "elementos": [
+        {
+          "titulo": "201 páginas, segunda edição, de 2023",
+          "texto": "ninguém decora, e a banca sabe. O que cai é a estrutura",
+          "marca": "O MoReq Jus é um manual de duzentas e uma páginas"
+        },
+        {
+          "titulo": "__GestãoDoc__ é o nome genérico",
+          "texto": "sempre que o manual fala GestãoDoc, é qualquer sistema de gestão",
+          "marca": "o nome genérico do sistema no modelo é GestãoDoc"
+        }
+      ]
+    },
+    {
+      "tipo": "contraste",
+      "marca": "Segunda: a divisão entre requisito funcional e requisito não funcional",
+      "rotulo": "RF e RNF",
+      "titulo": "A divisão que você já conhece",
+      "elementos": [
+        {
+          "rotulo": "RF",
+          "titulo": "O que o sistema faz",
+          "marca": "Requisito funcional é RF, e é o que o sistema faz.",
+          "texto": "a funcionalidade que o usuário aciona e vê na tela"
+        },
+        {
+          "rotulo": "RNF",
+          "titulo": "Como o sistema se comporta",
+          "texto": "isso você já sabe do ofício. O que o modelo acrescenta é a subdivisão em três",
+          "marca": "Requisito não funcional é RNF, e é como o sistema se comporta."
+        }
+      ]
+    },
+    {
+      "tipo": "cartoes",
+      "colunas": 3,
+      "marca": "O que o modelo acrescenta é a subdivisão do não funcional em três",
+      "rotulo": "RNF",
+      "titulo": "O não funcional se divide em três",
+      "elementos": [
+        {
+          "rotulo": "RNF P",
+          "titulo": "Produto",
+          "texto": "desempenho, usabilidade, interoperabilidade, o que afeta o que é entregue",
+          "marca": "RNF P, de produto: desempenho, usabilidade"
+        },
+        {
+          "rotulo": "RNF O",
+          "titulo": "Organizacional",
+          "texto": "ambiente, procedimento, processo de software, backup, gestão de rede",
+          "marca": "RNF O, de organizacional: ambiente"
+        },
+        {
+          "rotulo": "RNF E",
+          "titulo": "Externo",
+          "texto": "requisito legal, normativo e questão ética. E o manual cita o Sommerville",
+          "marca": "RNF E, de externo: requisito legal"
+        }
+      ]
+    },
+    {
+      "tipo": "contraste",
+      "marca": "Terceira: os níveis de obrigatoriedade.",
+      "rotulo": "Só dois níveis",
+      "titulo": "Obrigatório e desejável",
+      "elementos": [
+        {
+          "rotulo": "O",
+          "titulo": "Obrigatório é imprescindível",
+          "texto": "não tem conversa, e não cabe justificativa",
+          "marca": "e o requisito obrigatório é imprescindível"
+        },
+        {
+          "rotulo": "D",
+          "titulo": "Desejável admite não adotar, com justificativa",
+          "texto": "e quem implementou não pode exigir que o outro sistema tenha implementado",
+          "marca": "existem razões válidas em circunstâncias particulares para não adotar"
+        }
+      ]
+    },
+    {
+      "tipo": "destaque",
+      "marca": "E tem uma regra fina de interoperabilidade que vale guardar",
+      "rotulo": "Regra fina do desejável",
+      "titulo": "Tolerância a campo opcional",
+      "elementos": [
+        {
+          "titulo": "Quem não implementou __descarta__ a informação",
+          "texto": "e quem implementou não pode exigir o mesmo do outro sistema",
+          "marca": "não pode exigir que esse outro o tenha implementado"
+        },
+        {
+          "titulo": "É versionar API sem quebrar o cliente antigo",
+          "texto": "tolerância a campo opcional, em prosa jurídica",
+          "marca": "É a mesma regra que você aplica quando versiona uma API"
+        }
+      ]
+    },
+    {
+      "tipo": "destaque",
+      "marca": "Quarta: a divisão dos catorze capítulos de requisito.",
+      "rotulo": "Catorze capítulos",
+      "titulo": "Seis funcionais e oito não funcionais",
+      "elementos": [
+        {
+          "titulo": "A divisão é decorável porque é __temática__",
+          "texto": "seis seguem o ciclo de vida do documento, oito são comportamento",
+          "marca": "e a divisão é decorável porque é temática"
+        }
+      ]
+    },
+    {
+      "tipo": "lista",
+      "marca": "Os seis funcionais, na ordem do ciclo de vida do documento.",
+      "rotulo": "Seis capítulos funcionais",
+      "titulo": "O ciclo de vida do documento",
+      "elementos": [
+        {
+          "rotulo": "1",
+          "titulo": "Organização dos documentos institucionais",
+          "texto": "plano de classificação e tabela de temporalidade",
+          "marca": "Organização dos documentos institucionais"
+        },
+        {
+          "rotulo": "2",
+          "titulo": "Captura, a entrada do documento no sistema",
+          "marca": "Captura, que é a entrada do documento no sistema."
+        },
+        {
+          "rotulo": "3",
+          "titulo": "Fluxo de trabalho e tramitação",
+          "marca": "Fluxo de trabalho e tramitação."
+        },
+        {
+          "rotulo": "4",
+          "titulo": "Avaliação, temporalidade e destinação",
+          "texto": "decidir o que se elimina e o que se guarda para sempre",
+          "marca": "Avaliação, temporalidade e destinação"
+        },
+        {
+          "rotulo": "5",
+          "titulo": "Pesquisa, localização e apresentação",
+          "marca": "Pesquisa, localização e apresentação."
+        },
+        {
+          "rotulo": "6",
+          "titulo": "Segurança, como controle de acessos e auditoria",
+          "marca": "E segurança, no sentido de controle de acessos e auditoria."
+        }
+      ]
+    },
+    {
+      "tipo": "chips",
+      "marca": "Os oito não funcionais.",
+      "rotulo": "Oito capítulos não funcionais",
+      "titulo": "O comportamento do sistema",
+      "elementos": [
+        {
+          "titulo": "armazenamento",
+          "marca": "Os oito não funcionais. Armazenamento."
+        },
+        {
+          "titulo": "preservação",
+          "marca": "Armazenamento. Preservação."
+        },
+        {
+          "titulo": "segurança estrutural",
+          "marca": "Segurança, agora nos aspectos estruturais"
+        },
+        {
+          "titulo": "disponibilidade",
+          "marca": "cópia de segurança. Disponibilidade."
+        },
+        {
+          "titulo": "usabilidade",
+          "marca": "Disponibilidade. Usabilidade."
+        },
+        {
+          "titulo": "interoperabilidade",
+          "marca": "Usabilidade. Interoperabilidade."
+        },
+        {
+          "titulo": "desempenho e escalabilidade",
+          "marca": "Desempenho e escalabilidade."
+        },
+        {
+          "titulo": "implementação e evolução",
+          "marca": "E implementação, manutenção e evolução."
+        }
+      ]
+    },
+    {
+      "tipo": "fala",
+      "desenho": "escudo",
+      "marca": "Repare que segurança aparece duas vezes",
+      "rotulo": "A distinção fina",
+      "titulo": "Por que segurança aparece nos dois lados",
+      "elementos": [
+        {
+          "titulo": "Controle de acesso é funcional, porque o sistema executa",
+          "marca": "Controle de acesso é funcional, porque é uma funcionalidade"
+        },
+        {
+          "titulo": "Criptografia e infraestrutura são não funcionais",
+          "texto": "se a banca cobrar onde segurança está, a resposta honesta é nos dois lugares",
+          "marca": "Criptografia e infraestrutura são não funcionais"
+        }
+      ]
+    },
+    {
+      "tipo": "lista",
+      "marca": "Quinta, e última: o anexo de metadados.",
+      "rotulo": "Cinco entidades de metadados",
+      "titulo": "A coisa mais decorável do manual",
+      "elementos": [
+        {
+          "rotulo": "1",
+          "titulo": "Documento, a unidade de registro",
+          "marca": "Documento é a unidade de registro."
+        },
+        {
+          "rotulo": "2",
+          "titulo": "Classe, a posição no plano de classificação",
+          "texto": "de que tipo de assunto o documento é",
+          "marca": "Classe é a posição dele no plano de classificação"
+        },
+        {
+          "rotulo": "3",
+          "titulo": "Eventos, tudo que aconteceu com o documento",
+          "texto": "ciclo de vida, gestão do processo, gerenciamento da classe e preservação",
+          "marca": "Eventos é o histórico, tudo que aconteceu com o documento"
+        },
+        {
+          "rotulo": "4",
+          "titulo": "Componente digital, o arquivo em si",
+          "texto": "o PDF, a imagem, porque um documento pode ter vários arquivos",
+          "marca": "Componente digital é o arquivo físico em si"
+        },
+        {
+          "rotulo": "5",
+          "titulo": "Agente, quem agiu, pessoa ou sistema",
+          "marca": "E agente é quem agiu, pessoa ou sistema."
+        }
+      ]
+    },
+    {
+      "tipo": "destaque",
+      "marca": "Esse desenho é, em essência, um modelo de domínio.",
+      "rotulo": "Onde dá para respeitar",
+      "titulo": "Entidade, classificação, log, artefato e ator",
+      "elementos": [
+        {
+          "titulo": "Daria cinco tabelas muito parecidas",
+          "texto": "se você modelasse isso no banco, chegaria quase no mesmo desenho",
+          "marca": "chegaria em cinco tabelas muito parecidas"
+        },
+        {
+          "titulo": "Aqui eles modelaram certo",
+          "marca": "eles modelaram certo"
+        }
+      ]
+    },
+    {
+      "tipo": "lista",
+      "marca": "Fechando, o que levar dessa caminhada.",
+      "rotulo": "Resumo, parte 1",
+      "titulo": "A resolução em quatro linhas",
+      "elementos": [
+        {
+          "rotulo": "1",
+          "titulo": "522/2023 aprova o MoReq Jus e revoga a 91/2009",
+          "marca": "aprova o MoReq Jus e revoga a Resolução noventa e um"
+        },
+        {
+          "rotulo": "2",
+          "titulo": "Artigo 2º: adesão ainda que segmentado em microsserviços",
+          "texto": "e sete propriedades a assegurar, não quatro",
+          "marca": "adesão obrigatória ainda que o sistema esteja segmentado"
+        },
+        {
+          "rotulo": "3",
+          "titulo": "Artigo 3º: rastreabilidade, e em conflito prevalece segurança",
+          "texto": "o MoReq Jus é requisito de ingresso na PDPJ",
+          "marca": "Artigo terceiro: rastreabilidade de requisito"
+        },
+        {
+          "rotulo": "4",
+          "titulo": "Artigo 4º: coordena a Gestão Documental, TI apoia",
+          "texto": "e o MoReq Aval é executado pelo Departamento de TI do CNJ",
+          "marca": "Artigo quarto: coordena a Comissão Permanente de Gestão Documental"
+        }
+      ]
+    },
+    {
+      "tipo": "lista",
+      "marca": "Artigo sexto: um ano para cem por cento dos metadados",
+      "rotulo": "Resumo, parte 2",
+      "titulo": "Prazos, travas e o manual",
+      "elementos": [
+        {
+          "rotulo": "6º",
+          "titulo": "Um, dois e três anos: metadados, funcionais, não funcionais",
+          "marca": "dois anos para os requisitos funcionais, três anos para os não funcionais."
+        },
+        {
+          "rotulo": "7º",
+          "titulo": "Vedada a substituição por sistema menos aderente",
+          "texto": "e guarda longa ou permanente vai para RDC Arq",
+          "marca": "vedada a substituição por sistema menos aderente, e guarda longa"
+        },
+        {
+          "rotulo": "8º",
+          "titulo": "Doze meses para os instrumentos, e só daí correm os prazos",
+          "marca": "doze meses para o CNJ publicar os instrumentos"
+        },
+        {
+          "rotulo": "9º",
+          "titulo": "O MoReq Jus tem que estar no edital",
+          "texto": "por isso você está ouvindo isso num trem",
+          "marca": "o MoReq Jus tem que estar no edital"
+        }
+      ]
+    },
+    {
+      "tipo": "lista",
+      "marca": "Do manual: GestãoDoc é o nome genérico",
+      "rotulo": "Resumo do manual",
+      "titulo": "O que guardar do manual",
+      "elementos": [
+        {
+          "rotulo": "1",
+          "titulo": "RNF se divide em produto, organizacional e externo",
+          "texto": "e GestãoDoc é o nome genérico do sistema",
+          "marca": "RNF se divide em produto, organizacional e externo"
+        },
+        {
+          "rotulo": "2",
+          "titulo": "Os níveis são obrigatório e desejável",
+          "texto": "só dois, O e D",
+          "marca": "os níveis são obrigatório e desejável"
+        },
+        {
+          "rotulo": "3",
+          "titulo": "Catorze capítulos: seis funcionais e oito não funcionais",
+          "marca": "catorze capítulos sendo seis funcionais e oito não funcionais"
+        },
+        {
+          "rotulo": "4",
+          "titulo": "Cinco entidades de metadados",
+          "marca": "e cinco entidades de metadados"
+        },
+        {
+          "rotulo": "5",
+          "titulo": "Documento, classe, eventos, componente digital e agente",
+          "marca": "documento, classe, eventos, componente digital e agente."
+        }
+      ]
+    },
+    {
+      "tipo": "destaque",
+      "marca": "Com isso o bloco de Normativos está fechado",
+      "rotulo": "Fim do bloco",
+      "titulo": "Você saiu do zero absoluto",
+      "elementos": [
+        {
+          "titulo": "Falta só a __LGPD__, que é a próxima",
+          "texto": "era o melhor retorno por hora que existia, e você acabou de cobrar",
+          "marca": "Era o melhor retorno por hora que existia"
+        }
+      ]
+    }
+  ]
+}

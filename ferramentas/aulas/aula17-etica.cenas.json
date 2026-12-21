@@ -1,0 +1,1391 @@
+{
+  "nome": "aula17-etica",
+  "cabecalho": "Aula 17, ética e as leis do servidor",
+  "roteiro": "/Users/renanrodrigues/Documents/Carreira/Estudo-TRF3/aulas/Aula17_roteiro.txt",
+  "audio": "/Users/renanrodrigues/Documents/Carreira/Estudo-TRF3/aulas/Aula17_Etica_Leis_8112_8429_12846_9784.mp3",
+  "saida": "/Users/renanrodrigues/Documents/Carreira/Estudo-TRF3/aulas/Aula17_Etica.mp4",
+  "cenas": [
+    {
+      "tipo": "capa",
+      "titulo": "Ética e as quatro leis do servidor",
+      "nota": "8.112, 8.429 com a reforma, 12.846 e 9.784. O bloco mais cobrado das gerais."
+    },
+    {
+      "tipo": "cartoes",
+      "colunas": 2,
+      "marca": "Antes de começar, a lógica das gerais, porque ela muda o jeito de estudar.",
+      "rotulo": "A lógica das gerais",
+      "titulo": "Aqui você não constrói nota, você compra o piso",
+      "elementos": [
+        {
+          "rotulo": "24",
+          "titulo": "Vinte e quatro questões de peso um",
+          "texto": "não constroem nota, porque 75% dela está nas específicas",
+          "marca": "As gerais têm vinte e quatro questões de peso um."
+        },
+        {
+          "rotulo": "12",
+          "titulo": "Mas eliminam: piso de doze acertos em vinte e quatro",
+          "texto": "quem não bate está fora, não importa o que fez nas específicas",
+          "marca": "existe um piso de doze acertos em vinte e quatro"
+        },
+        {
+          "rotulo": "Aqui",
+          "titulo": "O bloco mais rentável dos cinco",
+          "texto": "é o mais cobrado e a maior parte dele é regra decorável",
+          "marca": "E dos cinco blocos de gerais, este é o mais rentável"
+        },
+        {
+          "rotulo": "Depois",
+          "titulo": "São as regras que vão governar a sua vida",
+          "texto": "e dois pontos desta aula afetam a sua situação concreta",
+          "marca": "este é o conjunto de regras que vai governar a sua vida"
+        }
+      ]
+    },
+    {
+      "tipo": "destaque",
+      "marca": "Primeiro bloco: Lei oito mil cento e doze",
+      "rotulo": "Lei 8.112, de 1990",
+      "titulo": "O estatuto do servidor federal",
+      "elementos": [
+        {
+          "titulo": "O **estatuto** do servidor federal",
+          "texto": "União, autarquias e fundações públicas federais",
+          "marca": "É o Regime Jurídico dos Servidores Públicos Civis da União"
+        },
+        {
+          "titulo": "Quatro recortes no seu edital",
+          "texto": "deveres, proibições, acumulação, responsabilidades e penalidades",
+          "marca": "e o seu edital pede quatro recortes"
+        }
+      ]
+    },
+    {
+      "tipo": "lista",
+      "marca": "Os deveres, artigo cento e dezesseis.",
+      "rotulo": "Artigo 116, doze incisos",
+      "titulo": "Os deveres, em quatro ideias",
+      "elementos": [
+        {
+          "rotulo": "12",
+          "titulo": "São doze incisos, e o jeito de decorar é em quatro ideias",
+          "texto": "decorar os doze pela ordem não para em pé na hora da prova",
+          "marca": "São doze incisos. Não decore os doze pela ordem"
+        },
+        {
+          "rotulo": "Dedicação",
+          "titulo": "Zelo, lealdade, normas, assiduidade e pontualidade",
+          "texto": "são os primeiros incisos do artigo cento e dezesseis",
+          "marca": "Dedicação: exercer com zelo e dedicação as atribuições"
+        },
+        {
+          "rotulo": "Obediência",
+          "titulo": "Cumpre ordem superior, exceto se manifestamente ilegal",
+          "texto": "é o inciso que é questão garantida",
+          "marca": "Obediência com limite: cumprir as ordens superiores"
+        }
+      ]
+    },
+    {
+      "tipo": "placa",
+      "marca": "Decore essa exceção com cuidado, porque ela é questão garantida.",
+      "rotulo": "A exceção do inciso 4",
+      "titulo": "A palavra é manifestamente",
+      "elementos": [
+        {
+          "titulo": "A palavra é **manifestamente**",
+          "texto": "não é qualquer ordem que você julgue discutível",
+          "marca": "A palavra é manifestamente."
+        },
+        {
+          "titulo": "A ilegalidade tem que ser evidente",
+          "texto": "ordem ilegal não manifesta você cumpre e representa",
+          "marca": "Ordem ilegal não manifesta você cumpre e representa."
+        }
+      ]
+    },
+    {
+      "tipo": "cartoes",
+      "colunas": 3,
+      "marca": "Atendimento: atender com presteza ao público em geral",
+      "rotulo": "Artigo 116, as outras ideias",
+      "titulo": "Atendimento, denúncia e os quatro soltos",
+      "elementos": [
+        {
+          "rotulo": "Atendimento",
+          "titulo": "Presteza ao público, certidão e requisição da Fazenda",
+          "texto": "certidão para defesa de direito e requisição da Fazenda Pública",
+          "marca": "à expedição de certidões requeridas para defesa de direito"
+        },
+        {
+          "rotulo": "Denúncia",
+          "titulo": "Levar irregularidade à autoridade e representar",
+          "texto": "contra ilegalidade, omissão ou abuso de poder",
+          "marca": "Denúncia: levar ao conhecimento da autoridade superior"
+        },
+        {
+          "rotulo": "Soltos",
+          "titulo": "Economia, sigilo, moralidade e urbanidade",
+          "texto": "zelar pelo material, guardar sigilo da repartição, tratar bem as pessoas",
+          "marca": "Mais quatro soltos: zelar pela economia do material"
+        }
+      ]
+    },
+    {
+      "tipo": "placa",
+      "marca": "Duas notas de prova.",
+      "rotulo": "Duas notas de prova",
+      "titulo": "O que a banca cobra dos deveres",
+      "elementos": [
+        {
+          "titulo": "Levar irregularidade é dever, não é faculdade",
+          "texto": "a troca de dever por faculdade é a questão clássica",
+          "marca": "Primeira: levar irregularidade ao conhecimento da autoridade é dever"
+        },
+        {
+          "titulo": "Tratar com __urbanidade__ é dever expresso",
+          "texto": "com essa palavra mesmo, e a banca adora a palavra urbanidade",
+          "marca": "Segunda: tratar com urbanidade é dever expresso"
+        }
+      ]
+    },
+    {
+      "tipo": "chips",
+      "marca": "As proibições, artigo cento e dezessete.",
+      "rotulo": "Artigo 117, dezenove incisos",
+      "titulo": "As proibições que mais caem",
+      "elementos": [
+        {
+          "titulo": "Ausentar-se sem autorização",
+          "marca": "Ausentar-se do serviço durante o expediente sem prévia autorização"
+        },
+        {
+          "titulo": "Retirar documento sem anuência",
+          "marca": "Retirar, sem prévia anuência da autoridade competente"
+        },
+        {
+          "titulo": "Recusar fé a documento público",
+          "marca": "Recusar fé a documentos públicos."
+        },
+        {
+          "titulo": "Opor resistência injustificada",
+          "marca": "Opor resistência injustificada ao andamento de documento"
+        },
+        {
+          "titulo": "Apreço ou desapreço no recinto",
+          "marca": "Promover manifestação de apreço ou desapreço no recinto"
+        },
+        {
+          "titulo": "Passar atribuição a estranho",
+          "marca": "Cometer a pessoa estranha à repartição"
+        },
+        {
+          "titulo": "Nepotismo até o 2º grau",
+          "marca": "Manter sob sua chefia imediata, em cargo ou função de confiança"
+        },
+        {
+          "titulo": "Valer-se do cargo por proveito",
+          "marca": "Valer-se do cargo para lograr proveito pessoal"
+        },
+        {
+          "titulo": "Receber propina ou presente",
+          "marca": "Receber propina, comissão, presente ou vantagem"
+        },
+        {
+          "titulo": "Proceder de forma desidiosa",
+          "marca": "Proceder de forma desidiosa, ou seja, com desleixo"
+        },
+        {
+          "titulo": "Recurso público em uso privado",
+          "marca": "Utilizar pessoal ou recursos materiais da repartição"
+        },
+        {
+          "titulo": "Atividade incompatível",
+          "marca": "Exercer quaisquer atividades que sejam incompatíveis"
+        },
+        {
+          "titulo": "Usura, o juro abusivo",
+          "marca": "Praticar usura sob qualquer de suas formas"
+        }
+      ]
+    },
+    {
+      "tipo": "placa",
+      "marca": "Agora pare, porque os dois incisos seguintes são os que importam para a sua vida concreta",
+      "rotulo": "Inciso 10",
+      "titulo": "Gerência de sociedade privada",
+      "elementos": [
+        {
+          "titulo": "Proibido gerir ou administrar sociedade privada",
+          "texto": "personificada ou não, e também exercer o comércio",
+          "marca": "é proibido participar de gerência ou administração de sociedade privada"
+        },
+        {
+          "titulo": "A exceção é tudo, e ela está no fim do inciso",
+          "texto": "exceto na qualidade de acionista, cotista ou comanditário",
+          "marca": "exceto na qualidade de acionista, cotista ou comanditário."
+        }
+      ]
+    },
+    {
+      "tipo": "meme",
+      "formato": "dois_botoes",
+      "marca": "Leia a exceção devagar, porque ela é tudo.",
+      "rotulo": "A fronteira",
+      "titulo": "Ser dono ou ser administrador",
+      "elementos": [
+        {
+          "desenho": "moeda",
+          "titulo": "Ser dono",
+          "texto": "deter cota ou ação e receber lucro, sem exercer gerência nenhuma",
+          "marca": "Mas pode ser sócio, no sentido de deter cota ou ação"
+        },
+        {
+          "desenho": "chefe",
+          "titulo": "Ser administrador",
+          "texto": "constar no contrato social, assinar pela empresa, representá-la, dirigi-la ou operá-la",
+          "marca": "e não pode constar como administrador no contrato social"
+        },
+        {
+          "titulo": "É decisão societária, e ela é antes da posse",
+          "marca": "passa a ser uma decisão societária concreta a tomar antes da posse"
+        }
+      ]
+    },
+    {
+      "tipo": "placa",
+      "marca": "E inciso décimo primeiro: atuar como procurador ou intermediário",
+      "rotulo": "Inciso 11",
+      "titulo": "Procurador junto a repartição pública",
+      "elementos": [
+        {
+          "titulo": "Proibido atuar como procurador ou intermediário",
+          "texto": "junto a repartições públicas",
+          "marca": "junto a repartições públicas, salvo quando se tratar"
+        },
+        {
+          "titulo": "Salvo benefício previdenciário ou assistencial",
+          "texto": "de parente até o segundo grau e de cônjuge ou companheiro",
+          "marca": "de benefícios previdenciários ou assistenciais de parentes até o segundo grau"
+        }
+      ]
+    },
+    {
+      "tipo": "lista",
+      "marca": "E o artigo cento e dezoito, a acumulação.",
+      "rotulo": "Artigo 118",
+      "titulo": "Acumulação é vedada, com três exceções",
+      "elementos": [
+        {
+          "rotulo": "Regra",
+          "titulo": "É proibida a acumulação remunerada de cargos públicos",
+          "marca": "A regra é a vedação: é proibida a acumulação remunerada"
+        },
+        {
+          "rotulo": "1",
+          "titulo": "Dois cargos de professor",
+          "texto": "e as três exceções vêm do artigo trinta e sete da Constituição",
+          "marca": "e são três, com a condição de compatibilidade de horários: dois cargos de professor"
+        },
+        {
+          "rotulo": "2",
+          "titulo": "Um de professor com outro técnico ou científico",
+          "marca": "um cargo de professor com outro técnico ou científico"
+        },
+        {
+          "rotulo": "3",
+          "titulo": "Dois da saúde, com profissão regulamentada",
+          "texto": "e em todas elas a condição é a compatibilidade de horários",
+          "marca": "e dois cargos ou empregos privativos de profissionais da saúde"
+        }
+      ]
+    },
+    {
+      "tipo": "contraste",
+      "marca": "Decore as três exceções e decore a condição de compatibilidade de horários.",
+      "rotulo": "Duas regras diferentes",
+      "titulo": "Acumulação e incompatibilidade de horário",
+      "elementos": [
+        {
+          "rotulo": "Acumulação",
+          "titulo": "Alcança cargo, emprego e função pública",
+          "texto": "vínculo privado celetista não é cargo público, então não entra nessa vedação",
+          "marca": "E note o que a vedação alcança: cargo, emprego e função pública."
+        },
+        {
+          "rotulo": "Inciso 18",
+          "titulo": "Incompatibilidade alcança qualquer atividade",
+          "texto": "são duas regras diferentes, e a banca mistura as duas de propósito",
+          "marca": "São duas regras diferentes e a banca mistura"
+        }
+      ]
+    },
+    {
+      "tipo": "vinheta",
+      "marca": "As responsabilidades. O servidor responde civil, penal e administrativamente",
+      "rotulo": "As três esferas",
+      "titulo": "Independentes e cumulativas",
+      "elementos": [
+        {
+          "desenho": "tribunal",
+          "titulo": "Independentes e cumulativas",
+          "texto": "a mesma conduta pode gerar três processos ao mesmo tempo",
+          "marca": "e essas três esferas são independentes e cumulativas"
+        },
+        {
+          "desenho": "moeda",
+          "titulo": "Civil: reparar o dano",
+          "texto": "por ação ou omissão, dolosa ou culposa",
+          "marca": "Responsabilidade civil é a obrigação de reparar o dano"
+        },
+        {
+          "desenho": "algema",
+          "titulo": "Penal: crimes e contravenções",
+          "texto": "corre em juízo criminal",
+          "marca": "Responsabilidade penal abrange crimes e contravenções."
+        },
+        {
+          "desenho": "carimbo",
+          "titulo": "Administrativa: ato no cargo",
+          "texto": "é a que a sua chefia apura",
+          "marca": "Responsabilidade administrativa resulta de ato omissivo ou comissivo"
+        }
+      ]
+    },
+    {
+      "tipo": "placa",
+      "marca": "E a exceção que é a questão mais cobrada deste trecho",
+      "rotulo": "Artigo 126",
+      "titulo": "Qual absolvição afasta a administrativa",
+      "elementos": [
+        {
+          "titulo": "Só a absolvição que nega o fato ou a autoria",
+          "texto": "é essa, e só essa, que afasta a responsabilidade administrativa",
+          "marca": "a responsabilidade administrativa do servidor será afastada no caso de absolvição criminal"
+        },
+        {
+          "titulo": "Absolvição por falta de provas não afasta nada",
+          "texto": "ela não nega o fato, só não o comprova no padrão do direito penal",
+          "marca": "Absolvição por falta de provas, por exemplo, não afasta"
+        },
+        {
+          "titulo": "Decore: nega fato ou nega autoria",
+          "texto": "é a única que repercute na esfera administrativa",
+          "marca": "só a absolvição que nega fato ou autoria repercute"
+        }
+      ]
+    },
+    {
+      "tipo": "lista",
+      "marca": "As penalidades, artigo cento e vinte e sete.",
+      "rotulo": "Artigo 127",
+      "titulo": "Seis penalidades, e as duas primeiras",
+      "elementos": [
+        {
+          "rotulo": "6",
+          "titulo": "Advertência, suspensão, demissão, cassação e duas destituições",
+          "texto": "cargo em comissão e função comissionada, decore as seis na ordem",
+          "marca": "decore as seis na ordem: advertência, suspensão, demissão"
+        },
+        {
+          "rotulo": "129",
+          "titulo": "Advertência: incisos 1 a 8 e 19, e dever funcional sem mais",
+          "texto": "e guarde o detalhe de forma, a advertência é aplicada por escrito",
+          "marca": "Advertência, artigo cento e vinte e nove: para violação das proibições"
+        },
+        {
+          "rotulo": "130",
+          "titulo": "Suspensão: reincidência e demais proibições",
+          "texto": "as que não configuram infração punível com demissão",
+          "marca": "Suspensão, artigo cento e trinta: para reincidência"
+        },
+        {
+          "rotulo": "90",
+          "titulo": "A suspensão não pode exceder noventa dias",
+          "marca": "E o limite: não pode exceder noventa dias."
+        }
+      ]
+    },
+    {
+      "tipo": "lista",
+      "marca": "Demissão, artigo cento e trinta e dois.",
+      "rotulo": "Artigo 132",
+      "titulo": "Demissão, e a faixa que leva direto a ela",
+      "elementos": [
+        {
+          "rotulo": "13",
+          "titulo": "Treze hipóteses, e as que caem são do dinheiro e da ausência",
+          "texto": "crime contra a administração, abandono, inassiduidade, improbidade e corrupção",
+          "marca": "São treze hipóteses, e as que caem são: crime contra a administração pública"
+        },
+        {
+          "rotulo": "Mais",
+          "titulo": "Insubordinação grave, ofensa física e revelação de segredo",
+          "texto": "mais aplicação irregular de dinheiro público e lesão aos cofres",
+          "marca": "incontinência pública e conduta escandalosa na repartição"
+        },
+        {
+          "rotulo": "E ainda",
+          "titulo": "Aplicação irregular de dinheiro público e corrupção",
+          "texto": "mais acumulação ilegal de cargos",
+          "marca": "aplicação irregular de dinheiros públicos"
+        },
+        {
+          "rotulo": "IX a XVI",
+          "titulo": "Transgressão dos incisos 9 a 16 do 117 leva direto à demissão",
+          "marca": "a transgressão dos incisos nono a décimo sexto do artigo cento e dezessete leva direto à demissão"
+        },
+        {
+          "rotulo": "Nessa faixa",
+          "titulo": "Proveito pessoal, propina, gerência, procurador, usura e desídia",
+          "texto": "mais o uso de recurso da repartição em serviço particular",
+          "marca": "Decore a faixa nono a décimo sexto"
+        }
+      ]
+    },
+    {
+      "tipo": "contraste",
+      "marca": "E agora dois números que são o par mais cobrado de toda a Lei oito mil cento e doze",
+      "rotulo": "O par de ouro",
+      "titulo": "Abandono e inassiduidade",
+      "elementos": [
+        {
+          "rotulo": "30 consecutivos",
+          "titulo": "Abandono de cargo",
+          "texto": "ausência intencional ao serviço por mais de trinta dias consecutivos",
+          "marca": "Abandono de cargo: ausência intencional do servidor ao serviço"
+        },
+        {
+          "rotulo": "60 interpolados",
+          "titulo": "Inassiduidade habitual",
+          "texto": "falta sem causa justificada por sessenta dias, interpoladamente, em doze meses",
+          "marca": "Inassiduidade habitual: falta ao serviço, sem causa justificada"
+        }
+      ]
+    },
+    {
+      "tipo": "meme",
+      "formato": "recusa_aceita",
+      "marca": "Trinta dias seguidos é abandono.",
+      "rotulo": "Como a banca troca",
+      "titulo": "A troca que derruba metade da sala",
+      "elementos": [
+        {
+          "reacao": "recusa",
+          "titulo": "Sessenta dias seguidos é abandono",
+          "texto": "aqui ela troca o número e o candidato marca certo achando que acertou",
+          "marca": "Sessenta dias espalhados em doze meses é inassiduidade."
+        },
+        {
+          "reacao": "recusa",
+          "titulo": "Trinta dias interpolados é inassiduidade",
+          "texto": "aqui a troca é de palavra, consecutivos vira interpoladamente",
+          "marca": "A banca troca os números e troca as palavras consecutivos e interpoladamente."
+        },
+        {
+          "reacao": "aceita",
+          "titulo": "30 seguidos é abandono, 60 espalhados é inassiduidade",
+          "texto": "decore o par completo, com número e com palavra",
+          "marca": "Decore o par completo."
+        }
+      ]
+    },
+    {
+      "tipo": "tempo",
+      "marca": "Prescrição, artigo cento e quarenta e dois.",
+      "rotulo": "Artigo 142",
+      "titulo": "Três prazos de prescrição",
+      "elementos": [
+        {
+          "rotulo": "5 anos",
+          "titulo": "Demissão, cassação e destituição",
+          "marca": "Cinco anos para as infrações puníveis com demissão"
+        },
+        {
+          "rotulo": "2 anos",
+          "titulo": "Suspensão",
+          "marca": "Dois anos para as infrações puníveis com suspensão."
+        },
+        {
+          "rotulo": "180 dias",
+          "titulo": "Advertência",
+          "marca": "Cento e oitenta dias para as infrações puníveis com advertência."
+        },
+        {
+          "rotulo": "Conta de",
+          "titulo": "Do dia em que o fato foi conhecido",
+          "marca": "e decore que o prazo começa a correr da data em que o fato se tornou conhecido"
+        }
+      ]
+    },
+    {
+      "tipo": "contraste",
+      "marca": "E o processo. Duas apurações.",
+      "rotulo": "Sindicância e PAD",
+      "titulo": "Duas apurações, dois prazos",
+      "elementos": [
+        {
+          "rotulo": "Sindicância",
+          "titulo": "Trinta dias, prorrogável por igual período",
+          "texto": "pode terminar em arquivamento, advertência, suspensão de até trinta dias ou PAD",
+          "marca": "A sindicância, com prazo de trinta dias prorrogável por igual período"
+        },
+        {
+          "rotulo": "PAD",
+          "titulo": "Comissão de três servidores estáveis, sessenta dias",
+          "texto": "prorrogável por mais sessenta, e isso é decoreba de número",
+          "marca": "conduzido por comissão de três servidores estáveis"
+        }
+      ]
+    },
+    {
+      "tipo": "fluxo",
+      "marca": "E decore que o PAD tem três fases",
+      "rotulo": "As três fases do PAD",
+      "titulo": "Da instauração ao julgamento",
+      "elementos": [
+        {
+          "titulo": "Instauração",
+          "texto": "abre o processo",
+          "marca": "instauração, inquérito administrativo"
+        },
+        {
+          "titulo": "Inquérito administrativo",
+          "texto": "instrução, defesa e relatório",
+          "marca": "que compreende instrução, defesa e relatório"
+        },
+        {
+          "titulo": "Julgamento",
+          "texto": "fecha o processo",
+          "marca": "e julgamento."
+        }
+      ]
+    },
+    {
+      "tipo": "lista",
+      "marca": "Comece pela estrutura. A lei tipifica três categorias de ato de improbidade",
+      "rotulo": "Lei 8.429, de 1992",
+      "titulo": "Três categorias, em três artigos",
+      "elementos": [
+        {
+          "rotulo": "Art. 9",
+          "titulo": "Enriquecimento ilícito, vantagem patrimonial indevida",
+          "texto": "é o mais severo dos três",
+          "marca": "Artigo nono: atos que importam enriquecimento ilícito."
+        },
+        {
+          "rotulo": "Art. 10",
+          "titulo": "Prejuízo ao erário, com perda patrimonial",
+          "texto": "ação ou omissão que cause desvio, apropriação ou dilapidação",
+          "marca": "Artigo décimo: atos que causam prejuízo ao erário."
+        },
+        {
+          "rotulo": "Art. 11",
+          "titulo": "Atentado aos princípios da administração pública",
+          "marca": "Artigo décimo primeiro: atos que atentam contra os princípios"
+        },
+        {
+          "rotulo": "Ordem",
+          "titulo": "Gravidade decrescente: enriquecimento, prejuízo, princípios",
+          "texto": "e as sanções do artigo doze são diferentes para cada categoria",
+          "marca": "Decore essa ordem de gravidade decrescente"
+        }
+      ]
+    },
+    {
+      "tipo": "destaque",
+      "marca": "Agora as mudanças da Lei quatorze mil duzentos e trinta",
+      "rotulo": "Reforma de 2021, mudança 1",
+      "titulo": "Acabou a improbidade culposa",
+      "elementos": [
+        {
+          "titulo": "Exige **dolo** em todas as modalidades",
+          "texto": "o artigo dez admitia a modalidade culposa, e a reforma eliminou",
+          "marca": "Primeira, e a mais importante de todas: passou a exigir dolo"
+        },
+        {
+          "titulo": "Hoje não existe improbidade culposa",
+          "texto": "negligência, imprudência e imperícia saíram do tipo",
+          "marca": "A reforma eliminou isso. Hoje não existe improbidade culposa."
+        }
+      ]
+    },
+    {
+      "tipo": "placa",
+      "marca": "E a lei definiu o dolo com precisão, no artigo primeiro",
+      "rotulo": "A definição de dolo",
+      "titulo": "Não basta a voluntariedade do agente",
+      "elementos": [
+        {
+          "titulo": "Vontade livre e consciente de alcançar o ilícito",
+          "texto": "é essa a definição que entrou na lei",
+          "marca": "considera-se dolo a vontade livre e consciente de alcançar o resultado ilícito"
+        },
+        {
+          "titulo": "Não basta a voluntariedade do agente",
+          "texto": "o mero exercício da função, sem ato doloso com fim ilícito, afasta a responsabilidade",
+          "marca": "não bastando a voluntariedade do agente"
+        },
+        {
+          "titulo": "O que se exige é a intenção de alcançar o resultado",
+          "texto": "decore a frase inteira, porque é dela que sai a pegadinha",
+          "marca": "Decore essa frase: não basta a voluntariedade do agente."
+        }
+      ]
+    },
+    {
+      "tipo": "fala",
+      "desenho": "pessoa_dormindo",
+      "marca": "Agora, vale entender o que essa mudança significa",
+      "rotulo": "A leitura a favor",
+      "titulo": "O efeito perverso do regime anterior",
+      "elementos": [
+        {
+          "titulo": "A favor da reforma, o regime anterior produzia um efeito perverso",
+          "marca": "A favor da reforma: o regime anterior produzia um efeito perverso"
+        },
+        {
+          "titulo": "Gestor que errava de boa-fé respondia por improbidade, equiparada a corrupção",
+          "marca": "Gestor que errava de boa-fé, numa decisão administrativa difícil"
+        },
+        {
+          "titulo": "E o resultado foi a paralisia que você viu na aula nove",
+          "marca": "O resultado foi o que eu descrevi na aula nove: a paralisia."
+        }
+      ]
+    },
+    {
+      "tipo": "fala",
+      "desenho": "pessoa_sentada",
+      "marca": "Se decidir pode gerar ação de improbidade por culpa",
+      "rotulo": "A paralisia",
+      "titulo": "A decisão racional virou não decidir",
+      "elementos": [
+        {
+          "titulo": "Se decidir pode gerar ação por culpa, a decisão racional é não decidir",
+          "texto": "e quem não decide não erra, então nada anda",
+          "marca": "a decisão racional é não decidir"
+        },
+        {
+          "titulo": "A reforma devolveu ao gestor a chance de errar sem ser chamado de ímprobo",
+          "marca": "devolveu ao gestor a possibilidade de errar sem ser chamado de ímprobo"
+        }
+      ]
+    },
+    {
+      "tipo": "meme",
+      "formato": "dois_botoes",
+      "marca": "Contra a reforma: exigir prova de intenção torna a condenação muito mais difícil",
+      "rotulo": "As duas leituras",
+      "titulo": "Por que a reforma é contestada",
+      "elementos": [
+        {
+          "desenho": "balanca",
+          "titulo": "A favor",
+          "texto": "errar de boa-fé deixou de ser improbidade, e o gestor voltou a poder decidir",
+          "marca": "e intenção é o elemento mais difícil de provar em direito"
+        },
+        {
+          "desenho": "papel_rasgado",
+          "titulo": "Contra",
+          "texto": "parte dos casos que antes condenava hoje absolve, com prejuízo incontroverso",
+          "marca": "Então uma parte dos casos que antes resultavam em condenação"
+        },
+        {
+          "titulo": "Se a prova pedir posição, responda a técnica",
+          "marca": "a resposta segura é a técnica"
+        }
+      ]
+    },
+    {
+      "tipo": "cartoes",
+      "colunas": 2,
+      "marca": "Segunda mudança: o rol do artigo décimo primeiro passou a ser taxativo.",
+      "rotulo": "Mudanças 2, 3 e 4",
+      "titulo": "Rol fechado, prazo novo e quem propõe",
+      "elementos": [
+        {
+          "rotulo": "Antes",
+          "titulo": "Antes era exemplificativo, e tudo entrava",
+          "texto": "bastava apontar violação a princípio para enquadrar o ato",
+          "marca": "Antes, os atos que atentam contra os princípios eram exemplificativos"
+        },
+        {
+          "rotulo": "Taxativo",
+          "titulo": "Agora é taxativo, a reforma fechou a lista",
+          "texto": "só é improbidade por princípio o que está expressamente listado",
+          "marca": "A reforma fechou a lista."
+        },
+        {
+          "rotulo": "8 anos",
+          "titulo": "Prescrição de oito anos, do fato ou do fim da permanência",
+          "texto": "o prazo antes era de cinco anos a contar do fim do mandato",
+          "marca": "Terceira mudança: a prescrição."
+        },
+        {
+          "rotulo": "MP",
+          "titulo": "Legitimidade exclusiva do Ministério Público",
+          "texto": "foi o que a reforma escreveu na lei",
+          "marca": "A reforma atribuiu ao Ministério Público a legitimidade exclusiva."
+        }
+      ]
+    },
+    {
+      "tipo": "placa",
+      "marca": "porque o seu edital diz que a legislação deve ser considerada com as alterações vigentes",
+      "rotulo": "Jurisprudência",
+      "titulo": "O Supremo derrubou a exclusividade",
+      "elementos": [
+        {
+          "titulo": "Em 2022 o STF afastou a exclusividade do MP",
+          "texto": "restabeleceu a legitimidade concorrente da pessoa jurídica interessada",
+          "marca": "afastou a exclusividade e restabeleceu a legitimidade concorrente"
+        },
+        {
+          "titulo": "Hoje: Ministério Público ou pessoa jurídica lesada",
+          "texto": "é o detalhe que separa quem leu só a lei de quem acompanhou",
+          "marca": "Então hoje a ação pode ser proposta pelo Ministério Público"
+        }
+      ]
+    },
+    {
+      "tipo": "destaque",
+      "marca": "Quinta mudança: passou a ser admitido o acordo de não persecução civil",
+      "rotulo": "Mudança 5",
+      "titulo": "Acordo de não persecução civil",
+      "elementos": [
+        {
+          "titulo": "Dá para negociar a __sanção__",
+          "texto": "a quinta mudança da reforma de dois mil e vinte e um",
+          "marca": "com possibilidade de negociação quanto às sanções"
+        },
+        {
+          "titulo": "Só com **reparação integral** do dano",
+          "texto": "é a condição do acordo, e é o detalhe que a banca cobra",
+          "marca": "desde que haja reparação integral do dano."
+        }
+      ]
+    },
+    {
+      "tipo": "chips",
+      "marca": "E as sanções do artigo décimo segundo, que vale conhecer pelo conjunto",
+      "rotulo": "Artigo 12",
+      "titulo": "As sanções da improbidade",
+      "elementos": [
+        {
+          "titulo": "Perda dos bens acrescidos",
+          "marca": "perda dos bens ou valores acrescidos ilicitamente"
+        },
+        {
+          "titulo": "Ressarcimento integral do dano",
+          "marca": "ressarcimento integral do dano, perda da função pública"
+        },
+        {
+          "titulo": "Perda da função pública",
+          "marca": "suspensão dos direitos políticos, pagamento de multa civil"
+        },
+        {
+          "titulo": "Suspensão dos direitos políticos",
+          "marca": "e proibição de contratar com o poder público"
+        },
+        {
+          "titulo": "Multa civil",
+          "marca": "ou de receber benefícios fiscais ou creditícios"
+        },
+        {
+          "titulo": "Proibição de contratar",
+          "marca": "as sanções podem ser aplicadas isolada ou cumulativamente"
+        },
+        {
+          "titulo": "Quem aplica é o juiz",
+          "marca": "e a aplicação é feita pelo juiz, não pela administração"
+        }
+      ]
+    },
+    {
+      "tipo": "destaque",
+      "marca": "Terceiro bloco: Lei doze mil oitocentos e quarenta e seis",
+      "rotulo": "Lei 12.846, de 2013",
+      "titulo": "O objeto da Lei Anticorrupção",
+      "elementos": [
+        {
+          "titulo": "Curta, e com dois ou três pontos que caem sempre",
+          "texto": "é a lei que o edital chama de Lei Anticorrupção",
+          "marca": "É curta e tem dois ou três pontos que caem sempre."
+        },
+        {
+          "titulo": "Responsabiliza a **pessoa jurídica**",
+          "texto": "por ato contra a administração pública, nacional ou estrangeira",
+          "marca": "O objeto: a responsabilização administrativa e civil de pessoas jurídicas"
+        }
+      ]
+    },
+    {
+      "tipo": "destaque",
+      "marca": "E a primeira coisa a decorar, que é a característica definidora da lei",
+      "rotulo": "Lei 12.846, de 2013",
+      "titulo": "A característica definidora da Lei Anticorrupção",
+      "elementos": [
+        {
+          "titulo": "Responsabilidade **objetiva** da empresa",
+          "texto": "objetiva significa independente de dolo ou culpa",
+          "marca": "é objetiva. Objetiva significa independente de dolo ou culpa"
+        },
+        {
+          "titulo": "Basta ato lesivo, nexo causal e benefício",
+          "texto": "não se discute se a empresa quis, se sabia ou se foi negligente",
+          "marca": "Basta o ato lesivo, o nexo causal e o benefício à empresa."
+        }
+      ]
+    },
+    {
+      "tipo": "fala",
+      "desenho": "mascara",
+      "marca": "Por que objetiva?",
+      "rotulo": "Por que objetiva",
+      "titulo": "A porta de escape que a lei fechou",
+      "elementos": [
+        {
+          "titulo": "Foi um funcionário desonesto agindo por conta própria, dizia a empresa",
+          "marca": "Porque a lei quis fechar a porta de escape clássica"
+        },
+        {
+          "titulo": "Agora ela responde pelo ato praticado em seu interesse",
+          "texto": "ainda que o benefício não seja exclusivo dela",
+          "marca": "a empresa responde pelo ato praticado em seu interesse ou benefício"
+        }
+      ]
+    },
+    {
+      "tipo": "contraste",
+      "marca": "E o contraste que cai: a responsabilidade da pessoa jurídica é objetiva",
+      "rotulo": "O par que cai",
+      "titulo": "Empresa objetiva, pessoa física subjetiva",
+      "elementos": [
+        {
+          "rotulo": "Empresa",
+          "titulo": "Objetiva, e não se discute intenção",
+          "texto": "basta o ato, o nexo e o benefício",
+          "marca": "mas a responsabilização individual de dirigentes"
+        },
+        {
+          "rotulo": "Pessoa física",
+          "titulo": "Subjetiva, depende de culpabilidade",
+          "texto": "dirigente, administrador ou participante, e aí sim se discute intenção",
+          "marca": "Decore esse par: empresa objetiva, pessoa física subjetiva."
+        }
+      ]
+    },
+    {
+      "tipo": "lista",
+      "marca": "Os atos lesivos, no artigo quinto. Cinco grupos.",
+      "rotulo": "Artigo 5º",
+      "titulo": "Os cinco grupos de ato lesivo",
+      "elementos": [
+        {
+          "rotulo": "1",
+          "titulo": "Prometer, oferecer ou dar vantagem indevida a agente público",
+          "marca": "Prometer, oferecer ou dar vantagem indevida a agente público."
+        },
+        {
+          "rotulo": "2",
+          "titulo": "Financiar ou subvencionar a prática dos ilícitos",
+          "marca": "Financiar ou subvencionar a prática dos atos ilícitos."
+        },
+        {
+          "rotulo": "3",
+          "titulo": "Usar interposta pessoa para ocultar interesses",
+          "marca": "Utilizar interposta pessoa para ocultar interesses."
+        },
+        {
+          "rotulo": "4",
+          "titulo": "Fraudar licitações e contratos",
+          "texto": "é o grupo com mais subitens de todos",
+          "marca": "Fraudar licitações e contratos, que é o grupo com mais subitens."
+        },
+        {
+          "rotulo": "5",
+          "titulo": "Dificultar investigação ou fiscalização de órgão público",
+          "marca": "E dificultar atividade de investigação ou fiscalização"
+        }
+      ]
+    },
+    {
+      "tipo": "placa",
+      "marca": "As sanções administrativas, no artigo sexto.",
+      "rotulo": "Artigo 6º",
+      "titulo": "O par numérico mais cobrado da lei",
+      "elementos": [
+        {
+          "titulo": "Multa de 0,1% a 20% do faturamento bruto",
+          "texto": "do último exercício anterior à instauração do processo, excluídos os tributos",
+          "marca": "Multa de zero ponto um por cento a vinte por cento do faturamento bruto"
+        },
+        {
+          "titulo": "Nunca inferior à vantagem auferida",
+          "texto": "e sem faturamento como base, a multa vai de seis mil a sessenta milhões",
+          "marca": "e a multa nunca será inferior à vantagem auferida"
+        },
+        {
+          "titulo": "Publicação extraordinária da condenação",
+          "texto": "em meio de grande circulação e no próprio sítio da empresa",
+          "marca": "A segunda sanção administrativa é a publicação extraordinária"
+        }
+      ]
+    },
+    {
+      "tipo": "lista",
+      "marca": "As sanções judiciais, no artigo dezenove, são mais pesadas",
+      "rotulo": "Artigo 19",
+      "titulo": "As sanções judiciais",
+      "elementos": [
+        {
+          "rotulo": "Perdimento",
+          "titulo": "Bens, direitos ou valores que representem a vantagem obtida",
+          "texto": "é a devolução do ganho, e vem primeiro na lista",
+          "marca": "perdimento dos bens, direitos ou valores que representem vantagem"
+        },
+        {
+          "rotulo": "Atividade",
+          "titulo": "Suspensão ou interdição parcial de atividades",
+          "texto": "a empresa para de operar naquilo que foi usado para o ilícito",
+          "marca": "suspensão ou interdição parcial de atividades"
+        },
+        {
+          "rotulo": "Dissolução",
+          "titulo": "Dissolução compulsória da pessoa jurídica",
+          "texto": "é a mais grave das quatro, e encerra a empresa",
+          "marca": "dissolução compulsória da pessoa jurídica"
+        },
+        {
+          "rotulo": "1 a 5 anos",
+          "titulo": "Proibição de incentivo, subvenção, doação ou empréstimo",
+          "texto": "de órgão público e de instituição financeira pública, e o prazo é de um a cinco anos",
+          "marca": "pelo prazo de um a cinco anos. Decore um a cinco anos."
+        }
+      ]
+    },
+    {
+      "tipo": "destaque",
+      "marca": "O acordo de leniência, no artigo dezesseis.",
+      "rotulo": "Leniência",
+      "titulo": "O que a colaboração compra",
+      "elementos": [
+        {
+          "titulo": "Reduz até __dois terços__ da multa",
+          "texto": "identificando os demais envolvidos e entregando provas",
+          "marca": "obtém redução de até dois terços do valor da multa"
+        },
+        {
+          "titulo": "E não exime a reparação integral do dano",
+          "texto": "essa é a ressalva fundamental, e é ela que cai",
+          "marca": "o acordo não exime a obrigação de reparar integralmente o dano"
+        }
+      ]
+    },
+    {
+      "tipo": "meme",
+      "formato": "recusa_aceita",
+      "marca": "E o programa de integridade, que é a palavra compliance na lei brasileira.",
+      "rotulo": "Programa de integridade",
+      "titulo": "Atenuante não é excludente",
+      "elementos": [
+        {
+          "reacao": "aceita",
+          "titulo": "Mecanismo interno, auditoria e canal de denúncia",
+          "texto": "o artigo sétimo manda considerar isso na aplicação das sanções",
+          "marca": "e entre elas está a existência de mecanismos e procedimentos internos de integridade"
+        },
+        {
+          "reacao": "aceita",
+          "titulo": "Aplicação efetiva do código de ética e de conduta",
+          "texto": "a lei pede o programa rodando, não o documento parado na gaveta",
+          "marca": "e a aplicação efetiva de códigos de ética e de conduta"
+        },
+        {
+          "reacao": "recusa",
+          "titulo": "Tenho programa, então não respondo",
+          "texto": "ele é atenuante na dosimetria da sanção, não é excludente de responsabilidade",
+          "marca": "ele é atenuante na dosimetria da sanção, não é excludente"
+        },
+        {
+          "reacao": "recusa",
+          "titulo": "Código bonito e nenhuma apuração",
+          "texto": "a lei exige aplicação efetiva, não existência formal, e papel não atenua nada",
+          "marca": "Programa de integridade de papel, com código bonito e nenhuma apuração"
+        }
+      ]
+    },
+    {
+      "tipo": "contraste",
+      "marca": "E dois cadastros que vale nomear",
+      "rotulo": "CEIS e CNEP",
+      "titulo": "Os dois cadastros",
+      "elementos": [
+        {
+          "rotulo": "CEIS",
+          "titulo": "Cadastro Nacional de Empresas Inidôneas e Suspensas",
+          "marca": "o CEIS, Cadastro Nacional de Empresas Inidôneas e Suspensas",
+          "texto": "é o CEIS, que já existia antes desta lei"
+        },
+        {
+          "rotulo": "CNEP",
+          "titulo": "Cadastro Nacional de Empresas Punidas",
+          "texto": "criado por esta lei, e é esse detalhe que a banca cobra",
+          "marca": "e o CNEP, Cadastro Nacional de Empresas Punidas"
+        }
+      ]
+    },
+    {
+      "tipo": "placa",
+      "marca": "Quarto bloco: Lei nove mil setecentos e oitenta e quatro",
+      "rotulo": "Lei 9.784, de 1999",
+      "titulo": "A questão mais provável num concurso de tribunal",
+      "elementos": [
+        {
+          "titulo": "A questão mais provável desta lei no seu concurso",
+          "texto": "e ela cai justamente porque o seu é um concurso de tribunal",
+          "marca": "E comece por um detalhe que é a questão mais provável desta lei"
+        },
+        {
+          "titulo": "Normas básicas do processo administrativo federal",
+          "texto": "administração pública federal direta e indireta, no artigo primeiro",
+          "marca": "O artigo primeiro diz que a lei estabelece normas básicas"
+        },
+        {
+          "titulo": "Aplica-se ao Judiciário em função administrativa",
+          "texto": "quando contrata, quando aplica sanção disciplinar, quando decide requerimento",
+          "marca": "os preceitos desta lei também se aplicam aos órgãos dos Poderes Legislativo e Judiciário"
+        },
+        {
+          "titulo": "Não se aplica à atividade jurisdicional",
+          "texto": "essa é regida pelo processo civil e penal, e função administrativa é a chave",
+          "marca": "Ela não se aplica à atividade jurisdicional"
+        }
+      ]
+    },
+    {
+      "tipo": "lista",
+      "marca": "Os princípios, artigo segundo.",
+      "rotulo": "Artigo 2º",
+      "titulo": "Os onze princípios, em quatro blocos",
+      "elementos": [
+        {
+          "rotulo": "1 a 3",
+          "titulo": "Legalidade, finalidade e motivação",
+          "marca": "legalidade, finalidade, motivação"
+        },
+        {
+          "rotulo": "4 a 6",
+          "titulo": "Razoabilidade, proporcionalidade e moralidade",
+          "marca": "razoabilidade, proporcionalidade, moralidade"
+        },
+        {
+          "rotulo": "7 e 8",
+          "titulo": "Ampla defesa e contraditório",
+          "marca": "ampla defesa, contraditório"
+        },
+        {
+          "rotulo": "9 a 11",
+          "titulo": "Segurança jurídica, interesse público e eficiência",
+          "marca": "segurança jurídica, interesse público e eficiência."
+        }
+      ]
+    },
+    {
+      "tipo": "placa",
+      "marca": "Note três ausências e uma presença.",
+      "rotulo": "Ausências e presença",
+      "titulo": "O que não está na lista",
+      "elementos": [
+        {
+          "titulo": "Publicidade e impessoalidade não aparecem assim",
+          "texto": "elas estão na Constituição, no artigo trinta e sete",
+          "marca": "publicidade, impessoalidade e eficiência aparecem na Constituição"
+        },
+        {
+          "titulo": "Motivação é princípio expresso aqui",
+          "texto": "e é o dever de motivar que permite controlar a decisão administrativa",
+          "marca": "Presença: motivação é princípio expresso"
+        },
+        {
+          "titulo": "Decisão sem motivação não dá para contestar",
+          "texto": "porque não se sabe contra o que argumentar",
+          "marca": "Decisão sem motivação não pode ser contestada"
+        }
+      ]
+    },
+    {
+      "tipo": "lista",
+      "marca": "Os prazos, que são o que mais cai. Decore quatro.",
+      "rotulo": "Os prazos",
+      "titulo": "Quatro prazos e o número de instâncias",
+      "elementos": [
+        {
+          "rotulo": "30 dias",
+          "titulo": "A administração decide em trinta dias",
+          "texto": "da conclusão da instrução, prorrogável por igual período com justificativa",
+          "marca": "Prazo para a administração decidir, artigo quarenta e nove"
+        },
+        {
+          "rotulo": "5 dias",
+          "titulo": "O interessado pratica atos em cinco dias",
+          "texto": "salvo motivo de força maior, e prorrogável até o dobro",
+          "marca": "Prazo para a prática de atos do processo pelo interessado"
+        },
+        {
+          "rotulo": "3 dias",
+          "titulo": "Intimação com três dias úteis de antecedência",
+          "marca": "Prazo de intimação com antecedência, artigo vinte e seis"
+        },
+        {
+          "rotulo": "10 dias",
+          "titulo": "Recurso em dez dias, da ciência ou da divulgação oficial",
+          "texto": "e o recurso é decidido em trinta dias, prorrogáveis com justificativa",
+          "marca": "Prazo para interpor recurso, artigo cinquenta e nove"
+        },
+        {
+          "rotulo": "3",
+          "titulo": "No máximo três instâncias administrativas",
+          "texto": "salvo disposição legal diversa",
+          "marca": "o recurso tramita no máximo por três instâncias administrativas"
+        }
+      ]
+    },
+    {
+      "tipo": "contraste",
+      "marca": "Artigo cinquenta e três: a administração deve anular os seus próprios atos",
+      "rotulo": "Artigo 53",
+      "titulo": "Anular e revogar",
+      "elementos": [
+        {
+          "rotulo": "Anular",
+          "titulo": "É dever, e decorre de ilegalidade",
+          "texto": "ato eivado de vício de legalidade a administração tem que anular",
+          "marca": "quando eivados de vício de legalidade"
+        },
+        {
+          "rotulo": "Revogar",
+          "titulo": "É faculdade, e decorre de conveniência",
+          "texto": "respeitado o direito adquirido, e é a mesma regra da súmula 473 do Supremo",
+          "marca": "e pode revogá-los por motivo de conveniência ou oportunidade"
+        }
+      ]
+    },
+    {
+      "tipo": "destaque",
+      "marca": "Artigo cinquenta e quatro: o direito da administração de anular os atos",
+      "rotulo": "Artigo 54",
+      "titulo": "A decadência da autotutela",
+      "elementos": [
+        {
+          "titulo": "Decai em **cinco anos**",
+          "texto": "para anular ato de efeito favorável, contados da prática",
+          "marca": "decai em cinco anos, contados da data em que foram praticados"
+        },
+        {
+          "titulo": "Salvo comprovada __má-fé__",
+          "texto": "é a segurança jurídica contra a autotutela eterna",
+          "marca": "salvo comprovada má-fé."
+        }
+      ]
+    },
+    {
+      "tipo": "placa",
+      "marca": "Artigo sessenta e um: o recurso administrativo, em regra, não tem efeito suspensivo",
+      "rotulo": "Recurso e revisão",
+      "titulo": "Recurso não suspende, revisão a qualquer tempo",
+      "elementos": [
+        {
+          "titulo": "Em regra o recurso não suspende",
+          "texto": "salvo disposição legal em sentido contrário",
+          "marca": "Decore a regra: não suspende."
+        },
+        {
+          "titulo": "A revisão cabe a qualquer tempo",
+          "texto": "a pedido ou de ofício, no processo que resultou em sanção",
+          "marca": "pode ser revisto a qualquer tempo, a pedido ou de ofício"
+        },
+        {
+          "titulo": "Fato novo ou circunstância relevante",
+          "texto": "é o que abre a revisão",
+          "marca": "quando surgirem fatos novos ou circunstâncias relevantes"
+        }
+      ]
+    },
+    {
+      "tipo": "placa",
+      "marca": "E o parágrafo único: da revisão não pode resultar agravamento",
+      "rotulo": "A contraparte",
+      "titulo": "A distinção fina que a banca adora",
+      "elementos": [
+        {
+          "titulo": "Da revisão não pode resultar agravamento",
+          "texto": "é o parágrafo único do artigo sessenta e cinco",
+          "marca": "Decore essa vedação, porque ela é a contraparte de uma regra oposta"
+        },
+        {
+          "titulo": "No recurso comum a decisão pode ser agravada",
+          "texto": "desde que o recorrente seja cientificado para formular alegações",
+          "marca": "o artigo sessenta e quatro admite que a decisão seja agravada"
+        },
+        {
+          "titulo": "No recurso agrava com ciência prévia, na revisão nunca",
+          "texto": "é a distinção fina, e por isso excelente para a banca",
+          "marca": "no recurso pode agravar, com ciência prévia; na revisão não pode agravar nunca"
+        }
+      ]
+    },
+    {
+      "tipo": "lista",
+      "marca": "Lei oito mil cento e doze: doze deveres no artigo cento e dezesseis",
+      "rotulo": "Fechamento, Lei 8.112",
+      "titulo": "O que levar do estatuto",
+      "elementos": [
+        {
+          "rotulo": "116",
+          "titulo": "Doze deveres, e a ordem cumprida exceto se manifestamente ilegal",
+          "marca": "com ordem superior cumprida exceto quando manifestamente ilegal"
+        },
+        {
+          "rotulo": "117",
+          "titulo": "Dezenove proibições, com nepotismo até o segundo grau",
+          "marca": "Dezenove proibições no artigo cento e dezessete"
+        },
+        {
+          "rotulo": "Sócio",
+          "titulo": "Gerência vedada, salvo acionista, cotista ou comanditário",
+          "marca": "vedação de gerência de sociedade privada salvo como acionista"
+        },
+        {
+          "rotulo": "118",
+          "titulo": "Acumulação vedada, com três exceções e horário compatível",
+          "marca": "Acumulação vedada, com três exceções constitucionais"
+        },
+        {
+          "rotulo": "126",
+          "titulo": "Só a absolvição que nega fato ou autoria afasta a administrativa",
+          "marca": "e só a absolvição criminal que nega fato ou autoria afasta a administrativa"
+        },
+        {
+          "rotulo": "30 e 60",
+          "titulo": "Abandono é 30 consecutivos, inassiduidade é 60 interpolados",
+          "marca": "Abandono é trinta dias consecutivos"
+        },
+        {
+          "rotulo": "PAD",
+          "titulo": "Prescrição de 5 anos, 2 anos e 180 dias, e comissão de três estáveis",
+          "marca": "Prescrição de cinco anos, dois anos e cento e oitenta dias."
+        }
+      ]
+    },
+    {
+      "tipo": "lista",
+      "marca": "Lei oito mil quatrocentos e vinte e nove: artigo nono é enriquecimento ilícito",
+      "rotulo": "Fechamento, Lei 8.429",
+      "titulo": "O que levar da improbidade",
+      "elementos": [
+        {
+          "rotulo": "9, 10, 11",
+          "titulo": "Enriquecimento, prejuízo e princípios, agora com rol taxativo",
+          "marca": "décimo primeiro é atentado a princípios, agora com rol taxativo"
+        },
+        {
+          "rotulo": "Dolo",
+          "titulo": "A reforma de 2021 exige dolo em todas as modalidades",
+          "marca": "A reforma de dois mil e vinte e um exige dolo em todas as modalidades"
+        },
+        {
+          "rotulo": "8 anos",
+          "titulo": "Prescrição de oito anos e acordo de não persecução civil",
+          "marca": "prescrição de oito anos, e acordo de não persecução civil"
+        },
+        {
+          "rotulo": "STF",
+          "titulo": "A exclusividade do Ministério Público foi afastada",
+          "marca": "A exclusividade do Ministério Público foi afastada pelo Supremo."
+        }
+      ]
+    },
+    {
+      "tipo": "lista",
+      "marca": "Lei doze mil oitocentos e quarenta e seis: responsabilidade objetiva",
+      "rotulo": "Fechamento, Lei 12.846",
+      "titulo": "O que levar da anticorrupção",
+      "elementos": [
+        {
+          "rotulo": "Objetiva",
+          "titulo": "Pessoa jurídica objetiva, pessoa física subjetiva",
+          "marca": "da pessoa jurídica e subjetiva da pessoa física."
+        },
+        {
+          "rotulo": "0,1 a 20%",
+          "titulo": "Multa sobre o faturamento, ou de 6 mil a 60 milhões",
+          "marca": "Multa de zero ponto um a vinte por cento do faturamento bruto"
+        },
+        {
+          "rotulo": "1 a 5",
+          "titulo": "Dissolução compulsória e proibição de incentivo por 1 a 5 anos",
+          "marca": "Sanções judiciais incluem dissolução compulsória"
+        },
+        {
+          "rotulo": "2/3",
+          "titulo": "Leniência reduz até dois terços, e integridade é atenuante",
+          "marca": "Leniência reduz até dois terços da multa"
+        }
+      ]
+    },
+    {
+      "tipo": "lista",
+      "marca": "Lei nove mil setecentos e oitenta e quatro: aplica-se ao Judiciário",
+      "rotulo": "Fechamento, Lei 9.784",
+      "titulo": "O que levar do processo administrativo",
+      "elementos": [
+        {
+          "rotulo": "11",
+          "titulo": "Onze princípios, com motivação entre eles",
+          "marca": "Onze princípios, com motivação entre eles."
+        },
+        {
+          "rotulo": "Prazos",
+          "titulo": "30 para decidir, 5 do interessado e 3 úteis de intimação",
+          "marca": "Trinta dias para decidir, cinco dias para atos do interessado"
+        },
+        {
+          "rotulo": "3",
+          "titulo": "Dez dias para recorrer, e três instâncias administrativas",
+          "marca": "dez dias para recorrer, três instâncias."
+        },
+        {
+          "rotulo": "53",
+          "titulo": "Anular é dever por ilegalidade, revogar é faculdade",
+          "marca": "Anular é dever por ilegalidade, revogar é faculdade por conveniência."
+        },
+        {
+          "rotulo": "54",
+          "titulo": "Decadência de cinco anos, salvo má-fé, e a revisão nunca agrava",
+          "marca": "Decadência de cinco anos para anular ato favorável, salvo má-fé."
+        }
+      ]
+    },
+    {
+      "tipo": "destaque",
+      "marca": "Na próxima, a segunda metade do bloco de ética",
+      "rotulo": "Próxima aula",
+      "titulo": "A parte específica da sua casa",
+      "elementos": [
+        {
+          "titulo": "LAI, conduta, integridade e assédio",
+          "texto": "é a parte específica da sua casa",
+          "marca": "Lei de Acesso à Informação, o Código de Conduta da Justiça Federal"
+        },
+        {
+          "titulo": "É a parte que curso genérico não cobre",
+          "texto": "diretrizes de integridade e política de enfrentamento do assédio",
+          "marca": "e é a parte que os cursos genéricos não cobrem."
+        }
+      ]
+    }
+  ]
+}

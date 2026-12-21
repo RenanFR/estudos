@@ -297,65 +297,217 @@
     }
   ],
   "video": {
-    "url": "https://firebasestorage.googleapis.com/v0/b/agama-tec.appspot.com/o/estudos%2Ftrf3%2Faulas%2Faula03-moreq.mp4?alt=media&token=194a2e13-aadb-4090-8274-2b80a524d1ff",
-    "poster": "https://firebasestorage.googleapis.com/v0/b/agama-tec.appspot.com/o/estudos%2Ftrf3%2Faulas%2Faula03-moreq.jpg?alt=media&token=194a2e13-aadb-4090-8274-2b80a524d1ff",
+    "url": "https://firebasestorage.googleapis.com/v0/b/agama-tec.appspot.com/o/estudos%2Ftrf3%2Faulas%2Faula03-moreq.mp4?alt=media&token=1d5765a8-fe1d-4498-917b-21995a0e1e52",
+    "poster": "https://firebasestorage.googleapis.com/v0/b/agama-tec.appspot.com/o/estudos%2Ftrf3%2Faulas%2Faula03-moreq.jpg?alt=media&token=1d5765a8-fe1d-4498-917b-21995a0e1e52",
     "duracao": "23 min",
     "capitulos": [
       {
-        "titulo": "MoReq-Jus e a Resolução 522",
+        "titulo": "MoReq Jus e a Resolução 522",
         "t": 0
       },
       {
-        "titulo": "A norma manda ser cobrada em concurso",
-        "t": 20
+        "titulo": "A norma que se auto-cobrou em prova",
+        "t": 14
       },
       {
-        "titulo": "Catorze anos entre uma e outra",
+        "titulo": "Marketing por decreto",
+        "t": 51
+      },
+      {
+        "titulo": "O que um tribunal produz",
+        "t": 82
+      },
+      {
+        "titulo": "O que acontece quando se perde",
+        "t": 112
+      },
+      {
+        "titulo": "Preservar não é armazenar",
+        "t": 131
+      },
+      {
+        "titulo": "O horizonte de quem cuida de documento",
+        "t": 147
+      },
+      {
+        "titulo": "Catorze anos de atraso embutidos",
         "t": 166
       },
       {
-        "titulo": "Seis leis e dois programas",
-        "t": 241
+        "titulo": "O relógio da norma e o relógio do código",
+        "t": 208
+      },
+      {
+        "titulo": "91 criou, 522 revogou",
+        "t": 223
+      },
+      {
+        "titulo": "Seis leis que desenham o território",
+        "t": 238
+      },
+      {
+        "titulo": "A lei chega, o comportamento não muda",
+        "t": 280
+      },
+      {
+        "titulo": "Proname e Justiça 4.0",
+        "t": 294
+      },
+      {
+        "titulo": "O nome por extenso, e as trocas da banca",
+        "t": 328
+      },
+      {
+        "titulo": "A expressão cirúrgica",
+        "t": 354
+      },
+      {
+        "titulo": "O argumento que o arquiteto montaria",
+        "t": 376
       },
       {
         "titulo": "Sete propriedades, não quatro",
         "t": 406
       },
       {
-        "titulo": "Rastreabilidade de requisito, e o desempate",
+        "titulo": "Autenticidade e não repúdio",
+        "t": 435
+      },
+      {
+        "titulo": "Conformidade e preservação",
+        "t": 458
+      },
+      {
+        "titulo": "O que o artigo técnico pede",
         "t": 481
       },
       {
-        "titulo": "Quem acompanha e o MoReq Aval",
-        "t": 628
+        "titulo": "A regra de desempate escrita em resolução",
+        "t": 530
       },
       {
-        "titulo": "Três prazos, nessa ordem",
-        "t": 767
+        "titulo": "A costura entre as três aulas",
+        "t": 571
       },
       {
-        "titulo": "Trava de não regressão e guarda longa",
-        "t": 805
+        "titulo": "O erro de digitação que ficou para sempre",
+        "t": 598
       },
       {
-        "titulo": "Os prazos só começam depois dos instrumentos",
-        "t": 934
+        "titulo": "Quem manda é contraintuitivo",
+        "t": 630
       },
       {
-        "titulo": "RF, RNF e os dois níveis",
-        "t": 1049
+        "titulo": "Quem pensa e quem trabalha",
+        "t": 664
       },
       {
-        "titulo": "Seis funcionais, oito não funcionais",
-        "t": 1162
+        "titulo": "Guarde as três que são reais",
+        "t": 693
       },
       {
-        "titulo": "Cinco entidades",
-        "t": 1232
+        "titulo": "Como a aderência é verificada",
+        "t": 710
       },
       {
-        "titulo": "Os pontos que pagam",
-        "t": 1298
+        "titulo": "Três prazos, em ordem crescente",
+        "t": 760
+      },
+      {
+        "titulo": "Metadados, funcionais, não funcionais",
+        "t": 780
+      },
+      {
+        "titulo": "Sistemas em desuso e descontinuados",
+        "t": 806
+      },
+      {
+        "titulo": "O destino do sistema aposentado",
+        "t": 827
+      },
+      {
+        "titulo": "A trava de não regressão",
+        "t": 856
+      },
+      {
+        "titulo": "Onde fica a guarda permanente",
+        "t": 900
+      },
+      {
+        "titulo": "A piada que ficou para o fim",
+        "t": 936
+      },
+      {
+        "titulo": "O marco zero sem dono",
+        "t": 943
+      },
+      {
+        "titulo": "O arranjo mais honesto do edital",
+        "t": 990
+      },
+      {
+        "titulo": "O par mecânico",
+        "t": 1011
+      },
+      {
+        "titulo": "O que cai do manual",
+        "t": 1023
+      },
+      {
+        "titulo": "A divisão que você já conhece",
+        "t": 1051
+      },
+      {
+        "titulo": "O não funcional se divide em três",
+        "t": 1065
+      },
+      {
+        "titulo": "Obrigatório e desejável",
+        "t": 1107
+      },
+      {
+        "titulo": "Tolerância a campo opcional",
+        "t": 1128
+      },
+      {
+        "titulo": "Seis funcionais e oito não funcionais",
+        "t": 1154
+      },
+      {
+        "titulo": "O ciclo de vida do documento",
+        "t": 1164
+      },
+      {
+        "titulo": "O comportamento do sistema",
+        "t": 1191
+      },
+      {
+        "titulo": "Por que segurança aparece nos dois lados",
+        "t": 1211
+      },
+      {
+        "titulo": "A coisa mais decorável do manual",
+        "t": 1234
+      },
+      {
+        "titulo": "Entidade, classificação, log, artefato e ator",
+        "t": 1280
+      },
+      {
+        "titulo": "A resolução em quatro linhas",
+        "t": 1300
+      },
+      {
+        "titulo": "Prazos, travas e o manual",
+        "t": 1347
+      },
+      {
+        "titulo": "O que guardar do manual",
+        "t": 1373
+      },
+      {
+        "titulo": "Você saiu do zero absoluto",
+        "t": 1391
       }
     ]
   }

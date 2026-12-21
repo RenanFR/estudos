@@ -278,69 +278,229 @@
     }
   ],
   "video": {
-    "url": "https://firebasestorage.googleapis.com/v0/b/agama-tec.appspot.com/o/estudos%2Ftrf3%2Faulas%2Faula17-etica.mp4?alt=media&token=365d6393-e7f9-4cee-8182-090ea1fa5f01",
-    "poster": "https://firebasestorage.googleapis.com/v0/b/agama-tec.appspot.com/o/estudos%2Ftrf3%2Faulas%2Faula17-etica.jpg?alt=media&token=365d6393-e7f9-4cee-8182-090ea1fa5f01",
+    "url": "https://firebasestorage.googleapis.com/v0/b/agama-tec.appspot.com/o/estudos%2Ftrf3%2Faulas%2Faula17-etica.mp4?alt=media&token=cf8c6dc4-c688-41b1-8a4c-08b83fa5a125",
+    "poster": "https://firebasestorage.googleapis.com/v0/b/agama-tec.appspot.com/o/estudos%2Ftrf3%2Faulas%2Faula17-etica.jpg?alt=media&token=cf8c6dc4-c688-41b1-8a4c-08b83fa5a125",
     "duracao": "28 min",
     "capitulos": [
       {
-        "titulo": "Leis 8.112, 8.429, 12.846 e 9.784",
+        "titulo": "Ética e as quatro leis do servidor",
         "t": 0
       },
       {
-        "titulo": "Doze deveres, em quatro ideias",
-        "t": 104
+        "titulo": "Aqui você não constrói nota, você compra o piso",
+        "t": 23
       },
       {
-        "titulo": "A proibição que atinge a sua vida",
-        "t": 284
+        "titulo": "O estatuto do servidor federal",
+        "t": 79
       },
       {
-        "titulo": "A regra é a vedação",
-        "t": 357
+        "titulo": "Os deveres, em quatro ideias",
+        "t": 103
       },
       {
-        "titulo": "Seis, na ordem",
-        "t": 489
+        "titulo": "A palavra é manifestamente",
+        "t": 127
       },
       {
-        "titulo": "Trinta e sessenta",
-        "t": 604
+        "titulo": "Atendimento, denúncia e os quatro soltos",
+        "t": 142
       },
       {
-        "titulo": "Cinco anos, dois anos, 180 dias",
-        "t": 638
+        "titulo": "O que a banca cobra dos deveres",
+        "t": 177
       },
       {
-        "titulo": "Três categorias, em gravidade decrescente",
-        "t": 726
+        "titulo": "As proibições que mais caem",
+        "t": 190
       },
       {
-        "titulo": "Cinco mudanças",
-        "t": 765
+        "titulo": "Gerência de sociedade privada",
+        "t": 282
       },
       {
-        "titulo": "Responsabilidade objetiva da empresa",
-        "t": 1046
+        "titulo": "Ser dono ou ser administrador",
+        "t": 303
       },
       {
-        "titulo": "Colaboração e compliance",
-        "t": 1191
+        "titulo": "Procurador junto a repartição pública",
+        "t": 340
       },
       {
-        "titulo": "Alcança o Judiciário quando ele administra",
-        "t": 1290
+        "titulo": "Acumulação é vedada, com três exceções",
+        "t": 355
       },
       {
-        "titulo": "Trinta, cinco, três e dez",
-        "t": 1377
+        "titulo": "Acumulação e incompatibilidade de horário",
+        "t": 380
       },
       {
-        "titulo": "Anula por ilegalidade, revoga por conveniência",
-        "t": 1432
+        "titulo": "Independentes e cumulativas",
+        "t": 414
       },
       {
-        "titulo": "Os pontos que pagam",
-        "t": 1530
+        "titulo": "Qual absolvição afasta a administrativa",
+        "t": 448
+      },
+      {
+        "titulo": "Seis penalidades, e as duas primeiras",
+        "t": 488
+      },
+      {
+        "titulo": "Demissão, e a faixa que leva direto a ela",
+        "t": 540
+      },
+      {
+        "titulo": "Abandono e inassiduidade",
+        "t": 603
+      },
+      {
+        "titulo": "A troca que derruba metade da sala",
+        "t": 625
+      },
+      {
+        "titulo": "Três prazos de prescrição",
+        "t": 637
+      },
+      {
+        "titulo": "Duas apurações, dois prazos",
+        "t": 667
+      },
+      {
+        "titulo": "Da instauração ao julgamento",
+        "t": 696
+      },
+      {
+        "titulo": "Três categorias, em três artigos",
+        "t": 724
+      },
+      {
+        "titulo": "Acabou a improbidade culposa",
+        "t": 762
+      },
+      {
+        "titulo": "Não basta a voluntariedade do agente",
+        "t": 790
+      },
+      {
+        "titulo": "O efeito perverso do regime anterior",
+        "t": 821
+      },
+      {
+        "titulo": "A decisão racional virou não decidir",
+        "t": 852
+      },
+      {
+        "titulo": "Por que a reforma é contestada",
+        "t": 864
+      },
+      {
+        "titulo": "Rol fechado, prazo novo e quem propõe",
+        "t": 901
+      },
+      {
+        "titulo": "O Supremo derrubou a exclusividade",
+        "t": 949
+      },
+      {
+        "titulo": "Acordo de não persecução civil",
+        "t": 984
+      },
+      {
+        "titulo": "As sanções da improbidade",
+        "t": 995
+      },
+      {
+        "titulo": "O objeto da Lei Anticorrupção",
+        "t": 1026
+      },
+      {
+        "titulo": "A característica definidora da Lei Anticorrupção",
+        "t": 1044
+      },
+      {
+        "titulo": "A porta de escape que a lei fechou",
+        "t": 1064
+      },
+      {
+        "titulo": "Empresa objetiva, pessoa física subjetiva",
+        "t": 1080
+      },
+      {
+        "titulo": "Os cinco grupos de ato lesivo",
+        "t": 1098
+      },
+      {
+        "titulo": "O par numérico mais cobrado da lei",
+        "t": 1119
+      },
+      {
+        "titulo": "As sanções judiciais",
+        "t": 1163
+      },
+      {
+        "titulo": "O que a colaboração compra",
+        "t": 1192
+      },
+      {
+        "titulo": "Atenuante não é excludente",
+        "t": 1219
+      },
+      {
+        "titulo": "Os dois cadastros",
+        "t": 1263
+      },
+      {
+        "titulo": "A questão mais provável num concurso de tribunal",
+        "t": 1273
+      },
+      {
+        "titulo": "Os onze princípios, em quatro blocos",
+        "t": 1332
+      },
+      {
+        "titulo": "O que não está na lista",
+        "t": 1349
+      },
+      {
+        "titulo": "Quatro prazos e o número de instâncias",
+        "t": 1376
+      },
+      {
+        "titulo": "Anular e revogar",
+        "t": 1431
+      },
+      {
+        "titulo": "A decadência da autotutela",
+        "t": 1455
+      },
+      {
+        "titulo": "Recurso não suspende, revisão a qualquer tempo",
+        "t": 1480
+      },
+      {
+        "titulo": "A distinção fina que a banca adora",
+        "t": 1502
+      },
+      {
+        "titulo": "O que levar do estatuto",
+        "t": 1532
+      },
+      {
+        "titulo": "O que levar da improbidade",
+        "t": 1588
+      },
+      {
+        "titulo": "O que levar da anticorrupção",
+        "t": 1612
+      },
+      {
+        "titulo": "O que levar do processo administrativo",
+        "t": 1641
+      },
+      {
+        "titulo": "A parte específica da sua casa",
+        "t": 1674
       }
     ]
   }

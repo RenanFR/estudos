@@ -1,0 +1,1895 @@
+{
+  "nome": "aula11-qualidade",
+  "cabecalho": "Aula 11, CMMI, MPS.BR e pontos de função",
+  "roteiro": "/Users/renanrodrigues/Documents/Carreira/Estudo-TRF3/aulas/Aula11_roteiro.txt",
+  "audio": "/Users/renanrodrigues/Documents/Carreira/Estudo-TRF3/aulas/Aula11_CMMI_MPS_BR_e_Pontos_de_Funcao.mp3",
+  "saida": "/Users/renanrodrigues/Documents/Carreira/Estudo-TRF3/aulas/Aula11_Qualidade.mp4",
+  "cenas": [
+    {
+      "tipo": "capa",
+      "titulo": "CMMI, MPS.BR e pontos de função",
+      "nota": "Conhecimentos específicos, peso 2. A última aula dos buracos."
+    },
+    {
+      "tipo": "destaque",
+      "marca": "Noventa segundos recuperando a aula passada",
+      "rotulo": "Vindo da aula dez",
+      "titulo": "A frase que ficou pendurada",
+      "elementos": [
+        {
+          "titulo": "O problema não é jurídico, é metrológico",
+          "texto": "a lei exige critério objetivo de medição e pagamento",
+          "marca": "o problema da contratação pública de software não é jurídico, é metrológico"
+        },
+        {
+          "titulo": "E não existe boa unidade para trabalho intelectual",
+          "texto": "hoje a gente paga essa conta",
+          "marca": "e não existe boa unidade de medida para trabalho intelectual"
+        }
+      ]
+    },
+    {
+      "tipo": "destaque",
+      "marca": "É a sétima e última pergunta do nosso mapa",
+      "rotulo": "A sétima pergunta",
+      "titulo": "É confiável ou é heroísmo?",
+      "elementos": [
+        {
+          "titulo": "O processo que produz software é confiável?",
+          "texto": "ou é sorte e heroísmo individual",
+          "marca": "o processo que a casa usa para produzir software é confiável, ou é sorte e heroísmo?"
+        },
+        {
+          "titulo": "Com ela o bloco de Governança se fecha",
+          "texto": "é a última aula dos buracos",
+          "marca": "E com ela o bloco de Governança e Gestão de Tecnologia da Informação se fecha."
+        }
+      ]
+    },
+    {
+      "tipo": "destaque",
+      "marca": "Esta é a última aula dos buracos.",
+      "rotulo": "Por que vale a pena",
+      "titulo": "O melhor retorno por hora que sobrou",
+      "elementos": [
+        {
+          "titulo": "Depois dela tudo é revisão do que você já faz",
+          "texto": "todo dia, no trabalho",
+          "marca": "Depois dela, tudo que vem é revisão do que você já faz todo dia."
+        },
+        {
+          "titulo": "Volume pequeno, frequência desproporcional",
+          "texto": "é conteúdo que se cobra com pergunta objetiva e resposta única",
+          "marca": "é uma aula de volume pequeno, mas que cai com frequência desproporcional"
+        }
+      ]
+    },
+    {
+      "tipo": "contraste",
+      "marca": "Imagine que você precisa comprar software e precisa responder duas perguntas antes de assinar.",
+      "rotulo": "O problema que organiza a aula",
+      "titulo": "Duas perguntas antes de assinar",
+      "elementos": [
+        {
+          "titulo": "Esse fornecedor é capaz?",
+          "texto": "a pergunta da capacidade, que gerou os modelos de maturidade",
+          "marca": "Primeira: esse fornecedor é capaz?"
+        },
+        {
+          "titulo": "Quanto custa isso que eu estou comprando?",
+          "texto": "a pergunta do tamanho, que gerou as métricas funcionais",
+          "marca": "Segunda: quanto custa isso que eu estou comprando?"
+        }
+      ]
+    },
+    {
+      "tipo": "placa",
+      "desenho": "caixa_preta",
+      "marca": "As duas são difíceis pelo mesmo motivo: software é invisível.",
+      "rotulo": "Por que as duas são difíceis",
+      "titulo": "Software é invisível",
+      "elementos": [
+        {
+          "titulo": "Você não pode visitar a obra e ver a parede de pé",
+          "texto": "não dá para pesar e não dá para medir em metros",
+          "marca": "Você não pode visitar a obra e ver se a parede está de pé."
+        },
+        {
+          "titulo": "E a qualidade só aparece meses depois",
+          "texto": "quando você já pagou",
+          "marca": "e só descobre a qualidade meses depois, quando já pagou"
+        }
+      ]
+    },
+    {
+      "tipo": "fluxo",
+      "marca": "A primeira pergunta, sobre a capacidade do fornecedor, gerou os modelos de maturidade",
+      "rotulo": "As duas metades",
+      "titulo": "De onde vem cada metade da aula",
+      "elementos": [
+        {
+          "titulo": "Não dá para avaliar o produto",
+          "texto": "então se avalia o processo que produz o produto",
+          "marca": "se eu não consigo avaliar o produto antes de comprar, eu avalio o processo"
+        },
+        {
+          "titulo": "Processo bom, produto bom",
+          "texto": "é a aposta inteira do CMMI e do MPS.BR",
+          "marca": "Se a casa tem processo confiável, o produto tende a ser confiável."
+        },
+        {
+          "titulo": "Tamanho vira métrica funcional",
+          "texto": "e aí entra a Análise de Pontos de Função",
+          "marca": "gerou as métricas funcionais, que é a segunda metade: a Análise de Pontos de Função"
+        }
+      ]
+    },
+    {
+      "tipo": "meme",
+      "formato": "dois_botoes",
+      "marca": "A primeira métrica que o mundo tentou foi a óbvia: linhas de código.",
+      "rotulo": "A métrica quebrada",
+      "titulo": "Pagar por linha de código",
+      "elementos": [
+        {
+          "desenho": "bug",
+          "titulo": "O programador melhor resolve com menos código",
+          "texto": "então pagar por linha é pagar mais por solução pior",
+          "marca": "O programador melhor resolve o mesmo problema com menos código."
+        },
+        {
+          "desenho": "pilha_de_papel",
+          "titulo": "E cria incentivo direto para o entulho",
+          "texto": "quem quiser ganhar mais escreve mais, não escreve melhor",
+          "marca": "você está pagando mais por soluções piores, e criando incentivo para o entulho"
+        },
+        {
+          "titulo": "Métrica que piora o produto é métrica quebrada",
+          "marca": "Qualquer métrica que piora o produto quando as pessoas tentam maximizá-la é uma métrica quebrada."
+        }
+      ]
+    },
+    {
+      "tipo": "placa",
+      "desenho": "balanca",
+      "marca": "Segundo, ela não compara.",
+      "rotulo": "O segundo defeito",
+      "titulo": "E linha de código não compara nada",
+      "elementos": [
+        {
+          "titulo": "O mesmo cadastro em Assembly, COBOL, Java e Python",
+          "texto": "tem contagens de linha completamente diferentes",
+          "marca": "O mesmo cadastro escrito em Assembly, em COBOL, em Java e em Python"
+        },
+        {
+          "titulo": "Não compara fornecedor, nem equipe, nem o mesmo time",
+          "texto": "antes e depois de trocar de linguagem",
+          "marca": "nem o mesmo time antes e depois de trocar de linguagem"
+        }
+      ]
+    },
+    {
+      "tipo": "destaque",
+      "marca": "A Análise de Pontos de Função nasceu exatamente para resolver isso",
+      "rotulo": "Por que a APF existe",
+      "titulo": "Medir o que o software faz",
+      "elementos": [
+        {
+          "titulo": "O tamanho do que o software faz para o usuário",
+          "texto": "em vez do tamanho do que o programador escreveu",
+          "marca": "em vez do tamanho do que o programador escreveu"
+        },
+        {
+          "titulo": "Guarde essa motivação",
+          "texto": "ela é a resposta de meia dúzia de questões possíveis",
+          "marca": "porque ela é a resposta de meia dúzia de questões possíveis"
+        }
+      ]
+    },
+    {
+      "tipo": "cartoes",
+      "colunas": 3,
+      "marca": "Primeiro, CMMI.",
+      "rotulo": "A ficha do CMMI",
+      "titulo": "Sigla, origem e primeira versão",
+      "elementos": [
+        {
+          "rotulo": "Sigla",
+          "titulo": "Capability Maturity Model Integration",
+          "texto": "Modelo Integrado de Maturidade e Capacidade",
+          "marca": "A sigla é Capability Maturity Model Integration, Modelo Integrado de Maturidade e Capacidade."
+        },
+        {
+          "rotulo": "Origem",
+          "titulo": "SEI, da Universidade Carnegie Mellon",
+          "texto": "o Instituto de Engenharia de Software, nos anos noventa",
+          "marca": "Nasceu no Instituto de Engenharia de Software da Universidade Carnegie Mellon"
+        },
+        {
+          "rotulo": "1991",
+          "titulo": "A primeira versão era CMM, sem o I",
+          "texto": "e era só para software",
+          "marca": "chamava-se CMM, sem o I, e era só para software"
+        }
+      ]
+    },
+    {
+      "tipo": "destaque",
+      "marca": "Guarde a origem, porque ela explica o modelo inteiro.",
+      "rotulo": "Quem pagou a conta",
+      "titulo": "A Defesa americana pediu o modelo",
+      "elementos": [
+        {
+          "titulo": "Financiado pelo Departamento de Defesa",
+          "texto": "que contratava software de centenas de fornecedores",
+          "marca": "O SEI foi financiado pelo Departamento de Defesa dos Estados Unidos"
+        },
+        {
+          "titulo": "Sem saber quem era capaz antes de assinar",
+          "texto": "então pediu um método para avaliar a maturidade do fornecedor",
+          "marca": "Então pediu um método para avaliar a maturidade de um fornecedor."
+        }
+      ]
+    },
+    {
+      "tipo": "placa",
+      "desenho": "olho",
+      "marca": "Repare no que isso significa, porque é a chave da reputação do modelo",
+      "rotulo": "A chave da reputação",
+      "titulo": "Nasceu para classificar fornecedor",
+      "elementos": [
+        {
+          "titulo": "O CMM não nasceu para melhorar software",
+          "texto": "nasceu para classificar fornecedor, e isso explica o modelo inteiro",
+          "marca": "o CMM não nasceu para melhorar software. Nasceu para classificar fornecedor."
+        },
+        {
+          "titulo": "É a mesma lógica do COBIT, nascido da auditoria",
+          "texto": "os dois foram feitos para alguém de fora olhar para dentro",
+          "marca": "Os dois foram feitos para alguém de fora olhar para dentro."
+        }
+      ]
+    },
+    {
+      "tipo": "meme",
+      "formato": "recusa_aceita",
+      "marca": "E isso tem uma consequência previsível.",
+      "rotulo": "A consequência previsível",
+      "titulo": "O mercado do nível cinco",
+      "elementos": [
+        {
+          "reacao": "recusa",
+          "titulo": "Quando o certificado passa a valer dinheiro",
+          "texto": "a empresa otimiza para o certificado, e não para a qualidade",
+          "marca": "as empresas passam a otimizar para o certificado, e não para a qualidade"
+        },
+        {
+          "reacao": "recusa",
+          "titulo": "Um mercado inteiro de nível cinco nos anos dois mil",
+          "texto": "construído pelo setor de terceirização indiana",
+          "marca": "O setor de terceirização indiana construiu um mercado inteiro de nível cinco de CMMI"
+        },
+        {
+          "reacao": "aceita",
+          "titulo": "A correlação com software bom era discutível",
+          "texto": "para dizer o mínimo",
+          "marca": "e a correlação entre aquele selo e software bom era, para dizer o mínimo, discutível"
+        }
+      ]
+    },
+    {
+      "tipo": "fala",
+      "desenho": "balanca",
+      "marca": "É a Lei de Goodhart aplicada à engenharia",
+      "rotulo": "Guarde o nome",
+      "titulo": "A Lei de Goodhart",
+      "elementos": [
+        {
+          "titulo": "Quando uma medida se torna meta, ela deixa de ser uma boa medida",
+          "texto": "guarde o nome, porque ela volta no fim desta aula aplicada aos pontos de função",
+          "marca": "quando uma medida se torna meta, ela deixa de ser uma boa medida"
+        },
+        {
+          "titulo": "É uma das ideias mais úteis para quem trabalha com indicador",
+          "marca": "porque é uma das ideias mais úteis que existem para quem trabalha com indicador"
+        }
+      ]
+    },
+    {
+      "tipo": "cartoes",
+      "colunas": 3,
+      "marca": "Hoje o CMMI não é mais do SEI.",
+      "rotulo": "De quem é hoje",
+      "titulo": "Dono, motivo e versão",
+      "elementos": [
+        {
+          "rotulo": "Dono",
+          "titulo": "Foi para o CMMI Institute e depois para a ISACA",
+          "texto": "a mesma dona do COBIT",
+          "marca": "foi adquirido pela ISACA, a mesma dona do COBIT"
+        },
+        {
+          "rotulo": "Por que importa",
+          "titulo": "Explica a convergência das escalas da aula seis",
+          "texto": "e é pergunta fácil de fazer",
+          "marca": "porque é uma pergunta fácil de fazer e porque explica a convergência das escalas"
+        },
+        {
+          "rotulo": "2018",
+          "titulo": "Versão dois ponto zero, e é a que vale",
+          "texto": "o seu edital diz versão dois ponto zero ou superior",
+          "marca": "o seu edital diz CMMI versão dois ponto zero ou superior"
+        }
+      ]
+    },
+    {
+      "tipo": "contraste",
+      "marca": "Segundo, as duas representações.",
+      "rotulo": "O conceito mais cobrado",
+      "titulo": "As duas representações",
+      "elementos": [
+        {
+          "titulo": "Por estágios, em inglês staged",
+          "texto": "avalia a organização como um todo e dá um nível de maturidade único",
+          "marca": "Ela avalia a organização como um todo e atribui um nível de maturidade único."
+        },
+        {
+          "titulo": "Contínua, em inglês continuous",
+          "texto": "avalia área de prática por área e dá um nível de capacidade a cada uma",
+          "marca": "Ela avalia área de prática por área de prática e atribui um nível de capacidade a cada uma."
+        }
+      ]
+    },
+    {
+      "tipo": "cartoes",
+      "colunas": 3,
+      "marca": "A diferença entre maturidade e capacidade é de unidade de medida",
+      "rotulo": "Maturidade e capacidade",
+      "titulo": "Qual é a unidade de medida de cada uma",
+      "elementos": [
+        {
+          "rotulo": "Duas representações",
+          "titulo": "Duas formas de representar o mesmo conteúdo",
+          "texto": "a diferença de unidade de medida sai daí, não de dois conteúdos diferentes",
+          "marca": "ela existe porque o CMMI oferece duas formas de representar o mesmo conteúdo"
+        },
+        {
+          "rotulo": "Maturidade",
+          "titulo": "Um número só, de um a cinco, para a casa inteira",
+          "texto": "e para subir de nível precisa ter atingido tudo o que o anterior exige",
+          "marca": "você avalia a organização inteira e recebe um número só, de um a cinco"
+        },
+        {
+          "rotulo": "Capacidade",
+          "titulo": "Um número para cada área de prática",
+          "texto": "dá para ter requisitos em quatro e configuração em dois ao mesmo tempo",
+          "marca": "Na representação contínua, você avalia área de prática por área de prática"
+        },
+        {
+          "rotulo": "A frase",
+          "titulo": "Maturidade é da casa, capacidade é por área",
+          "texto": "e isso não é convenção de nome",
+          "marca": "Então maturidade é um número para a casa e capacidade é um número por área"
+        },
+        {
+          "rotulo": "Por quê",
+          "titulo": "É consequência de qual representação foi usada",
+          "texto": "na avaliação, e não escolha de vocabulário",
+          "marca": "é consequência de qual das duas representações foi usada na avaliação"
+        }
+      ]
+    },
+    {
+      "tipo": "destaque",
+      "marca": "E pare para reparar que você já viu exatamente essa distinção na aula de COBIT",
+      "rotulo": "Amarração com a aula seis",
+      "titulo": "Você já viu isso no COBIT",
+      "elementos": [
+        {
+          "titulo": "Capacidade do processo, maturidade da área de foco",
+          "texto": "e não é coincidência: o COBIT importou a escala do CMMI",
+          "marca": "onde capacidade era do processo e maturidade era da área de foco"
+        },
+        {
+          "titulo": "Os frameworks se canibalizam",
+          "texto": "e isso joga a seu favor, porque reduz o volume real de matéria",
+          "marca": "Os frameworks se canibalizam, e isso joga a seu favor"
+        }
+      ]
+    },
+    {
+      "tipo": "lista",
+      "marca": "São seis, de zero a cinco, e aqui tem uma atualização que a banca adora.",
+      "rotulo": "Níveis de maturidade",
+      "titulo": "Os três primeiros degraus",
+      "elementos": [
+        {
+          "rotulo": "0",
+          "titulo": "Incompleto",
+          "texto": "o trabalho pode ou não ser feito, não há completude",
+          "marca": "Zero: incompleto."
+        },
+        {
+          "rotulo": "1",
+          "titulo": "Inicial",
+          "texto": "feito no improviso, dependendo de heroísmo individual, com prazo e orçamento estourados",
+          "marca": "Um: inicial."
+        },
+        {
+          "rotulo": "2",
+          "titulo": "Gerenciado",
+          "texto": "planejado, medido e controlado, mas no nível do projeto, e não da casa",
+          "marca": "Dois: gerenciado."
+        }
+      ]
+    },
+    {
+      "tipo": "placa",
+      "desenho": "escada",
+      "marca": "Três: definido.",
+      "rotulo": "A fronteira mais cobrada",
+      "titulo": "A diferença entre dois e três",
+      "elementos": [
+        {
+          "titulo": "No dois o processo é do projeto, no três é da organização",
+          "texto": "existe um conjunto de processos padrão e cada projeto adapta a partir dele",
+          "marca": "no dois o processo é do projeto, no três é da organização"
+        },
+        {
+          "titulo": "O bom jeito do seu time morre quando você sai",
+          "texto": "o bom jeito da empresa fica, e essa é a diferença inteira",
+          "marca": "sendo que o primeiro morre quando você sai"
+        }
+      ]
+    },
+    {
+      "tipo": "contraste",
+      "marca": "Quatro: gerenciado quantitativamente.",
+      "rotulo": "Os dois últimos degraus",
+      "titulo": "Quatro mede, cinco mexe",
+      "elementos": [
+        {
+          "titulo": "Quatro, gerenciado quantitativamente",
+          "texto": "você não acha que vai dar, você calcula a probabilidade de dar",
+          "marca": "Você não acha que vai dar, você calcula a probabilidade de dar."
+        },
+        {
+          "titulo": "Cinco, em otimização",
+          "texto": "melhoria contínua a partir da medição, atacando causas comuns de variação",
+          "marca": "a organização ataca o que se chama causas comuns de variação"
+        }
+      ]
+    },
+    {
+      "tipo": "contraste",
+      "marca": "Essa expressão precisa de explicação",
+      "rotulo": "Controle estatístico",
+      "titulo": "Causa especial e causa comum",
+      "elementos": [
+        {
+          "titulo": "Causa especial é o incidente pontual",
+          "texto": "faltou alguém, o fornecedor atrasou, um servidor caiu, e você trata caso a caso",
+          "marca": "A causa especial é o incidente pontual: faltou alguém, o fornecedor atrasou"
+        },
+        {
+          "titulo": "Causa comum está embutida no desenho",
+          "texto": "e continua acontecendo mesmo quando nada de anormal ocorre",
+          "marca": "A causa comum é a variação que está embutida no jeito como o processo foi desenhado"
+        }
+      ]
+    },
+    {
+      "tipo": "fala",
+      "desenho": "pessoa_cansada",
+      "marca": "Um exemplo do seu mundo torna isso claro.",
+      "rotulo": "Do seu mundo",
+      "titulo": "Toda entrega atrasa de dois a cinco dias",
+      "elementos": [
+        {
+          "titulo": "Se atrasou porque alguém adoeceu, é causa especial. Se atrasa sempre, é o desenho",
+          "texto": "perseguir cada atraso individualmente não resolve, porque o problema não é o atraso",
+          "marca": "Se toda entrega atrasa entre dois e cinco dias, sempre, sem exceção, isso não é azar repetido"
+        },
+        {
+          "titulo": "No nível quatro você mede e sabe disso. No nível cinco você mexe no desenho",
+          "marca": "No nível quatro você mede e sabe disso. No nível cinco você mexe no desenho."
+        }
+      ]
+    },
+    {
+      "tipo": "placa",
+      "desenho": "placa_atencao",
+      "marca": "A atualização que cai: nas versões anteriores, a escala começava no nível um, inicial.",
+      "rotulo": "Pegadinha de prova",
+      "titulo": "A atualização que a banca adora",
+      "elementos": [
+        {
+          "titulo": "A versão dois ponto zero acrescentou o nível zero",
+          "texto": "incompleto, e com ele a escala passou a ter seis níveis",
+          "marca": "A versão dois ponto zero acrescentou o nível zero, incompleto."
+        },
+        {
+          "titulo": "Cinco níveis, de um a cinco, é a versão antiga",
+          "texto": "e no seu edital isso é erro",
+          "marca": "está descrevendo a versão antiga, e no seu edital isso é erro"
+        }
+      ]
+    },
+    {
+      "tipo": "camadas",
+      "marca": "E a escada é a mesma que você viu na aula seis, no COBIT, então não é matéria nova.",
+      "rotulo": "A escada inteira",
+      "titulo": "A mesma escada do COBIT",
+      "elementos": [
+        {
+          "titulo": "Um, inicial: improvisado e dependendo de quem está no dia",
+          "marca": "Um, inicial: o trabalho é feito, mas de forma improvisada e dependendo de quem está no dia."
+        },
+        {
+          "titulo": "Três: existe padrão da casa e o projeto adapta",
+          "marca": "Três, definido: existe um processo padrão da organização"
+        },
+        {
+          "titulo": "Quatro: medido em número e previsível dentro de uma faixa",
+          "marca": "Quatro, gerenciado quantitativamente: o desempenho é medido em número e fica previsível dentro de uma faixa."
+        },
+        {
+          "titulo": "Cinco: o número é usado para mudar o desenho do processo",
+          "marca": "Incompleto, inicial, gerenciado, definido, gerenciado quantitativamente, em otimização."
+        }
+      ]
+    },
+    {
+      "tipo": "cartoes",
+      "colunas": 2,
+      "marca": "Quarto, a estrutura da versão dois ponto zero",
+      "rotulo": "Estrutura da versão dois",
+      "titulo": "Como o conteúdo está organizado",
+      "elementos": [
+        {
+          "rotulo": "Hierarquia",
+          "titulo": "Categorias, áreas de capacidade e áreas de prática",
+          "texto": "é nessa ordem, da mais larga para a mais fina",
+          "marca": "organizou o conteúdo em quatro categorias, e dentro delas áreas de capacidade"
+        },
+        {
+          "rotulo": "As quatro",
+          "titulo": "Fazer, Gerenciar, Habilitar e Melhorar",
+          "texto": "em inglês Doing, Managing, Enabling e Improving",
+          "marca": "Em inglês, Doing, Managing, Enabling e Improving."
+        }
+      ]
+    },
+    {
+      "tipo": "cartoes",
+      "colunas": 2,
+      "marca": "Fazer é o trabalho técnico: garantir qualidade, desenvolver produtos",
+      "rotulo": "O que tem em cada uma",
+      "titulo": "As quatro categorias por dentro",
+      "elementos": [
+        {
+          "rotulo": "Fazer",
+          "titulo": "Qualidade, produto, fornecedor e serviço",
+          "texto": "selecionar e gerenciar fornecedores, entregar serviços",
+          "marca": "selecionar e gerenciar fornecedores, entregar serviços"
+        },
+        {
+          "rotulo": "Gerenciar",
+          "titulo": "Trabalho, resiliência do negócio e força de trabalho",
+          "texto": "é a categoria de planejar e tocar",
+          "marca": "Gerenciar é planejar e gerenciar o trabalho, gerenciar a resiliência do negócio"
+        },
+        {
+          "rotulo": "Habilitar",
+          "titulo": "Implementação, segurança física e da informação",
+          "texto": "é a categoria de apoiar",
+          "marca": "Habilitar é apoiar a implementação, gerenciar segurança física"
+        },
+        {
+          "rotulo": "Melhorar",
+          "titulo": "Sustentar o hábito e melhorar o desempenho",
+          "texto": "e é aqui que mora a área de prática mais honesta do modelo",
+          "marca": "Melhorar é sustentar o hábito e a persistência, e melhorar o desempenho."
+        }
+      ]
+    },
+    {
+      "tipo": "fala",
+      "desenho": "pessoa_cansada",
+      "marca": "Guarde a categoria Melhorar com atenção",
+      "rotulo": "Vale apreciar",
+      "titulo": "Sustentar o hábito e a persistência",
+      "elementos": [
+        {
+          "titulo": "Um item avaliável para não abandonar a melhoria no primeiro trimestre difícil",
+          "texto": "existe isso, formalmente, dentro de um modelo de maturidade",
+          "marca": "uma área de prática dedicada a garantir que a melhoria não seja abandonada"
+        },
+        {
+          "titulo": "Alguém no comitê olhou trinta anos de dado de campo e escreveu isso no modelo",
+          "texto": "não é poesia de palestra, é observação de campo virando área de prática",
+          "marca": "Alguém no comitê do CMMI olhou trinta anos de dados de campo"
+        },
+        {
+          "titulo": "O maior inimigo da melhoria não é a dificuldade técnica, é a desistência",
+          "texto": "trinta anos de dado de campo virando modelo, e isso merece respeito",
+          "marca": "não é a dificuldade técnica, é a desistência"
+        }
+      ]
+    },
+    {
+      "tipo": "cartoes",
+      "colunas": 3,
+      "marca": "E guarde também que a versão dois ponto zero tem visões, em inglês views.",
+      "rotulo": "As visões",
+      "titulo": "Recortes prontos do modelo",
+      "elementos": [
+        {
+          "rotulo": "O que é",
+          "titulo": "Um recorte pronto para um propósito",
+          "texto": "em vez do CMMI inteiro, só as áreas de prática que interessam ao seu caso",
+          "marca": "em vez de aplicar o CMMI inteiro, você aplica só o conjunto de áreas de prática"
+        },
+        {
+          "rotulo": "Na prática",
+          "titulo": "Quem desenvolve usa a visão de desenvolvimento",
+          "texto": "e ignora o resto, quem presta serviço usa a visão de serviços",
+          "marca": "Quem desenvolve software usa a visão de desenvolvimento e ignora o resto."
+        },
+        {
+          "rotulo": "Quais são",
+          "titulo": "Desenvolvimento, serviços, fornecedores, pessoas, dados",
+          "texto": "mais segurança física e da informação, e não precisa decorar a lista",
+          "marca": "Existem visões para desenvolvimento, serviços, gestão de fornecedores"
+        },
+        {
+          "rotulo": "Igual ao COBIT",
+          "titulo": "É a mesma ideia das áreas de foco",
+          "texto": "o modelo genérico não serve, então publica-se recortes",
+          "marca": "o modelo genérico não serve, então publica-se recortes"
+        }
+      ]
+    },
+    {
+      "tipo": "placa",
+      "desenho": "carimbo",
+      "marca": "As avaliações, chamadas appraisals, são de três tipos na versão dois",
+      "rotulo": "Appraisals",
+      "titulo": "Os três tipos de avaliação",
+      "elementos": [
+        {
+          "titulo": "Benchmark é a formal, atribui nível e vale três anos",
+          "texto": "é a que a empresa exibe no material comercial",
+          "marca": "que é a avaliação formal que atribui nível e vale três anos"
+        },
+        {
+          "titulo": "Sustentação renova, e avaliação é informal e diagnóstica",
+          "texto": "guarde que a formal se chama benchmark e vale três anos",
+          "marca": "Guarde que a formal se chama benchmark e vale três anos."
+        }
+      ]
+    },
+    {
+      "tipo": "cartoes",
+      "colunas": 3,
+      "marca": "Quinto, MPS.BR.",
+      "rotulo": "A ficha do MPS.BR",
+      "titulo": "Nome, ano e quem coordenou",
+      "elementos": [
+        {
+          "rotulo": "Nome",
+          "titulo": "Melhoria de Processo do Software Brasileiro",
+          "texto": "é o que a sigla quer dizer",
+          "marca": "MPS.BR significa Melhoria de Processo do Software Brasileiro."
+        },
+        {
+          "rotulo": "2003",
+          "titulo": "Coordenado pela SOFTEX",
+          "texto": "Associação para Promoção da Excelência do Software Brasileiro",
+          "marca": "coordenado pela SOFTEX, que é a Associação para Promoção da Excelência"
+        },
+        {
+          "rotulo": "Apoio",
+          "titulo": "Ciência e Tecnologia, FINEP e BID",
+          "texto": "guarde SOFTEX e guarde dois mil e três",
+          "marca": "Guarde SOFTEX e guarde dois mil e três."
+        }
+      ]
+    },
+    {
+      "tipo": "placa",
+      "desenho": "cofre",
+      "marca": "O problema que ele resolveu é real e merece reconhecimento.",
+      "rotulo": "O problema real",
+      "titulo": "Por que o CMMI era inacessível",
+      "elementos": [
+        {
+          "titulo": "Centenas de milhares de reais e consultoria estrangeira",
+          "texto": "mais meses de preparação e uma estrutura que empresa de quinze pessoas não tem",
+          "marca": "exige uma estrutura de processo que uma empresa de quinze pessoas simplesmente não tem"
+        },
+        {
+          "titulo": "Inacessível para a maioria das empresas brasileiras",
+          "texto": "que eram pequenas e médias, e o Brasil ficou sem como atestar qualidade de processo",
+          "marca": "Então o CMMI, na prática, era inacessível para a esmagadora maioria"
+        },
+        {
+          "titulo": "E sem atestado não há contrato com grande comprador",
+          "texto": "inclusive e principalmente o governo",
+          "marca": "E sem atestado não há contrato com grande comprador"
+        },
+        {
+          "titulo": "Barreira de entrada sem nada a ver com competência",
+          "texto": "é exatamente esse o buraco que o modelo brasileiro foi tapar",
+          "marca": "Era uma barreira de entrada que não tinha nada a ver com competência técnica."
+        }
+      ]
+    },
+    {
+      "tipo": "cartoes",
+      "colunas": 3,
+      "marca": "O MPS.BR foi a resposta",
+      "rotulo": "A resposta brasileira",
+      "titulo": "O desenho do modelo e a origem da escala",
+      "elementos": [
+        {
+          "rotulo": "O desenho",
+          "titulo": "Compatível com CMMI e com a ISO quinze mil",
+          "texto": "mais barato, em português, com avaliadores nacionais e escala mais granular",
+          "marca": "mas desenhado para ser mais barato, em português, com avaliadores nacionais"
+        },
+        {
+          "rotulo": "SPICE",
+          "titulo": "A ISO quinze mil quinhentos e quatro é a SPICE",
+          "texto": "norma internacional de avaliação de processo de software",
+          "marca": "ela é conhecida como SPICE, é a norma internacional de avaliação de processo de software"
+        },
+        {
+          "rotulo": "A origem comum",
+          "titulo": "Dela vem a escala de capacidade de zero a cinco",
+          "texto": "é por isso que as três escalas são parecidas",
+          "marca": "É a origem comum das três escalas, e é por isso que elas são parecidas."
+        }
+      ]
+    },
+    {
+      "tipo": "placa",
+      "desenho": "escada",
+      "marca": "E a granularidade é a inteligência do modelo",
+      "rotulo": "Decore a direção",
+      "titulo": "A escala anda para trás no alfabeto",
+      "elementos": [
+        {
+          "titulo": "O CMMI tem cinco níveis acima do zero, o MPS.BR tem sete",
+          "texto": "e os sete são identificados por letras, não por números",
+          "marca": "O CMMI tem cinco níveis acima do zero. O MPS.BR tem sete."
+        },
+        {
+          "titulo": "G é o mais baixo e A é o mais alto",
+          "texto": "é contraintuitivo, e é justamente por isso que a banca pergunta",
+          "marca": "G é o mais baixo e A é o mais alto."
+        }
+      ]
+    },
+    {
+      "tipo": "lista",
+      "marca": "Os sete níveis, com o nome de cada um.",
+      "rotulo": "De G até A",
+      "titulo": "Os sete níveis do MPS.BR",
+      "elementos": [
+        {
+          "rotulo": "G",
+          "titulo": "Parcialmente gerenciado",
+          "marca": "G é parcialmente gerenciado."
+        },
+        {
+          "rotulo": "F",
+          "titulo": "Gerenciado",
+          "marca": "F é gerenciado."
+        },
+        {
+          "rotulo": "E",
+          "titulo": "Parcialmente definido",
+          "marca": "E é parcialmente definido."
+        },
+        {
+          "rotulo": "D",
+          "titulo": "Largamente definido",
+          "marca": "D é largamente definido."
+        },
+        {
+          "rotulo": "C",
+          "titulo": "Definido",
+          "marca": "C é definido."
+        },
+        {
+          "rotulo": "B",
+          "titulo": "Gerenciado quantitativamente",
+          "marca": "B é gerenciado quantitativamente."
+        },
+        {
+          "rotulo": "A",
+          "titulo": "Em otimização",
+          "marca": "E A é em otimização."
+        }
+      ]
+    },
+    {
+      "tipo": "cartoes",
+      "colunas": 2,
+      "marca": "Repare na correspondência com o CMMI",
+      "rotulo": "Dois modelos pelo preço de um",
+      "titulo": "A correspondência com o CMMI",
+      "elementos": [
+        {
+          "rotulo": "G e F",
+          "titulo": "Correspondem ao nível dois, gerenciado",
+          "texto": "grosso modo, o MPS.BR partiu o dois em dois degraus",
+          "marca": "G e F correspondem, grosso modo, ao nível dois do CMMI, gerenciado."
+        },
+        {
+          "rotulo": "E, D e C",
+          "titulo": "Correspondem ao nível três, definido",
+          "texto": "o três virou três degraus",
+          "marca": "E, D e C correspondem ao nível três, definido."
+        },
+        {
+          "rotulo": "B e A",
+          "titulo": "Quatro quantitativo e cinco otimização",
+          "texto": "esses dois ficaram um para um",
+          "marca": "B corresponde ao quatro, quantitativo. E A corresponde ao cinco, otimização."
+        },
+        {
+          "rotulo": "Em quatro pedaços",
+          "titulo": "G e F gerenciam, E, D e C definem, B conta, A otimiza",
+          "texto": "é assim que você guarda os dois modelos juntos",
+          "marca": "G, F, gerenciam. E, D, C, definem. B conta, A otimiza."
+        }
+      ]
+    },
+    {
+      "tipo": "destaque",
+      "marca": "Ou seja, o MPS.BR quebrou o nível dois do CMMI em dois degraus",
+      "rotulo": "Sete contra cinco",
+      "titulo": "Sete degraus no lugar de cinco",
+      "elementos": [
+        {
+          "titulo": "O nível dois virou dois degraus, o três virou três",
+          "texto": "é a mesma escada do CMMI, recortada mais fina",
+          "marca": "e o nível três em três degraus"
+        }
+      ]
+    },
+    {
+      "tipo": "meme",
+      "formato": "dois_botoes",
+      "marca": "A resposta oficial é pedagógica, e é legítima",
+      "rotulo": "Por que sete e não cinco",
+      "titulo": "As duas respostas para a granularidade",
+      "elementos": [
+        {
+          "desenho": "escada",
+          "titulo": "A oficial é pedagógica, e é legítima",
+          "texto": "degrau menor deixa a empresa pequena mostrar progresso em prazo curto",
+          "marca": "o que sustenta politicamente e financeiramente o investimento em melhoria"
+        },
+        {
+          "desenho": "moeda",
+          "titulo": "A completa inclui o modelo de negócio",
+          "texto": "cada degrau é uma avaliação, cada avaliação é um contrato e uma taxa",
+          "marca": "A resposta completa inclui o modelo de negócio"
+        },
+        {
+          "titulo": "Não é acusação, e o modelo não esconde: está no nome",
+          "marca": "o MPS.BR tem explicitamente um componente chamado Modelo de Negócio"
+        }
+      ]
+    },
+    {
+      "tipo": "cartoes",
+      "colunas": 2,
+      "marca": "E aí a estrutura, que é a pergunta fácil da parte brasileira.",
+      "rotulo": "Pergunta fácil",
+      "titulo": "Os três componentes do MPS.BR",
+      "elementos": [
+        {
+          "rotulo": "MR-MPS",
+          "titulo": "Modelo de Referência",
+          "texto": "diz o que precisa existir",
+          "marca": "MR-MPS, o Modelo de Referência, que diz o que precisa existir."
+        },
+        {
+          "rotulo": "MA-MPS",
+          "titulo": "Método de Avaliação",
+          "texto": "diz como se avalia",
+          "marca": "MA-MPS, o Método de Avaliação, que diz como se avalia."
+        },
+        {
+          "rotulo": "MN-MPS",
+          "titulo": "Modelo de Negócio",
+          "texto": "diz como a coisa se sustenta comercialmente",
+          "marca": "E MN-MPS, o Modelo de Negócio, que diz como a coisa se sustenta comercialmente."
+        },
+        {
+          "rotulo": "Variantes",
+          "titulo": "SW para software, SV para serviços, e uma de RH",
+          "texto": "são variantes do modelo de referência",
+          "marca": "MR-MPS-SW para software, MR-MPS-SV para serviços"
+        }
+      ]
+    },
+    {
+      "tipo": "placa",
+      "desenho": "selo",
+      "marca": "O veredito honesto sobre o MPS.BR: foi uma boa política pública.",
+      "rotulo": "O veredito",
+      "titulo": "Boa política pública, e envelheceu",
+      "elementos": [
+        {
+          "titulo": "Resolveu assimetria de acesso, em português e barato",
+          "texto": "com desenho competente, e isso merece reconhecimento",
+          "marca": "Resolveu um problema real de assimetria de acesso, com desenho competente"
+        },
+        {
+          "titulo": "Hoje o comprador privado olha outra coisa",
+          "texto": "portfólio, time e capacidade de entrega demonstrada, não nível de maturidade",
+          "marca": "é portfólio, time e capacidade de entrega demonstrada"
+        },
+        {
+          "titulo": "Sobrevive onde o edital exige",
+          "texto": "que é, convenientemente, exatamente onde você quer trabalhar",
+          "marca": "Que é, convenientemente, exatamente onde você quer trabalhar."
+        }
+      ]
+    },
+    {
+      "tipo": "cartoes",
+      "colunas": 3,
+      "marca": "Sexto, e o mais importante desta aula na prática: Análise de Pontos de Função.",
+      "rotulo": "A ficha da APF",
+      "titulo": "Autor, mantenedor e norma",
+      "elementos": [
+        {
+          "rotulo": "1979",
+          "titulo": "Allan Albrecht, na IBM",
+          "texto": "decore o nome e o ano, porque caem juntos",
+          "marca": "Criada por Allan Albrecht, na IBM, em mil novecentos e setenta e nove."
+        },
+        {
+          "rotulo": "IFPUG",
+          "titulo": "International Function Point Users Group",
+          "texto": "é quem mantém a técnica hoje",
+          "marca": "Hoje é mantida pelo IFPUG, o International Function Point Users Group"
+        },
+        {
+          "rotulo": "ISO",
+          "titulo": "ISO IEC vinte mil novecentos e vinte e seis",
+          "texto": "é a norma que a normalizou",
+          "marca": "normalizada como ISO IEC vinte mil novecentos e vinte e seis"
+        }
+      ]
+    },
+    {
+      "tipo": "destaque",
+      "marca": "Primeiro, o que ela mede e, principalmente, o que ela não mede.",
+      "rotulo": "O que ela mede",
+      "titulo": "Tamanho funcional, na visão do usuário",
+      "elementos": [
+        {
+          "titulo": "O ponto mais cobrado e o mais mal entendido",
+          "texto": "da matéria inteira",
+          "marca": "Esse é o ponto mais cobrado e o mais mal entendido da matéria inteira."
+        },
+        {
+          "titulo": "Tamanho funcional, do ponto de vista do usuário",
+          "texto": "e independente da tecnologia usada para construir o software",
+          "marca": "Pontos de função medem o tamanho funcional de um software, do ponto de vista do usuário"
+        }
+      ]
+    },
+    {
+      "tipo": "lista",
+      "marca": "Agora leia a frase ao contrário, porque é aí que estão as questões.",
+      "rotulo": "A negativa que cai",
+      "titulo": "O que pontos de função não medem",
+      "elementos": [
+        {
+          "rotulo": "✗",
+          "titulo": "Não medem esforço",
+          "marca": "Pontos de função não medem esforço.",
+          "texto": "o esforço se estima depois, e é outra conta"
+        },
+        {
+          "rotulo": "✗",
+          "titulo": "Não medem custo",
+          "marca": "Não medem custo."
+        },
+        {
+          "rotulo": "✗",
+          "titulo": "Não medem prazo",
+          "marca": "Não medem prazo."
+        },
+        {
+          "rotulo": "✗",
+          "titulo": "Não medem qualidade",
+          "marca": "Não medem qualidade."
+        },
+        {
+          "rotulo": "✗",
+          "titulo": "Não medem complexidade técnica interna",
+          "marca": "Não medem complexidade técnica interna."
+        },
+        {
+          "rotulo": "✗",
+          "titulo": "Não medem requisito não funcional",
+          "marca": "E não medem requisito não funcional."
+        }
+      ]
+    },
+    {
+      "tipo": "placa",
+      "desenho": "balanca",
+      "marca": "Decore essa negativa, porque é a questão clássica",
+      "rotulo": "A questão clássica",
+      "titulo": "Tamanho não é esforço",
+      "elementos": [
+        {
+          "titulo": "O esforço se estima depois, com índice de produtividade",
+          "texto": "em horas por ponto de função, que varia por equipe, por tecnologia e por contexto",
+          "marca": "aplicando um índice de produtividade, em horas por ponto de função"
+        },
+        {
+          "titulo": "O tamanho é objetivo, o esforço é estimado",
+          "texto": "são duas coisas separadas, e a banca adora juntá-las numa alternativa errada",
+          "marca": "O tamanho é objetivo, o esforço é estimado."
+        }
+      ]
+    },
+    {
+      "tipo": "destaque",
+      "marca": "E a independência de tecnologia é o que dá a ela a utilidade original",
+      "rotulo": "A utilidade original",
+      "titulo": "Java ou COBOL, mesmo tamanho",
+      "elementos": [
+        {
+          "titulo": "O mesmo cadastro tem o mesmo tamanho funcional",
+          "texto": "medido em Java ou medido em COBOL",
+          "marca": "o mesmo cadastro, medido em Java ou em COBOL, tem o mesmo tamanho funcional"
+        },
+        {
+          "titulo": "É a solução direta do problema das linhas de código",
+          "texto": "aquele que eu te dei no começo da aula",
+          "marca": "É a solução direta para o problema das linhas de código que eu te dei no começo da aula."
+        }
+      ]
+    },
+    {
+      "tipo": "fluxo",
+      "marca": "Segundo, a mecânica da contagem.",
+      "rotulo": "A ideia que organiza",
+      "titulo": "Por que são duas e três",
+      "elementos": [
+        {
+          "titulo": "Cinco tipos, dois grupos",
+          "texto": "e essa divisão é o coração da matéria",
+          "marca": "e essa divisão é o coração da matéria"
+        },
+        {
+          "titulo": "Visto de fora, faz duas coisas",
+          "texto": "ele guarda dados e ele processa transações",
+          "marca": "Ele guarda dados e ele processa transações."
+        },
+        {
+          "titulo": "Duas de dados, três de transação",
+          "texto": "guarde a divisão antes de qualquer nome",
+          "marca": "Guarde essa divisão de dois e três antes de qualquer nome."
+        }
+      ]
+    },
+    {
+      "tipo": "vinheta",
+      "marca": "Arquivo Lógico Interno, o ALI, em inglês Internal Logical File.",
+      "rotulo": "Funções de dados",
+      "titulo": "O que é teu e o que é do vizinho",
+      "legenda": "O mesmo arquivo é ALI numa aplicação e AIE na vizinha, porque depende de quem conta",
+      "elementos": [
+        {
+          "desenho": "banco_de_dados",
+          "titulo": "Arquivo Lógico Interno, o ALI",
+          "texto": "dado que a sua aplicação é dona e altera",
+          "marca": "É um grupo de dados logicamente relacionado, identificável pelo usuário, mantido dentro da fronteira da aplicação."
+        },
+        {
+          "desenho": "olho",
+          "titulo": "Arquivo de Interface Externa, a AIE",
+          "texto": "dado de terceiro que você só lê",
+          "marca": "Arquivo de Interface Externa, a AIE, em inglês External Interface File."
+        },
+        {
+          "desenho": "balanca",
+          "titulo": "A regra de desempate",
+          "texto": "se mantém, é ALI. Se apenas referencia, é AIE",
+          "marca": "se a sua aplicação mantém, é ALI. Se ela apenas referencia, é AIE"
+        },
+        {
+          "desenho": "pessoa",
+          "titulo": "Depende de quem está contando",
+          "texto": "o que é ALI numa é AIE na vizinha que consome",
+          "marca": "um mesmo arquivo que é ALI numa aplicação é AIE na aplicação vizinha que o consome"
+        }
+      ]
+    },
+    {
+      "tipo": "cartoes",
+      "colunas": 3,
+      "marca": "Grupo dois, funções de transação. São três.",
+      "rotulo": "Funções de transação",
+      "titulo": "Entrada, saída e consulta",
+      "elementos": [
+        {
+          "rotulo": "EE",
+          "titulo": "Entrada Externa, External Input",
+          "texto": "processa dado de fora para manter arquivo interno: incluir, alterar, excluir",
+          "marca": "Processa dado que vem de fora da fronteira, e a sua intenção principal é manter um arquivo lógico interno"
+        },
+        {
+          "rotulo": "SE",
+          "titulo": "Saída Externa, External Output",
+          "texto": "apresenta com processamento: cálculo, totalização, derivação de dado",
+          "marca": "Saída Externa, a SE, em inglês External Output."
+        },
+        {
+          "rotulo": "A palavra da SE",
+          "titulo": "Processamento: cálculo, totalização, derivação",
+          "texto": "apresenta informação com processamento lógico adicional ao de simples recuperação",
+          "marca": "A palavra que decide é processamento: cálculo, totalização, derivação de dado."
+        },
+        {
+          "rotulo": "CE",
+          "titulo": "Consulta Externa, External Inquiry",
+          "texto": "apresenta por simples recuperação, sem processamento e sem alterar arquivo",
+          "marca": "apresentando informação por meio de simples recuperação, sem processamento lógico adicional"
+        }
+      ]
+    },
+    {
+      "tipo": "placa",
+      "desenho": "lupa",
+      "marca": "E aqui está a distinção que a banca cobra em oito de cada dez questões de pontos de função",
+      "rotulo": "Oito em cada dez",
+      "titulo": "Saída ou consulta, o gatilho",
+      "elementos": [
+        {
+          "titulo": "Se tem cálculo é saída, se é só mostrar é consulta",
+          "texto": "a diferença é a existência de processamento lógico adicional",
+          "marca": "Se tem cálculo, é saída. Se é só recuperar e mostrar, é consulta."
+        },
+        {
+          "titulo": "S de Soma é Saída. C de Copia e mostra é Consulta",
+          "texto": "o gatilho está na própria letra, então guarda assim e nunca mais erra",
+          "marca": "S de Soma é Saída. C de Copia e mostra é Consulta."
+        },
+        {
+          "titulo": "Teve conta, é Saída. Foi só buscar e exibir, é Consulta",
+          "texto": "é a mesma regra dita de outro jeito",
+          "marca": "Teve conta, é Saída Externa. Foi só buscar e exibir, é Consulta Externa."
+        }
+      ]
+    },
+    {
+      "tipo": "lista",
+      "marca": "E os cinco tipos todos de uma vez, na linguagem suja",
+      "rotulo": "Na linguagem suja",
+      "titulo": "Os cinco tipos de uma vez",
+      "elementos": [
+        {
+          "rotulo": "ALI",
+          "titulo": "É teu, você mantém",
+          "texto": "Arquivo Lógico Interno, o dado que a sua aplicação cria e atualiza",
+          "marca": "ALI é teu, você mantém."
+        },
+        {
+          "rotulo": "AIE",
+          "titulo": "É do vizinho, você só olha",
+          "texto": "Arquivo de Interface Externa, mantido dentro da fronteira de outra aplicação",
+          "marca": "AIE é do vizinho, você só olha."
+        },
+        {
+          "rotulo": "EE",
+          "titulo": "É meter dado pra dentro",
+          "texto": "Entrada Externa, a transação que inclui, altera ou exclui",
+          "marca": "Entrada Externa é você metendo dado pra dentro."
+        },
+        {
+          "rotulo": "SE",
+          "titulo": "É mostrar com conta",
+          "texto": "Saída Externa, que apresenta com processamento lógico adicional",
+          "marca": "Saída Externa é mostrar com conta."
+        },
+        {
+          "rotulo": "CE",
+          "titulo": "É mostrar sem conta",
+          "texto": "Consulta Externa, simples recuperação, sem processar e sem alterar arquivo",
+          "marca": "Consulta Externa é mostrar sem conta."
+        }
+      ]
+    },
+    {
+      "tipo": "rotulado",
+      "desenho": "banco_de_dados",
+      "marca": "Agora o exemplo contado, que é o que faz isso grudar.",
+      "rotulo": "Contando o OND",
+      "titulo": "Um pedaço do seu próprio app",
+      "elementos": [
+        {
+          "titulo": "A tabela de atrações turísticas",
+          "texto": "o seu sistema mantém, cria e atualiza: ALI",
+          "marca": "A tabela de atrações turísticas, que o seu sistema mantém, cria e atualiza: arquivo lógico interno."
+        },
+        {
+          "titulo": "A base de cidades de API de terceiro",
+          "texto": "você apenas lê para preencher o destino: AIE",
+          "marca": "A base de cidades que vem de uma API de terceiro"
+        },
+        {
+          "titulo": "A tela de cadastrar roteiro novo",
+          "texto": "grava no seu banco: entrada externa",
+          "marca": "A tela de cadastrar um roteiro novo, que grava no seu banco: entrada externa."
+        }
+      ]
+    },
+    {
+      "tipo": "placa",
+      "desenho": "placa_atencao",
+      "marca": "A tela de editar o roteiro e a de excluir o roteiro: mais duas entradas externas.",
+      "rotulo": "Erro clássico de contagem",
+      "titulo": "Incluir, alterar e excluir são três",
+      "elementos": [
+        {
+          "titulo": "São transações distintas",
+          "texto": "porque têm processamentos lógicos distintos",
+          "marca": "porque têm processamentos lógicos distintos"
+        },
+        {
+          "titulo": "Achar que o cadastro inteiro é uma função só",
+          "texto": "é o erro clássico de contagem",
+          "marca": "Isso é um erro clássico de contagem, achar que o cadastro inteiro é uma função só."
+        },
+        {
+          "titulo": "A lista dos roteiros do usuário, sem nenhuma conta",
+          "texto": "puxa do banco e exibe na tela: consulta externa",
+          "marca": "A lista dos roteiros do usuário, que puxa do banco e exibe na tela sem nenhuma conta: consulta externa."
+        }
+      ]
+    },
+    {
+      "tipo": "contraste",
+      "marca": "E a tela de custo total estimado da viagem, que soma passagem, hospedagem e atrações",
+      "rotulo": "O par que a questão compara",
+      "titulo": "Uma soma muda a classificação",
+      "elementos": [
+        {
+          "titulo": "Custo total da viagem, que soma tudo",
+          "texto": "passagem, hospedagem e atrações: saída externa, porque teve soma",
+          "marca": "saída externa, porque teve soma"
+        },
+        {
+          "titulo": "Mesma tela, mesma origem de dados",
+          "texto": "e a presença de uma soma muda a classificação e muda o valor",
+          "marca": "a presença de uma soma muda a classificação e muda o valor"
+        }
+      ]
+    },
+    {
+      "tipo": "cartoes",
+      "colunas": 2,
+      "marca": "Terceiro, a complexidade.",
+      "rotulo": "Complexidade",
+      "titulo": "As três siglas que decidem",
+      "elementos": [
+        {
+          "rotulo": "Baixa, média, alta",
+          "titulo": "Cada uma das cinco funções é classificada assim",
+          "texto": "e a classificação depende de contagens de elementos",
+          "marca": "Cada uma das cinco funções é classificada como baixa, média ou alta"
+        },
+        {
+          "rotulo": "TD, em inglês DET",
+          "titulo": "Tipo de Dado, Data Element Type",
+          "texto": "campo único, reconhecido pelo usuário, não repetido",
+          "marca": "é um campo único, reconhecido pelo usuário, não repetido"
+        },
+        {
+          "rotulo": "TR, em inglês RET",
+          "titulo": "Tipo de Registro, Record Element Type",
+          "texto": "subgrupo reconhecível de dados dentro de uma função de dados",
+          "marca": "é um subgrupo reconhecível de dados dentro de uma função de dados"
+        },
+        {
+          "rotulo": "AR, em inglês FTR",
+          "titulo": "Arquivo Referenciado, File Type Referenced",
+          "texto": "arquivo lógico lido ou mantido por uma transação",
+          "marca": "é um arquivo lógico lido ou mantido por uma transação"
+        }
+      ]
+    },
+    {
+      "tipo": "contraste",
+      "marca": "E a regra de qual par se usa em cada caso, que é questão pronta",
+      "rotulo": "Questão pronta",
+      "titulo": "Qual par se usa em cada caso",
+      "elementos": [
+        {
+          "titulo": "Funções de dados: tipo de dado e tipo de registro",
+          "texto": "ou seja, ALI e AIE",
+          "marca": "são classificadas por tipos de dado e tipos de registro"
+        },
+        {
+          "titulo": "Transações: tipo de dado e arquivo referenciado",
+          "texto": "ou seja, entrada, saída e consulta",
+          "marca": "são classificadas por tipos de dado e arquivos referenciados"
+        }
+      ]
+    },
+    {
+      "tipo": "placa",
+      "desenho": "chave",
+      "marca": "O pareamento não é convenção, ele sai da definição de cada métrica.",
+      "rotulo": "Por que o par é esse",
+      "titulo": "A definição já diz onde cada um cabe",
+      "elementos": [
+        {
+          "titulo": "Tipo de registro descreve a estrutura interna do arquivo",
+          "texto": "e não faz sentido nenhum numa transação, porque transação não guarda dado",
+          "marca": "Tipo de registro descreve a estrutura interna de um arquivo lógico"
+        },
+        {
+          "titulo": "Só cabe onde existe arquivo lógico, que são ALI e AIE",
+          "texto": "numa transação não faz sentido nenhum, porque transação não guarda dado",
+          "marca": "Isso só faz sentido onde existe arquivo lógico, que são ALI e AIE"
+        },
+        {
+          "titulo": "Arquivo referenciado conta quantos arquivos a transação lê",
+          "texto": "ou mantém, então ele só cabe em entrada, saída e consulta",
+          "marca": "Arquivo referenciado descreve quantos arquivos lógicos uma transação lê"
+        },
+        {
+          "titulo": "Arquivo não referencia, ele é referenciado",
+          "texto": "por isso arquivo referenciado não faz sentido nenhum dentro de um arquivo lógico",
+          "marca": "porque arquivo não referencia, ele é referenciado"
+        }
+      ]
+    },
+    {
+      "tipo": "cartoes",
+      "colunas": 2,
+      "marca": "Depois de classificar tudo, você soma pesos de tabela e chega aos pontos de função não ajustados.",
+      "rotulo": "Do bruto ao ajustado",
+      "titulo": "O fator de ajuste e a simetria",
+      "elementos": [
+        {
+          "rotulo": "Fator de ajuste",
+          "titulo": "Catorze características gerais do sistema",
+          "texto": "que geram um multiplicador entre zero ponto sessenta e cinco e um ponto trinta e cinco",
+          "marca": "baseado em catorze características gerais do sistema"
+        },
+        {
+          "rotulo": "Catorze de novo",
+          "titulo": "A mesma camisa do Cruyff do APO no COBIT",
+          "texto": "o número se repete, e isso ajuda a guardar",
+          "marca": "Catorze de novo, a mesma camisa do Cruyff que você usou para o APO lá no COBIT."
+        },
+        {
+          "rotulo": "A simetria",
+          "titulo": "A faixa é simétrica em volta de um",
+          "texto": "zero vírgula sessenta e cinco mais um vírgula trinta e cinco dá exatamente dois",
+          "marca": "Se você lembrar de um dos extremos, o outro sai por subtração."
+        },
+        {
+          "rotulo": "Na prática",
+          "titulo": "Dispensado na prática, mas a banca cobra",
+          "texto": "inclusive pelos guias de contratação pública, o ajuste é frequentemente dispensado",
+          "marca": "nas práticas atuais o ajuste é frequentemente dispensado"
+        }
+      ]
+    },
+    {
+      "tipo": "fluxo",
+      "marca": "E três tipos de contagem que você precisa nomear",
+      "rotulo": "Tipos de contagem",
+      "titulo": "As três contagens",
+      "elementos": [
+        {
+          "titulo": "Projeto de desenvolvimento",
+          "texto": "o sistema que está sendo construído",
+          "marca": "contagem de projeto de desenvolvimento"
+        },
+        {
+          "titulo": "Projeto de melhoria",
+          "texto": "o que se acrescenta ou muda num sistema que existe",
+          "marca": "contagem de projeto de melhoria"
+        },
+        {
+          "titulo": "Aplicação",
+          "texto": "o tamanho do sistema instalado",
+          "marca": "e contagem de aplicação, que é o tamanho do sistema instalado"
+        }
+      ]
+    },
+    {
+      "tipo": "destaque",
+      "marca": "Sétimo, e eu guardei o melhor para o fim",
+      "rotulo": "A amarração",
+      "titulo": "O que o setor público escolheu",
+      "elementos": [
+        {
+          "titulo": "Escolheram ponto de função",
+          "texto": "é o que ficou pendurado lá atrás, na aula dez",
+          "marca": "o setor público brasileiro escolheu ponto de função"
+        },
+        {
+          "titulo": "O Roteiro de Métricas de Software do SISP",
+          "texto": "é o guia oficial da administração federal, e é a referência usada",
+          "marca": "o Roteiro de Métricas de Software do SISP"
+        }
+      ]
+    },
+    {
+      "tipo": "destaque",
+      "marca": "Agora junte as duas coisas que você acabou de aprender nesta aula.",
+      "rotulo": "A conta é curta",
+      "titulo": "Junte as duas coisas",
+      "elementos": [
+        {
+          "titulo": "Mede tamanho funcional, e só isso",
+          "texto": "não mede requisito não funcional, qualidade nem complexidade técnica",
+          "marca": "E ponto de função não mede requisito não funcional, não mede qualidade"
+        },
+        {
+          "titulo": "Agora responda comigo",
+          "texto": "porque a conta é curta",
+          "marca": "E agora responda comigo, porque a conta é curta."
+        }
+      ]
+    },
+    {
+      "tipo": "meme",
+      "formato": "tudo_bem",
+      "desenho": "pessoa_cansada",
+      "marca": "Num contrato pago por ponto de função, quanto vale refatorar um módulo para que ele deixe de ser inseguro?",
+      "rotulo": "Aritmética contratual",
+      "titulo": "Quanto vale cada coisa boa",
+      "elementos": [
+        {
+          "titulo": "Refatorar o módulo inseguro? Zero",
+          "texto": "nenhuma função nova, o usuário não vê diferença, o tamanho funcional não muda",
+          "marca": "Nenhuma função nova foi criada, o usuário não vê diferença nenhuma"
+        },
+        {
+          "titulo": "Oito segundos para duzentos milissegundos? Zero",
+          "texto": "mesma função, mesmo tamanho, e desempenho é requisito não funcional",
+          "marca": "Mesma função, mesmo tamanho, e desempenho é requisito não funcional."
+        },
+        {
+          "titulo": "Vulnerabilidade, teste, biblioteca? Zero",
+          "texto": "corrigir, escrever o que faltava, atualizar o que tem falha conhecida",
+          "marca": "Escrever o teste automatizado que estava faltando? Zero."
+        },
+        {
+          "titulo": "Pagar dívida técnica? Zero",
+          "marca": "Pagar dívida técnica? Zero."
+        },
+        {
+          "remate": true,
+          "titulo": "Tela que ninguém pediu? Dinheiro de verdade",
+          "marca": "E quanto vale acrescentar uma tela de cadastro que ninguém pediu"
+        }
+      ]
+    },
+    {
+      "tipo": "placa",
+      "desenho": "placa_atencao",
+      "marca": "Pronto. Você acabou de entender, por aritmética contratual",
+      "rotulo": "O parágrafo de estudo de caso",
+      "titulo": "Por que o software do Estado é assim",
+      "elementos": [
+        {
+          "titulo": "Não é incompetência, descaso nem falta de orçamento",
+          "texto": "e sim lento, inseguro e cheio de funcionalidade que ninguém usa, por aritmética",
+          "marca": "Não é incompetência do fornecedor, não é descaso do servidor e não é falta de orçamento."
+        },
+        {
+          "titulo": "A unidade remunera adição de função",
+          "texto": "e não remunera qualidade, desempenho, segurança nem manutenção",
+          "marca": "É que a unidade de medida escolhida remunera a adição de função"
+        },
+        {
+          "titulo": "Quem faz o que o contrato premia está certo",
+          "texto": "o fornecedor está agindo de forma racional e correta",
+          "marca": "O fornecedor que faz exatamente aquilo que o contrato premia está agindo de forma racional e correta."
+        }
+      ]
+    },
+    {
+      "tipo": "fala",
+      "desenho": "balanca",
+      "marca": "E repare que isso é a Lei de Goodhart de novo",
+      "rotulo": "Goodhart de novo",
+      "titulo": "A Lei de Goodhart de novo",
+      "elementos": [
+        {
+          "titulo": "A mesma lei que derrubou o valor do selo nível cinco",
+          "texto": "a medida virou meta e deixou de ser boa medida, e nesta aula apareceu duas vezes",
+          "marca": "A medida virou meta, e deixou de ser uma boa medida."
+        },
+        {
+          "titulo": "Nesta aula ela apareceu duas vezes, em dois assuntos diferentes",
+          "texto": "no selo do CMMI e no ponto de função, e por isso eu pedi para guardar o nome lá atrás",
+          "marca": "Nesta aula ela apareceu duas vezes, em dois assuntos diferentes"
+        },
+        {
+          "titulo": "Essa é a melhor coisa que você leva deste edital inteiro",
+          "texto": "e não é só para a prova",
+          "marca": "Essa é a melhor coisa que você leva deste edital inteiro, e não é só para a prova."
+        }
+      ]
+    },
+    {
+      "tipo": "destaque",
+      "marca": "É um parágrafo de estudo de caso pronto",
+      "rotulo": "Parágrafo pronto",
+      "titulo": "A métrica define o produto. Sempre",
+      "elementos": [
+        {
+          "titulo": "Serve para qualquer questão sobre as dificuldades",
+          "texto": "da contratação de software no setor público",
+          "marca": "e é a resposta certa para qualquer questão que pergunte sobre as dificuldades"
+        },
+        {
+          "titulo": "Se um dia você escrever um termo de referência",
+          "texto": "é a única coisa que eu te pediria para lembrar",
+          "marca": "essa é a única coisa que eu te pediria para lembrar: a métrica define o produto"
+        }
+      ]
+    },
+    {
+      "tipo": "camadas",
+      "marca": "Fechando, o que levar dessa caminhada.",
+      "rotulo": "O que levar",
+      "titulo": "Por que medir software é difícil",
+      "elementos": [
+        {
+          "titulo": "Medir software é difícil porque ele é invisível",
+          "marca": "Medir software é difícil porque ele é invisível."
+        },
+        {
+          "titulo": "Linha de código premia o código pior e não compara",
+          "marca": "Linhas de código falham porque premiam o código pior e porque não comparam entre tecnologias."
+        },
+        {
+          "titulo": "Maturidade avalia o processo, não o produto",
+          "marca": "Modelos de maturidade avaliam o processo quando não dá para avaliar o produto."
+        },
+        {
+          "titulo": "Métrica funcional mede o que o software faz",
+          "marca": "Métricas funcionais medem o que o software faz, e não o que o programador escreveu."
+        }
+      ]
+    },
+    {
+      "tipo": "lista",
+      "marca": "CMMI é Capability Maturity Model Integration, nasceu no SEI da Carnegie Mellon",
+      "rotulo": "Resumo do CMMI",
+      "titulo": "O CMMI que precisa estar de cor",
+      "elementos": [
+        {
+          "rotulo": "1991",
+          "titulo": "CMM, financiado pela Defesa para classificar fornecedor",
+          "texto": "hoje é da ISACA, e a versão dois ponto zero é de dois mil e dezoito",
+          "marca": "Versão dois ponto zero de dois mil e dezoito."
+        },
+        {
+          "rotulo": "Representações",
+          "titulo": "Estágios dá maturidade à casa, contínua dá capacidade ao processo",
+          "marca": "Maturidade é da organização, capacidade é do processo."
+        },
+        {
+          "rotulo": "Seis níveis",
+          "titulo": "Incompleto, inicial, gerenciado, definido, quantitativo, otimização",
+          "texto": "e o nível zero é novidade da versão dois",
+          "marca": "O nível zero é novidade da versão dois."
+        },
+        {
+          "rotulo": "Dois e três",
+          "titulo": "A fronteira entre dois e três é projeto contra organização",
+          "marca": "A fronteira entre dois e três é projeto contra organização."
+        },
+        {
+          "rotulo": "Categorias",
+          "titulo": "Fazer, Gerenciar, Habilitar e Melhorar",
+          "texto": "e a avaliação formal é a benchmark, que vale três anos",
+          "marca": "Avaliação formal é a benchmark e vale três anos."
+        }
+      ]
+    },
+    {
+      "tipo": "cartoes",
+      "colunas": 3,
+      "marca": "MPS.BR, de dois mil e três, coordenado pela SOFTEX.",
+      "rotulo": "Resumo do MPS.BR",
+      "titulo": "O MPS.BR que precisa estar de cor",
+      "elementos": [
+        {
+          "rotulo": "Três componentes",
+          "titulo": "Referência, avaliação e negócio",
+          "texto": "modelo de referência, método de avaliação e modelo de negócio",
+          "marca": "Três componentes: modelo de referência, método de avaliação e modelo de negócio."
+        },
+        {
+          "rotulo": "Sete níveis",
+          "titulo": "De G a A, com G no chão e A no topo",
+          "texto": "é a direção que a banca gosta de inverter",
+          "marca": "Sete níveis de maturidade, de G a A, sendo G o mais baixo e A o mais alto"
+        },
+        {
+          "rotulo": "Os nomes",
+          "titulo": "Parcialmente gerenciado até em otimização",
+          "texto": "G e F gerenciam, E, D e C definem, B conta, A otimiza",
+          "marca": "parcialmente gerenciado, gerenciado, parcialmente definido, largamente definido"
+        }
+      ]
+    },
+    {
+      "tipo": "lista",
+      "marca": "Análise de Pontos de Função: Allan Albrecht, IBM, mil novecentos e setenta e nove",
+      "rotulo": "Resumo da APF",
+      "titulo": "A APF que precisa estar de cor",
+      "elementos": [
+        {
+          "rotulo": "ISO 20926",
+          "titulo": "Hoje do IFPUG, norma ISO IEC vinte mil novecentos e vinte e seis",
+          "marca": "hoje do IFPUG, norma ISO IEC vinte mil novecentos e vinte e seis"
+        },
+        {
+          "rotulo": "Mede",
+          "titulo": "Tamanho funcional na visão do usuário, independente de tecnologia",
+          "texto": "não mede esforço, custo, prazo, qualidade nem requisito não funcional",
+          "marca": "Não mede esforço, custo, prazo, qualidade nem requisito não funcional."
+        },
+        {
+          "rotulo": "Duas de dados",
+          "titulo": "ALI que a aplicação mantém, AIE que ela só referencia",
+          "marca": "arquivo de interface externa, que ela só referencia"
+        },
+        {
+          "rotulo": "Três de transação",
+          "titulo": "Entrada mantém, saída apresenta com processamento, consulta sem",
+          "marca": "consulta externa, que apresenta sem processamento"
+        },
+        {
+          "rotulo": "Complexidade",
+          "titulo": "Dados por TD e TR, transações por TD e AR",
+          "texto": "catorze características no ajuste, de zero vírgula sessenta e cinco a um vírgula trinta e cinco",
+          "marca": "Catorze características gerais do sistema no fator de ajuste"
+        }
+      ]
+    },
+    {
+      "tipo": "destaque",
+      "marca": "E a tese: a métrica define o produto.",
+      "rotulo": "A tese",
+      "titulo": "A métrica define o produto",
+      "elementos": [
+        {
+          "titulo": "Pago por ponto de função, não por qualidade",
+          "texto": "é o que o contrato diz, por aritmética",
+          "marca": "Contrato pago por ponto de função não paga por qualidade"
+        },
+        {
+          "titulo": "Software não pago por qualidade não tem qualidade",
+          "texto": "e é por isso que o parágrafo inteiro vale ponto",
+          "marca": "e software que não é pago por qualidade não tem qualidade"
+        }
+      ]
+    },
+    {
+      "tipo": "placa",
+      "desenho": "lupa",
+      "marca": "E agora o treino do enunciado para a imagem, o último do bloco.",
+      "rotulo": "Treino do enunciado",
+      "titulo": "Se o enunciado disser isso",
+      "elementos": [
+        {
+          "titulo": "Representação por estágios",
+          "texto": "maturidade da organização inteira, um número só",
+          "marca": "Maturidade da organização inteira, um número só."
+        },
+        {
+          "titulo": "Representação contínua",
+          "texto": "capacidade por área de prática, porque maturidade é da casa",
+          "marca": "Capacidade por área de prática. Maturidade é da casa, capacidade é do processo."
+        },
+        {
+          "titulo": "Cinco níveis de maturidade, de um a cinco",
+          "texto": "errado na versão dois, que acrescentou o zero: são seis, de zero a cinco",
+          "marca": "Errado na versão dois ponto zero, que acrescentou o nível zero, incompleto."
+        }
+      ]
+    },
+    {
+      "tipo": "placa",
+      "desenho": "escada",
+      "marca": "Se disser processo padrão da organização, adaptado por projeto.",
+      "rotulo": "Treino do enunciado",
+      "titulo": "E se descrever um nível",
+      "elementos": [
+        {
+          "titulo": "Processo padrão da organização, adaptado por projeto",
+          "texto": "nível três, definido, o jeito da casa",
+          "marca": "Nível três, definido. O jeito da casa."
+        },
+        {
+          "titulo": "Medido estatisticamente e previsível",
+          "texto": "nível quatro, quantitativo, cronometrado",
+          "marca": "Nível quatro, quantitativo. Cronometrado."
+        },
+        {
+          "titulo": "Ataca causas comuns de variação",
+          "texto": "nível cinco, porque causa especial é o azar pontual",
+          "marca": "Causa especial é o azar pontual, causa comum é o processo funcionando como foi desenhado."
+        }
+      ]
+    },
+    {
+      "tipo": "meme",
+      "formato": "recusa_aceita",
+      "marca": "Se disser Fazer, Gerenciar, Habilitar e Melhorar.",
+      "rotulo": "Certo e errado",
+      "titulo": "Categorias, benchmark e letras",
+      "elementos": [
+        {
+          "reacao": "aceita",
+          "titulo": "Fazer, Gerenciar, Habilitar e Melhorar",
+          "texto": "as quatro categorias da versão dois ponto zero",
+          "marca": "As quatro categorias da versão dois ponto zero."
+        },
+        {
+          "reacao": "aceita",
+          "titulo": "Avaliação formal, atribui nível, vale três anos",
+          "texto": "benchmark",
+          "marca": "Se disser avaliação formal que atribui nível e vale três anos."
+        },
+        {
+          "reacao": "aceita",
+          "titulo": "Sete níveis identificados por letras",
+          "texto": "MPS.BR, de G, que é o chão, até A, que é o topo",
+          "marca": "MPS.BR. De G, que é o chão, até A, que é o topo."
+        }
+      ]
+    },
+    {
+      "tipo": "placa",
+      "desenho": "documento",
+      "marca": "Se disser modelo de referência, método de avaliação e modelo de negócio.",
+      "rotulo": "Treino do enunciado",
+      "titulo": "E se disser componente ou tamanho",
+      "elementos": [
+        {
+          "titulo": "Referência, avaliação e negócio",
+          "texto": "os três componentes do MPS.BR",
+          "marca": "Os três componentes do MPS.BR."
+        },
+        {
+          "titulo": "Tamanho funcional na visão do usuário",
+          "texto": "pontos de função, independente da tecnologia",
+          "marca": "Se disser tamanho funcional na visão do usuário, independente da tecnologia."
+        },
+        {
+          "titulo": "Pontos de função medem o esforço de desenvolvimento",
+          "texto": "errado, medem tamanho, e o esforço vem depois com produtividade",
+          "marca": "Errado. Medem tamanho. O esforço vem depois, aplicando produtividade em horas por ponto de função."
+        }
+      ]
+    },
+    {
+      "tipo": "placa",
+      "desenho": "banco_de_dados",
+      "marca": "Se disser grupo de dados mantido dentro da fronteira da aplicação.",
+      "rotulo": "Treino do enunciado",
+      "titulo": "E se descrever um arquivo",
+      "elementos": [
+        {
+          "titulo": "Mantido dentro da fronteira da aplicação",
+          "texto": "arquivo lógico interno, é teu",
+          "marca": "Arquivo Lógico Interno. É teu."
+        },
+        {
+          "titulo": "Referenciado pela aplicação, mas mantido por outra",
+          "texto": "arquivo de interface externa, é do vizinho, você só olha",
+          "marca": "Arquivo de Interface Externa. É do vizinho, você só olha."
+        }
+      ]
+    },
+    {
+      "tipo": "meme",
+      "formato": "recusa_aceita",
+      "marca": "Se disser apresenta informação com processamento lógico adicional.",
+      "rotulo": "Certo e errado",
+      "titulo": "S de Soma, C de Copia",
+      "elementos": [
+        {
+          "reacao": "aceita",
+          "titulo": "Apresenta com processamento lógico adicional",
+          "texto": "saída externa, S de Soma",
+          "marca": "Saída Externa. S de Soma."
+        },
+        {
+          "reacao": "aceita",
+          "titulo": "Apresenta por simples recuperação",
+          "texto": "consulta externa, C de Copia e mostra",
+          "marca": "Consulta Externa. C de Copia e mostra."
+        },
+        {
+          "reacao": "aceita",
+          "titulo": "Tipos de dado e tipos de registro",
+          "texto": "classifica função de dados, ou seja, ALI e AIE",
+          "marca": "Classifica função de dados, ou seja, ALI e AIE."
+        }
+      ]
+    },
+    {
+      "tipo": "placa",
+      "desenho": "balanca",
+      "marca": "Se disser tipos de dado e arquivos referenciados.",
+      "rotulo": "Treino do enunciado",
+      "titulo": "As duas últimas",
+      "elementos": [
+        {
+          "titulo": "Tipos de dado e arquivos referenciados",
+          "texto": "classifica transação",
+          "marca": "Classifica transação."
+        },
+        {
+          "titulo": "Catorze características gerais do sistema",
+          "texto": "fator de ajuste, de zero vírgula sessenta e cinco a um vírgula trinta e cinco",
+          "marca": "Fator de ajuste, de zero vírgula sessenta e cinco a um vírgula trinta e cinco."
+        }
+      ]
+    },
+    {
+      "tipo": "destaque",
+      "marca": "E com esta caminhada o bloco de Governança e Gestão de Tecnologia da Informação está fechado.",
+      "rotulo": "Bloco fechado",
+      "titulo": "Sete aulas e sete perguntas",
+      "elementos": [
+        {
+          "titulo": "Sete perguntas, de planejar a medir",
+          "texto": "os dois maiores buracos do seu edital estão cobertos",
+          "marca": "planejar, controlar, operar, projetar, arriscar, comprar e medir"
+        }
+      ]
+    },
+    {
+      "tipo": "fala",
+      "desenho": "multidao",
+      "marca": "Com os Normativos do bloco um e a Governança do bloco dois",
+      "rotulo": "O que isso vale",
+      "titulo": "Onde quase todo mundo chega despreparado",
+      "elementos": [
+        {
+          "titulo": "Os dois blocos juntos são a maior parte do que separa você do resto",
+          "marca": "a maior parte do que separa você do resto dos candidatos"
+        },
+        {
+          "titulo": "Daqui para frente o terreno muda",
+          "marca": "Daqui para frente o terreno muda."
+        },
+        {
+          "titulo": "Na próxima, requisitos, BPMN e UML, e aí você já está em casa",
+          "texto": "passa a ser só nomear direito o que você já sabe fazer",
+          "marca": "Na próxima, engenharia de requisitos, BPMN dois ponto zero e UML."
+        }
+      ]
+    }
+  ]
+}

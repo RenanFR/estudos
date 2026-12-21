@@ -1,0 +1,822 @@
+{
+  "nome": "aula02-custodia",
+  "cabecalho": "Aula 02 B, Portaria 162 e os três protocolos",
+  "roteiro": "/Users/renanrodrigues/Documents/Carreira/Estudo-TRF3/aulas/Aula02_roteiro.txt",
+  "audio": "/Users/renanrodrigues/Documents/Carreira/Estudo-TRF3/aulas/Aula02B_Portaria_162_e_os_tres_protocolos.mp3",
+  "saida": "/Users/renanrodrigues/Documents/Carreira/Estudo-TRF3/aulas/Aula02B_Custodia.mp4",
+  "cenas": [
+    {
+      "tipo": "capa",
+      "titulo": "Portaria 162 e os três protocolos",
+      "nota": "Prevenção, crise e investigação forense. Quatorze minutos."
+    },
+    {
+      "tipo": "fala",
+      "desenho": "ampulheta",
+      "marca": "Agora a Portaria cento e sessenta e dois, de dez de junho",
+      "rotulo": "Portaria 162/2021",
+      "titulo": "Três dias entre uma e outra",
+      "elementos": [
+        {
+          "titulo": "A resolução é de sete de junho, a portaria é de dez",
+          "marca": "Repare na data: a resolução é de sete de junho"
+        },
+        {
+          "titulo": "Tudo já estava escrito. A resolução só criou a moldura",
+          "texto": "a portaria veio pendurar nela o que já existia pronto",
+          "marca": "a resolução só criou a moldura jurídica para pendurar"
+        }
+      ]
+    },
+    {
+      "tipo": "lista",
+      "marca": "A portaria é curta e o que ela faz é aprovar anexos.",
+      "rotulo": "A contagem que cai",
+      "titulo": "Oito anexos, em três artigos",
+      "elementos": [
+        {
+          "rotulo": "1º",
+          "titulo": "Anexos 1 a 3, os três protocolos",
+          "marca": "Artigo primeiro aprova os anexos um, dois e três"
+        },
+        {
+          "rotulo": "2º",
+          "titulo": "Anexos 4 a 7, os quatro manuais",
+          "texto": "infraestruturas críticas, ameaças e confiança digital, identidades, educação",
+          "marca": "Artigo segundo aprova os anexos quatro a sete"
+        },
+        {
+          "rotulo": "3º",
+          "titulo": "Anexo 8, o glossário de termos técnicos",
+          "marca": "Artigo terceiro aprova o anexo oito",
+          "texto": "fecha a conta: três protocolos, quatro manuais, um glossário"
+        }
+      ]
+    },
+    {
+      "tipo": "destaque",
+      "marca": "E o artigo quarto diz que tudo isso pode ser atualizado a qualquer tempo",
+      "rotulo": "Artigo 4º",
+      "titulo": "A única parte com velocidade",
+      "elementos": [
+        {
+          "titulo": "Protocolo se atualiza __sem nova resolução__",
+          "texto": "basta indicação do Comitê Gestor de Segurança Cibernética",
+          "marca": "Alguém entendeu que ameaça muda mais rápido que ato normativo."
+        }
+      ]
+    },
+    {
+      "tipo": "destaque",
+      "marca": "Protocolo de Prevenção, o PPINC PJ.",
+      "rotulo": "PPINC PJ",
+      "titulo": "O protocolo de prevenção",
+      "elementos": [
+        {
+          "titulo": "Cinco funções básicas",
+          "texto": "identificar, proteger, detectar, responder e recuperar",
+          "marca": "Ele tem cinco funções básicas: identificar"
+        }
+      ]
+    },
+    {
+      "tipo": "fala",
+      "desenho": "carimbo",
+      "marca": "Se você já viu isso em algum lugar, viu mesmo.",
+      "rotulo": "De onde veio",
+      "titulo": "O Estado funcionando quando funciona",
+      "elementos": [
+        {
+          "titulo": "São exatamente as cinco funções do NIST Cybersecurity Framework",
+          "marca": "São exatamente as cinco funções do NIST Cybersecurity Framework"
+        },
+        {
+          "titulo": "Ele não inventou nada, importou um padrão testado e carimbou",
+          "marca": "ele não inventou nada, ele importou um padrão de mercado já testado"
+        },
+        {
+          "titulo": "E é ótimo que tenha sido assim",
+          "texto": "a alternativa era inventar um framework brasileiro de cinco letras diferentes",
+          "marca": "a alternativa era inventar um framework brasileiro"
+        }
+      ]
+    },
+    {
+      "tipo": "lista",
+      "marca": "Decore a sequência na ordem",
+      "rotulo": "A ordem que a banca embaralha",
+      "titulo": "As cinco funções, em ordem cronológica",
+      "elementos": [
+        {
+          "rotulo": "1",
+          "titulo": "Identificar",
+          "texto": "primeiro você sabe o que tem",
+          "marca": "que a banca embaralha: identificar"
+        },
+        {
+          "rotulo": "2",
+          "titulo": "Proteger",
+          "texto": "depois protege o que importa",
+          "marca": "embaralha: identificar, proteger, detectar"
+        },
+        {
+          "rotulo": "3",
+          "titulo": "Detectar",
+          "texto": "depois percebe quando a proteção falhou",
+          "marca": "depois protege, depois percebe quando falhou"
+        },
+        {
+          "rotulo": "4",
+          "titulo": "Responder",
+          "texto": "depois reage",
+          "marca": "depois reage"
+        },
+        {
+          "rotulo": "5",
+          "titulo": "Recuperar",
+          "texto": "depois volta ao normal",
+          "marca": "depois volta ao normal."
+        }
+      ]
+    },
+    {
+      "tipo": "lista",
+      "marca": "O protocolo traz também sete princípios críticos.",
+      "rotulo": "Sete princípios críticos",
+      "titulo": "Os que valem guardar",
+      "elementos": [
+        {
+          "rotulo": "1",
+          "titulo": "Base de conhecimento de defesa",
+          "texto": "aprender de ataque real que já aconteceu com outro",
+          "marca": "base de conhecimento de defesa"
+        },
+        {
+          "rotulo": "2",
+          "titulo": "Priorização e métricas",
+          "texto": "sem fila e sem número, tudo vira urgente igual",
+          "marca": "priorização; métricas"
+        },
+        {
+          "rotulo": "3",
+          "titulo": "Diagnóstico contínuo, formação e conscientização",
+          "marca": "diagnóstico contínuo; formação"
+        },
+        {
+          "rotulo": "4",
+          "titulo": "Automação e resiliência",
+          "marca": "automação; e resiliência."
+        }
+      ]
+    },
+    {
+      "tipo": "fluxo",
+      "marca": "E traz a gestão de incidentes com quatro fases",
+      "rotulo": "Gestão de incidentes",
+      "titulo": "As quatro fases, em dois movimentos",
+      "elementos": [
+        {
+          "titulo": "Detecção e triagem",
+          "texto": "o alerta chega e você separa o que é real",
+          "marca": "que é decoreba pura e cai: detecção"
+        },
+        {
+          "titulo": "Análise e resposta",
+          "texto": "entender o que aconteceu e agir para conter",
+          "marca": "e cai: detecção, triagem, análise e resposta."
+        }
+      ]
+    },
+    {
+      "tipo": "lista",
+      "marca": "Sobre a ETIR, três detalhes cobráveis.",
+      "rotulo": "A ETIR",
+      "titulo": "Os detalhes que caem",
+      "elementos": [
+        {
+          "rotulo": "1",
+          "titulo": "Obrigatória em todos os órgãos, à exceção do STF",
+          "texto": "de novo o mesmo refrão da resolução",
+          "marca": "é obrigatória em todos os órgãos, à exceção do STF"
+        },
+        {
+          "rotulo": "2",
+          "titulo": "Autonomia compartilhada, nas palavras do protocolo",
+          "texto": "ela não manda, ela recomenda e participa da decisão",
+          "marca": "a ETIR tem, nas palavras do protocolo, autonomia compartilhada"
+        },
+        {
+          "rotulo": "!",
+          "titulo": "Debate o impacto de não seguirem a recomendação",
+          "texto": "inclusive a repercussão, se a recomendação for ignorada",
+          "marca": "debaterá sobre as ações a serem tomadas"
+        }
+      ]
+    },
+    {
+      "tipo": "fala",
+      "desenho": "pessoa_cansada",
+      "marca": "Traduzindo do juridiquês: o time de segurança não tem poder de veto.",
+      "rotulo": "O que isso significa",
+      "titulo": "Responsabilidade sem autoridade",
+      "elementos": [
+        {
+          "titulo": "Ele tem poder de registrar em ata que avisou",
+          "marca": "Ele tem poder de registrar em ata que avisou."
+        },
+        {
+          "titulo": "É a posição mais ingrata que existe em qualquer organização",
+          "texto": "se for para a área de segurança, é bom saber disso antes",
+          "marca": "a definição de responsabilidade sem autoridade"
+        }
+      ]
+    },
+    {
+      "tipo": "destaque",
+      "marca": "o funcionamento da ETIR tem que estar em documento formal",
+      "rotulo": "Publicado no site do órgão",
+      "titulo": "Sete itens, no mínimo",
+      "elementos": [
+        {
+          "titulo": "O funcionamento vai em __documento formal__",
+          "texto": "missão, público, modelo, autonomia, integrantes, canal e serviços",
+          "marca": "missão, público-alvo"
+        }
+      ]
+    },
+    {
+      "tipo": "destaque",
+      "marca": "A primeira coisa que ele faz é a mais importante",
+      "rotulo": "A fronteira",
+      "titulo": "Quando o incidente virou crise",
+      "elementos": [
+        {
+          "titulo": "A fronteira não é técnica, é de __decisão__",
+          "texto": "sem ela escrita, ninguém sabe quando subir o nível",
+          "marca": "definir quando um incidente virou crise"
+        }
+      ]
+    },
+    {
+      "tipo": "lista",
+      "marca": "São quatro gatilhos, qualquer um basta.",
+      "rotulo": "Artigo dos gatilhos",
+      "titulo": "Quatro gatilhos, qualquer um basta",
+      "elementos": [
+        {
+          "rotulo": "1",
+          "titulo": "Grave dano material ou de imagem",
+          "marca": "Um: ficar caracterizado grave dano material"
+        },
+        {
+          "rotulo": "2",
+          "titulo": "A resposta vai durar dias, semanas ou meses",
+          "marca": "Dois: restar evidente que a resposta vai durar"
+        },
+        {
+          "rotulo": "3",
+          "titulo": "Impacto na atividade finalística ou em serviço crítico",
+          "marca": "Três: o incidente impactar a atividade finalística"
+        },
+        {
+          "rotulo": "4",
+          "titulo": "Grande atenção da mídia e da população",
+          "marca": "Quatro: o incidente atrair grande atenção da mídia"
+        }
+      ]
+    },
+    {
+      "tipo": "meme",
+      "formato": "recusa_aceita",
+      "marca": "Repare no gatilho quatro e seja honesto sobre ele.",
+      "rotulo": "O gatilho quatro",
+      "titulo": "Atenção da mídia é critério de crise",
+      "elementos": [
+        {
+          "reacao": "recusa",
+          "titulo": "Tecnicamente o incidente é o mesmo com ou sem jornalista",
+          "marca": "Tecnicamente, o incidente é o mesmo com ou sem jornalista."
+        },
+        {
+          "reacao": "aceita",
+          "titulo": "O custo institucional não é o mesmo",
+          "texto": "e é o custo institucional que move o Estado",
+          "marca": "Mas o custo institucional não é"
+        },
+        {
+          "reacao": "aceita",
+          "titulo": "Escrever isso na norma não é cínico, é sincero",
+          "marca": "Não é cínico escrever isso na norma, é apenas sincero."
+        }
+      ]
+    },
+    {
+      "tipo": "fluxo",
+      "marca": "O gerenciamento tem três fases.",
+      "rotulo": "Três fases",
+      "titulo": "Antes, durante e depois",
+      "elementos": [
+        {
+          "titulo": "Planejamento",
+          "texto": "o pré-crise",
+          "marca": "Planejamento, que é o pré-crise."
+        },
+        {
+          "titulo": "Execução",
+          "texto": "durante a crise",
+          "marca": "Execução, durante."
+        },
+        {
+          "titulo": "Melhoria contínua",
+          "texto": "o pós-crise, com as lições aprendidas",
+          "marca": "Melhoria contínua, que é o pós-crise"
+        }
+      ]
+    },
+    {
+      "tipo": "lista",
+      "marca": "No planejamento, o protocolo manda definir atividades críticas",
+      "rotulo": "Planejamento",
+      "titulo": "O que a norma manda fazer antes",
+      "elementos": [
+        {
+          "rotulo": "1",
+          "titulo": "Ativos críticos e risco avaliado continuamente",
+          "texto": "antes da crise, não durante",
+          "marca": "identificar ativos críticos, avaliar riscos continuamente"
+        },
+        {
+          "rotulo": "2",
+          "titulo": "Incidentes categorizados, com resposta específica",
+          "texto": "cada tipo de incidente com o seu procedimento",
+          "marca": "categorizar incidentes com procedimentos de resposta específicos"
+        },
+        {
+          "rotulo": "3",
+          "titulo": "Playbooks, a palavra que o próprio texto usa",
+          "texto": "sim, está escrito playbook numa norma do CNJ",
+          "marca": "cito a palavra que o próprio texto usa, playbooks"
+        },
+        {
+          "rotulo": "4",
+          "titulo": "Simulações e testes",
+          "texto": "o roteiro pronto existe para ninguém improvisar às três da manhã",
+          "marca": "E manda realizar simulações e testes."
+        }
+      ]
+    },
+    {
+      "tipo": "destaque",
+      "marca": "Ainda no planejamento, duas criações.",
+      "rotulo": "Comitê de Crises Cibernéticas",
+      "titulo": "Sete áreas especialistas na mesa",
+      "elementos": [
+        {
+          "titulo": "Sala de situação e __Comitê de Crises__",
+          "texto": "alta administração, executivos e suporte da ETIR",
+          "marca": "A sala de situação e o Comitê de Crises Cibernéticas"
+        },
+        {
+          "titulo": "Especialistas de __sete áreas__",
+          "texto": "de jurídica e comunicação a privacidade e contratação",
+          "marca": "especialistas de sete áreas: jurídica"
+        }
+      ]
+    },
+    {
+      "tipo": "fala",
+      "desenho": "megafone",
+      "marca": "Agora a sala de situação, e eu preciso ler o que a norma diz",
+      "rotulo": "A sala de situação",
+      "titulo": "O requisito que está escrito na norma",
+      "elementos": [
+        {
+          "titulo": "Preferencialmente próxima a um local de declarações à imprensa",
+          "marca": "preferencialmente próxima a um local onde se possa fazer declarações públicas"
+        },
+        {
+          "titulo": "E com equipe dedicada ao expediente durante a crise",
+          "texto": "enquanto o sistema está sequestrado, alguém cuida do expediente da sala",
+          "marca": "equipe dedicada a atividades administrativas durante a crise"
+        }
+      ]
+    },
+    {
+      "tipo": "meme",
+      "formato": "dois_botoes",
+      "marca": "Não é inútil, veja bem.",
+      "rotulo": "A hierarquia de preocupações",
+      "titulo": "O que a planta baixa já decidiu",
+      "elementos": [
+        {
+          "desenho": "terminal",
+          "titulo": "Resolver o incidente",
+          "texto": "o sistema continua fora do ar enquanto isso",
+          "marca": "Em crise de verdade, comunicação errada custa mais que o incidente"
+        },
+        {
+          "desenho": "megafone",
+          "titulo": "Falar com a imprensa",
+          "texto": "porta-voz único, verificar fatos e descartar boatos",
+          "marca": "ao exigir porta-voz único e ao mandar verificar fatos"
+        },
+        {
+          "titulo": "O fluxo pensado é do problema para o microfone",
+          "marca": "o fluxo pensado é do problema para o microfone"
+        }
+      ]
+    },
+    {
+      "tipo": "lista",
+      "marca": "Dois pontos finais do protocolo que caem.",
+      "rotulo": "Comitê de Crise",
+      "titulo": "Quem chefia e quando reúne",
+      "elementos": [
+        {
+          "rotulo": "1",
+          "titulo": "Chefia indicada pelo Presidente do órgão",
+          "texto": "com autoridade para decidir sobre comunicação",
+          "marca": "A chefia do Comitê de Crise é de profissional indicado"
+        },
+        {
+          "rotulo": "2",
+          "titulo": "Reúne assim que a ETIR identificar que virou crise",
+          "texto": "imediatamente, na sala de situação",
+          "marca": "o comitê se reúne imediatamente na sala de situação"
+        },
+        {
+          "rotulo": "!",
+          "titulo": "Incidente grave vai ao CPTRIC PJ",
+          "texto": "todos eles, diz o protocolo",
+          "marca": "todos os incidentes graves devem ser comunicados ao CPTRIC PJ"
+        }
+      ]
+    },
+    {
+      "tipo": "destaque",
+      "marca": "Último protocolo, o de Investigação para Ilícitos Cibernéticos",
+      "rotulo": "PIILC PJ",
+      "titulo": "Forense computacional em português de norma",
+      "elementos": [
+        {
+          "titulo": "O mais técnico dos três, e o mais fácil de gostar",
+          "texto": "é forense computacional escrita em português de norma",
+          "marca": "Esse é o mais técnico dos três e o mais fácil de gostar"
+        }
+      ]
+    },
+    {
+      "tipo": "fluxo",
+      "marca": "A finalidade é dupla: estabelecer procedimentos",
+      "rotulo": "Finalidade do PIILC PJ",
+      "titulo": "Coletar, preservar e comunicar",
+      "elementos": [
+        {
+          "titulo": "Coleta e preservação da evidência",
+          "texto": "procedimento escrito, não improviso",
+          "marca": "para coleta e preservação de evidências"
+        },
+        {
+          "titulo": "Comunicação obrigatória do fato",
+          "texto": "quando o fato é penalmente relevante",
+          "marca": "e a comunicação obrigatória dos fatos penalmente relevantes"
+        },
+        {
+          "titulo": "MP e polícia judiciária, em par",
+          "texto": "os dois destinatários caem juntos",
+          "marca": "Guarde os dois destinatários, que caem em par"
+        }
+      ]
+    },
+    {
+      "tipo": "placa",
+      "marca": "Primeiro requisito, e é o mais cobrável do protocolo inteiro: o relógio.",
+      "rotulo": "Requisito número um",
+      "titulo": "O relógio vem antes de tudo",
+      "elementos": [
+        {
+          "titulo": "Sincronizar data, hora e fuso com a Hora Legal Brasileira",
+          "texto": "assegurada pelo Observatório Nacional",
+          "marca": "sincronizar data, hora e fuso de todos os ativos"
+        },
+        {
+          "titulo": "Evidência digital é cronologia",
+          "texto": "investigar é montar linha do tempo com log de dez máquinas",
+          "marca": "Porque evidência digital é cronologia."
+        },
+        {
+          "titulo": "Relógio torto aponta para o inocente",
+          "texto": "sequência errada não é só inútil, ela derruba a prova em juízo",
+          "marca": "ela pode apontar para o inocente e derruba a prova em juízo"
+        },
+        {
+          "titulo": "Decore: Hora Legal Brasileira e Observatório Nacional",
+          "marca": "Decore o par: Hora Legal Brasileira e Observatório Nacional."
+        }
+      ]
+    },
+    {
+      "tipo": "lista",
+      "marca": "Segundo, o que registrar.",
+      "rotulo": "O que registrar",
+      "titulo": "Os três tipos de registro",
+      "elementos": [
+        {
+          "rotulo": "1",
+          "titulo": "Autenticações bem-sucedidas e malsucedidas",
+          "marca": "Autenticações bem-sucedidas e malsucedidas"
+        },
+        {
+          "rotulo": "2",
+          "titulo": "Acesso a recursos privilegiados",
+          "marca": "acesso a recursos privilegiados"
+        },
+        {
+          "rotulo": "3",
+          "titulo": "Acesso e alteração nos próprios registros de auditoria",
+          "texto": "logar quem mexeu no log, porque invasor competente apaga o rastro",
+          "marca": "e acesso e alteração nos próprios registros de auditoria"
+        },
+        {
+          "rotulo": "4",
+          "titulo": "Cada registro leva usuário, evento, hora legal e IP com porta",
+          "marca": "e endereço IP com porta de origem."
+        }
+      ]
+    },
+    {
+      "tipo": "destaque",
+      "marca": "Terceiro, e decore o prazo",
+      "rotulo": "O prazo",
+      "titulo": "Guarda mínima dos registros",
+      "elementos": [
+        {
+          "titulo": "__Seis meses__, no mínimo",
+          "texto": "e recomenda-se guardar não só localmente, também remotamente",
+          "marca": "armazenados pelo período mínimo de seis meses"
+        }
+      ]
+    },
+    {
+      "tipo": "lista",
+      "marca": "Quarto, a coleta.",
+      "rotulo": "A coleta",
+      "titulo": "O que a ETIR recolhe",
+      "elementos": [
+        {
+          "rotulo": "1",
+          "titulo": "As mídias afetadas ou as imagens forenses",
+          "texto": "imagem forense é a cópia bit a bit, para investigar na cópia e nunca no original",
+          "marca": "as mídias dos dispositivos afetados ou as respectivas imagens forenses"
+        },
+        {
+          "rotulo": "2",
+          "titulo": "Os dados voláteis, com destaque para a memória RAM",
+          "texto": "é onde mora o que está rodando no momento do ataque",
+          "marca": "os dados voláteis, com destaque para a memória RAM"
+        },
+        {
+          "rotulo": "3",
+          "titulo": "Desligar antes de coletar a memória destrói prova",
+          "texto": "por isso a ordem importa",
+          "marca": "desligar antes de coletar a memória destrói prova"
+        }
+      ]
+    },
+    {
+      "tipo": "rotulado",
+      "desenho": "assinatura",
+      "marca": "Quinto, a preservação",
+      "rotulo": "Resumo criptográfico",
+      "titulo": "O hash do arquivo coletado",
+      "elementos": [
+        {
+          "titulo": "Impressão digital matemática",
+          "texto": "se mudar um único bit, o hash muda inteiro",
+          "marca": "Resumo criptográfico é o hash"
+        },
+        {
+          "titulo": "Prova em juízo, meses depois",
+          "texto": "que o arquivo não foi alterado desde a coleta",
+          "marca": "É assim que se prova meses depois, em juízo"
+        }
+      ]
+    },
+    {
+      "tipo": "fala",
+      "desenho": "tribunal",
+      "marca": "Sexto, o material coletado é lacrado e custodiado",
+      "rotulo": "Cadeia de custódia",
+      "titulo": "Onde a sua profissão encosta na sala de audiência",
+      "elementos": [
+        {
+          "titulo": "Termo de Custódia dos Ativos de Informação",
+          "texto": "quem lacra e custodia é o responsável da ETIR",
+          "marca": "que preenche o Termo de Custódia dos Ativos de Informação"
+        },
+        {
+          "titulo": "Não basta a prova ser verdadeira",
+          "texto": "precisa de registro ininterrupto de quem a teve em mãos desde a coleta",
+          "marca": "Isso é cadeia de custódia, e é o conceito que liga"
+        },
+        {
+          "titulo": "Prova sem cadeia de custódia cai, mesmo sendo verdadeira",
+          "marca": "Prova sem cadeia de custódia documentada cai"
+        }
+      ]
+    },
+    {
+      "tipo": "contraste",
+      "marca": "as ações de restabelecimento do serviço não devem comprometer",
+      "rotulo": "Bom senso raro",
+      "titulo": "Voltar rápido contra preservar a prova",
+      "elementos": [
+        {
+          "rotulo": "Restabelecer",
+          "titulo": "Voltar com o serviço no ar",
+          "texto": "a pressa de religar costuma apagar justamente o que seria a prova",
+          "marca": "não devem comprometer a coleta e a preservação das evidências"
+        },
+        {
+          "rotulo": "Preservar",
+          "titulo": "A norma reconhece o conflito",
+          "texto": "em vez de fingir que não existe, ela manda não comprometer a coleta",
+          "marca": "a norma reconhece o conflito em vez de fingir que não existe"
+        }
+      ]
+    },
+    {
+      "tipo": "lista",
+      "marca": "O resumo do que levar desta caminhada",
+      "rotulo": "Resumo, parte 1",
+      "titulo": "A Resolução 396 em cinco linhas",
+      "elementos": [
+        {
+          "rotulo": "1",
+          "titulo": "Nasceu do ransomware no STJ, comitê em 7 dias, resolução em 7 meses",
+          "marca": "Comitê criado sete dias depois"
+        },
+        {
+          "rotulo": "2",
+          "titulo": "Aplica-se a todos, à exceção do STF",
+          "texto": "essa exceção é a pegadinha número um do bloco",
+          "marca": "Aplica-se a todos os órgãos do Poder Judiciário à exceção do STF"
+        },
+        {
+          "rotulo": "3",
+          "titulo": "Guarda-chuva é segurança da informação",
+          "texto": "disponibilidade, integridade, confidencialidade e autenticidade",
+          "marca": "Segurança da informação é o guarda-chuva, segurança cibernética está dentro"
+        },
+        {
+          "rotulo": "4",
+          "titulo": "Quatro objetivos no 6º, quatro ações no 9º",
+          "marca": "Quatro objetivos no artigo sexto"
+        },
+        {
+          "rotulo": "5",
+          "titulo": "Artigo 11: backup segregado e testes semestrais",
+          "marca": "No artigo décimo primeiro, backup segregado"
+        }
+      ]
+    },
+    {
+      "tipo": "lista",
+      "marca": "Comitê Gestor de Segurança da Informação, o CGSI PJ",
+      "rotulo": "Resumo, parte 2",
+      "titulo": "Comitês, centro nacional e a frase de ouro",
+      "elementos": [
+        {
+          "rotulo": "1",
+          "titulo": "CGSI PJ: doze integrantes, coordenado pelo CNJ",
+          "texto": "reuniões semestrais, e o STF com duas cadeiras apesar de estar fora",
+          "marca": "doze integrantes, coordenado pelo CNJ"
+        },
+        {
+          "rotulo": "2",
+          "titulo": "CPTRIC PJ é o centro nacional, e reportar é obrigatório",
+          "marca": "CPTRIC PJ é o centro nacional"
+        },
+        {
+          "rotulo": "3",
+          "titulo": "Segurança fora da TIC, direto na alta administração",
+          "texto": "segregação de funções, e está certíssimo",
+          "marca": "se você guardar uma só coisa desta aula, guarde essa"
+        },
+        {
+          "rotulo": "4",
+          "titulo": "Política acima, estratégia dentro, com quatro instrumentos",
+          "marca": "Política acima, estratégia dentro."
+        },
+        {
+          "rotulo": "5",
+          "titulo": "Gestão de usuários: identidades, acessos e privilégios",
+          "marca": "Gestão de usuários: identidades, acessos e privilégios."
+        }
+      ]
+    },
+    {
+      "tipo": "lista",
+      "marca": "Portaria cento e sessenta e dois, de dez de junho de dois mil e vinte e um:",
+      "rotulo": "Resumo, parte 3",
+      "titulo": "A portaria e os três protocolos",
+      "elementos": [
+        {
+          "rotulo": "1",
+          "titulo": "Três protocolos, quatro manuais, um glossário, oito anexos",
+          "texto": "atualizáveis a qualquer tempo por indicação do comitê gestor",
+          "marca": "três protocolos, quatro manuais, um glossário, oito anexos, atualizáveis"
+        },
+        {
+          "rotulo": "2",
+          "titulo": "Prevenção: cinco funções copiadas do NIST",
+          "texto": "identificar, proteger, detectar, responder, recuperar",
+          "marca": "cinco funções copiadas do NIST"
+        },
+        {
+          "rotulo": "3",
+          "titulo": "Quatro fases: detecção, triagem, análise e resposta",
+          "texto": "e ETIR obrigatória, com autonomia compartilhada, ou seja, sem poder de veto",
+          "marca": "Gestão de incidentes em quatro fases"
+        },
+        {
+          "rotulo": "4",
+          "titulo": "Crises: quatro gatilhos, incluindo atenção da mídia",
+          "texto": "três fases, comitê com sete áreas, sala perto da imprensa, porta-voz único",
+          "marca": "Crises: quatro gatilhos, incluindo atenção da mídia."
+        }
+      ]
+    },
+    {
+      "tipo": "lista",
+      "marca": "Investigação: Hora Legal Brasileira pelo Observatório Nacional",
+      "rotulo": "Resumo, parte 4",
+      "titulo": "A investigação forense",
+      "elementos": [
+        {
+          "rotulo": "1",
+          "titulo": "Hora Legal Brasileira, pelo Observatório Nacional",
+          "marca": "logs guardados por no mínimo seis meses"
+        },
+        {
+          "rotulo": "2",
+          "titulo": "Imagem forense, dados voláteis e resumo criptográfico",
+          "marca": "imagem forense e dados voláteis, resumo criptográfico"
+        },
+        {
+          "rotulo": "3",
+          "titulo": "Termo de Custódia, e aviso ao MP e à polícia judiciária",
+          "marca": "e comunicação obrigatória ao Ministério Público"
+        }
+      ]
+    },
+    {
+      "tipo": "placa",
+      "marca": "Quando voltar, se sobrar meia hora, faça só duas coisas.",
+      "rotulo": "Para a próxima",
+      "titulo": "Os dois artigos que mais pagam",
+      "elementos": [
+        {
+          "titulo": "Releia o artigo 21 e o artigo 25 da 396",
+          "marca": "Releia o artigo vigésimo primeiro e o artigo vigésimo quinto"
+        },
+        {
+          "titulo": "Um é o mais inteligente, o outro é o mais decorável",
+          "texto": "juntos eles são a maior parte do que cai desse bloco",
+          "marca": "Um é o mais inteligente e o outro é o mais decorável"
+        }
+      ]
+    },
+    {
+      "tipo": "destaque",
+      "marca": "E uma observação final, sem piada nenhuma.",
+      "rotulo": "Por que esse bloco é o primeiro",
+      "titulo": "Você não está aprendendo segurança",
+      "elementos": [
+        {
+          "titulo": "Setenta por cento você já sabe fazer",
+          "texto": "backup segregado, log centralizado, hash, resposta a incidente",
+          "marca": "uns setenta por cento é coisa que você já sabe fazer"
+        },
+        {
+          "titulo": "Está aprendendo a __tradução__",
+          "texto": "setenta por cento é coisa que você já faz, com outro nome",
+          "marca": "O que você não sabia é o nome que o Estado deu."
+        }
+      ]
+    },
+    {
+      "tipo": "destaque",
+      "marca": "Próxima aula, se quiser seguir a ordem",
+      "rotulo": "Próxima caminhada",
+      "titulo": "MoReq Jus, a Resolução 522",
+      "elementos": [
+        {
+          "titulo": "Modelo de requisitos de documento digital",
+          "texto": "depois fecha o bloco e entra governança, com COBIT e ITIL",
+          "marca": "Depois disso fecha o bloco de normativos"
+        }
+      ]
+    }
+  ]
+}

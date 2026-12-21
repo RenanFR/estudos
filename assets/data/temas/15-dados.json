@@ -283,8 +283,8 @@
     }
   ],
   "video": {
-    "url": "https://firebasestorage.googleapis.com/v0/b/agama-tec.appspot.com/o/estudos%2Ftrf3%2Faulas%2Faula14-dados.mp4?alt=media&token=2e5c7488-8c37-4e7b-9dbf-1625a247c7a6",
-    "poster": "https://firebasestorage.googleapis.com/v0/b/agama-tec.appspot.com/o/estudos%2Ftrf3%2Faulas%2Faula14-dados.jpg?alt=media&token=2e5c7488-8c37-4e7b-9dbf-1625a247c7a6",
+    "url": "https://firebasestorage.googleapis.com/v0/b/agama-tec.appspot.com/o/estudos%2Ftrf3%2Faulas%2Faula14-dados.mp4?alt=media&token=f06f2948-5cdf-4eca-a51d-50569cd22e19",
+    "poster": "https://firebasestorage.googleapis.com/v0/b/agama-tec.appspot.com/o/estudos%2Ftrf3%2Faulas%2Faula14-dados.jpg?alt=media&token=f06f2948-5cdf-4eca-a51d-50569cd22e19",
     "duracao": "30 min",
     "capitulos": [
       {
@@ -292,64 +292,228 @@
         "t": 0
       },
       {
-        "titulo": "Codd, 1970, e as chaves",
+        "titulo": "Parece a mais fácil e é a mais traiçoeira",
+        "t": 5
+      },
+      {
+        "titulo": "Codd, 1970, e o vocabulário formal",
+        "t": 42
+      },
+      {
+        "titulo": "Seis nomes para a mesma ideia de identificar",
         "t": 74
       },
       {
-        "titulo": "Transparência é a resposta de prova",
-        "t": 146
+        "titulo": "Quatro integridades, e a banca cobra o nome",
+        "t": 102
       },
       {
-        "titulo": "Peter Chen, 1976",
-        "t": 213
+        "titulo": "Espalhado em vários nós, e um só por fora",
+        "t": 124
       },
       {
-        "titulo": "As três anomalias",
+        "titulo": "Três coisas que o usuário não precisa saber",
+        "t": 148
+      },
+      {
+        "titulo": "A tecnologia que sobrevive em edital",
+        "t": 166
+      },
+      {
+        "titulo": "Peter Chen, 1976, e três níveis",
+        "t": 208
+      },
+      {
+        "titulo": "Quem é retângulo e quem é losango",
+        "t": 243
+      },
+      {
+        "titulo": "A classificação que a banca adora",
+        "t": 260
+      },
+      {
+        "titulo": "Máxima, mínima e participação",
+        "t": 295
+      },
+      {
+        "titulo": "Muitos para muitos vira tabela própria",
+        "t": 313
+      },
+      {
+        "titulo": "Dois pares que a banca cruza",
+        "t": 331
+      },
+      {
+        "titulo": "As três anomalias da tabela mal projetada",
         "t": 366
       },
       {
-        "titulo": "1FN, 2FN e 3FN",
-        "t": 409
+        "titulo": "A determina B",
+        "t": 393
       },
       {
-        "titulo": "Mais forte que a terceira",
-        "t": 537
+        "titulo": "Nenhuma célula guarda lista",
+        "t": 413
       },
       {
-        "titulo": "ACID",
-        "t": 641
+        "titulo": "A segunda forma normal só existe com chave composta",
+        "t": 442
       },
       {
-        "titulo": "Os três problemas e os quatro níveis",
-        "t": 686
+        "titulo": "O nome do produto na tabela errada",
+        "t": 483
       },
       {
-        "titulo": "DDL, DML, DCL e TCL",
-        "t": 878
+        "titulo": "Nada de atributo comum mandando em atributo comum",
+        "t": 501
       },
       {
-        "titulo": "JOIN, WHERE e HAVING",
-        "t": 954
+        "titulo": "Boyce Codd, a definição",
+        "t": 539
       },
       {
-        "titulo": "Agrega sem colapsar as linhas",
-        "t": 1163
+        "titulo": "Boyce Codd é mais forte que a terceira",
+        "t": 557
+      },
+      {
+        "titulo": "Boyce Codd é mais forte",
+        "t": 590
+      },
+      {
+        "titulo": "Normalizar nem sempre é o certo",
+        "t": 612
+      },
+      {
+        "titulo": "ACID, uma definição exata para cada letra",
+        "t": 644
+      },
+      {
+        "titulo": "Três problemas, e os nomes em inglês caem",
+        "t": 677
+      },
+      {
+        "titulo": "Mesmo registro ou conjunto diferente?",
+        "t": 722
+      },
+      {
+        "titulo": "Cada nível corta um problema a mais",
+        "t": 734
+      },
+      {
+        "titulo": "Bloquear antes ou verificar depois",
+        "t": 786
+      },
+      {
+        "titulo": "O teorema que define banco distribuído",
+        "t": 835
+      },
+      {
+        "titulo": "Quatro famílias de comando",
+        "t": 873
+      },
+      {
+        "titulo": "TRUNCATE e SELECT, as duas armadilhas",
+        "t": 902
+      },
+      {
+        "titulo": "Sete junções, e a diferença está no que sobra",
+        "t": 951
+      },
+      {
+        "titulo": "Três classificações, e uma importa mais",
+        "t": 1018
+      },
+      {
+        "titulo": "NOT IN com nulo não retorna nada",
+        "t": 1060
+      },
+      {
+        "titulo": "Agregação ignora nulo, menos uma",
+        "t": 1089
+      },
+      {
+        "titulo": "A ordem que explica todas as regras",
+        "t": 1132
+      },
+      {
+        "titulo": "Agrega sem colapsar a linha",
+        "t": 1153
+      },
+      {
+        "titulo": "Numeração, deslocamento e posição",
+        "t": 1190
+      },
+      {
+        "titulo": "Três Vs na origem, cinco na cobrança",
+        "t": 1251
+      },
+      {
+        "titulo": "Veracidade entrou depois porque ninguém checava",
+        "t": 1273
       },
       {
         "titulo": "As quatro características de Inmon",
-        "t": 1299
+        "t": 1298
       },
       {
-        "titulo": "Fato, dimensão e os três esquemas",
-        "t": 1410
+        "titulo": "De cima para baixo ou de baixo para cima",
+        "t": 1335
       },
       {
-        "titulo": "Onde a transformação acontece",
-        "t": 1534
+        "titulo": "O que você soma e o que você filtra",
+        "t": 1364
       },
       {
-        "titulo": "Os pontos que pagam",
-        "t": 1646
+        "titulo": "A primeira decisão do projeto dimensional",
+        "t": 1390
+      },
+      {
+        "titulo": "Estrela, floco de neve e constelação",
+        "t": 1409
+      },
+      {
+        "titulo": "Estrela é desnormalizada, floco é normalizada",
+        "t": 1446
+      },
+      {
+        "titulo": "Três tipos, e o dois é o que preserva histórico",
+        "t": 1468
+      },
+      {
+        "titulo": "Transacional contra analítico",
+        "t": 1496
+      },
+      {
+        "titulo": "Cinco verbos de análise",
+        "t": 1520
+      },
+      {
+        "titulo": "Transformar antes ou transformar depois",
+        "t": 1533
+      },
+      {
+        "titulo": "Antes e fora, ou depois e dentro",
+        "t": 1570
+      },
+      {
+        "titulo": "Lake, lakehouse e mesh",
+        "t": 1589
+      },
+      {
+        "titulo": "O destino de todo data lake sem governança",
+        "t": 1618
+      },
+      {
+        "titulo": "O que levar desta caminhada",
+        "t": 1649
+      },
+      {
+        "titulo": "E o resto do que a prova cobra",
+        "t": 1714
+      },
+      {
+        "titulo": "DevOps, DevSecOps e testes de software",
+        "t": 1778
       }
     ]
   }

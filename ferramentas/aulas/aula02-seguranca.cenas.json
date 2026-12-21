@@ -1,0 +1,1186 @@
+{
+  "nome": "aula02-seguranca",
+  "cabecalho": "Aula 02 A, ENSEC-PJ e Resolução 396",
+  "roteiro": "/Users/renanrodrigues/Documents/Carreira/Estudo-TRF3/aulas/Aula02_roteiro.txt",
+  "audio": "/Users/renanrodrigues/Documents/Carreira/Estudo-TRF3/aulas/Aula02A_Resolucao_CNJ_396_ENSEC_PJ.mp3",
+  "saida": "/Users/renanrodrigues/Documents/Carreira/Estudo-TRF3/aulas/Aula02A_ENSEC.mp4",
+  "cenas": [
+    {
+      "tipo": "capa",
+      "titulo": "ENSEC PJ e a Resolução 396",
+      "nota": "A norma que nasceu do ataque ao STJ. Vinte e quatro minutos."
+    },
+    {
+      "tipo": "lista",
+      "marca": "Tema: Estratégia Nacional de Segurança Cibernética do Poder Judiciário.",
+      "rotulo": "O bloco de hoje",
+      "titulo": "Duas normas que nunca se separam",
+      "elementos": [
+        {
+          "rotulo": "!",
+          "titulo": "Na prática, o tema são duas normas",
+          "texto": "uma cria a moldura, a outra põe a técnica dentro",
+          "marca": "Na prática, duas normas"
+        },
+        {
+          "rotulo": "396",
+          "titulo": "Resolução 396, de 2021",
+          "texto": "cria a estratégia, a política e os comitês",
+          "marca": "a Resolução trezentos e noventa e seis, de dois mil e vinte e um"
+        },
+        {
+          "rotulo": "162",
+          "titulo": "Portaria 162, do mesmo ano",
+          "texto": "aprova os anexos: três protocolos, quatro manuais e um glossário",
+          "marca": "a Portaria cento e sessenta e dois, do mesmo ano"
+        }
+      ]
+    },
+    {
+      "tipo": "destaque",
+      "marca": "Antes de qualquer artigo, o contexto",
+      "rotulo": "3 de novembro de 2020",
+      "titulo": "O dia em que o STJ parou",
+      "elementos": [
+        {
+          "titulo": "__Ransomware__ no STJ",
+          "texto": "a única norma do edital que nasceu de um desastre datado",
+          "marca": "o Superior Tribunal de Justiça foi atingido por um ataque de ransomware"
+        }
+      ]
+    },
+    {
+      "tipo": "rotulado",
+      "desenho": "cadeado",
+      "marca": "Ransomware é um programa que entra na rede",
+      "rotulo": "O mecanismo",
+      "titulo": "O que o ransomware faz",
+      "elementos": [
+        {
+          "titulo": "Criptografa os arquivos",
+          "texto": "embaralha o conteúdo com uma senha matemática",
+          "marca": "criptografa os arquivos e some com a chave"
+        },
+        {
+          "titulo": "Some com a chave",
+          "texto": "o arquivo continua lá, ocupando espaço, e é lixo",
+          "marca": "Sem a chave, o arquivo continua lá"
+        },
+        {
+          "titulo": "Não é roubo, é sequestro",
+          "texto": "o dado fica inacessível no lugar onde sempre esteve",
+          "marca": "Não é roubo, é sequestro"
+        },
+        {
+          "titulo": "A chave volta por dinheiro",
+          "texto": "normalmente em cripto, e ransom é resgate em inglês",
+          "marca": "oferece a chave de volta por dinheiro"
+        }
+      ]
+    },
+    {
+      "tipo": "meme",
+      "formato": "tudo_bem",
+      "desenho": "pessoa_sentada",
+      "marca": "O STJ ficou com os sistemas fora do ar.",
+      "rotulo": "O estrago",
+      "titulo": "Um tribunal superior inteiro parado",
+      "elementos": [
+        {
+          "titulo": "Sessões de julgamento suspensas",
+          "marca": "Sessões de julgamento suspensas"
+        },
+        {
+          "titulo": "Processos inacessíveis",
+          "marca": "processos inacessíveis"
+        },
+        {
+          "titulo": "Backup comprometido",
+          "marca": "backup comprometido"
+        },
+        {
+          "titulo": "E tudo porque alguém clicou em algum lugar",
+          "remate": true,
+          "marca": "porque alguém clicou em algum lugar"
+        }
+      ]
+    },
+    {
+      "tipo": "fala",
+      "desenho": "documento",
+      "marca": "E aqui está a parte que explica o Estado melhor que qualquer teoria.",
+      "rotulo": "A resposta institucional",
+      "titulo": "O que veio depois do ataque",
+      "elementos": [
+        {
+          "titulo": "Não veio demissão, não veio auditoria independente. Veio uma resolução",
+          "marca": "Não veio demissão, não veio responsabilização pública"
+        },
+        {
+          "titulo": "O Estado foi invadido e respondeu publicando norma",
+          "texto": "quando a realidade bate na porta, ele escreve um documento dizendo que ela não deveria ter batido",
+          "marca": "O Estado foi invadido e respondeu publicando norma."
+        }
+      ]
+    },
+    {
+      "tipo": "lista",
+      "marca": "Mas, e isso é importante para você não estudar isso com desprezo",
+      "rotulo": "O conteúdo é razoável",
+      "titulo": "O que foi copiado, e foi copiado certo",
+      "elementos": [
+        {
+          "rotulo": "1",
+          "titulo": "NIST Cybersecurity Framework",
+          "texto": "você reconhece de cara, é o mesmo que o mercado usa",
+          "marca": "Você vai reconhecer o NIST Cybersecurity Framework"
+        },
+        {
+          "rotulo": "2",
+          "titulo": "ISO 27001",
+          "texto": "requisitos do sistema de gestão de segurança da informação",
+          "marca": "a ISO vinte e sete mil e um"
+        },
+        {
+          "rotulo": "3",
+          "titulo": "ISO 27005",
+          "texto": "gestão de riscos de segurança da informação",
+          "marca": "a ISO vinte e sete mil e cinco"
+        },
+        {
+          "rotulo": "4",
+          "titulo": "Resposta a incidentes",
+          "texto": "conceitos que já são padrão de mercado",
+          "marca": "conceitos de resposta a incidentes que são padrão de mercado"
+        },
+        {
+          "rotulo": "!",
+          "titulo": "O ridículo não está no conteúdo técnico",
+          "texto": "está na estrutura de comitês construída em volta dele",
+          "marca": "O ridículo não está no conteúdo técnico"
+        }
+      ]
+    },
+    {
+      "tipo": "cartoes",
+      "colunas": 3,
+      "marca": "O mapa do que a gente cobre hoje.",
+      "rotulo": "O mapa",
+      "titulo": "Quem faz o quê",
+      "elementos": [
+        {
+          "rotulo": "396",
+          "titulo": "Cria a estratégia, a política e os comitês",
+          "marca": "A Resolução trezentos e noventa e seis cria a estratégia",
+          "texto": "a norma que cria a ENSEC PJ"
+        },
+        {
+          "rotulo": "162",
+          "titulo": "Aprova os anexos",
+          "texto": "três protocolos, quatro manuais e um glossário",
+          "marca": "A Portaria cento e sessenta e dois aprova os anexos"
+        },
+        {
+          "rotulo": "Edital",
+          "titulo": "Nunca se separam em prova",
+          "marca": "As duas aparecem juntas no seu edital",
+          "texto": "no edital elas aparecem sempre juntas"
+        }
+      ]
+    },
+    {
+      "tipo": "lista",
+      "marca": "Duas normas ancestrais que são citadas",
+      "rotulo": "De onde vêm",
+      "titulo": "As duas normas ancestrais",
+      "elementos": [
+        {
+          "rotulo": "370",
+          "titulo": "Resolução 370, de 2021",
+          "texto": "a Estratégia Nacional de TI e Comunicação do Judiciário",
+          "marca": "A Resolução trezentos e setenta, de dois mil e vinte e um"
+        },
+        {
+          "rotulo": "Sigla",
+          "titulo": "ENTIC JUD, a estratégia geral de TI",
+          "texto": "veio antes da estratégia de segurança",
+          "marca": "a ENTIC JUD, a estratégia geral de TI do Judiciário"
+        },
+        {
+          "rotulo": "242",
+          "titulo": "Portaria 242 criou o Comitê de Segurança Cibernética",
+          "texto": "10 de novembro de 2020, sete dias depois do ataque",
+          "marca": "E a Portaria duzentos e quarenta e dois, que criou o Comitê"
+        }
+      ]
+    },
+    {
+      "tipo": "contraste",
+      "marca": "Agora preste atenção na data da Portaria duzentos e quarenta e dois",
+      "rotulo": "Sete dias",
+      "titulo": "Sequestrado numa terça, comitê na terça seguinte",
+      "elementos": [
+        {
+          "rotulo": "3 de novembro",
+          "titulo": "O Judiciário é sequestrado",
+          "texto": "ransomware no STJ, tribunal superior inteiro fora do ar",
+          "marca": "O ataque ao STJ foi em três de novembro."
+        },
+        {
+          "rotulo": "10 de novembro",
+          "titulo": "Nasce o comitê",
+          "texto": "a Portaria 242 cria o Comitê de Segurança Cibernética do Judiciário",
+          "marca": "criou um comitê na terça seguinte"
+        }
+      ]
+    },
+    {
+      "tipo": "fala",
+      "desenho": "pessoa_cansada",
+      "marca": "Pensa no que isso significa.",
+      "rotulo": "Post mortem",
+      "titulo": "O que foi consertado",
+      "elementos": [
+        {
+          "titulo": "Não existia comitê de segurança cibernética antes do ataque",
+          "marca": "Não existia comitê de segurança cibernética antes do ataque."
+        },
+        {
+          "titulo": "No post mortem você conserta o sistema. Aqui consertaram o organograma",
+          "texto": "e a resolução completa só saiu sete meses depois, em junho de 2021",
+          "marca": "e aqui o que foi consertado foi o organograma"
+        }
+      ]
+    },
+    {
+      "tipo": "lista",
+      "marca": "Resolução trezentos e noventa e seis, de sete de junho de dois mil e vinte e um, assinada",
+      "rotulo": "Resolução CNJ 396/2021",
+      "titulo": "A norma, e a sigla que cai escrita",
+      "elementos": [
+        {
+          "rotulo": "396",
+          "titulo": "Assinada pelo ministro Luiz Fux",
+          "texto": "sete de junho de 2021, sete meses depois do ataque",
+          "marca": "assinada pelo ministro Luiz Fux."
+        },
+        {
+          "rotulo": "Ementa",
+          "titulo": "Institui a ENSEC PJ",
+          "texto": "Estratégia Nacional de Segurança Cibernética do Poder Judiciário",
+          "marca": "A ementa diz: institui a Estratégia Nacional"
+        },
+        {
+          "rotulo": "!",
+          "titulo": "Guarde a sigla, ela cai escrita",
+          "marca": "Guarde a sigla, ela cai escrita."
+        }
+      ]
+    },
+    {
+      "tipo": "placa",
+      "marca": "Mas o artigo primeiro traz uma pegadinha de ouro.",
+      "rotulo": "Artigo 1º",
+      "titulo": "A norma não concorda com o próprio título",
+      "elementos": [
+        {
+          "titulo": "A ementa fala só em segurança cibernética",
+          "marca": "a ementa fala só de segurança cibernética"
+        },
+        {
+          "titulo": "O artigo 1º fala em segurança da informação e cibernética",
+          "marca": "e o artigo primeiro fala de segurança da informação e cibernética"
+        },
+        {
+          "titulo": "A diferença entre as duas vale questão",
+          "texto": "não é detalhe decorativo, existe diferença conceitual real",
+          "marca": "porque existe diferença conceitual real entre as duas coisas"
+        }
+      ]
+    },
+    {
+      "tipo": "contraste",
+      "marca": "Segurança da informação é o guarda-chuva.",
+      "rotulo": "A hierarquia",
+      "titulo": "A maior é segurança da informação",
+      "elementos": [
+        {
+          "rotulo": "Guarda-chuva",
+          "titulo": "Segurança da informação",
+          "texto": "papel no arquivo, conversa no corredor, pendrive na gaveta, cadeado na sala dos servidores",
+          "marca": "Protege a informação em qualquer suporte"
+        },
+        {
+          "rotulo": "Subconjunto",
+          "titulo": "Segurança cibernética",
+          "texto": "só o meio digital e as redes. Cibernética está dentro, e não o contrário",
+          "marca": "Segurança cibernética é o subconjunto que trata do meio digital"
+        }
+      ]
+    },
+    {
+      "tipo": "destaque",
+      "marca": "A resolução admite isso nos considerandos",
+      "rotulo": "Nas palavras da própria norma",
+      "titulo": "Área sistêmica e mais abrangente",
+      "elementos": [
+        {
+          "titulo": "A maior é __segurança da informação__",
+          "texto": "cibernética é o pedaço digital dela, e não o contrário",
+          "marca": "Decore essa hierarquia: a maior é segurança da informação."
+        }
+      ]
+    },
+    {
+      "tipo": "fala",
+      "desenho": "tribunal",
+      "marca": "Agora a segunda pegadinha do artigo primeiro",
+      "rotulo": "A exceção do STF",
+      "titulo": "Quem a estratégia não alcança",
+      "elementos": [
+        {
+          "titulo": "Aplica-se a todos os órgãos, à exceção do Supremo Tribunal Federal",
+          "marca": "à exceção do Supremo Tribunal Federal."
+        },
+        {
+          "titulo": "A exceção aparece em sete artigos diferentes, como um refrão",
+          "marca": "aparece em sete artigos diferentes, como um refrão"
+        },
+        {
+          "titulo": "O CNJ controla o Judiciário todo, menos quem está acima dele",
+          "texto": "a fiscalização sempre para um andar antes do topo",
+          "marca": "Porque o Supremo é autônomo administrativamente"
+        }
+      ]
+    },
+    {
+      "tipo": "placa",
+      "marca": "Para a prova, a regra é mecânica",
+      "rotulo": "Como a banca cobra",
+      "titulo": "A troca que derruba a questão",
+      "elementos": [
+        {
+          "titulo": "Disse que se aplica a todos os órgãos? Errada",
+          "marca": "se a questão disser que a ENSEC PJ se aplica a todos os órgãos"
+        },
+        {
+          "titulo": "Disse que o STF está fora? Certa",
+          "texto": "guarde e lucre, porque isso cai",
+          "marca": "Se disser que o STF está fora, está certa."
+        }
+      ]
+    },
+    {
+      "tipo": "lista",
+      "marca": "O parágrafo único do artigo primeiro lista oito temas",
+      "rotulo": "Artigo 1º, parágrafo único",
+      "titulo": "Os oito temas, pelo que revelam",
+      "elementos": [
+        {
+          "rotulo": "!",
+          "titulo": "Não decore os oito, guarde o que eles revelam",
+          "texto": "a estratégia cobre bem mais do que o digital",
+          "marca": "Não decore os oito, guarde o que eles revelam"
+        },
+        {
+          "rotulo": "1",
+          "titulo": "Segurança da informação, de forma ampla",
+          "marca": "a estratégia cobre segurança da informação de forma ampla"
+        },
+        {
+          "rotulo": "2",
+          "titulo": "Segurança física e proteção de dados pessoais",
+          "marca": "segurança física, proteção de dados pessoais"
+        },
+        {
+          "rotulo": "3",
+          "titulo": "As quatro propriedades clássicas",
+          "texto": "disponibilidade, integridade, confidencialidade e autenticidade",
+          "marca": "as quatro propriedades clássicas"
+        },
+        {
+          "rotulo": "4",
+          "titulo": "Planejamento, normatização e comunicação",
+          "marca": "planejamento e normatização, comunicação"
+        },
+        {
+          "rotulo": "5",
+          "titulo": "Cultura e formação de pessoal",
+          "marca": "e cultura, e formação de pessoal."
+        }
+      ]
+    },
+    {
+      "tipo": "cartoes",
+      "colunas": 4,
+      "marca": "E vale destacar o inciso quarto",
+      "rotulo": "Inciso IV",
+      "titulo": "As quatro propriedades",
+      "elementos": [
+        {
+          "rotulo": "D",
+          "titulo": "Disponibilidade",
+          "texto": "o dado estar acessível quando precisam dele",
+          "marca": "Disponibilidade é o dado estar acessível quando precisam dele."
+        },
+        {
+          "rotulo": "I",
+          "titulo": "Integridade",
+          "texto": "o dado não ter sido alterado sem autorização",
+          "marca": "Integridade é o dado não ter sido alterado sem autorização."
+        },
+        {
+          "rotulo": "C",
+          "titulo": "Confidencialidade",
+          "texto": "só quem tem direito consegue ler",
+          "marca": "Confidencialidade é só quem tem direito conseguir ler."
+        },
+        {
+          "rotulo": "A",
+          "titulo": "Autenticidade",
+          "texto": "provar que o dado veio de quem diz ter vindo",
+          "marca": "Autenticidade é poder provar que o dado veio de quem diz ter vindo."
+        }
+      ]
+    },
+    {
+      "tipo": "meme",
+      "formato": "recusa_aceita",
+      "marca": "Repare qual delas o ransomware quebrou no STJ",
+      "rotulo": "O caso do STJ",
+      "titulo": "Qual propriedade caiu",
+      "elementos": [
+        {
+          "reacao": "aceita",
+          "titulo": "Integridade, confidencialidade, autenticidade",
+          "texto": "os dados continuaram íntegros, confidenciais e autênticos o tempo todo",
+          "marca": "Os dados estavam íntegros, confidenciais e autênticos."
+        },
+        {
+          "reacao": "recusa",
+          "titulo": "Disponibilidade",
+          "texto": "só estavam inalcançáveis, e isso bastou para parar o tribunal inteiro",
+          "marca": "Só estavam inalcançáveis."
+        },
+        {
+          "reacao": "aceita",
+          "titulo": "As quatro são independentes",
+          "texto": "é o exemplo perfeito disso, e por isso a banca gosta de inverter",
+          "marca": "É o exemplo perfeito de que as quatro são independentes."
+        }
+      ]
+    },
+    {
+      "tipo": "meme",
+      "formato": "cerebro",
+      "marca": "O artigo segundo diz que o objetivo da estratégia é aprimorar",
+      "rotulo": "Maturidade",
+      "titulo": "Elevar o nível de maturidade",
+      "elementos": [
+        {
+          "titulo": "Nível 1, o herói que resolve no susto",
+          "marca": "Nível um é o herói que resolve no susto"
+        },
+        {
+          "titulo": "Nível 5, processo medido e melhorado",
+          "marca": "nível cinco é o processo medido e melhorado continuamente"
+        },
+        {
+          "titulo": "Elevar maturidade é parar de depender de quem sabe",
+          "texto": "a escala vem de modelos como o CMMI, que você vê nas específicas",
+          "marca": "parar de depender do sujeito que sabe das coisas"
+        }
+      ]
+    },
+    {
+      "tipo": "fala",
+      "desenho": "trofeu",
+      "marca": "O artigo quarto define a visão.",
+      "rotulo": "Artigo 4º",
+      "titulo": "O artigo inteiro",
+      "elementos": [
+        {
+          "titulo": "A visão consiste em alcançar a excelência em segurança cibernética",
+          "marca": "alcançar a excelência em segurança cibernética no Poder Judiciário"
+        },
+        {
+          "titulo": "Num documento de arquitetura isso levaria pedido de apagar",
+          "marca": "levaria um comentário no pull request pedindo para apagar"
+        },
+        {
+          "titulo": "Sem ser cobrado por resultado, o Estado se cobra por declaração",
+          "texto": "o tribunal não tem cliente que vá embora, porque é monopólio",
+          "marca": "esse tipo de artigo existe porque o Estado não pode ser cobrado por resultado"
+        }
+      ]
+    },
+    {
+      "tipo": "lista",
+      "marca": "Artigo sexto, os quatro objetivos da ENSEC PJ.",
+      "rotulo": "Artigo 6º",
+      "titulo": "Os quatro objetivos",
+      "elementos": [
+        {
+          "rotulo": "1",
+          "titulo": "Judiciário mais seguro e inclusivo no ambiente digital",
+          "marca": "Um: tornar o Judiciário mais seguro e inclusivo"
+        },
+        {
+          "rotulo": "2",
+          "titulo": "Aumentar a resiliência às ameaças cibernéticas",
+          "marca": "Dois: aumentar a resiliência às ameaças cibernéticas."
+        },
+        {
+          "rotulo": "3",
+          "titulo": "Governança de segurança cibernética e coordenação integrada",
+          "marca": "Três: estabelecer governança de segurança cibernética"
+        },
+        {
+          "rotulo": "4",
+          "titulo": "Manter os serviços, ou restabelecer em menor tempo",
+          "marca": "Quatro: permitir a manutenção e a continuidade dos serviços"
+        }
+      ]
+    },
+    {
+      "tipo": "contraste",
+      "marca": "Resiliência, que aparece no dois e volta várias vezes",
+      "rotulo": "Segurança e resiliência",
+      "titulo": "Não são a mesma coisa",
+      "elementos": [
+        {
+          "rotulo": "Segurança",
+          "titulo": "Tentar não ser atingido",
+          "texto": "é a tranca da porta",
+          "marca": "Segurança é tentar não ser atingido."
+        },
+        {
+          "rotulo": "Resiliência",
+          "titulo": "Continuar funcionando depois de ser atingido",
+          "texto": "é o seguro contra incêndio. Depois do STJ ninguém mais fingiu que dava para não ser atingido",
+          "marca": "Resiliência é continuar funcionando depois de ser atingido"
+        }
+      ]
+    },
+    {
+      "tipo": "placa",
+      "marca": "O artigo oitavo tem um parágrafo único",
+      "rotulo": "Artigo 8º, parágrafo único",
+      "titulo": "Quem autoriza derrubar o serviço",
+      "elementos": [
+        {
+          "titulo": "Engajamento da alta administração é essencial",
+          "marca": "o engajamento da alta administração de cada tribunal é essencial"
+        },
+        {
+          "titulo": "Alguém com poder precisa autorizar desligar o sistema",
+          "texto": "na cara do público, e isso parece burocracia mas não é",
+          "marca": "quando o bicho pegar, alguém com poder precisa autorizar"
+        },
+        {
+          "titulo": "Quem tem autoridade para derrubar o serviço?",
+          "marca": "quem tem autoridade para derrubar o serviço?"
+        },
+        {
+          "titulo": "Sem resposta no papel, a decisão trava por horas",
+          "texto": "e o ataque se espalha enquanto ninguém decide",
+          "marca": "Se essa resposta não existe no papel"
+        }
+      ]
+    },
+    {
+      "tipo": "lista",
+      "marca": "Artigo nono, as quatro ações da estratégia.",
+      "rotulo": "Artigo 9º",
+      "titulo": "As quatro ações",
+      "elementos": [
+        {
+          "rotulo": "1",
+          "titulo": "Fortalecer a governança cibernética",
+          "marca": "Um: fortalecer a governança cibernética."
+        },
+        {
+          "rotulo": "2",
+          "titulo": "Elevar a segurança das infraestruturas críticas",
+          "marca": "Dois: elevar o nível de segurança das infraestruturas críticas."
+        },
+        {
+          "rotulo": "3",
+          "titulo": "Estabelecer rede de cooperação",
+          "marca": "Três: estabelecer rede de cooperação."
+        },
+        {
+          "rotulo": "4",
+          "titulo": "Modelo centralizado de governança nacional",
+          "texto": "três dos quatro são sobre estrutura e coordenação, só um é defesa técnica",
+          "marca": "Quatro: estabelecer modelo centralizado de governança"
+        }
+      ]
+    },
+    {
+      "tipo": "destaque",
+      "marca": "Artigo décimo primeiro, o único artigo técnico de verdade",
+      "rotulo": "Artigo 11",
+      "titulo": "Doze medidas, cinco que caem",
+      "elementos": [
+        {
+          "titulo": "__Doze medidas__ para infraestrutura crítica",
+          "texto": "é o único artigo técnico de verdade da resolução",
+          "marca": "Ele lista doze medidas para elevar a segurança"
+        },
+        {
+          "titulo": "Decore as cinco que a banca usa",
+          "texto": "as outras sete nunca viraram questão",
+          "marca": "Não decore as doze, decore as cinco que a banca usa"
+        }
+      ]
+    },
+    {
+      "tipo": "lista",
+      "marca": "Primeira: instituir e manter Equipe de Tratamento",
+      "rotulo": "Artigo 11",
+      "titulo": "As medidas que a banca usa",
+      "elementos": [
+        {
+          "rotulo": "1",
+          "titulo": "ETIR, tratamento e resposta a incidentes",
+          "texto": "é o CSIRT do mercado, o time de plantão que isola, investiga e coordena a volta",
+          "marca": "instituir e manter Equipe de Tratamento e Resposta a Incidentes"
+        },
+        {
+          "rotulo": "2",
+          "titulo": "Análise consolidada dos registros de auditoria",
+          "texto": "é um SIEM sem dizer SIEM, porque ataque aparece no cruzamento de três logs",
+          "marca": "usar tecnologia que permita análise consolidada"
+        },
+        {
+          "rotulo": "3",
+          "titulo": "Inteligência em ameaças, em fóruns e comunidades",
+          "texto": "é o Estado escrevendo oficialmente que vai ler o chat dos bandidos",
+          "marca": "usar tecnologia de inteligência em ameaças"
+        }
+      ]
+    },
+    {
+      "tipo": "placa",
+      "marca": "Quarta, e essa é a cicatriz do STJ",
+      "rotulo": "A quarta medida",
+      "titulo": "Backup segregado, a cicatriz do STJ",
+      "elementos": [
+        {
+          "titulo": "Cópias atualizadas e segregadas, de forma automática",
+          "texto": "em local protegido e em formato que permita investigar o incidente",
+          "marca": "providenciar cópias de segurança atualizadas e segregadas"
+        },
+        {
+          "titulo": "A palavra que paga é segregadas",
+          "texto": "backup conectado na mesma rede é criptografado junto com o resto",
+          "marca": "A palavra que paga é segregadas."
+        },
+        {
+          "titulo": "Segregado é fora do alcance de quem invadiu",
+          "texto": "foi por isso que o STJ virou catástrofe em vez de inconveniente",
+          "marca": "Segregado significa fora do alcance"
+        }
+      ]
+    },
+    {
+      "tipo": "placa",
+      "marca": "Quinta: realizar, ao menos semestralmente",
+      "rotulo": "A quinta medida",
+      "titulo": "O prazo que a banca troca",
+      "elementos": [
+        {
+          "titulo": "Avaliação e testes de conformidade",
+          "texto": "ao menos semestralmente, diz o inciso",
+          "marca": "avaliação e testes de conformidade"
+        },
+        {
+          "titulo": "Semestral, não anual, não trimestral",
+          "texto": "prazo é a coisa que a banca mais troca",
+          "marca": "Semestral, não anual, não trimestral."
+        }
+      ]
+    },
+    {
+      "tipo": "organograma",
+      "marca": "Agora os comitês, e aqui a gente entra no reino do absurdo documentado.",
+      "rotulo": "Artigos 12 a 14",
+      "titulo": "O modelo centralizado",
+      "elementos": [
+        {
+          "rotulo": "CNJ",
+          "titulo": "Coordena a governança nacional",
+          "marca": "criam o modelo centralizado de governança nacional"
+        },
+        {
+          "titulo": "CGSI PJ, o Comitê Gestor de Segurança",
+          "marca": "institui o Comitê Gestor de Segurança da Informação do Poder Judiciário"
+        },
+        {
+          "titulo": "Função: assessorar o CNJ",
+          "marca": "com a função de assessorar o CNJ."
+        }
+      ]
+    },
+    {
+      "tipo": "lista",
+      "marca": "Artigo décimo quinto, a composição",
+      "rotulo": "Artigo 15",
+      "titulo": "Doze integrantes em nove incisos",
+      "elementos": [
+        {
+          "rotulo": "2",
+          "titulo": "Especialistas do CNJ",
+          "marca": "dois especialistas do CNJ"
+        },
+        {
+          "rotulo": "2",
+          "titulo": "Especialistas do Supremo Tribunal Federal",
+          "marca": "dois especialistas do Supremo Tribunal Federal"
+        },
+        {
+          "rotulo": "5",
+          "titulo": "Um de cada: STJ, TSE, TST, CSJT e CJF",
+          "marca": "um do Superior Tribunal de Justiça"
+        },
+        {
+          "rotulo": "1",
+          "titulo": "Superior Tribunal Militar",
+          "marca": "um do Superior Tribunal Militar"
+        },
+        {
+          "rotulo": "2",
+          "titulo": "Tribunais de Justiça Estaduais",
+          "marca": "e dois dos Tribunais de Justiça Estaduais."
+        }
+      ]
+    },
+    {
+      "tipo": "meme",
+      "formato": "recusa_aceita",
+      "marca": "Releia mentalmente a segunda linha.",
+      "rotulo": "A melhor questão do bloco",
+      "titulo": "O STF tem duas cadeiras",
+      "elementos": [
+        {
+          "reacao": "aceita",
+          "titulo": "Dois assentos no comitê que escreve a norma",
+          "texto": "o dobro da representação do STJ, que foi o tribunal efetivamente invadido",
+          "marca": "O Supremo Tribunal Federal tem dois assentos."
+        },
+        {
+          "reacao": "recusa",
+          "titulo": "Cumprir a norma, ele não precisa",
+          "texto": "o artigo primeiro excluiu o STF da estratégia inteira",
+          "marca": "Ele não precisa cumprir a norma"
+        },
+        {
+          "reacao": "recusa",
+          "titulo": "Vaga por competência técnica",
+          "texto": "a cadeira vai por hierarquia política, não por quem tem o problema",
+          "marca": "a vaga na mesa não é distribuída por quem tem o problema"
+        }
+      ]
+    },
+    {
+      "tipo": "placa",
+      "marca": "Dois detalhes do mesmo artigo que caem",
+      "rotulo": "Artigos 15 e 16",
+      "titulo": "Três detalhes que caem",
+      "elementos": [
+        {
+          "titulo": "Coordenado por representante do CNJ",
+          "texto": "designado pela Presidência",
+          "marca": "o comitê é coordenado por um representante do CNJ"
+        },
+        {
+          "titulo": "Integrantes com conhecimento técnico, parágrafo 4º",
+          "texto": "é o único comitê do edital em que a norma exige competência técnica",
+          "marca": "os integrantes deverão ter conhecimento técnico"
+        },
+        {
+          "titulo": "Reunião ordinária semestral",
+          "texto": "duas por ano para governar a segurança de um Judiciário já parado por ataque",
+          "marca": "o comitê se reúne ordinariamente de forma semestral"
+        }
+      ]
+    },
+    {
+      "tipo": "fluxo",
+      "marca": "Artigo décimo sétimo, as competências do comitê gestor.",
+      "rotulo": "CPTRIC PJ",
+      "titulo": "Para onde o incidente vai",
+      "elementos": [
+        {
+          "titulo": "ETIR do tribunal",
+          "texto": "o time local que isola e investiga",
+          "marca": "Cada tribunal tem a sua ETIR, que é o time local."
+        },
+        {
+          "titulo": "CPTRIC PJ, no CNJ",
+          "texto": "o nó central para onde os incidentes convergem",
+          "marca": "O CPTRIC é o nó central, no CNJ"
+        },
+        {
+          "titulo": "Alerta para todos",
+          "texto": "de lá sai aviso para os outros tribunais",
+          "marca": "e de lá sai alerta para todos os outros"
+        }
+      ]
+    },
+    {
+      "tipo": "vinheta",
+      "marca": "E aqui, pela primeira vez nesta aula, a centralização faz sentido",
+      "rotulo": "Por que centralizar",
+      "titulo": "A mesma campanha bate em vários alvos",
+      "legenda": "O ataque do Acre de hoje é o de Rondônia de amanhã, e ninguém avisou",
+      "elementos": [
+        {
+          "desenho": "alvo",
+          "titulo": "A mesma campanha, vários alvos",
+          "texto": "ataque se reaproveita contra quem é parecido",
+          "marca": "a mesma campanha é usada contra vários alvos parecidos"
+        },
+        {
+          "desenho": "domino",
+          "titulo": "Acre hoje, Rondônia amanhã",
+          "texto": "se ninguém conta, o vizinho cai sem motivo nenhum",
+          "marca": "Se o tribunal do Acre é atacado hoje"
+        },
+        {
+          "desenho": "rede",
+          "titulo": "Indicador compartilhado",
+          "texto": "é o único jeito de o custo do atacante subir",
+          "marca": "Compartilhar o indicador é o único jeito"
+        }
+      ]
+    },
+    {
+      "tipo": "destaque",
+      "marca": "Artigo décimo oitavo, a Rede Nacional de Cooperação",
+      "rotulo": "Artigo 18, parágrafo único",
+      "titulo": "Reportar é obrigatório",
+      "elementos": [
+        {
+          "titulo": "Quem detectar, reporta ao __CPTRIC__",
+          "texto": "vale para todos os órgãos do Judiciário",
+          "marca": "deverão reportá-los ao CPTRIC PJ."
+        }
+      ]
+    },
+    {
+      "tipo": "lista",
+      "marca": "Artigo décimo nono, o que compete à alta administração.",
+      "rotulo": "Artigo 19",
+      "titulo": "Dois incisos que merecem nota",
+      "elementos": [
+        {
+          "rotulo": "7",
+          "titulo": "Sete incisos, e dois merecem nota",
+          "marca": "Sete incisos, e dois merecem nota."
+        },
+        {
+          "rotulo": "III",
+          "titulo": "Recursos orçamentários específicos para segurança",
+          "texto": "dinheiro marcado no orçamento, não sobra de outra rubrica",
+          "marca": "manda destinar recursos orçamentários específicos"
+        },
+        {
+          "rotulo": "VII",
+          "titulo": "Ações corretivas e disciplinares em caso de violação",
+          "texto": "punição prevista na própria norma",
+          "marca": "manda aplicar as ações corretivas e disciplinares"
+        },
+        {
+          "rotulo": "!",
+          "titulo": "Dinheiro marcado e punição prevista",
+          "texto": "o que já é mais do que boa parte das empresas tem",
+          "marca": "existe dinheiro marcado e existe punição prevista"
+        }
+      ]
+    },
+    {
+      "tipo": "fala",
+      "desenho": "polvo",
+      "marca": "Artigo vigésimo: cada órgão, menos o STF",
+      "rotulo": "Artigo 20",
+      "titulo": "Mais duas camadas de comitê",
+      "elementos": [
+        {
+          "titulo": "Um comitê nacional e um comitê gestor por tribunal",
+          "marca": "Então temos um comitê nacional e um comitê por tribunal."
+        },
+        {
+          "titulo": "Cinco camadas para publicar software, mais duas para protegê-lo",
+          "texto": "o organograma cresce em todas as direções, sempre",
+          "marca": "O organograma cresce em todas as direções, sempre."
+        }
+      ]
+    },
+    {
+      "tipo": "destaque",
+      "marca": "Agora o artigo vigésimo primeiro, e esse, apesar de tudo, é brilhante.",
+      "rotulo": "Artigo 21",
+      "titulo": "Desvinculada da área de TIC",
+      "elementos": [
+        {
+          "titulo": "__Desvinculada__ da área de TIC",
+          "texto": "e subordinada diretamente à alta administração",
+          "marca": "constituir estrutura de segurança da informação, subordinada diretamente"
+        },
+        {
+          "titulo": "A frase mais inteligente da resolução",
+          "texto": "e provavelmente a sua questão mais provável do bloco",
+          "marca": "Leia de novo, porque essa é a frase mais inteligente"
+        }
+      ]
+    },
+    {
+      "tipo": "meme",
+      "formato": "dois_botoes",
+      "marca": "Por que separar? Porque a área de TI tem meta de entregar",
+      "rotulo": "O botão do chefe de TI",
+      "titulo": "Entregar no prazo ou barrar o que é inseguro",
+      "elementos": [
+        {
+          "desenho": "foguete",
+          "titulo": "Entregar e manter o sistema no ar",
+          "texto": "a cobrança de prazo é diária",
+          "marca": "Segurança atrasa entrega, bloqueia deploy"
+        },
+        {
+          "desenho": "escudo",
+          "titulo": "Reprovar a arquitetura e mandar refazer",
+          "texto": "a cobrança de risco é rara",
+          "marca": "reprova arquitetura e manda refazer"
+        }
+      ]
+    },
+    {
+      "tipo": "contraste",
+      "marca": "ele vai ser pressionado pelo próprio chefe a liberar o que deveria barrar",
+      "rotulo": "Artigo 21",
+      "titulo": "Por que tirar segurança de dentro da TI",
+      "elementos": [
+        {
+          "rotulo": "Dentro da TI",
+          "titulo": "Segurança responde a quem ela deveria barrar",
+          "texto": "libera o que deveria reprovar, porque a cobrança de prazo é diária e a de risco é rara",
+          "marca": "Separar é remover o conflito de interesse na raiz."
+        },
+        {
+          "rotulo": "Fora da TI",
+          "titulo": "Segregação de funções",
+          "texto": "o mesmo princípio de quem aprova a compra não ser quem paga, e de auditoria não responder ao auditado",
+          "marca": "Isso tem nome em governança, é segregação de funções"
+        }
+      ]
+    },
+    {
+      "tipo": "placa",
+      "marca": "Para a prova, o par é mecânico",
+      "rotulo": "Artigo 21",
+      "titulo": "O par que cai",
+      "elementos": [
+        {
+          "titulo": "Disse que ela fica dentro da TI? Errada",
+          "marca": "Se a questão disser que ela fica dentro da TI, está errada."
+        },
+        {
+          "titulo": "O titular é o gestor de segurança da informação do órgão",
+          "texto": "e a primeira atribuição dele é instituir e gerir o SGSI",
+          "marca": "O titular dessa estrutura é o gestor de segurança da informação"
+        }
+      ]
+    },
+    {
+      "tipo": "contraste",
+      "marca": "Capítulo sétimo, a Política de Segurança Cibernética",
+      "rotulo": "PSEC PJ e ENSEC PJ",
+      "titulo": "Política acima, estratégia dentro",
+      "elementos": [
+        {
+          "rotulo": "Política",
+          "titulo": "Os princípios e objetivos",
+          "texto": "o que e o porquê. É a mais ampla das duas",
+          "marca": "Política é o conjunto de princípios e objetivos"
+        },
+        {
+          "rotulo": "Estratégia",
+          "titulo": "O caminho para chegar lá",
+          "texto": "o como. Se a questão disser que a política é instrumento da estratégia, inverteu",
+          "marca": "Estratégia é o caminho para chegar lá"
+        }
+      ]
+    },
+    {
+      "tipo": "lista",
+      "marca": "O artigo vigésimo terceiro traz nove princípios da política.",
+      "rotulo": "Artigo 23",
+      "titulo": "Dos nove, guarde dois",
+      "elementos": [
+        {
+          "rotulo": "1º",
+          "titulo": "Segurança jurídica",
+          "marca": "guarde o primeiro, que é segurança jurídica"
+        },
+        {
+          "rotulo": "2º",
+          "titulo": "Direitos humanos e garantias fundamentais",
+          "texto": "liberdade de expressão, proteção de dados, privacidade e acesso à informação",
+          "marca": "e o segundo, que é respeito e promoção dos direitos humanos"
+        },
+        {
+          "rotulo": "!",
+          "titulo": "Sem amarra de direitos, monitoramento vira vigilância",
+          "texto": "a mesma tecnologia que detecta invasor detecta servidor incômodo",
+          "marca": "A mesma tecnologia que detecta invasor detecta servidor incômodo."
+        }
+      ]
+    },
+    {
+      "tipo": "lista",
+      "marca": "Artigo vigésimo quinto, e esse é decoreba pura e cai muito.",
+      "rotulo": "Artigo 25",
+      "titulo": "Os quatro instrumentos da política",
+      "elementos": [
+        {
+          "rotulo": "1",
+          "titulo": "ENSEC PJ, a estratégia",
+          "marca": "Um: a ENSEC PJ, a estratégia."
+        },
+        {
+          "rotulo": "2",
+          "titulo": "Protocolo de Prevenção de Incidentes Cibernéticos",
+          "marca": "Dois: o Protocolo de Prevenção de Incidentes Cibernéticos"
+        },
+        {
+          "rotulo": "3",
+          "titulo": "Protocolo de Gerenciamento de Crises Cibernéticas",
+          "marca": "Três: o Protocolo de Gerenciamento de Crises Cibernéticas."
+        },
+        {
+          "rotulo": "4",
+          "titulo": "Protocolo de Investigação para Ilícitos Cibernéticos",
+          "marca": "Quatro: o Protocolo de Investigação para Ilícitos Cibernéticos"
+        }
+      ]
+    },
+    {
+      "tipo": "fala",
+      "desenho": "papel_rasgado",
+      "marca": "E agora um aviso que vai te poupar de errar.",
+      "rotulo": "As siglas",
+      "titulo": "A norma não padroniza a própria sigla",
+      "elementos": [
+        {
+          "titulo": "A resolução chama de PGCC PJ, e a portaria chama de PGCRC PJ",
+          "marca": "A resolução chama o protocolo de crises de PGCC PJ"
+        },
+        {
+          "titulo": "E ainda escreve PIINC PJ onde deveria escrever PIILC PJ",
+          "marca": "a resolução escreve PIINC PJ quando deveria escrever PIILC PJ"
+        },
+        {
+          "titulo": "Na prova, decore pelo nome completo, não pela sigla",
+          "texto": "o ato que padroniza a nomenclatura nacional não padronizou a própria sigla",
+          "marca": "decore pelo nome completo, não pela sigla."
+        }
+      ]
+    },
+    {
+      "tipo": "fluxo",
+      "marca": "O artigo vigésimo sexto descreve o papel de cada protocolo",
+      "rotulo": "Artigo 26",
+      "titulo": "A hierarquia lógica dos três",
+      "elementos": [
+        {
+          "titulo": "Prevenção",
+          "texto": "é o cotidiano",
+          "marca": "prevenção é o cotidiano"
+        },
+        {
+          "titulo": "Crise",
+          "texto": "quando a prevenção falhou e o problema vai durar",
+          "marca": "crise é quando a prevenção falhou"
+        },
+        {
+          "titulo": "Investigação",
+          "texto": "quando o incidente é penalmente relevante",
+          "marca": "investigação é quando o incidente é penalmente relevante"
+        }
+      ]
+    },
+    {
+      "tipo": "cartoes",
+      "colunas": 3,
+      "marca": "Três artigos finais rápidos.",
+      "rotulo": "Artigos 29 a 31",
+      "titulo": "Os três finais",
+      "elementos": [
+        {
+          "rotulo": "29",
+          "titulo": "Identidade, acesso e privilégio",
+          "texto": "quem você é, onde pode entrar, e o que pode fazer lá dentro",
+          "marca": "gerenciamento de identidades, de acessos e de privilégios"
+        },
+        {
+          "rotulo": "30",
+          "titulo": "PCESC PJ, cultura e educação",
+          "texto": "existe porque a maior vulnerabilidade continua sendo gente clicando em link",
+          "marca": "institui a Política de Cultura e Educação em Segurança Cibernética"
+        },
+        {
+          "rotulo": "31",
+          "titulo": "Orçamento em rubrica específica",
+          "texto": "não dá para esconder gasto de segurança na conta geral de TI",
+          "marca": "os recursos devem ser discriminados em rubrica específica"
+        }
+      ]
+    },
+    {
+      "tipo": "lista",
+      "marca": "Fechando a resolução, duas revogações",
+      "rotulo": "Artigos 34 e 35",
+      "titulo": "As duas revogações",
+      "elementos": [
+        {
+          "rotulo": "!",
+          "titulo": "As duas caem em questão de literalidade",
+          "marca": "que caem em questão de literalidade"
+        },
+        {
+          "rotulo": "34",
+          "titulo": "Revoga as Resoluções 360, 361 e 362, de 2020",
+          "texto": "as três resoluções de segurança que vieram antes",
+          "marca": "revoga as Resoluções CNJ trezentos e sessenta"
+        },
+        {
+          "rotulo": "35",
+          "titulo": "Revoga os artigos 39 e 40 da Resolução 370",
+          "texto": "a mesma 370 da ENTIC JUD",
+          "marca": "revoga os artigos trigésimo nono e quadragésimo"
+        }
+      ]
+    },
+    {
+      "tipo": "destaque",
+      "marca": "E é aqui que eu corto a aula em duas",
+      "rotulo": "Fim da primeira metade",
+      "titulo": "O que vem na parte B",
+      "elementos": [
+        {
+          "titulo": "Parte A: estratégia, política e comitês",
+          "texto": "a resolução acabou aqui",
+          "marca": "Nesta primeira metade você viu a norma que cria a estratégia"
+        },
+        {
+          "titulo": "Portaria 162 e os __três protocolos__",
+          "texto": "prevenção, crise e investigação forense, a parte técnica",
+          "marca": "a gente vai para a Portaria cento e sessenta e dois e para os três protocolos"
+        }
+      ]
+    }
+  ]
+}

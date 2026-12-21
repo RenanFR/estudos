@@ -304,57 +304,213 @@
     }
   ],
   "video": {
-    "url": "https://firebasestorage.googleapis.com/v0/b/agama-tec.appspot.com/o/estudos%2Ftrf3%2Faulas%2Faula02-ensec.mp4?alt=media&token=310bae6a-dc46-4007-aa6a-7c903133b52f",
-    "poster": "https://firebasestorage.googleapis.com/v0/b/agama-tec.appspot.com/o/estudos%2Ftrf3%2Faulas%2Faula02-ensec.jpg?alt=media&token=310bae6a-dc46-4007-aa6a-7c903133b52f",
+    "url": "https://firebasestorage.googleapis.com/v0/b/agama-tec.appspot.com/o/estudos%2Ftrf3%2Faulas%2Faula02-seguranca.mp4?alt=media&token=003e75dc-c942-4667-9c01-81a353119ed0",
+    "poster": "https://firebasestorage.googleapis.com/v0/b/agama-tec.appspot.com/o/estudos%2Ftrf3%2Faulas%2Faula02-seguranca.jpg?alt=media&token=003e75dc-c942-4667-9c01-81a353119ed0",
     "duracao": "24 min",
     "capitulos": [
       {
-        "titulo": "ENSEC-PJ e a Resolução 396",
+        "titulo": "ENSEC PJ e a Resolução 396",
         "t": 0
       },
       {
-        "titulo": "3 de novembro de 2020",
-        "t": 23
+        "titulo": "Duas normas que nunca se separam",
+        "t": 2
       },
       {
-        "titulo": "A norma discorda do próprio título",
+        "titulo": "O dia em que o STJ parou",
+        "t": 15
+      },
+      {
+        "titulo": "O que o ransomware faz",
+        "t": 38
+      },
+      {
+        "titulo": "Um tribunal superior inteiro parado",
+        "t": 67
+      },
+      {
+        "titulo": "O que veio depois do ataque",
+        "t": 79
+      },
+      {
+        "titulo": "O que foi copiado, e foi copiado certo",
+        "t": 104
+      },
+      {
+        "titulo": "Quem faz o quê",
+        "t": 135
+      },
+      {
+        "titulo": "As duas normas ancestrais",
+        "t": 155
+      },
+      {
+        "titulo": "Sequestrado numa terça, comitê na terça seguinte",
+        "t": 175
+      },
+      {
+        "titulo": "O que foi consertado",
+        "t": 194
+      },
+      {
+        "titulo": "A norma, e a sigla que cai escrita",
+        "t": 230
+      },
+      {
+        "titulo": "A norma não concorda com o próprio título",
         "t": 247
       },
       {
-        "titulo": "Disponibilidade, integridade, confidencialidade e autenticidade",
-        "t": 403
+        "titulo": "A maior é segurança da informação",
+        "t": 273
+      },
+      {
+        "titulo": "Área sistêmica e mais abrangente",
+        "t": 296
+      },
+      {
+        "titulo": "Quem a estratégia não alcança",
+        "t": 312
+      },
+      {
+        "titulo": "A troca que derruba a questão",
+        "t": 367
+      },
+      {
+        "titulo": "Os oito temas, pelo que revelam",
+        "t": 381
+      },
+      {
+        "titulo": "As quatro propriedades",
+        "t": 404
+      },
+      {
+        "titulo": "Qual propriedade caiu",
+        "t": 434
+      },
+      {
+        "titulo": "Elevar o nível de maturidade",
+        "t": 457
+      },
+      {
+        "titulo": "O artigo inteiro",
+        "t": 489
       },
       {
         "titulo": "Os quatro objetivos",
-        "t": 542
+        "t": 541
       },
       {
-        "titulo": "As medidas que caem",
+        "titulo": "Não são a mesma coisa",
+        "t": 569
+      },
+      {
+        "titulo": "Quem autoriza derrubar o serviço",
+        "t": 596
+      },
+      {
+        "titulo": "As quatro ações",
+        "t": 644
+      },
+      {
+        "titulo": "Doze medidas, cinco que caem",
         "t": 670
       },
       {
-        "titulo": "O comitê nacional tem doze cadeiras",
-        "t": 807
+        "titulo": "As medidas que a banca usa",
+        "t": 686
       },
       {
-        "titulo": "A estrutura de segurança sai de dentro da TI",
-        "t": 1063
+        "titulo": "Backup segregado, a cicatriz do STJ",
+        "t": 745
+      },
+      {
+        "titulo": "O prazo que a banca troca",
+        "t": 773
+      },
+      {
+        "titulo": "O modelo centralizado",
+        "t": 785
+      },
+      {
+        "titulo": "Doze integrantes em nove incisos",
+        "t": 805
+      },
+      {
+        "titulo": "O STF tem duas cadeiras",
+        "t": 839
+      },
+      {
+        "titulo": "Três detalhes que caem",
+        "t": 876
+      },
+      {
+        "titulo": "Para onde o incidente vai",
+        "t": 919
+      },
+      {
+        "titulo": "A mesma campanha bate em vários alvos",
+        "t": 957
+      },
+      {
+        "titulo": "Reportar é obrigatório",
+        "t": 989
+      },
+      {
+        "titulo": "Dois incisos que merecem nota",
+        "t": 1012
+      },
+      {
+        "titulo": "Mais duas camadas de comitê",
+        "t": 1035
+      },
+      {
+        "titulo": "Desvinculada da área de TIC",
+        "t": 1064
+      },
+      {
+        "titulo": "Entregar no prazo ou barrar o que é inseguro",
+        "t": 1088
+      },
+      {
+        "titulo": "Por que tirar segurança de dentro da TI",
+        "t": 1101
+      },
+      {
+        "titulo": "O par que cai",
+        "t": 1129
       },
       {
         "titulo": "Política acima, estratégia dentro",
-        "t": 1165
+        "t": 1155
+      },
+      {
+        "titulo": "Dos nove, guarde dois",
+        "t": 1195
       },
       {
         "titulo": "Os quatro instrumentos da política",
-        "t": 1240
+        "t": 1239
       },
       {
-        "titulo": "Prevenção, crise e investigação",
-        "t": 1295
+        "titulo": "A norma não padroniza a própria sigla",
+        "t": 1260
       },
       {
-        "titulo": "Os pontos que pagam",
-        "t": 1380
+        "titulo": "A hierarquia lógica dos três",
+        "t": 1294
+      },
+      {
+        "titulo": "Os três finais",
+        "t": 1320
+      },
+      {
+        "titulo": "As duas revogações",
+        "t": 1379
+      },
+      {
+        "titulo": "O que vem na parte B",
+        "t": 1400
       }
     ]
   }

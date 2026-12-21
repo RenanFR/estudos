@@ -1,0 +1,1090 @@
+{
+  "nome": "aula19-rlm",
+  "cabecalho": "Aula 19, raciocínio lógico-matemático",
+  "roteiro": "/Users/renanrodrigues/Documents/Carreira/Estudo-TRF3/aulas/Aula19_roteiro.txt",
+  "audio": "/Users/renanrodrigues/Documents/Carreira/Estudo-TRF3/aulas/Aula19_Raciocinio_Logico_Matematico.mp3",
+  "saida": "/Users/renanrodrigues/Documents/Carreira/Estudo-TRF3/aulas/Aula19_RLM.mp4",
+  "cenas": [
+    {
+      "tipo": "capa",
+      "titulo": "Raciocínio lógico-matemático",
+      "nota": "Seis regras para um bloco inteiro. A aula de maior retorno das gerais."
+    },
+    {
+      "tipo": "contraste",
+      "marca": "Essa é a aula de maior retorno das gerais",
+      "rotulo": "Por que esta aula rende",
+      "titulo": "Procedimento a treinar, não conteúdo a decorar",
+      "elementos": [
+        {
+          "rotulo": "Lógica",
+          "titulo": "Seis regras para um bloco inteiro",
+          "texto": "a estrutura lógica é finita, então a banca não tem de onde tirar criatividade",
+          "marca": "Lógica não tem conteúdo a decorar."
+        },
+        {
+          "rotulo": "Direitos Humanos",
+          "titulo": "Quinze leis para três ou quatro questões",
+          "texto": "é a comparação que mostra onde a sua hora rende mais",
+          "marca": "Compare com Direitos Humanos, que são quinze leis"
+        }
+      ]
+    },
+    {
+      "tipo": "fala",
+      "desenho": "pessoa_cansada",
+      "marca": "E tem um agravante a seu favor: a Vunesp repete padrão.",
+      "rotulo": "Como usar esta aula",
+      "titulo": "O manual e o laboratório",
+      "elementos": [
+        {
+          "titulo": "O seu trabalho é identificar o tipo e aplicar o procedimento",
+          "texto": "o repertório de tipos reaparece prova após prova",
+          "marca": "Então o seu trabalho aqui é identificar o tipo"
+        },
+        {
+          "titulo": "Áudio não serve para fazer conta",
+          "texto": "aqui vão as regras, as armadilhas e os procedimentos mentais",
+          "marca": "O problema é que áudio não serve para fazer conta."
+        },
+        {
+          "titulo": "Esta aula é o manual, a prova antiga é o laboratório",
+          "marca": "Considere esta aula o manual, e a prova antiga, o laboratório."
+        }
+      ]
+    },
+    {
+      "tipo": "placa",
+      "marca": "Proposição é toda sentença declarativa à qual se pode atribuir verdadeiro ou falso.",
+      "rotulo": "O que não é proposição",
+      "titulo": "A primeira questão fácil que a banca oferece",
+      "elementos": [
+        {
+          "titulo": "Interrogativa, exclamativa, imperativa e optativa",
+          "texto": "não dá para julgar verdade nelas, então não são proposições",
+          "marca": "frase interrogativa, exclamativa, imperativa e optativa não são proposições"
+        },
+        {
+          "titulo": "Sentença aberta também não é proposição",
+          "texto": "ele é analista: sem saber quem é ele, não se pode julgar",
+          "marca": "Também não são proposições as sentenças abertas"
+        }
+      ]
+    },
+    {
+      "tipo": "lista",
+      "marca": "Os conectivos. São cinco",
+      "rotulo": "Os cinco conectivos",
+      "titulo": "A tabela de verdade de cada um",
+      "elementos": [
+        {
+          "rotulo": "Não",
+          "titulo": "Negação inverte o valor",
+          "texto": "verdadeira vira falsa, e falsa vira verdadeira",
+          "marca": "Negação. Inverte o valor."
+        },
+        {
+          "rotulo": "E",
+          "titulo": "Conjunção: só é verdadeira com as duas verdadeiras",
+          "texto": "o e é exigente, basta uma falsa para derrubar tudo",
+          "marca": "Conjunção, o e. É verdadeira apenas quando as duas partes são verdadeiras."
+        },
+        {
+          "rotulo": "Ou",
+          "titulo": "Disjunção: só é falsa com as duas falsas",
+          "texto": "o ou é generoso, basta uma verdadeira para salvar",
+          "marca": "Disjunção inclusiva, o ou. É falsa apenas quando as duas partes são falsas."
+        },
+        {
+          "rotulo": "Ou, ou",
+          "titulo": "Ou exclusivo: verdadeiro só com valores diferentes",
+          "texto": "duas verdadeiras é falso, duas falsas também é falso",
+          "marca": "É verdadeira apenas quando as duas partes têm valores diferentes."
+        },
+        {
+          "rotulo": "Se então",
+          "titulo": "Condicional, a mais importante de todas",
+          "texto": "pare e grave esta, porque ela paga metade do bloco",
+          "marca": "Condicional, o se então."
+        }
+      ]
+    },
+    {
+      "tipo": "destaque",
+      "marca": "A condicional se P então Q é falsa em um único caso",
+      "rotulo": "O único caso de falsidade",
+      "titulo": "Quando a condicional é falsa",
+      "elementos": [
+        {
+          "titulo": "Falsa só quando **V** leva a **F**",
+          "texto": "antecedente verdadeiro e consequente falso, e nada além disso",
+          "marca": "Repita mentalmente: a condicional só é falsa quando o antecedente é verdadeiro"
+        },
+        {
+          "titulo": "Antecedente falso, condicional verdadeira",
+          "texto": "não importa o que venha depois",
+          "marca": "se o antecedente é falso, a condicional é automaticamente verdadeira"
+        }
+      ]
+    },
+    {
+      "tipo": "fala",
+      "desenho": "nuvem",
+      "marca": "Se eu disser que, se a lua é feita de queijo, então eu sou presidente do Supremo",
+      "rotulo": "A promessa",
+      "titulo": "Por que a frase absurda é verdadeira",
+      "elementos": [
+        {
+          "titulo": "A frase é logicamente verdadeira, porque a lua não é feita de queijo",
+          "marca": "a frase é logicamente verdadeira, porque a lua não é feita de queijo"
+        },
+        {
+          "titulo": "A condicional não afirma causa, afirma que V nunca leva a F",
+          "marca": "a condicional não afirma relação de causa"
+        },
+        {
+          "titulo": "É uma promessa, e só quebra se a condição veio e o prometido não",
+          "texto": "esse único caso de falsidade é a chave de metade das questões",
+          "marca": "Ela é uma promessa, e a promessa só é quebrada"
+        }
+      ]
+    },
+    {
+      "tipo": "cartoes",
+      "colunas": 2,
+      "marca": "Bicondicional, o se e somente se.",
+      "rotulo": "Bicondicional e classificação",
+      "titulo": "A última regra e os três nomes",
+      "elementos": [
+        {
+          "rotulo": "Se e somente se",
+          "titulo": "Verdadeiro quando as duas têm o mesmo valor",
+          "texto": "é o inverso exato do ou exclusivo",
+          "marca": "É verdadeira quando as duas partes têm o mesmo valor"
+        },
+        {
+          "rotulo": "Tautologia",
+          "titulo": "Sempre verdadeira, em todas as linhas",
+          "marca": "Tautologia é a que é sempre verdadeira, em todas as linhas.",
+          "texto": "não existe linha falsa na tabela dela"
+        },
+        {
+          "rotulo": "Contradição",
+          "titulo": "Sempre falsa, em todas as linhas",
+          "marca": "Contradição é a que é sempre falsa.",
+          "texto": "não existe linha verdadeira na tabela dela"
+        },
+        {
+          "rotulo": "Contingência",
+          "titulo": "Às vezes verdadeira, às vezes falsa",
+          "texto": "também chamada de indeterminação",
+          "marca": "Contingência, também chamada indeterminação"
+        }
+      ]
+    },
+    {
+      "tipo": "lista",
+      "marca": "E uma dica prática de prova, que economiza muito tempo",
+      "rotulo": "Tamanho da tabela",
+      "titulo": "Dois elevado ao número de proposições",
+      "elementos": [
+        {
+          "rotulo": "2ⁿ",
+          "titulo": "O número de linhas é dois elevado ao número de proposições simples",
+          "marca": "o número de linhas de uma tabela de verdade é dois elevado"
+        },
+        {
+          "rotulo": "2",
+          "titulo": "Quatro linhas",
+          "marca": "Duas proposições, quatro linhas."
+        },
+        {
+          "rotulo": "3",
+          "titulo": "Oito linhas",
+          "marca": "Três proposições, oito linhas."
+        },
+        {
+          "rotulo": "4",
+          "titulo": "Dezesseis linhas",
+          "marca": "Quatro proposições, dezesseis linhas."
+        },
+        {
+          "rotulo": "5",
+          "titulo": "Trinta e duas linhas, e aí não faça a tabela",
+          "texto": "resolva por raciocínio direto, não dá tempo de montar",
+          "marca": "Se a questão pede uma tabela com cinco proposições"
+        }
+      ]
+    },
+    {
+      "tipo": "destaque",
+      "marca": "Primeira equivalência, e a mais usada de todas",
+      "rotulo": "Equivalência 1",
+      "titulo": "A condicional vira disjunção",
+      "elementos": [
+        {
+          "titulo": "Se P então Q equivale a **não P ou Q**",
+          "texto": "é a equivalência que mais aparece em prova",
+          "marca": "a condicional equivale a uma disjunção"
+        },
+        {
+          "titulo": "O mesmo único caso de falsidade",
+          "texto": "as duas falham exatamente na mesma linha, por isso equivalem",
+          "marca": "Mesmo único caso de falsidade, logo são equivalentes."
+        }
+      ]
+    },
+    {
+      "tipo": "fluxo",
+      "marca": "O procedimento mecânico: nega o primeiro",
+      "rotulo": "Procedimento",
+      "titulo": "Três movimentos e está feito",
+      "elementos": [
+        {
+          "titulo": "Nega o primeiro",
+          "texto": "P vira não P",
+          "marca": "troca o se então por ou"
+        },
+        {
+          "titulo": "Troca por ou",
+          "texto": "o conectivo muda de lado",
+          "marca": "mantém o segundo."
+        },
+        {
+          "titulo": "Mantém o segundo",
+          "texto": "não choverá ou ficarei em casa",
+          "marca": "Se chover então ficarei em casa equivale a não choverá"
+        }
+      ]
+    },
+    {
+      "tipo": "fluxo",
+      "marca": "Segunda equivalência: a contrapositiva.",
+      "rotulo": "Equivalência 2",
+      "titulo": "A contrapositiva, em dois movimentos",
+      "elementos": [
+        {
+          "titulo": "Inverte a ordem",
+          "texto": "Q passa para a frente",
+          "marca": "Procedimento: inverte a ordem e nega as duas partes."
+        },
+        {
+          "titulo": "E nega as duas",
+          "texto": "se eu não ficar em casa então não choveu",
+          "marca": "equivale a se eu não ficar em casa então não choveu"
+        }
+      ]
+    },
+    {
+      "tipo": "placa",
+      "marca": "E a armadilha, que é a questão clássica",
+      "rotulo": "A armadilha da contrapositiva",
+      "titulo": "Meia inversão não equivale a nada",
+      "elementos": [
+        {
+          "titulo": "Só inverter não é equivalente",
+          "texto": "se P então Q não equivale a se Q então P",
+          "marca": "Se você só inverter sem negar"
+        },
+        {
+          "titulo": "Só negar também não é equivalente",
+          "texto": "e não equivale a se não P então não Q",
+          "marca": "ou só negar sem inverter, não é equivalente."
+        },
+        {
+          "titulo": "Inverte **e** nega as duas, juntas",
+          "texto": "as duas coisas ao mesmo tempo, ou não vale",
+          "marca": "Decore: inverte e nega as duas, as duas coisas juntas."
+        }
+      ]
+    },
+    {
+      "tipo": "fluxo",
+      "marca": "Terceira: a negação da condicional.",
+      "rotulo": "Negação da condicional",
+      "titulo": "Negar não é equivaler",
+      "elementos": [
+        {
+          "titulo": "Mantém o primeiro",
+          "texto": "P continua P",
+          "marca": "Procedimento: mantém o primeiro"
+        },
+        {
+          "titulo": "Troca por e",
+          "texto": "o resultado vira conjunção",
+          "marca": "troca por e"
+        },
+        {
+          "titulo": "Nega o segundo",
+          "texto": "e o resultado deixa de ser uma condicional",
+          "marca": "nega o segundo."
+        }
+      ]
+    },
+    {
+      "tipo": "meme",
+      "formato": "recusa_aceita",
+      "marca": "E repare que a negação de uma condicional não é uma condicional",
+      "rotulo": "O erro que derruba muita gente",
+      "titulo": "A negação de um se então",
+      "elementos": [
+        {
+          "reacao": "recusa",
+          "titulo": "A negação de se P então Q é se P então não Q",
+          "texto": "não é condicional nenhuma, e é aqui que a maioria cai",
+          "marca": "é uma conjunção. Isso derruba muita gente."
+        },
+        {
+          "reacao": "aceita",
+          "titulo": "A negação é **P e não Q**",
+          "texto": "para negar uma promessa, você afirma que a condição ocorreu e o prometido não veio",
+          "marca": "A negação de se chover então ficarei em casa é vai chover"
+        }
+      ]
+    },
+    {
+      "tipo": "lista",
+      "marca": "Quarta: as leis de De Morgan",
+      "rotulo": "De Morgan",
+      "titulo": "Nega tudo e inverte o conectivo",
+      "elementos": [
+        {
+          "rotulo": "E vira ou",
+          "titulo": "A negação de P e Q é não P ou não Q",
+          "marca": "A negação de P e Q é não P ou não Q."
+        },
+        {
+          "rotulo": "Ou vira e",
+          "titulo": "A negação de P ou Q é não P e não Q",
+          "marca": "A negação de P ou Q é não P e não Q."
+        },
+        {
+          "rotulo": "Regra",
+          "titulo": "Nega as duas partes e troca o conectivo",
+          "texto": "procedimento único para as duas leis",
+          "marca": "Decore assim: nega tudo e inverte o conectivo."
+        },
+        {
+          "rotulo": "Exemplo",
+          "titulo": "Passei e fui nomeado vira não passei ou não fui nomeado",
+          "texto": "basta uma das duas falhar para a conjunção original cair",
+          "marca": "a negação de passei na prova e fui nomeado"
+        }
+      ]
+    },
+    {
+      "tipo": "lista",
+      "marca": "Terceiro bloco: quantificadores e suas negações.",
+      "rotulo": "Os três quantificadores",
+      "titulo": "Bloco curto e questão garantida",
+      "elementos": [
+        {
+          "rotulo": "Todo",
+          "titulo": "Universal afirmativo",
+          "marca": "Os quantificadores são três: todo, que é universal afirmativo",
+          "texto": "afirma de todos os elementos do conjunto, sem exceção"
+        },
+        {
+          "rotulo": "Nenhum",
+          "titulo": "Universal negativo",
+          "marca": "nenhum, que é universal negativo",
+          "texto": "exclui todos os elementos do conjunto, sem exceção"
+        },
+        {
+          "rotulo": "Algum",
+          "titulo": "Particular afirmativo",
+          "texto": "algum ou existe, dá no mesmo, e basta um elemento",
+          "marca": "e algum ou existe, que é particular afirmativo."
+        }
+      ]
+    },
+    {
+      "tipo": "meme",
+      "formato": "recusa_aceita",
+      "marca": "A negação de todo A é B é algum A não é B.",
+      "rotulo": "O erro universal",
+      "titulo": "Como se nega um todo",
+      "elementos": [
+        {
+          "reacao": "recusa",
+          "titulo": "A negação de todo é nenhum",
+          "texto": "é o erro universal, e a banca conta com ele",
+          "marca": "a negação de todo não é nenhum."
+        },
+        {
+          "reacao": "aceita",
+          "titulo": "Basta encontrar um que não seja",
+          "texto": "para negar que todos os servidores são pontuais, um contraexemplo resolve",
+          "marca": "Para negar que todos os servidores são pontuais, basta encontrar um que não seja."
+        },
+        {
+          "reacao": "aceita",
+          "titulo": "Nega-se o todo com um contraexemplo",
+          "marca": "Decore: nega-se o todo com um contraexemplo."
+        }
+      ]
+    },
+    {
+      "tipo": "lista",
+      "marca": "A negação de nenhum A é B é algum A é B.",
+      "rotulo": "Os outros dois pares",
+      "titulo": "Universal nega com particular",
+      "elementos": [
+        {
+          "rotulo": "Nenhum",
+          "titulo": "A negação de nenhum A é B é algum A é B",
+          "marca": "A negação de algum A é B é nenhum A é B"
+        },
+        {
+          "rotulo": "Algum",
+          "titulo": "A negação de algum A é B é nenhum A é B",
+          "texto": "ou, equivalentemente, todo A não é B",
+          "marca": "ou equivalentemente, todo A não é B."
+        },
+        {
+          "rotulo": "Regra",
+          "titulo": "Universal se nega com particular, e particular com universal",
+          "texto": "e a negação sempre troca a qualidade, de afirmativo para negativo",
+          "marca": "A regra geral que resume os três"
+        }
+      ]
+    },
+    {
+      "tipo": "vinheta",
+      "marca": "E o recurso visual que resolve quase todas as questões de quantificador",
+      "rotulo": "Diagrama de conjuntos",
+      "titulo": "Os três desenhos que resolvem a questão",
+      "legenda": "Se todos os analistas são servidores, alguns analistas são servidores",
+      "elementos": [
+        {
+          "desenho": "alvo",
+          "titulo": "Todo A é B",
+          "texto": "o conjunto A está inteiramente dentro de B",
+          "marca": "Todo A é B significa que o conjunto A está inteiramente dentro de B."
+        },
+        {
+          "desenho": "carimbo_negado",
+          "titulo": "Nenhum A é B",
+          "texto": "conjuntos separados, sem intersecção nenhuma",
+          "marca": "Nenhum A é B significa conjuntos separados"
+        },
+        {
+          "desenho": "aperto_de_mao",
+          "titulo": "Algum A é B",
+          "texto": "existe intersecção, e algum não exclui todo",
+          "marca": "Algum A é B significa que existe intersecção"
+        }
+      ]
+    },
+    {
+      "tipo": "destaque",
+      "marca": "Quarto bloco: argumentos válidos e falácias formais.",
+      "rotulo": "Validade",
+      "titulo": "A definição que a banca cobra",
+      "elementos": [
+        {
+          "titulo": "Premissas verdadeiras, conclusão **necessária**",
+          "texto": "é essa a definição de argumento válido, com essa palavra",
+          "marca": "Um argumento é válido quando, sendo as premissas verdadeiras"
+        },
+        {
+          "titulo": "Nada a ver com a verdade do conteúdo",
+          "texto": "é a consequência da definição, e é a questão mais frequente",
+          "marca": "validade não tem nada a ver com a verdade do conteúdo"
+        }
+      ]
+    },
+    {
+      "tipo": "placa",
+      "marca": "Um argumento pode ser válido e ter premissas falsas e conclusão falsa",
+      "rotulo": "Forma e conteúdo",
+      "titulo": "As duas combinações que surpreendem",
+      "elementos": [
+        {
+          "titulo": "Válido com premissas falsas e conclusão falsa",
+          "texto": "porque a validade é uma propriedade da forma",
+          "marca": "porque a validade é uma propriedade da forma"
+        },
+        {
+          "titulo": "Inválido com premissas e conclusão verdadeiras",
+          "texto": "se a conclusão não decorrer da forma, não vale",
+          "marca": "E um argumento pode ter premissas verdadeiras e conclusão verdadeira e ser inválido"
+        },
+        {
+          "titulo": "Validade é da **estrutura**, verdade é do __conteúdo__",
+          "marca": "Decore: validade é da estrutura, verdade é do conteúdo."
+        }
+      ]
+    },
+    {
+      "tipo": "lista",
+      "marca": "As quatro formas válidas que você precisa reconhecer de imediato.",
+      "rotulo": "As formas válidas",
+      "titulo": "As quatro que você reconhece de imediato",
+      "elementos": [
+        {
+          "rotulo": "Ponens",
+          "titulo": "Se P então Q; P; logo Q",
+          "texto": "afirma o antecedente e conclui o consequente",
+          "marca": "Modo afirmativo, em latim modus ponens"
+        },
+        {
+          "rotulo": "Tollens",
+          "titulo": "Se P então Q; não Q; logo não P",
+          "texto": "nega o consequente, e é a contrapositiva em ação",
+          "marca": "Modo negativo, em latim modus tollens"
+        },
+        {
+          "rotulo": "Hipotético",
+          "titulo": "Se P então Q; se Q então R; logo se P então R",
+          "texto": "é a transitividade da condicional",
+          "marca": "Silogismo hipotético: se P então Q; se Q então R"
+        },
+        {
+          "rotulo": "Disjuntivo",
+          "titulo": "P ou Q; não P; logo Q",
+          "texto": "elimina uma alternativa e conclui a outra",
+          "marca": "Silogismo disjuntivo: P ou Q; não P; logo Q."
+        }
+      ]
+    },
+    {
+      "tipo": "placa",
+      "marca": "E agora as duas falácias formais",
+      "rotulo": "As duas falácias",
+      "titulo": "Os dois erros que a banca constrói",
+      "elementos": [
+        {
+          "titulo": "Negar o antecedente: se P então Q; não P; logo não Q",
+          "texto": "inválido, e tem nome próprio",
+          "marca": "Falácia da negação do antecedente"
+        },
+        {
+          "titulo": "A condicional não diz que P é a única causa de Q",
+          "texto": "não choveu, logo o chão não está molhado? alguém pode ter lavado a calçada",
+          "marca": "Porque a condicional não diz que P é a única causa de Q."
+        },
+        {
+          "titulo": "Afirmar o consequente: se P então Q; Q; logo P",
+          "texto": "o chão está molhado, logo choveu? não necessariamente",
+          "marca": "Falácia da afirmação do consequente"
+        }
+      ]
+    },
+    {
+      "tipo": "lista",
+      "marca": "Resumindo as quatro combinações da condicional",
+      "rotulo": "As quatro combinações",
+      "titulo": "O que mais paga nesta aula",
+      "elementos": [
+        {
+          "rotulo": "Vale",
+          "titulo": "Afirmar o antecedente é válido",
+          "marca": "afirmar o antecedente é válido"
+        },
+        {
+          "rotulo": "Vale",
+          "titulo": "Negar o consequente é válido",
+          "marca": "negar o consequente é válido"
+        },
+        {
+          "rotulo": "Falácia",
+          "titulo": "Negar o antecedente é falácia",
+          "marca": "negar o antecedente é falácia"
+        },
+        {
+          "rotulo": "Falácia",
+          "titulo": "Afirmar o consequente é falácia",
+          "marca": "afirmar o consequente é falácia."
+        },
+        {
+          "rotulo": "Ordem",
+          "titulo": "Decore nessa ordem e resolve todo argumento condicional",
+          "marca": "Decore nessa ordem e você resolve todo argumento condicional"
+        }
+      ]
+    },
+    {
+      "tipo": "destaque",
+      "marca": "Quinto bloco: estrutura lógica de relações arbitrárias.",
+      "rotulo": "Relações arbitrárias",
+      "titulo": "O carro-chefe da Vunesp",
+      "elementos": [
+        {
+          "titulo": "O edital descreve esse tipo literalmente",
+          "texto": "e é o carro-chefe da banca",
+          "marca": "e é o carro-chefe da Vunesp."
+        },
+        {
+          "titulo": "Associação, e verdades e mentiras",
+          "texto": "três pessoas e três profissões, ou quatro suspeitos e um que mente",
+          "marca": "São as questões de associação"
+        }
+      ]
+    },
+    {
+      "tipo": "placa",
+      "marca": "Essas questões não têm teoria. Têm método.",
+      "rotulo": "Sem teoria",
+      "titulo": "Método, não teoria",
+      "elementos": [
+        {
+          "titulo": "O método é sempre o mesmo, em quatro passos",
+          "texto": "a questão muda, o procedimento não",
+          "marca": "E o método é sempre o mesmo, em quatro passos."
+        },
+        {
+          "titulo": "Grave os quatro, é o que você executa na prova",
+          "texto": "aqui não adianta saber a teoria, adianta ter o procedimento na mão",
+          "marca": "Grave os quatro, porque é isso que você vai executar na prova."
+        }
+      ]
+    },
+    {
+      "tipo": "fluxo",
+      "marca": "Passo um: monte uma tabela com as categorias",
+      "rotulo": "O método em quatro passos",
+      "titulo": "O que você vai executar na prova",
+      "elementos": [
+        {
+          "titulo": "Monte a tabela",
+          "texto": "categorias nas linhas e nas colunas, nunca de cabeça",
+          "marca": "Não resolva de cabeça."
+        },
+        {
+          "titulo": "Converta as pistas",
+          "texto": "sim ou não na célula, começando pelas negativas",
+          "marca": "Passo dois: converta cada pista em marcação"
+        },
+        {
+          "titulo": "Propague",
+          "texto": "um sim fecha a linha e a coluna inteiras",
+          "marca": "Passo três: propague."
+        },
+        {
+          "titulo": "Hipótese e contradição",
+          "texto": "suponha quem fala a verdade e siga até a contradição",
+          "marca": "Passo quatro: para as questões de verdade e mentira"
+        }
+      ]
+    },
+    {
+      "tipo": "fala",
+      "desenho": "ampulheta",
+      "marca": "E a dica estratégica de prova: essas questões consomem tempo.",
+      "rotulo": "Tática de prova",
+      "titulo": "Em que ordem fazer a prova",
+      "elementos": [
+        {
+          "titulo": "São as mais demoradas das gerais, então deixe por último",
+          "marca": "Então a decisão tática é deixá-las por último."
+        },
+        {
+          "titulo": "Primeiro a lógica proposicional e a porcentagem, que são rápidas",
+          "texto": "e volte às de associação com o tempo que sobrar",
+          "marca": "Faça as de lógica proposicional, que são rápidas e mecânicas"
+        },
+        {
+          "titulo": "Fazer na ordem do caderno é a forma mais eficiente de perder por tempo",
+          "marca": "Fazer na ordem do caderno é a forma mais eficiente de perder a prova por tempo."
+        }
+      ]
+    },
+    {
+      "tipo": "lista",
+      "marca": "Sequências numéricas. Os padrões que a Vunesp usa",
+      "rotulo": "Sequências",
+      "titulo": "Os cinco padrões que aparecem",
+      "elementos": [
+        {
+          "rotulo": "PA",
+          "titulo": "Progressão aritmética",
+          "texto": "a diferença entre os termos é constante",
+          "marca": "progressão aritmética, com diferença constante"
+        },
+        {
+          "rotulo": "PG",
+          "titulo": "Progressão geométrica",
+          "texto": "a razão entre os termos é constante",
+          "marca": "progressão geométrica, com razão constante"
+        },
+        {
+          "rotulo": "2ª ordem",
+          "titulo": "Diferença que varia de forma regular",
+          "texto": "são as chamadas diferenças de segunda ordem",
+          "marca": "as chamadas diferenças de segunda ordem"
+        },
+        {
+          "rotulo": "Fibonacci",
+          "titulo": "Cada termo é a soma dos dois anteriores",
+          "texto": "é a sequência mais reconhecível",
+          "marca": "sequência de Fibonacci, em que cada termo é a soma dos dois anteriores"
+        },
+        {
+          "rotulo": "Alternância",
+          "titulo": "A sequência intercala dois padrões diferentes",
+          "texto": "é o que sobra quando nada mais fecha",
+          "marca": "e alternância, em que a sequência intercala dois padrões diferentes"
+        }
+      ]
+    },
+    {
+      "tipo": "fluxo",
+      "marca": "O procedimento: calcule as diferenças entre termos consecutivos.",
+      "rotulo": "Procedimento",
+      "titulo": "A ordem de ataque de uma sequência",
+      "elementos": [
+        {
+          "titulo": "Diferenças",
+          "texto": "constantes? é aritmética, acabou",
+          "marca": "Se as diferenças forem constantes, é aritmética."
+        },
+        {
+          "titulo": "Diferença da diferença",
+          "texto": "se ainda não fecha, continue",
+          "marca": "Se não, calcule as diferenças das diferenças."
+        },
+        {
+          "titulo": "Razão entre termos",
+          "texto": "divida um termo pelo anterior",
+          "marca": "Se ainda não, teste a razão entre termos consecutivos."
+        },
+        {
+          "titulo": "Alternância",
+          "texto": "separe os de posição par dos de posição ímpar",
+          "marca": "suspeite de alternância e separe os termos de posição par"
+        }
+      ]
+    },
+    {
+      "tipo": "placa",
+      "marca": "Sequências de letras: converta as letras em números pela posição no alfabeto",
+      "rotulo": "Letras, espaço e tempo",
+      "titulo": "O que vale decorar aqui",
+      "elementos": [
+        {
+          "titulo": "Cuidado com o alfabeto do enunciado",
+          "texto": "normalmente são 26 letras, com K, W e Y, mas o enunciado pode mudar isso",
+          "marca": "a banca normalmente usa o de vinte e seis letras"
+        },
+        {
+          "titulo": "Dia da semana sai pelo resto da divisão por sete",
+          "texto": "avançar vinte e três dias é avançar dois, porque o resto é dois",
+          "marca": "o truque é o resto da divisão por sete"
+        },
+        {
+          "titulo": "É o único cálculo que vale decorar desse subtema",
+          "texto": "giro, reflexão, dobra de papel e planificação são treino, não fórmula",
+          "marca": "Esse é o único cálculo que vale decorar desse subtema."
+        }
+      ]
+    },
+    {
+      "tipo": "contraste",
+      "marca": "Regra de três simples.",
+      "rotulo": "Regra de três",
+      "titulo": "Direta ou inversa",
+      "elementos": [
+        {
+          "rotulo": "Direta",
+          "titulo": "As grandezas crescem juntas",
+          "texto": "mais horas trabalhadas, mais produção",
+          "marca": "Direta quando as grandezas crescem juntas."
+        },
+        {
+          "rotulo": "Inversa",
+          "titulo": "Uma cresce e a outra decresce",
+          "texto": "mais operários, menos tempo",
+          "marca": "Inversa quando uma cresce e a outra decresce."
+        }
+      ]
+    },
+    {
+      "tipo": "placa",
+      "marca": "O procedimento seguro, que evita o erro mais comum",
+      "rotulo": "Antes de montar",
+      "titulo": "A pergunta que evita o erro clássico",
+      "elementos": [
+        {
+          "titulo": "Aumentar a primeira aumenta ou diminui a segunda?",
+          "texto": "é essa pergunta que decide se a regra é direta ou inversa",
+          "marca": "antes de montar, pergunte se aumentar a primeira grandeza"
+        },
+        {
+          "titulo": "Montar sem perguntar é errar torneira e operário",
+          "texto": "são as duas questões clássicas desse tipo",
+          "marca": "Montar sem fazer essa pergunta é o que faz as pessoas errarem"
+        }
+      ]
+    },
+    {
+      "tipo": "lista",
+      "marca": "E o procedimento que resolve tudo com elegância",
+      "rotulo": "Fator multiplicativo",
+      "titulo": "Nunca some, multiplique",
+      "elementos": [
+        {
+          "rotulo": "Regra",
+          "titulo": "Trabalhe com fator multiplicativo, nunca com soma e subtração",
+          "marca": "trabalhe com o fator multiplicativo, nunca com soma e subtração"
+        },
+        {
+          "rotulo": "+10%",
+          "titulo": "Multiplicar por 1,1",
+          "marca": "Aumento de dez por cento é multiplicar por um ponto um."
+        },
+        {
+          "rotulo": "+25%",
+          "titulo": "Multiplicar por 1,25",
+          "marca": "Aumento de vinte e cinco por cento é multiplicar"
+        },
+        {
+          "rotulo": "-10%",
+          "titulo": "Multiplicar por 0,9",
+          "marca": "Desconto de dez por cento é multiplicar por zero ponto nove."
+        },
+        {
+          "rotulo": "-30%",
+          "titulo": "Multiplicar por 0,7",
+          "marca": "Desconto de trinta por cento é multiplicar por zero ponto sete."
+        },
+        {
+          "rotulo": "-100%",
+          "titulo": "Multiplicar por zero",
+          "marca": "Desconto de cem por cento é multiplicar por zero."
+        }
+      ]
+    },
+    {
+      "tipo": "meme",
+      "formato": "recusa_aceita",
+      "marca": "Armadilha um: aumento seguido de desconto do mesmo percentual não volta ao valor original.",
+      "rotulo": "Armadilha 1",
+      "titulo": "Sobe dez e desce dez não dá empate",
+      "elementos": [
+        {
+          "reacao": "aceita",
+          "titulo": "1,1 vezes 0,9 dá 0,99",
+          "texto": "o valor final é um por cento menor que o original",
+          "marca": "é um ponto um vezes zero ponto nove"
+        },
+        {
+          "reacao": "recusa",
+          "titulo": "A intuição diz que volta ao mesmo lugar",
+          "texto": "e a matemática diz que não, porque o desconto incide sobre um valor maior",
+          "marca": "A intuição diz que volta ao mesmo lugar"
+        }
+      ]
+    },
+    {
+      "tipo": "fluxo",
+      "marca": "Armadilha dois: descontos sucessivos não se somam.",
+      "rotulo": "Armadilha 2",
+      "titulo": "Vinte mais trinta não é cinquenta",
+      "elementos": [
+        {
+          "titulo": "20% e depois 30%",
+          "texto": "não é um desconto de cinquenta por cento",
+          "marca": "Um desconto de vinte por cento seguido de um de trinta por cento"
+        },
+        {
+          "titulo": "0,8 vezes 0,7",
+          "texto": "é o fator acumulado dos dois descontos",
+          "marca": "É zero ponto oito vezes zero ponto sete"
+        },
+        {
+          "titulo": "0,56, ou seja, 44%",
+          "texto": "aparece em quase toda prova da Vunesp",
+          "marca": "ou seja, um desconto total de quarenta e quatro por cento"
+        }
+      ]
+    },
+    {
+      "tipo": "contraste",
+      "marca": "Armadilha três: a base da porcentagem.",
+      "rotulo": "Armadilha 3",
+      "titulo": "A base é sempre o valor inicial",
+      "elementos": [
+        {
+          "rotulo": "40 para 50",
+          "titulo": "Aumento de 25%",
+          "texto": "porque a base é o quarenta, o valor de onde se parte",
+          "marca": "o aumento é de vinte e cinco por cento, porque a base é o quarenta"
+        },
+        {
+          "rotulo": "50 para 40",
+          "titulo": "Queda de 20%",
+          "texto": "a mesma diferença absoluta gera percentuais diferentes",
+          "marca": "a queda é de vinte por cento, porque a base é o cinquenta"
+        }
+      ]
+    },
+    {
+      "tipo": "placa",
+      "marca": "E uma quarta, que é mais rara mas é a mais cruel",
+      "rotulo": "Armadilha 4",
+      "titulo": "Ponto percentual não é por cento",
+      "elementos": [
+        {
+          "titulo": "De dez por cento para quinze por cento",
+          "texto": "a taxa subiu cinco pontos percentuais",
+          "marca": "Se uma taxa vai de dez por cento para quinze por cento"
+        },
+        {
+          "titulo": "E subiu cinquenta por cento",
+          "texto": "as duas afirmações estão corretas e dizem coisas diferentes, e a banca usa isso",
+          "marca": "e subiu cinquenta por cento."
+        }
+      ]
+    },
+    {
+      "tipo": "lista",
+      "marca": "Fechando, o que levar dessa caminhada, e aqui a lista é de regras",
+      "rotulo": "Fechamento, conectivos",
+      "titulo": "As regras de verdade",
+      "elementos": [
+        {
+          "rotulo": "E",
+          "titulo": "Só é verdadeiro com as duas verdadeiras",
+          "marca": "O e só é verdadeiro com as duas verdadeiras."
+        },
+        {
+          "rotulo": "Ou",
+          "titulo": "Só é falso com as duas falsas",
+          "marca": "O ou só é falso com as duas falsas."
+        },
+        {
+          "rotulo": "Ou, ou",
+          "titulo": "Exige divergência, e o se e somente se exige igualdade",
+          "marca": "O ou exclusivo exige divergência."
+        },
+        {
+          "rotulo": "Se então",
+          "titulo": "Falsa num único caso: antecedente V com consequente F",
+          "marca": "E a condicional é falsa em um único caso"
+        }
+      ]
+    },
+    {
+      "tipo": "lista",
+      "marca": "Se P então Q equivale a não P ou Q, e equivale à contrapositiva",
+      "rotulo": "Fechamento, equivalências",
+      "titulo": "As ferramentas",
+      "elementos": [
+        {
+          "rotulo": "Vira ou",
+          "titulo": "Se P então Q equivale a não P ou Q",
+          "marca": "contrapositiva se não Q então não P."
+        },
+        {
+          "rotulo": "Nega",
+          "titulo": "A negação de se P então Q é P e não Q",
+          "marca": "A negação de se P então Q é P e não Q. De Morgan"
+        },
+        {
+          "rotulo": "De Morgan",
+          "titulo": "Nega as duas partes e inverte o conectivo",
+          "marca": "De Morgan: nega as duas partes e inverte o conectivo."
+        },
+        {
+          "rotulo": "Todo",
+          "titulo": "A negação de todo é algum não, e a de nenhum é algum",
+          "marca": "A negação de todo é algum não."
+        },
+        {
+          "rotulo": "Algum",
+          "titulo": "A negação de algum é nenhum, e algum é compatível com todo",
+          "marca": "A negação de algum é nenhum."
+        }
+      ]
+    },
+    {
+      "tipo": "lista",
+      "marca": "Validade é da forma, verdade é do conteúdo.",
+      "rotulo": "Fechamento, argumentos e método",
+      "titulo": "Formas, método e sequências",
+      "elementos": [
+        {
+          "rotulo": "Vale",
+          "titulo": "Afirmar o antecedente e negar o consequente são válidos",
+          "marca": "Afirmar o antecedente e negar o consequente são válidos."
+        },
+        {
+          "rotulo": "Falácia",
+          "titulo": "Negar o antecedente e afirmar o consequente são falácias",
+          "marca": "Negar o antecedente e afirmar o consequente são falácias."
+        },
+        {
+          "rotulo": "Tabela",
+          "titulo": "Associação sai com tabela, propagação e hipótese, e fica para o fim",
+          "marca": "Questão de associação se resolve com tabela, propagação e hipótese"
+        },
+        {
+          "rotulo": "Sequência",
+          "titulo": "Diferenças, diferenças das diferenças, razão e alternância",
+          "marca": "Sequência se ataca pelas diferenças"
+        },
+        {
+          "rotulo": "7",
+          "titulo": "Dia da semana sai pelo resto da divisão por sete",
+          "marca": "Dia da semana se resolve pelo resto da divisão por sete."
+        }
+      ]
+    },
+    {
+      "tipo": "lista",
+      "marca": "Regra de três: pergunte antes se é direta ou inversa.",
+      "rotulo": "Fechamento, porcentagem",
+      "titulo": "As quatro armadilhas",
+      "elementos": [
+        {
+          "rotulo": "Fator",
+          "titulo": "Porcentagem se faz com fator multiplicativo",
+          "marca": "Porcentagem: use fator multiplicativo."
+        },
+        {
+          "rotulo": "1",
+          "titulo": "Aumento e desconto iguais não voltam ao original",
+          "marca": "Aumento e desconto iguais não voltam ao original."
+        },
+        {
+          "rotulo": "2",
+          "titulo": "Descontos sucessivos não se somam",
+          "marca": "Descontos sucessivos não se somam."
+        },
+        {
+          "rotulo": "3",
+          "titulo": "A base é sempre o valor inicial",
+          "marca": "A base é sempre o valor inicial."
+        },
+        {
+          "rotulo": "4",
+          "titulo": "Ponto percentual não é por cento",
+          "marca": "E ponto percentual não é por cento."
+        }
+      ]
+    },
+    {
+      "tipo": "fala",
+      "desenho": "foguete",
+      "marca": "Uma última coisa, e é a mais importante desta aula",
+      "rotulo": "O que fazer com isto",
+      "titulo": "Sem treino, isto aqui vale zero",
+      "elementos": [
+        {
+          "titulo": "Lógica é a única matéria do seu edital que é puramente procedimental",
+          "marca": "Lógica é a única matéria do seu edital que é puramente procedimental."
+        },
+        {
+          "titulo": "Você não acerta porque entendeu, acerta porque executou cinquenta vezes",
+          "marca": "Você não vai acertar porque entendeu"
+        },
+        {
+          "titulo": "Dez questões por dia é o que faz ela sair barata",
+          "texto": "estudada em bloco único na véspera, ela sai caríssima",
+          "marca": "em dose pequena e constante, dez questões por dia"
+        }
+      ]
+    }
+  ]
+}
