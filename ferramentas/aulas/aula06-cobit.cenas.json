@@ -30,7 +30,7 @@
     },
     {
       "tipo": "fala",
-      "desenho": "lupa",
+      "imagem": "ciclo-de-auditoria",
       "marca": "Essa é a pergunta do COBIT.",
       "rotulo": "Para que ele serve",
       "titulo": "É pergunta de prova, não de construção",
@@ -85,19 +85,18 @@
       "legenda": "O técnico que construiu é exatamente quem não pode auditar",
       "elementos": [
         {
-          "desenho": "lupa",
           "titulo": "O trabalho dele é verificar",
           "texto": "ele chega numa casa que não construiu, de um negócio que não domina",
-          "marca": "O trabalho do auditor não é fazer. É verificar."
+          "marca": "O trabalho do auditor não é fazer. É verificar.",
+          "imagem": "inspecao-tecnica"
         },
         {
-          "desenho": "caixa_preta",
           "titulo": "Não depende de entender a tecnologia",
           "texto": "se dependesse disso, só um técnico poderia auditar",
           "marca": "ele não pode depender de entender a tecnologia"
         },
         {
-          "desenho": "selo",
+          "imagem": "placa-de-obra-com-itens-conferidos",
           "titulo": "Então ele precisa de outra coisa",
           "texto": "uma lista do que deveria existir, e um jeito de verificar se existe",
           "marca": "uma lista do que deveria existir, e um jeito de verificar se existe"
@@ -143,6 +142,7 @@
     },
     {
       "tipo": "placa",
+      "imagem": "kodak-logo",
       "marca": "A sigla original era Control Objectives for Information",
       "rotulo": "A sigla que deixou de ser sigla",
       "titulo": "O detalhe de prova sobre o nome",
@@ -199,13 +199,11 @@
       "legenda": "Governança decide a direção e cobra o resultado, gestão planeja, constrói, opera e monitora",
       "elementos": [
         {
-          "desenho": "chefe",
           "titulo": "Governança",
           "texto": "decidir viver de assinatura e cobrar a receita recorrente em um ano",
           "marca": "a empresa vai investir em assinatura e não em venda avulsa"
         },
         {
-          "desenho": "engrenagem",
           "titulo": "Gestão",
           "texto": "escolher provedor, desenhar paywall, operar e medir conversão",
           "marca": "Agora alguém precisa escolher o provedor de pagamento, desenhar o paywall"
@@ -247,7 +245,6 @@
     },
     {
       "tipo": "fala",
-      "desenho": "olho",
       "marca": "Repare que monitorar aparece nos dois",
       "rotulo": "O verbo repetido",
       "titulo": "Monitorar aparece nos dois de propósito",
@@ -264,6 +261,7 @@
     },
     {
       "tipo": "placa",
+      "imagem": "reuniao-de-conselho",
       "marca": "Para a prova, a regra é mecânica e vale ouro",
       "rotulo": "A regra mecânica",
       "titulo": "EDM é governança, todo o resto é gestão",
@@ -285,7 +283,6 @@
     {
       "tipo": "meme",
       "formato": "tudo_bem",
-      "desenho": "tribunal",
       "marca": "O Comitê Gestor Nacional da PDPJ é presidido por um conselheiro do CNJ",
       "rotulo": "O princípio mais violado",
       "titulo": "Quando quem dirige é quem executa",
@@ -412,7 +409,7 @@
     },
     {
       "tipo": "fala",
-      "desenho": "trofeu",
+      "imagem": "spring-logo",
       "marca": "E já que eu prometi não deixar passar nada",
       "rotulo": "O deboche",
       "titulo": "Três princípios para dizer que é um framework decente",
@@ -605,52 +602,119 @@
     },
     {
       "tipo": "vinheta",
-      "marca": "E agora eu vou te dar esses cinco números por camisa de futebol",
-      "rotulo": "Por camisa",
-      "titulo": "Número solto não gruda, camisa gruda",
+      "marca": "E agora o jeito de fixar os cinco na ordem",
+      "rotulo": "Uma palavra para cada um",
+      "titulo": "Avisou, botou, deu e mediu",
       "legenda": "Cinco, catorze, onze, seis, quatro, e a soma é quarenta",
       "elementos": [
         {
-          "desenho": "cerebro",
-          "titulo": "APO é catorze, o Cruyff",
-          "texto": "planejava o jogo inteiro antes de a bola rolar, e pensa antes",
-          "marca": "A camisa do Cruyff."
+          "titulo": "EDM avisou",
+          "texto": "o conselho diz para onde vai e cobra, sem executar",
+          "marca": "EDM avisou."
         },
         {
-          "desenho": "multidao",
-          "titulo": "BAI é onze, o time em campo",
-          "texto": "onze caras construindo o jogo",
-          "marca": "É o time em campo."
+          "titulo": "APO botou no papel",
+          "texto": "tecnologia, fornecedor, orçamento, risco e segurança",
+          "marca": "APO botou no papel."
         },
         {
-          "desenho": "fila",
-          "titulo": "DSS é seis, o lateral",
-          "texto": "corre os noventa minutos e ninguém nota, operação pura e sem glória",
-          "marca": "O lateral camisa seis"
+          "titulo": "BAI botou para fazer",
+          "texto": "tirar do papel e entregar, onze objetivos",
+          "marca": "BAI botou para fazer."
         },
         {
-          "desenho": "escudo",
-          "titulo": "MEA é quatro, o zagueiro",
-          "texto": "não cria nada, só confere e corta",
-          "marca": "O zagueiro camisa quatro."
+          "titulo": "DSS deu",
+          "texto": "o dia a dia do que já está no ar, seis objetivos",
+          "marca": "DSS deu."
         }
       ]
     },
     {
       "tipo": "destaque",
-      "marca": "E EDM é cinco.",
+      "marca": "E MEA mediu.",
       "rotulo": "O truque mais útil da aula",
-      "titulo": "O volante e a soma que salva",
+      "titulo": "Medir vem por último de propósito",
       "elementos": [
         {
-          "titulo": "O camisa cinco manda e não corre atrás de ninguém",
-          "texto": "governança não executa",
-          "marca": "o volante que manda no time e não sai correndo atrás de ninguém"
+          "titulo": "Não dá para medir o que ainda não foi entregue",
+          "texto": "por isso MEA fecha a fila",
+          "marca": "E repare que medir vem por último de propósito"
         },
         {
           "titulo": "Se fugir um número, você recupera pela soma",
           "texto": "o total é quarenta, e os outros quatro somam vinte e nove",
           "marca": "Se na hora da prova fugir um número, você recupera pela soma."
+        }
+      ]
+    },
+    {
+      "tipo": "fala",
+      "rotulo": "Sigla vira coisa",
+      "titulo": "Os cinco domínios no teu sistema",
+      "marca": "E agora bota cada uma dessas cinco siglas dentro do teu próprio sistema",
+      "elementos": [
+        {
+          "titulo": "EDM, avaliar, dirigir e monitorar",
+          "texto": "você dono decidindo se o produto continua de pé",
+          "marca": "é você dono decidindo se o produto continua de pé"
+        },
+        {
+          "titulo": "Você dirige, e nesse momento não executa",
+          "marca": "Você dirige, e nesse momento não executa."
+        }
+      ]
+    },
+    {
+      "tipo": "placa",
+      "rotulo": "Por que APO é o maior",
+      "titulo": "Tudo que é escolha cabe no APO",
+      "marca": "APO, alinhar, planejar e organizar",
+      "elementos": [
+        {
+          "titulo": "Tecnologia, fornecedor, orçamento",
+          "texto": "e a regra de conferência depois do golpe",
+          "marca": "é escolher a tecnologia em que o sistema é escrito"
+        },
+        {
+          "titulo": "Fornecedor, orçamento, risco e segurança",
+          "texto": "moram todos aqui, por isso são catorze",
+          "marca": "Fornecedor, orçamento, risco e segurança moram todos aqui"
+        }
+      ]
+    },
+    {
+      "tipo": "placa",
+      "rotulo": "Construir e operar",
+      "titulo": "BAI constrói, DSS mantém no ar",
+      "marca": "BAI, construir, adquirir e implementar",
+      "elementos": [
+        {
+          "titulo": "BAI, do requisito até a loja",
+          "texto": "a funcionalidade nova saindo",
+          "marca": "é a funcionalidade nova, do requisito até a"
+        },
+        {
+          "titulo": "DSS, o sistema no ar",
+          "texto": "e o dia em que o assistente para de responder",
+          "marca": "é o sistema no ar, os processos que rodam todo dia"
+        }
+      ]
+    },
+    {
+      "tipo": "contraste",
+      "rotulo": "A confusão mais cobrada",
+      "titulo": "Quem opera e quem confere",
+      "marca": "Guarda a diferença entre os dois últimos",
+      "elementos": [
+        {
+          "titulo": "DSS levanta o serviço de madrugada",
+          "texto": "operação, todo dia, sem glória",
+          "marca": "DSS é quem levanta o serviço de madrugada"
+        },
+        {
+          "titulo": "MEA descobre que ele estava aberto",
+          "texto": "e quem confere não conserta",
+          "marca": "MEA é quem descobre que ele estava"
         }
       ]
     },
@@ -866,7 +930,6 @@
     },
     {
       "tipo": "fala",
-      "desenho": "cerebro",
       "marca": "cultura, ética e comportamento é um componente do sistema de governança",
       "rotulo": "O ponto mais honesto",
       "titulo": "Cultura está no mesmo nível de processo e de infraestrutura",
@@ -990,13 +1053,11 @@
       "titulo": "Qual é o papel da tecnologia num tribunal",
       "elementos": [
         {
-          "desenho": "megafone",
           "titulo": "No discurso: estratégico",
           "texto": "Justiça 4.0, transformação digital, plataforma nacional",
           "marca": "A resposta institucional, a que está no discurso"
         },
         {
-          "desenho": "engrenagem",
           "titulo": "No orçamento: fábrica",
           "texto": "se o PJe cai é crise na primeira página, se funciona ninguém elogia",
           "marca": "é como a casa se comporta de verdade quando ninguém está escrevendo documento"
@@ -1009,7 +1070,7 @@
     },
     {
       "tipo": "fala",
-      "desenho": "pessoa_cansada",
+      "imagem": "linha-de-montagem",
       "marca": "E você vai sentir essa contradição na pele",
       "rotulo": "O aviso",
       "titulo": "Chamado de estratégico, tratado como fábrica",
@@ -1050,6 +1111,7 @@
     },
     {
       "tipo": "placa",
+      "imagem": "curva-de-adocao",
       "marca": "Num tribunal, essa última é sempre adotante tardio",
       "rotulo": "Lentidão que é prudência",
       "titulo": "Por que o tribunal é adotante tardio",
@@ -1119,6 +1181,7 @@
     },
     {
       "tipo": "placa",
+      "imagem": "balanced-scorecard",
       "marca": "Decore treze e treze.",
       "rotulo": "Treze e treze",
       "titulo": "A mudança histórica dos números",
@@ -1441,18 +1504,18 @@
       "elementos": [
         {
           "titulo": "Alinhar, planejar e organizar",
-          "texto": "APO, a camisa catorze do Cruyff, o maior domínio",
-          "marca": "APO. A camisa catorze do Cruyff. Catorze objetivos, o maior domínio."
+          "texto": "APO, botou no papel, o maior domínio com catorze",
+          "marca": "APO. Botou no papel. Catorze objetivos, o maior domínio."
         },
         {
           "titulo": "Construir, adquirir e implementar",
-          "texto": "BAI, o time em campo, onze",
-          "marca": "BAI. O time em campo, onze."
+          "texto": "BAI, botou para fazer, onze objetivos",
+          "marca": "BAI. Botou para fazer. Onze objetivos."
         },
         {
           "titulo": "Entregar, serviço e suporte",
-          "texto": "DSS, o camisa seis que corre os noventa, seis objetivos",
-          "marca": "DSS. O camisa seis que corre os noventa. Seis objetivos."
+          "texto": "DSS, deu, seis objetivos, o dia a dia",
+          "marca": "DSS. Deu. Seis objetivos, o dia a dia do que já está no ar."
         }
       ]
     },
@@ -1464,8 +1527,8 @@
       "elementos": [
         {
           "titulo": "Monitorar, avaliar e analisar",
-          "texto": "MEA, o zagueiro quatro, quatro objetivos",
-          "marca": "MEA. O zagueiro quatro. Quatro objetivos."
+          "texto": "MEA, mediu, quatro objetivos, confere o que os outros fizeram",
+          "marca": "MEA. Mediu. Quatro objetivos, conferindo o que os outros fizeram."
         },
         {
           "titulo": "O COBIT tem quarenta e dois objetivos",
@@ -1504,6 +1567,7 @@
     },
     {
       "tipo": "placa",
+      "imagem": "niveis-de-maturidade",
       "marca": "Se disser nível de maturidade.",
       "rotulo": "Treino, parte 5",
       "titulo": "Capacidade, maturidade e metas",

@@ -303,9 +303,9 @@
   ],
   "diagrama": "itil.svg",
   "video": {
-    "url": "https://firebasestorage.googleapis.com/v0/b/agama-tec.appspot.com/o/estudos%2Ftrf3%2Faulas%2Faula07-itil.mp4?alt=media&token=c2a33344-03a3-4513-bdfd-cb6ce2a2848b",
-    "poster": "https://firebasestorage.googleapis.com/v0/b/agama-tec.appspot.com/o/estudos%2Ftrf3%2Faulas%2Faula07-itil.jpg?alt=media&token=c2a33344-03a3-4513-bdfd-cb6ce2a2848b",
-    "duracao": "35 min",
+    "url": "https://firebasestorage.googleapis.com/v0/b/agama-tec.appspot.com/o/estudos%2Ftrf3%2Faulas%2Faula07-itil.mp4?alt=media&token=5f73e388-b096-4b18-aa0e-1f28dadd54fe",
+    "poster": "https://firebasestorage.googleapis.com/v0/b/agama-tec.appspot.com/o/estudos%2Ftrf3%2Faulas%2Faula07-itil.jpg?alt=media&token=5f73e388-b096-4b18-aa0e-1f28dadd54fe",
+    "duracao": "36 min",
     "capitulos": [
       {
         "titulo": "ITIL 4 e o Sistema de Valor de Serviço",
@@ -317,7 +317,7 @@
       },
       {
         "titulo": "O par que aparece com frequência",
-        "t": 44
+        "t": 45
       },
       {
         "titulo": "A área se organiza por tecnologia",
@@ -329,11 +329,11 @@
       },
       {
         "titulo": "Serviço é a coisa que o usuário usa",
-        "t": 112
+        "t": 111
       },
       {
         "titulo": "Por aquilo que o usuário usa",
-        "t": 134
+        "t": 135
       },
       {
         "titulo": "O nome, o país e a agência",
@@ -345,7 +345,7 @@
       },
       {
         "titulo": "Duas maneiras de o Estado tratar boa prática",
-        "t": 199
+        "t": 198
       },
       {
         "titulo": "De quem é hoje, e desde quando",
@@ -353,11 +353,11 @@
       },
       {
         "titulo": "Cobrada diretamente, e fácil de ganhar",
-        "t": 239
+        "t": 238
       },
       {
         "titulo": "O que a versão quatro jogou fora",
-        "t": 249
+        "t": 248
       },
       {
         "titulo": "Sequencial não convive com entrega contínua",
@@ -365,23 +365,23 @@
       },
       {
         "titulo": "A troca de versão que a banca faz",
-        "t": 311
+        "t": 312
       },
       {
         "titulo": "Quem cria o valor",
-        "t": 348
+        "t": 347
       },
       {
         "titulo": "Você não entrega valor, você habilita valor",
-        "t": 361
+        "t": 360
       },
       {
         "titulo": "Sistema no ar e ninguém usando",
-        "t": 380
+        "t": 381
       },
       {
         "titulo": "Saída é coisa, resultado é mudança na vida de alguém",
-        "t": 413
+        "t": 412
       },
       {
         "titulo": "Utilidade e garantia",
@@ -393,23 +393,23 @@
       },
       {
         "titulo": "São perguntas de momentos diferentes",
-        "t": 468
+        "t": 469
       },
       {
         "titulo": "O enunciado já entrega a resposta",
-        "t": 491
+        "t": 492
       },
       {
         "titulo": "Quando o serviço não entrega valor nenhum",
-        "t": 506
+        "t": 507
       },
       {
         "titulo": "Isso é garantia, e a utilidade",
-        "t": 535
+        "t": 536
       },
       {
         "titulo": "Elas existem para dizer que serviço não é só tecnologia",
-        "t": 548
+        "t": 551
       },
       {
         "titulo": "Os fatores externos que cercam as quatro",
@@ -417,23 +417,23 @@
       },
       {
         "titulo": "As três dimensões que o tribunal alcança",
-        "t": 597
+        "t": 598
       },
       {
         "titulo": "A única dimensão que ele não mexe é a primeira",
-        "t": 625
+        "t": 627
       },
       {
         "titulo": "Por que injetar tecnologia ali rende tão pouco",
-        "t": 657
+        "t": 658
       },
       {
         "titulo": "O Sistema de Valor de Serviço",
-        "t": 668
+        "t": 669
       },
       {
         "titulo": "A caixa que contém todas as outras",
-        "t": 683
+        "t": 684
       },
       {
         "titulo": "Oportunidade e demanda não são a mesma coisa",
@@ -441,11 +441,11 @@
       },
       {
         "titulo": "O que existe entre a entrada e a saída",
-        "t": 735
+        "t": 736
       },
       {
         "titulo": "A lista mais cobrada do ITIL 4",
-        "t": 784
+        "t": 785
       },
       {
         "titulo": "Por que começar do zero é irresistível",
@@ -457,15 +457,15 @@
       },
       {
         "titulo": "Os cinco princípios que faltam",
-        "t": 878
+        "t": 880
       },
       {
         "titulo": "Otimizar vem antes de automatizar",
-        "t": 916
+        "t": 917
       },
       {
         "titulo": "Diante de um problema de processo",
-        "t": 944
+        "t": 945
       },
       {
         "titulo": "O problema com contrato de manutenção",
@@ -473,15 +473,15 @@
       },
       {
         "titulo": "O motor operacional, em seis atividades",
-        "t": 997
+        "t": 996
       },
       {
         "titulo": "A frase que carrega as seis na ordem",
-        "t": 1015
+        "t": 1016
       },
       {
         "titulo": "O que separa a cadeia dos cinco estágios",
-        "t": 1023
+        "t": 1024
       },
       {
         "titulo": "Uma ligação atravessando a cadeia",
@@ -493,15 +493,15 @@
       },
       {
         "titulo": "Como a correção sobe",
-        "t": 1147
+        "t": 1148
       },
       {
         "titulo": "A pergunta que separa quem apaga incêndio",
-        "t": 1176
+        "t": 1177
       },
       {
         "titulo": "Atravessou tudo fora da ordem da lista",
-        "t": 1194
+        "t": 1195
       },
       {
         "titulo": "A divisão em três grupos",
@@ -513,19 +513,19 @@
       },
       {
         "titulo": "Açougue, atendimento, máquina",
-        "t": 1311
+        "t": 1314
       },
       {
         "titulo": "A pergunta mais fácil de fazer",
-        "t": 1328
+        "t": 1329
       },
       {
         "titulo": "Desenvolver software é uma das trinta e quatro",
-        "t": 1343
+        "t": 1342
       },
       {
         "titulo": "Incidente e problema",
-        "t": 1387
+        "t": 1386
       },
       {
         "titulo": "O mesmo episódio em momentos diferentes",
@@ -533,7 +533,7 @@
       },
       {
         "titulo": "É ela que vem no enunciado",
-        "t": 1472
+        "t": 1471
       },
       {
         "titulo": "A solução de contorno promovida a permanente",
@@ -553,7 +553,7 @@
       },
       {
         "titulo": "Como o deploy de rotina é classificado",
-        "t": 1608
+        "t": 1610
       },
       {
         "titulo": "O par que confunde muita gente",
@@ -561,7 +561,7 @@
       },
       {
         "titulo": "Onde a configuração mora",
-        "t": 1684
+        "t": 1685
       },
       {
         "titulo": "O eterno fracasso da tecnologia corporativa",
@@ -569,55 +569,71 @@
       },
       {
         "titulo": "Central de serviços e nível de serviço",
-        "t": 1739
+        "t": 1740
       },
       {
         "titulo": "SLA, OLA e UC",
-        "t": 1760
+        "t": 1762
       },
       {
         "titulo": "O SLA não pode ser melhor do que o que o sustenta",
         "t": 1792
       },
       {
-        "titulo": "Sete passos em forma de pergunta",
-        "t": 1804
+        "titulo": "A central não era da casa",
+        "t": 1806
       },
       {
-        "titulo": "A taxa de mortalidade da melhoria",
-        "t": 1820
+        "titulo": "Três acordos, três contrapartes",
+        "t": 1826
       },
       {
-        "titulo": "Tese, origem e ruptura",
+        "titulo": "Um atendimento só, três acordos",
         "t": 1848
       },
       {
+        "titulo": "Por que o SLA não é promessa",
+        "t": 1852
+      },
+      {
+        "titulo": "Sete passos em forma de pergunta",
+        "t": 1862
+      },
+      {
+        "titulo": "A taxa de mortalidade da melhoria",
+        "t": 1878
+      },
+      {
+        "titulo": "Tese, origem e ruptura",
+        "t": 1906
+      },
+      {
         "titulo": "Conceitos, dimensões e SVS",
-        "t": 1885
+        "t": 1942
       },
       {
         "titulo": "Cadeia, práticas e os termos de operação",
-        "t": 1936
+        "t": 1993
       },
       {
         "titulo": "Meio de habilitar a cocriação de valor é serviço",
-        "t": 1992
+        "t": 2050
       },
       {
         "titulo": "Causa, ou causa potencial, de incidentes é problema",
-        "t": 2020
+        "t": 2078
       },
       {
         "titulo": "Ponto único de contato é a central de serviços",
-        "t": 2041
+        "t": 2098
       },
       {
         "titulo": "Acordo firmado com o cliente é o SLA",
-        "t": 2076
+        "t": 2133
       },
       {
         "titulo": "Gerenciamento de projetos",
-        "t": 2090
+        "t": 2147
       }
     ]
   }

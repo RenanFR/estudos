@@ -40,7 +40,7 @@
     },
     {
       "tipo": "fala",
-      "desenho": "tribunal",
+      "imagem": "predio-do-supremo-tribunal-federal",
       "marca": "Ou seja, quatro oportunidades de pagar advogado",
       "rotulo": "O produto",
       "titulo": "Quatro instâncias para a mesma briga",
@@ -60,19 +60,18 @@
       "legenda": "O Estado cobra, o Estado nega, e o Estado julga a reclamação",
       "elementos": [
         {
-          "desenho": "tribunal",
+          "imagem": "forum-da-justica-federal-em-sao-paulo",
           "titulo": "Quem julga",
           "texto": "tudo em que o governo federal é parte, com autarquia e empresa pública",
           "marca": "Tudo em que o próprio governo federal é parte."
         },
         {
-          "desenho": "moeda",
+          "imagem": "agencia-do-inss-atendimento",
           "titulo": "Contra quem se briga",
           "texto": "INSS, Receita Federal, Caixa sobre FGTS, Banco Central",
           "marca": "é lá que se briga com o INSS"
         },
         {
-          "desenho": "balanca",
           "titulo": "Quem decide no fim",
           "texto": "o mesmo Estado que cobrou e que negou o benefício",
           "marca": "O Estado te cobra, o Estado te nega o benefício"
@@ -228,7 +227,7 @@
     {
       "tipo": "meme",
       "formato": "tudo_bem",
-      "desenho": "pessoa_sentada",
+      "imagem": "processos-judiciais-em-papel",
       "marca": "Por décadas, cada tribunal do Brasil construiu o próprio sistema",
       "rotulo": "A comédia que motivou a norma",
       "titulo": "Vinte anos assim, e ninguém se incomodou",
@@ -345,7 +344,7 @@
     },
     {
       "tipo": "fala",
-      "desenho": "terminal",
+      "imagem": "marca-do-codigo-aberto",
       "marca": "Repare no número dois. Desenvolvimento comunitário.",
       "rotulo": "Desenvolvimento comunitário",
       "titulo": "O Estado descobriu o código aberto",
@@ -449,7 +448,7 @@
     },
     {
       "tipo": "fala",
-      "desenho": "bug",
+      "imagem": "monolito-de-pedra-uluru",
       "marca": "Pensa no absurdo delicioso disso.",
       "rotulo": "Engenharia virou lei",
       "titulo": "Princípio de engenharia como obrigação legal",
@@ -681,7 +680,6 @@
     },
     {
       "tipo": "fala",
-      "desenho": "multidao",
       "marca": "Pare e admire. Para publicar software numa loja de aplicativos",
       "rotulo": "Cinco camadas de comitê",
       "titulo": "O que custa publicar um módulo",
@@ -700,7 +698,8 @@
           "texto": "sem lucro, a única forma de mostrar importância é ter poder de veto",
           "marca": "cada camada existe para dar a alguém o direito de dizer não"
         }
-      ]
+      ],
+      "imagem": "carimbo-em-documento"
     },
     {
       "tipo": "organograma",
@@ -742,25 +741,23 @@
       "legenda": "Nenhuma dessas cadeiras é de engenheiro de software",
       "elementos": [
         {
-          "desenho": "pilha_de_papel",
+          "imagem": "oab-conselho-federal",
           "titulo": "A OAB está dentro",
           "texto": "quem vive de litígio opina sobre o sistema que deveria reduzir litígio",
           "marca": "a OAB tem cadeira no comitê que decide a arquitetura"
         },
         {
-          "desenho": "tribunal",
+          "imagem": "sessao-do-conselho-nacional-de-justica",
           "titulo": "Conselheiro, juiz, juiz, juiz",
           "texto": "mais promotor e advogado, todo mundo formado em Direito",
           "marca": "Conselheiro, juiz, juiz, juiz, promotor, advogado."
         },
         {
-          "desenho": "engrenagem",
           "titulo": "A Gerência Executiva",
           "texto": "cabe aos juízes auxiliares que supervisionam o DTIC do CNJ",
           "marca": "A Gerência Executiva, pelo artigo décimo, cabe aos juízes auxiliares"
         },
         {
-          "desenho": "terminal",
           "titulo": "O diretor de TI do Judiciário",
           "texto": "responde a dois juízes auxiliares da Presidência",
           "marca": "o diretor de TI do Judiciário responde a dois juízes"

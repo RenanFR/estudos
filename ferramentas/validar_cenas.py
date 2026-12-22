@@ -6,6 +6,7 @@ import sys
 sys.path.insert(0, str(pathlib.Path(__file__).resolve().parent))
 import cenas
 import linha_do_tempo
+import imagens
 import pictogramas
 
 CARICATOS = {"vinheta", "meme", "fala", "placa", "rotulado"}
@@ -131,13 +132,31 @@ def conferir(caminho):
         if not cena.get("titulo"):
             erros.append(f"{onde}: sem título")
 
-        if tipo in PRECISA_DE_DESENHO and not cena.get("desenho"):
-            erros.append(f"{onde}: este tipo exige a chave 'desenho' na cena")
+        if tipo in PRECISA_DE_DESENHO and not cena.get("desenho") and not cena.get("imagem"):
+            erros.append(f"{onde}: este tipo exige a chave 'desenho' ou 'imagem' na cena")
         for nome_do_desenho in filter(None, [cena.get("desenho")]):
             if nome_do_desenho not in pictogramas.PICTOGRAMAS:
                 erros.append(f"{onde}: pictograma inexistente: {nome_do_desenho}")
 
         elementos = cena.get("elementos", [])
+
+        for fonte, lugar in [(cena, "na cena")] + [
+            (elemento, f"no elemento {posicao + 1}")
+            for posicao, elemento in enumerate(elementos)
+        ]:
+            chave_de_imagem = fonte.get("imagem")
+            if chave_de_imagem and not imagens.existe(chave_de_imagem):
+                erros.append(
+                    f"{onde}: imagem fora do catálogo {lugar}: {chave_de_imagem}"
+                )
+
+        if tipo == "meme" and formato in ("cerebro", "recusa_aceita"):
+            if any(elemento.get("imagem") for elemento in elementos):
+                erros.append(
+                    f"{onde}: o formato {formato} já é um meme desenhado, "
+                    "imagem real aqui vira meme dentro de meme"
+                )
+
         if not minimo <= len(elementos) <= maximo and tipo != "capa":
             erros.append(
                 f"{onde}: tem {len(elementos)} elementos, o layout aceita de {minimo} a {maximo}"

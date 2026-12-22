@@ -9,6 +9,7 @@ import time
 
 sys.path.insert(0, str(pathlib.Path(__file__).resolve().parent))
 import linha_do_tempo
+import imagens
 import pictogramas
 
 CHROME = "/Applications/Google Chrome.app/Contents/MacOS/Google Chrome"
@@ -233,6 +234,7 @@ body { font-family: -apple-system, 'Helvetica Neue', Arial, sans-serif; color: #
 
 .palco.placa { flex-direction: column; justify-content: center; align-items: center; gap: 30px; }
 .placa .sinal { display: flex; align-items: center; justify-content: center; }
+.sinal:empty, .mascote:empty, .meio:empty, .reacao:empty { display: none; }
 .placa .sinal .picto {
   width: calc(290px - var(--itens) * 26px); height: calc(290px - var(--itens) * 26px); color: #FFD79A;
 }
@@ -264,6 +266,25 @@ body { font-family: -apple-system, 'Helvetica Neue', Arial, sans-serif; color: #
 }
 strong { color: #C7B8FF; font-weight: 700; }
 em { font-style: normal; color: #FFD79A; font-weight: 700; }
+
+.imagem_real {
+  width: 400px; height: 280px; object-fit: contain; border-radius: 14px;
+  border: none; background: transparent;
+}
+.painel .reacao .imagem_real { width: 340px; height: 215px; }
+.meme.cerebro .painel .reacao .imagem_real {
+  width: calc(236px + var(--grau) * 30px); height: calc(148px + var(--grau) * 20px);
+}
+.tudo_bem .cena_fogo:has(.imagem_real) { width: 660px; }
+.tudo_bem .cena_fogo .imagem_real { width: 640px; height: 560px; }
+.dois_botoes .tecla .imagem_real { width: 330px; height: 225px; }
+.palco.rotulado:has(.imagem_real) { grid-template-columns: 1fr 580px 1fr; }
+.rotulado .meio .imagem_real { width: 568px; height: 580px; }
+.fala .mascote .imagem_real { width: 600px; height: 620px; }
+.vinheta .figura .imagem_real { width: 340px; height: 235px; }
+.placa .sinal .imagem_real {
+  width: calc(880px - var(--itens) * 55px); height: calc(540px - var(--itens) * 42px);
+}
 """
 
 
@@ -434,7 +455,7 @@ def palco(cena, ativo, avanco):
             estado = classe(indice, ativo)
             figuras.append(
                 f"<div class='elemento figura {estado}'>"
-                f"{pictogramas.desenho(elemento['desenho'])}"
+                f"{arte(elemento)}"
                 f"{nome_e_texto(elemento)}</div>"
             )
         legenda = (
@@ -451,18 +472,13 @@ def palco(cena, ativo, avanco):
         formato = cena.get("formato", "recusa_aceita")
 
         if formato in ("recusa_aceita", "cerebro"):
-            padrao = {"recusa": "mao_recusa", "aceita": "mao_aceita"}
             paineis = []
             for indice, elemento in enumerate(elementos):
                 reacao = elemento.get("reacao", "")
-                if formato == "cerebro":
-                    figura = elemento.get("desenho", "cerebro")
-                else:
-                    figura = elemento.get("desenho") or padrao.get(reacao, "pessoa")
                 paineis.append(
                     f"<div class='elemento painel {reacao} {classe(indice, ativo)}' "
                     f"style='--grau:{indice}'>"
-                    f"<div class='reacao'>{pictogramas.desenho(figura)}</div>"
+                    f"<div class='reacao'>{arte(elemento)}</div>"
                     f"<div class='dizeres'>{nome_e_texto(elemento)}</div></div>"
                 )
             return (
@@ -488,11 +504,10 @@ def palco(cena, ativo, avanco):
                         f"<div class='elemento problema {classe(indice, ativo)}'>"
                         f"{marcar(elemento['titulo'])}</div>"
                     )
-            figura = cena.get("desenho", "pessoa_sentada")
             return (
                 "<div class='palco tudo_bem'>"
                 f"<div class='cena_fogo'><div class='chamas'>{chamas}</div>"
-                f"{pictogramas.desenho(figura)}</div>"
+                f"{arte(cena)}</div>"
                 f"<div class='problemas'>{''.join(linhas)}</div></div>"
             )
 
@@ -502,7 +517,7 @@ def palco(cena, ativo, avanco):
             for indice, elemento in enumerate(elementos[:2]):
                 teclas.append(
                     f"<div class='elemento tecla {classe(indice, ativo)}'>"
-                    f"{pictogramas.desenho(elemento.get('desenho', 'botao'))}"
+                    f"{arte(elemento)}"
                     f"{nome_e_texto(elemento)}</div>"
                 )
             if len(elementos) > 2:
@@ -534,7 +549,7 @@ def palco(cena, ativo, avanco):
         return (
             "<div class='palco rotulado'>"
             f"{colunas[0]}"
-            f"<div class='meio'>{pictogramas.desenho(cena['desenho'], 'ativo')}</div>"
+            f"<div class='meio'>{arte(cena, 'ativo')}</div>"
             f"{colunas[1]}</div>"
         )
 
@@ -550,10 +565,9 @@ def palco(cena, ativo, avanco):
                 f"<div class='elemento {classe(indice, ativo)}'>"
                 f"<div class='frase'>{marcar(elemento['titulo'])}</div>{apoio}</div>"
             )
-        figura = cena.get("desenho", "pessoa_cansada")
         return (
             "<div class='palco fala'>"
-            f"<div class='mascote ativo'>{pictogramas.desenho(figura)}</div>"
+            f"<div class='mascote ativo'>{arte(cena)}</div>"
             f"<div class='balao'>{''.join(falas)}</div></div>"
         )
 
@@ -564,10 +578,9 @@ def palco(cena, ativo, avanco):
                 f"<div class='elemento aviso {classe(indice, ativo)}'>"
                 f"{nome_e_texto(elemento)}</div>"
             )
-        figura = cena.get("desenho", "placa_atencao")
         return (
             f"<div class='palco placa' style='--itens:{len(elementos)}'>"
-            f"<div class='sinal ativo'>{pictogramas.desenho(figura)}</div>"
+            f"<div class='sinal ativo'>{arte(cena)}</div>"
             f"<div class='avisos'>{''.join(avisos)}</div></div>"
         )
 
@@ -603,6 +616,7 @@ def capturar(origem, grande, quantos, pasta, prefixo):
                     CHROME,
                     "--headless",
                     "--disable-gpu",
+                    "--allow-file-access-from-files",
                     "--hide-scrollbars",
                     f"--user-data-dir={perfil}",
                     f"--screenshot={grande}",
@@ -619,6 +633,16 @@ def capturar(origem, grande, quantos, pasta, prefixo):
         print(f"o Chrome falhou em {prefixo}, tentativa {tentativa} de 3")
         time.sleep(4 * tentativa)
     raise SystemExit(f"o Chrome não renderizou {prefixo} em três tentativas")
+
+
+def arte(fonte, classes=""):
+    chave = fonte.get("imagem")
+    if chave:
+        return imagens.marcacao(chave, classes)
+    desenho = fonte.get("desenho")
+    if desenho:
+        return pictogramas.desenho(desenho, classes)
+    return ""
 
 
 def renderizar(cena, cabecalho, estados, pasta, prefixo):

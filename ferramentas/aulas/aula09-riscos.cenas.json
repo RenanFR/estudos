@@ -61,7 +61,6 @@
     {
       "tipo": "meme",
       "formato": "tudo_bem",
-      "desenho": "pessoa_sentada",
       "marca": "Porque a cabeça humana é péssima nisso, e de um jeito previsível.",
       "rotulo": "Por que precisa de norma",
       "titulo": "A cabeça humana erra de um jeito previsível",
@@ -87,7 +86,8 @@
           "titulo": "Funciona perfeitamente até o dia em que nada funciona",
           "marca": "Ele funciona perfeitamente até o dia em que não funciona mais nada."
         }
-      ]
+      ],
+      "imagem": "ilusao-de-otica"
     },
     {
       "tipo": "destaque",
@@ -166,7 +166,6 @@
     },
     {
       "tipo": "placa",
-      "desenho": "placa_atencao",
       "marca": "Decore isso, porque é a questão mais frequente sobre ISO trinta e um mil",
       "rotulo": "Pegadinha de prova",
       "titulo": "Risco inclui oportunidade",
@@ -185,7 +184,6 @@
     },
     {
       "tipo": "placa",
-      "desenho": "alvo",
       "marca": "E repare como isso conversa com a aula passada",
       "rotulo": "Conversa com o PMBOK",
       "titulo": "Otimize, nunca elimine",
@@ -199,6 +197,42 @@
           "titulo": "Risco zero é custo infinito e oportunidade zero",
           "texto": "os dois documentos estão dizendo a mesma coisa",
           "marca": "risco zero é custo infinito, e também é oportunidade zero"
+        }
+      ]
+    },
+    {
+      "tipo": "fala",
+      "rotulo": "O caso que prova",
+      "titulo": "A casa que vive de tomar risco",
+      "marca": "Tem um ponto desta aula que quase todo mundo erra",
+      "elementos": [
+        {
+          "titulo": "Num fundo, não tomar risco é não ter receita",
+          "texto": "e mesmo assim o lugar é cheio de limite e de trava",
+          "marca": "a empresa inteira existe para tomar risco"
+        },
+        {
+          "titulo": "Travas escritas como regra executável no sistema",
+          "marca": "inclusive travas escritas como regra executável"
+        }
+      ],
+      "imagem": "mesa-de-roleta"
+    },
+    {
+      "tipo": "contraste",
+      "rotulo": "Otimizar e eliminar",
+      "titulo": "Calibrar não é zerar",
+      "marca": "Repare no que isso prova.",
+      "elementos": [
+        {
+          "titulo": "Ninguém tentava eliminar risco",
+          "texto": "estavam calibrando o tamanho do risco que valia a pena",
+          "marca": "Ninguém ali tentava eliminar risco"
+        },
+        {
+          "titulo": "Risco zero é receita zero",
+          "texto": "a mesma frase dita de dois jeitos",
+          "marca": "porque risco zero e receita zero são a mesma frase"
         }
       ]
     },
@@ -230,13 +264,11 @@
       "titulo": "Os dois cenários de quem assina",
       "elementos": [
         {
-          "desenho": "trofeu",
           "titulo": "O projeto dá certo: não acontece nada",
           "texto": "sem bônus, sem promoção, sem aumento, e no máximo uma menção na cerimônia com café",
           "marca": "Cenário um, o projeto dá certo."
         },
         {
-          "desenho": "tribunal",
           "titulo": "O projeto dá errado: processo e auditoria",
           "texto": "Tribunal de Contas, CNJ, responsabilização pessoal e o nome num relatório público para sempre",
           "marca": "Cenário dois, o projeto dá errado."
@@ -313,7 +345,6 @@
     },
     {
       "tipo": "placa",
-      "desenho": "placa_atencao",
       "marca": "Sem princípio, o processo roda sem critério.",
       "rotulo": "Pegadinha de prova",
       "titulo": "Não troque estrutura por processo",
@@ -468,7 +499,6 @@
     },
     {
       "tipo": "placa",
-      "desenho": "placa_atencao",
       "marca": "são transversais: acontecem durante todo o processo",
       "rotulo": "Pegadinha de prova",
       "titulo": "Dois deles não são etapa",
@@ -515,7 +545,6 @@
     },
     {
       "tipo": "placa",
-      "desenho": "labirinto",
       "marca": "E atenção ao vocabulário em português, porque aqui a tradução prega uma peça feia.",
       "rotulo": "Armadilha de tradução",
       "titulo": "Avaliação quer dizer duas coisas",
@@ -667,7 +696,7 @@
     {
       "tipo": "meme",
       "formato": "tudo_bem",
-      "desenho": "pessoa_dormindo",
+      "imagem": "isso-esta-bem",
       "marca": "E agora o ponto fino que separa o candidato bom do candidato mediano",
       "rotulo": "Reter sem decidir",
       "titulo": "O que acontece em quase todo órgão",
@@ -715,7 +744,6 @@
     },
     {
       "tipo": "fala",
-      "desenho": "pessoa_suando",
       "marca": "Você produziu o documento que comprova que foi avisado.",
       "rotulo": "Se você for nomeado",
       "titulo": "A regra prática da matéria inteira",
@@ -765,7 +793,7 @@
     },
     {
       "tipo": "placa",
-      "desenho": "balanca",
+      "imagem": "matriz-de-risco",
       "marca": "E a matriz de risco, que é a ferramenta mais usada do mundo",
       "rotulo": "Crítica técnica",
       "titulo": "O que a matriz de risco é",
@@ -784,7 +812,7 @@
     },
     {
       "tipo": "placa",
-      "desenho": "placa_atencao",
+      "imagem": "stj-fachada",
       "marca": "Um evento de probabilidade baixíssima e impacto catastrófico",
       "rotulo": "Crítica técnica",
       "titulo": "Por que a matriz engana",
@@ -980,25 +1008,25 @@
       "legenda": "O cara, a porta aberta, o que está lá dentro e o estrago",
       "elementos": [
         {
-          "desenho": "cofre",
+          "imagem": "cofre-de-banco",
           "titulo": "Ativo, o que está lá dentro",
           "texto": "dado, sistema, pessoa, processo e reputação",
           "marca": "Ativo é qualquer coisa que tenha valor para a organização"
         },
         {
-          "desenho": "mascara",
+          "imagem": "mascaras-anonymous",
           "titulo": "Ameaça, o cara",
           "texto": "causa potencial de incidente, humana ou natural",
           "marca": "Ameaça é a causa potencial de um incidente indesejado"
         },
         {
-          "desenho": "cadeado_aberto",
+          "imagem": "cadeado-aberto-pendurado",
           "titulo": "Vulnerabilidade, a porta aberta",
           "texto": "a fraqueza que a ameaça pode explorar",
           "marca": "Vulnerabilidade é a fraqueza que a ameaça pode explorar."
         },
         {
-          "desenho": "bomba",
+          "imagem": "escavadeira-demolindo-predio",
           "titulo": "Impacto, o estrago",
           "texto": "a consequência de tudo isso",
           "marca": "Impacto é a consequência."
@@ -1007,7 +1035,6 @@
     },
     {
       "tipo": "placa",
-      "desenho": "placa_atencao",
       "marca": "E o ponto que a banca mais cobra nesse grupo",
       "rotulo": "Pegadinha de prova",
       "titulo": "Risco exige o par",
@@ -1026,7 +1053,6 @@
     },
     {
       "tipo": "placa",
-      "desenho": "cadeado_aberto",
       "marca": "Use o mesmo exemplo de agora há pouco, que já está fresco",
       "rotulo": "O caso de novo",
       "titulo": "Os quatro papéis no Firestore",
@@ -1265,7 +1291,6 @@
     },
     {
       "tipo": "placa",
-      "desenho": "lupa",
       "marca": "E agora o treino do enunciado para a imagem.",
       "rotulo": "Treino do enunciado",
       "titulo": "Se o enunciado disser isso",
@@ -1289,7 +1314,6 @@
     },
     {
       "tipo": "placa",
-      "desenho": "bussola",
       "marca": "Se pedir a tríade do processo de avaliação de riscos.",
       "rotulo": "Treino do enunciado",
       "titulo": "E se pedir o processo",
@@ -1308,7 +1332,6 @@
     },
     {
       "tipo": "placa",
-      "desenho": "semaforo",
       "marca": "Se disser decidir não iniciar ou não continuar a atividade.",
       "rotulo": "Treino do enunciado",
       "titulo": "E se disser tratamento",
@@ -1332,7 +1355,6 @@
     },
     {
       "tipo": "placa",
-      "desenho": "termometro",
       "marca": "Se disser risco antes dos controles.",
       "rotulo": "Treino do enunciado",
       "titulo": "E se disser medida",
@@ -1378,7 +1400,7 @@
     },
     {
       "tipo": "fala",
-      "desenho": "escudo",
+      "imagem": "nist-csf",
       "marca": "Se disser identificar, proteger, detectar, responder e recuperar.",
       "rotulo": "A última do treino",
       "titulo": "As cinco funções do CSF",

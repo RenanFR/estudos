@@ -39,7 +39,7 @@
     },
     {
       "tipo": "fala",
-      "desenho": "pessoa_cansada",
+      "imagem": "vunesp-logo",
       "marca": "E a observação mais útil que eu tenho sobre essa banca",
       "rotulo": "O vício da banca",
       "titulo": "Equivalência de estrutura",
@@ -285,7 +285,7 @@
     },
     {
       "tipo": "fala",
-      "desenho": "pessoa_suando",
+      "imagem": "subconjunto-venn",
       "marca": "Decore esse par, porque a mudança de sentido produzida por duas vírgulas",
       "rotulo": "Por que isso cai",
       "titulo": "Duas vírgulas mudam quem está no conjunto",
@@ -572,13 +572,11 @@
       "titulo": "Implicar, com ou sem o em",
       "elementos": [
         {
-          "desenho": "mao_aceita",
           "titulo": "A medida implica mudança",
           "texto": "sem preposição, é a forma que a norma aceita",
           "marca": "A medida implica mudança de processo."
         },
         {
-          "desenho": "mao_recusa",
           "titulo": "A medida implica em mudança",
           "texto": "implicar em é erro pela norma que a banca adota",
           "marca": "Implicar em, nesse sentido, é considerado erro"
@@ -699,7 +697,7 @@
     },
     {
       "tipo": "fala",
-      "desenho": "pessoa_dormindo",
+      "imagem": "ruy-barbosa",
       "marca": "É um dos poucos lugares em que a gramática brasileira formal",
       "rotulo": "Por que isso cai",
       "titulo": "A construção que ninguém usa falando",
@@ -744,13 +742,11 @@
       "legenda": "Uma olha por cima do ombro, a outra espia o que ainda vem",
       "elementos": [
         {
-          "desenho": "olho",
           "titulo": "Anáfora",
           "texto": "retoma algo que já foi dito, olha para trás",
           "marca": "quando o termo retoma algo já dito"
         },
         {
-          "desenho": "lupa",
           "titulo": "Catáfora",
           "texto": "antecipa o que ainda vem, olha para frente",
           "marca": "e catáfora, quando antecipa algo que vem depois"
@@ -1055,6 +1051,7 @@
     },
     {
       "tipo": "placa",
+      "imagem": "oficio-camara-municipal",
       "marca": "A referência é o Manual de Redação da Presidência da República",
       "rotulo": "Redação oficial",
       "titulo": "As três mudanças da terceira edição",
@@ -1099,6 +1096,7 @@
     },
     {
       "tipo": "placa",
+      "imagem": "oficio-ministerio",
       "marca": "Os pronomes de tratamento, com a regra de concordância que cai",
       "rotulo": "Pronomes de tratamento",
       "titulo": "Terceira pessoa, e o adjetivo pelo sexo",
@@ -1125,13 +1123,11 @@
       "legenda": "Vossa é com ele na frente, Sua é quando ele já saiu da sala",
       "elementos": [
         {
-          "desenho": "megafone",
           "titulo": "Vossa Excelência decidiu",
           "texto": "você está falando com o juiz",
           "marca": "Vossa Excelência decidiu, dirigindo-se ao juiz."
         },
         {
-          "desenho": "multidao",
           "titulo": "Sua Excelência decidiu",
           "texto": "você está falando dele para um terceiro",
           "marca": "Sua Excelência decidiu, falando dele a um terceiro."
@@ -1248,25 +1244,22 @@
       "legenda": "Quatro jeitos de não responder à pergunta que foi feita",
       "elementos": [
         {
-          "desenho": "martelo",
           "titulo": "Ataque pessoal",
           "texto": "ataca quem falou, e não o que foi dito",
           "marca": "Ataque pessoal, em latim ad hominem"
         },
         {
-          "desenho": "coroa",
+          "imagem": "anuncio-medicos-camel",
           "titulo": "Autoridade indevida",
           "texto": "chama a celebridade que não entende do tema",
           "marca": "Apelo à autoridade indevida: invocar autoridade"
         },
         {
-          "desenho": "pessoa_cansada",
           "titulo": "Apelo à emoção",
           "texto": "troca razão por piedade ou por medo",
           "marca": "Apelo à emoção, que inclui o apelo à piedade"
         },
         {
-          "desenho": "multidao",
           "titulo": "Apelo à popularidade",
           "texto": "é verdade porque muita gente acredita",
           "marca": "Apelo à popularidade, em latim ad populum"
@@ -1307,6 +1300,7 @@
     {
       "tipo": "meme",
       "formato": "tudo_bem",
+      "imagem": "concorde-custo-afundado",
       "marca": "E eu vou acrescentar uma décima primeira",
       "rotulo": "A décima primeira",
       "titulo": "A falácia do custo afundado",
@@ -1487,7 +1481,6 @@
     },
     {
       "tipo": "fala",
-      "desenho": "mapa",
       "marca": "Faltam duas caminhadas.",
       "rotulo": "O que vem",
       "titulo": "Faltam duas caminhadas",

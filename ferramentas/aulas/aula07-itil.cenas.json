@@ -49,7 +49,6 @@
     },
     {
       "tipo": "rotulado",
-      "desenho": "rede",
       "marca": "Antes da origem e das listas, eu preciso te dar um conceito",
       "rotulo": "Sem ninguém interferir",
       "titulo": "A área se organiza por tecnologia",
@@ -75,7 +74,7 @@
     {
       "tipo": "meme",
       "formato": "tudo_bem",
-      "desenho": "pessoa_sentada",
+      "imagem": "painel-monitoramento-verde",
       "marca": "Agora o usuário liga e diz que não consegue peticionar.",
       "rotulo": "Quem é o dono do problema",
       "titulo": "Todos os indicadores verdes e ninguém peticionando",
@@ -168,7 +167,7 @@
     },
     {
       "tipo": "fala",
-      "desenho": "coroa",
+      "imagem": "gabinete-governo-britanico",
       "marca": "Guarde essa curiosidade, porque é bonita",
       "rotulo": "A curiosidade",
       "titulo": "O framework mais usado do mundo foi escrito pelo Estado",
@@ -328,13 +327,12 @@
       "legenda": "Se ele baixa o aplicativo e nunca abre, você entregou e nenhum valor foi criado",
       "elementos": [
         {
-          "desenho": "mapa",
+          "imagem": "ond-roteiro-dia-a-dia",
           "titulo": "Você entrega o roteiro",
           "texto": "o valor aconteceu? ainda não",
           "marca": "Você entrega um roteiro."
         },
         {
-          "desenho": "pessoa_feliz",
           "titulo": "O valor exigiu a participação dele",
           "texto": "acontece quando ele abre, segue o trajeto e chega no lugar certo",
           "marca": "O valor acontece quando o viajante abre o roteiro"
@@ -343,7 +341,7 @@
     },
     {
       "tipo": "fala",
-      "desenho": "servidor",
+      "imagem": "laboratorio-computadores-vazio",
       "marca": "Agora aplique num tribunal, porque é o exemplo que importa para a prova.",
       "rotulo": "No tribunal",
       "titulo": "Sistema no ar e ninguém usando",
@@ -508,7 +506,6 @@
     },
     {
       "tipo": "fala",
-      "desenho": "termometro",
       "marca": "Quando alguém disser que o sistema está ótimo",
       "rotulo": "A ferramenta de argumentação",
       "titulo": "Isso é garantia, e a utilidade",
@@ -608,7 +605,7 @@
     },
     {
       "tipo": "fala",
-      "desenho": "pessoa_cansada",
+      "imagem": "candidatos-prova-concurso",
       "marca": "E a dimensão um, organizações e pessoas, é onde tudo trava.",
       "rotulo": "Por que rende tão pouco",
       "titulo": "A única dimensão que ele não mexe é a primeira",
@@ -757,7 +754,7 @@
     },
     {
       "tipo": "fala",
-      "desenho": "lixeira",
+      "imagem": "escavadeira-demolindo-predio",
       "marca": "Por que isso é tão importante?",
       "rotulo": "O princípio dois",
       "titulo": "Por que começar do zero é irresistível",
@@ -780,7 +777,7 @@
     {
       "tipo": "meme",
       "formato": "tudo_bem",
-      "desenho": "pessoa_cansada",
+      "imagem": "hospital-inacabado-abandonado",
       "marca": "E no setor público ele é violado de forma estrutural",
       "rotulo": "Violado por desenho",
       "titulo": "Por que o princípio dois não sobrevive num tribunal",
@@ -845,6 +842,7 @@
     {
       "tipo": "placa",
       "marca": "E repare na ordem das palavras, porque ela é deliberada",
+      "imagem": "robos-industriais-soldando",
       "rotulo": "A ordem do princípio sete",
       "titulo": "Otimizar vem antes de automatizar",
       "elementos": [
@@ -867,13 +865,11 @@
       "titulo": "Diante de um problema de processo",
       "elementos": [
         {
-          "desenho": "engrenagem",
           "titulo": "Mexer no processo",
           "texto": "exige mudar norma, convencer pessoa e assumir risco pessoal",
           "marca": "porque mexer no processo exige mudar norma"
         },
         {
-          "desenho": "moeda",
           "titulo": "Comprar ferramenta",
           "texto": "exige apenas orçamento",
           "marca": "Comprar ferramenta exige apenas orçamento"
@@ -1159,17 +1155,17 @@
       "legenda": "Confira a soma, do mesmo jeito que fizemos com os quarenta objetivos do COBIT",
       "elementos": [
         {
-          "desenho": "moeda",
+          "imagem": "acougue-vitrine-de-carnes",
           "titulo": "Açougue, catorze",
           "marca": "Catorze, dezessete, três."
         },
         {
-          "desenho": "fila",
+          "imagem": "fila-de-clientes-no-caixa",
           "titulo": "Atendimento, dezessete",
           "marca": "Catorze mais dezessete mais três é trinta e quatro."
         },
         {
-          "desenho": "terminal",
+          "imagem": "datacenter-foto",
           "titulo": "Máquina, três",
           "texto": "e assim você recupera qualquer número que esquecer",
           "marca": "porque assim você recupera qualquer número que esquecer"
@@ -1194,7 +1190,6 @@
     },
     {
       "tipo": "fala",
-      "desenho": "terminal",
       "marca": "Pare um segundo nessa última.",
       "rotulo": "A proporção",
       "titulo": "Desenvolver software é uma das trinta e quatro",
@@ -1286,7 +1281,7 @@
     {
       "tipo": "meme",
       "formato": "tudo_bem",
-      "desenho": "pessoa_sentada",
+      "imagem": "parachoque-preso-com-fita",
       "marca": "E aqui está o retrato mais fiel de tecnologia pública",
       "rotulo": "O retrato mais fiel",
       "titulo": "A solução de contorno promovida a permanente",
@@ -1313,7 +1308,6 @@
     },
     {
       "tipo": "fala",
-      "desenho": "pessoa_feliz",
       "marca": "Existe gente que se aposenta sabendo de cor a solução de contorno",
       "rotulo": "Você vai conhecer essa pessoa",
       "titulo": "Insubstituível, não por talento",
@@ -1382,13 +1376,11 @@
       "titulo": "Como o deploy de rotina é classificado",
       "elementos": [
         {
-          "desenho": "foguete",
           "titulo": "Mudança padrão",
           "texto": "é pré-autorizado e você faz, três vezes por semana",
           "marca": "Se o deploy de rotina é classificado como mudança padrão"
         },
         {
-          "desenho": "fila",
           "titulo": "Mudança normal",
           "texto": "passa por comitê, uma vez por mês",
           "marca": "Se é classificado como mudança normal, ele passa por comitê."
@@ -1443,6 +1435,7 @@
     {
       "tipo": "placa",
       "marca": "E vale saber por que o CMDB é o eterno fracasso",
+      "imagem": "rack-de-cabos-emaranhados",
       "rotulo": "Por que o CMDB falha",
       "titulo": "O eterno fracasso da tecnologia corporativa",
       "elementos": [
@@ -1491,25 +1484,22 @@
       "legenda": "Você não consegue prometer um SLA melhor do que os OLAs e UCs que sustentam ele",
       "elementos": [
         {
-          "desenho": "assinatura",
           "titulo": "SLA, com quem te paga",
           "texto": "acordo de nível de serviço, firmado com o cliente",
           "marca": "SLA, Service Level Agreement, acordo de nível de serviço"
         },
         {
-          "desenho": "aperto_de_mao",
           "titulo": "OLA, com o colega da sala do lado",
           "texto": "acordo de nível operacional, firmado entre áreas internas",
           "marca": "OLA, Operational Level Agreement, acordo de nível operacional"
         },
         {
-          "desenho": "corrente",
           "titulo": "UC, com o fornecedor",
           "texto": "contrato de apoio, firmado com fornecedor externo",
-          "marca": "E UC, Underpinning Contract, contrato de apoio"
+          "marca": "E UC, Underpinning Contract, contrato de apoio",
+          "imagem": "entrega-de-fornecedor"
         },
         {
-          "desenho": "escada",
           "titulo": "Decore pela contraparte",
           "texto": "é o jeito que não falha",
           "marca": "Decore pela contraparte, que é o jeito que não falha"
@@ -1529,6 +1519,78 @@
         {
           "titulo": "Se o fornecedor garante quatro horas, não prometa duas",
           "marca": "Se o seu fornecedor de nuvem garante quatro horas, você não pode prometer duas."
+        }
+      ]
+    },
+    {
+      "tipo": "fala",
+      "rotulo": "O caso que você viveu",
+      "titulo": "A central não era da casa",
+      "marca": "E vale trazer isso para uma coisa que você viveu",
+      "elementos": [
+        {
+          "titulo": "A central de atendimento de tecnologia era de uma empresa contratada",
+          "texto": "trabalhando de fora, e não de dentro da fábrica",
+          "marca": "a central de atendimento de tecnologia não era da casa"
+        },
+        {
+          "titulo": "As três siglas aparecem ali, uma em cima da outra",
+          "marca": "Repare como as três siglas aparecem todas ali"
+        }
+      ],
+      "imagem": "central-de-atendimento"
+    },
+    {
+      "tipo": "vinheta",
+      "rotulo": "Quem assina cada uma",
+      "titulo": "Três acordos, três contrapartes",
+      "marca": "O contrato com aquela empresa",
+      "elementos": [
+        {
+          "titulo": "UC, com a contratada",
+          "texto": "o tempo de resposta que ela se obrigava a cumprir",
+          "marca": "era o UC."
+        },
+        {
+          "titulo": "OLA, com a infraestrutura",
+          "texto": "para quando o chamado precisava subir de nível",
+          "marca": "era o OLA."
+        },
+        {
+          "titulo": "SLA, com quem usava",
+          "texto": "produção, laboratório e faturamento",
+          "marca": "era o SLA."
+        }
+      ]
+    },
+    {
+      "tipo": "destaque",
+      "rotulo": "O empilhamento",
+      "titulo": "Um atendimento só, três acordos",
+      "marca": "Três acordos empilhados",
+      "elementos": [
+        {
+          "titulo": "Três acordos sustentando um atendimento",
+          "texto": "e o de baixo limita o de cima",
+          "marca": "sustentando um atendimento só."
+        }
+      ]
+    },
+    {
+      "tipo": "contraste",
+      "rotulo": "A conta que fecha",
+      "titulo": "Por que o SLA não é promessa",
+      "marca": "E aí a lógica fica óbvia",
+      "elementos": [
+        {
+          "titulo": "Quatro horas no contrato da contratada",
+          "texto": "para chamado crítico, assinado com o fornecedor",
+          "marca": "se o contrato da contratada dava quatro horas"
+        },
+        {
+          "titulo": "Duas horas para a fábrica, impossível",
+          "texto": "você não promete acima do que te sustenta",
+          "marca": "a tecnologia não tinha como prometer duas"
         }
       ]
     },

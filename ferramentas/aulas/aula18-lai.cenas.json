@@ -12,7 +12,6 @@
     },
     {
       "tipo": "fala",
-      "desenho": "lupa",
       "marca": "Esta é a aula mais local do seu edital",
       "rotulo": "Por que esta aula rende",
       "titulo": "O nicho que ninguém estuda",
@@ -107,7 +106,6 @@
     },
     {
       "tipo": "fala",
-      "desenho": "olho",
       "marca": "A pergunta mudou de lado",
       "rotulo": "A inversão histórica",
       "titulo": "A pergunta mudou de lado",
@@ -296,6 +294,7 @@
     },
     {
       "tipo": "placa",
+      "imagem": "cnv-relatorio",
       "marca": "Agora o artigo vinte e um, que é o artigo moral da lei",
       "rotulo": "Artigo 21",
       "titulo": "O que não pode ser negado nem classificado",
@@ -565,7 +564,8 @@
           "reacao": "recusa",
           "titulo": "Presente, privilégio, empréstimo, doação ou serviço",
           "texto": "de parte, advogado, estagiário, ou de quem é ou pretende ser fornecedor",
-          "marca": "é vedado aceitar presentes, privilégios, empréstimos, doações"
+          "marca": "é vedado aceitar presentes, privilégios, empréstimos, doações",
+          "imagem": "relogio-de-pulso"
         },
         {
           "reacao": "aceita",
@@ -576,7 +576,8 @@
         {
           "reacao": "aceita",
           "titulo": "A caneta com a logomarca pode, o relógio não",
-          "marca": "A caneta com a logomarca pode, o relógio não."
+          "marca": "A caneta com a logomarca pode, o relógio não.",
+          "imagem": "caneta-esferografica"
         }
       ]
     },
@@ -610,7 +611,7 @@
     },
     {
       "tipo": "fala",
-      "desenho": "pessoa_cansada",
+      "imagem": "orkut-logo",
       "marca": "Repare nessa última proibição e aprecie a data.",
       "rotulo": "A proibição de 2011",
       "titulo": "A norma que ninguém aplica",
@@ -710,25 +711,21 @@
       "titulo": "Socioambiental e comitê gestor",
       "elementos": [
         {
-          "desenho": "multidao",
           "titulo": "Práticas de inclusão social",
           "texto": "é a parte social da exigência do artigo",
           "marca": "privilegiando práticas de inclusão social"
         },
         {
-          "desenho": "torneira_vazando",
           "titulo": "Combate ao desperdício",
           "texto": "e ao dano ambiental, é o gancho com a aula vinte e um",
           "marca": "com práticas que combatam o desperdício de recursos naturais"
         },
         {
-          "desenho": "rede",
           "titulo": "Comitê gestor em cada tribunal",
           "texto": "servidores nomeados pelo presidente, e o CJF tem o seu",
           "marca": "Fica instituído o comitê gestor do Código de Conduta"
         },
         {
-          "desenho": "assinatura",
           "titulo": "Atribuições por ato do presidente",
           "texto": "não vêm escritas na própria resolução",
           "marca": "são formalizadas por ato do presidente do Conselho da Justiça Federal."
@@ -933,7 +930,6 @@
     },
     {
       "tipo": "fala",
-      "desenho": "tribunal",
       "marca": "Repare no primeiro limite: a independência funcional da magistratura.",
       "rotulo": "O limite prático",
       "titulo": "Onde a integridade para",
@@ -993,7 +989,6 @@
     },
     {
       "tipo": "fala",
-      "desenho": "coroa",
       "marca": "Guarde o estímulo à renovação dos cargos de chefia",
       "rotulo": "A disposição mais inesperada",
       "titulo": "Cargo de confiança perpétuo é risco",
@@ -1226,7 +1221,6 @@
     },
     {
       "tipo": "fala",
-      "desenho": "balanca",
       "marca": "São escolhas opostas, em normas do mesmo período",
       "rotulo": "Por que cada uma escolheu assim",
       "titulo": "O bem protegido decide a regra",
@@ -1480,6 +1474,7 @@
     },
     {
       "tipo": "meme",
+      "imagem": "tcu-sede",
       "formato": "tudo_bem",
       "marca": "Então por que a assimetria continua existindo?",
       "rotulo": "Por que não resolve",

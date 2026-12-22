@@ -51,7 +51,7 @@
     },
     {
       "tipo": "rotulado",
-      "desenho": "cadeado",
+      "imagem": "bilhete-de-resgate-ransomware",
       "marca": "Ransomware é um programa que entra na rede",
       "rotulo": "O mecanismo",
       "titulo": "O que o ransomware faz",
@@ -81,7 +81,7 @@
     {
       "tipo": "meme",
       "formato": "tudo_bem",
-      "desenho": "pessoa_sentada",
+      "imagem": "stj-fachada",
       "marca": "O STJ ficou com os sistemas fora do ar.",
       "rotulo": "O estrago",
       "titulo": "Um tribunal superior inteiro parado",
@@ -107,7 +107,7 @@
     },
     {
       "tipo": "fala",
-      "desenho": "documento",
+      "imagem": "diario-oficial-da-uniao",
       "marca": "E aqui está a parte que explica o Estado melhor que qualquer teoria.",
       "rotulo": "A resposta institucional",
       "titulo": "O que veio depois do ataque",
@@ -236,7 +236,7 @@
     },
     {
       "tipo": "fala",
-      "desenho": "pessoa_cansada",
+      "imagem": "organograma-hierarquico",
       "marca": "Pensa no que isso significa.",
       "rotulo": "Post mortem",
       "titulo": "O que foi consertado",
@@ -333,7 +333,7 @@
     },
     {
       "tipo": "fala",
-      "desenho": "tribunal",
+      "imagem": "predio-do-supremo-tribunal-federal",
       "marca": "Agora a segunda pegadinha do artigo primeiro",
       "rotulo": "A exceção do STF",
       "titulo": "Quem a estratégia não alcança",
@@ -460,7 +460,8 @@
           "reacao": "recusa",
           "titulo": "Disponibilidade",
           "texto": "só estavam inalcançáveis, e isso bastou para parar o tribunal inteiro",
-          "marca": "Só estavam inalcançáveis."
+          "marca": "Só estavam inalcançáveis.",
+          "imagem": "ransomware-tela-de-resgate"
         },
         {
           "reacao": "aceita",
@@ -479,11 +480,13 @@
       "elementos": [
         {
           "titulo": "Nível 1, o herói que resolve no susto",
-          "marca": "Nível um é o herói que resolve no susto"
+          "marca": "Nível um é o herói que resolve no susto",
+          "imagem": "bombeiro-apagando-incendio"
         },
         {
           "titulo": "Nível 5, processo medido e melhorado",
-          "marca": "nível cinco é o processo medido e melhorado continuamente"
+          "marca": "nível cinco é o processo medido e melhorado continuamente",
+          "imagem": "linha-de-montagem"
         },
         {
           "titulo": "Elevar maturidade é parar de depender de quem sabe",
@@ -494,7 +497,6 @@
     },
     {
       "tipo": "fala",
-      "desenho": "trofeu",
       "marca": "O artigo quarto define a visão.",
       "rotulo": "Artigo 4º",
       "titulo": "O artigo inteiro",
@@ -564,6 +566,7 @@
     },
     {
       "tipo": "placa",
+      "imagem": "botao-parada-emergencia",
       "marca": "O artigo oitavo tem um parágrafo único",
       "rotulo": "Artigo 8º, parágrafo único",
       "titulo": "Quem autoriza derrubar o serviço",
@@ -663,6 +666,7 @@
     },
     {
       "tipo": "placa",
+      "imagem": "biblioteca-de-fitas",
       "marca": "Quarta, e essa é a cicatriz do STJ",
       "rotulo": "A quarta medida",
       "titulo": "Backup segregado, a cicatriz do STJ",
@@ -686,6 +690,7 @@
     },
     {
       "tipo": "placa",
+      "imagem": "calendario-de-parede",
       "marca": "Quinta: realizar, ao menos semestralmente",
       "rotulo": "A quinta medida",
       "titulo": "O prazo que a banca troca",
@@ -837,19 +842,18 @@
       "legenda": "O ataque do Acre de hoje é o de Rondônia de amanhã, e ninguém avisou",
       "elementos": [
         {
-          "desenho": "alvo",
           "titulo": "A mesma campanha, vários alvos",
           "texto": "ataque se reaproveita contra quem é parecido",
-          "marca": "a mesma campanha é usada contra vários alvos parecidos"
+          "marca": "a mesma campanha é usada contra vários alvos parecidos",
+          "imagem": "pesca-com-isca"
         },
         {
-          "desenho": "domino",
+          "imagem": "domino-caindo",
           "titulo": "Acre hoje, Rondônia amanhã",
           "texto": "se ninguém conta, o vizinho cai sem motivo nenhum",
           "marca": "Se o tribunal do Acre é atacado hoje"
         },
         {
-          "desenho": "rede",
           "titulo": "Indicador compartilhado",
           "texto": "é o único jeito de o custo do atacante subir",
           "marca": "Compartilhar o indicador é o único jeito"
@@ -902,7 +906,7 @@
     },
     {
       "tipo": "fala",
-      "desenho": "polvo",
+      "imagem": "bonecas-russas",
       "marca": "Artigo vigésimo: cada órgão, menos o STF",
       "rotulo": "Artigo 20",
       "titulo": "Mais duas camadas de comitê",
@@ -944,13 +948,11 @@
       "titulo": "Entregar no prazo ou barrar o que é inseguro",
       "elementos": [
         {
-          "desenho": "foguete",
           "titulo": "Entregar e manter o sistema no ar",
           "texto": "a cobrança de prazo é diária",
           "marca": "Segurança atrasa entrega, bloqueia deploy"
         },
         {
-          "desenho": "escudo",
           "titulo": "Reprovar a arquitetura e mandar refazer",
           "texto": "a cobrança de risco é rara",
           "marca": "reprova arquitetura e manda refazer"
@@ -1069,7 +1071,6 @@
     },
     {
       "tipo": "fala",
-      "desenho": "papel_rasgado",
       "marca": "E agora um aviso que vai te poupar de errar.",
       "rotulo": "As siglas",
       "titulo": "A norma não padroniza a própria sigla",

@@ -254,9 +254,9 @@
   ],
   "diagrama": "planejamento.svg",
   "video": {
-    "url": "https://firebasestorage.googleapis.com/v0/b/agama-tec.appspot.com/o/estudos%2Ftrf3%2Faulas%2Faula05-planejamento.mp4?alt=media&token=e9290d8e-89a9-4c5b-ba71-d6fdd5359b26",
-    "poster": "https://firebasestorage.googleapis.com/v0/b/agama-tec.appspot.com/o/estudos%2Ftrf3%2Faulas%2Faula05-planejamento.jpg?alt=media&token=e9290d8e-89a9-4c5b-ba71-d6fdd5359b26",
-    "duracao": "33 min",
+    "url": "https://firebasestorage.googleapis.com/v0/b/agama-tec.appspot.com/o/estudos%2Ftrf3%2Faulas%2Faula05-planejamento.mp4?alt=media&token=3934bd3f-9cff-4501-98d1-4a66017f2cc7",
+    "poster": "https://firebasestorage.googleapis.com/v0/b/agama-tec.appspot.com/o/estudos%2Ftrf3%2Faulas%2Faula05-planejamento.jpg?alt=media&token=3934bd3f-9cff-4501-98d1-4a66017f2cc7",
+    "duracao": "34 min",
     "capitulos": [
       {
         "titulo": "PETI, PDTI, BSC, KGI e OKR",
@@ -264,7 +264,7 @@
       },
       {
         "titulo": "Ela carrega a moldura do bloco inteiro",
-        "t": 9
+        "t": 10
       },
       {
         "titulo": "O que ficou de mais útil não foi a lista de artigos",
@@ -280,247 +280,259 @@
       },
       {
         "titulo": "Estamos gastando uma fortuna nisso, como saber se está valendo a pena",
-        "t": 153
+        "t": 154
       },
       {
         "titulo": "De onde veio governança de tecnologia",
-        "t": 179
+        "t": 181
+      },
+      {
+        "titulo": "Os dois chapéus na mesma cabeça",
+        "t": 191
+      },
+      {
+        "titulo": "Quem construiu decide se continua",
+        "t": 210
+      },
+      {
+        "titulo": "Não é burocracia",
+        "t": 228
       },
       {
         "titulo": "O escândalo que virou lei",
-        "t": 188
+        "t": 234
       },
       {
         "titulo": "Por que a lei contábil caiu no colo da tecnologia",
-        "t": 219
+        "t": 264
       },
       {
         "titulo": "A ferramenta de auditoria virou indústria",
-        "t": 242
+        "t": 287
       },
       {
         "titulo": "O que é governança de tecnologia da informação",
-        "t": 266
+        "t": 312
       },
       {
         "titulo": "Por que a norma precisou de dois verbos",
-        "t": 289
+        "t": 336
       },
       {
         "titulo": "Governança e gestão em camadas separadas",
-        "t": 313
+        "t": 358
       },
       {
         "titulo": "Governança e gestão são camadas separadas",
-        "t": 327
+        "t": 372
       },
       {
         "titulo": "A mesma divisão numa empresa de dois sócios",
-        "t": 348
+        "t": 392
       },
       {
         "titulo": "Eles não competem, eles se encaixam",
-        "t": 386
+        "t": 431
       },
       {
         "titulo": "Sete perguntas, sete aulas",
-        "t": 414
+        "t": 458
       },
       {
         "titulo": "O bloco inteiro em sete verbos",
-        "t": 493
+        "t": 538
       },
       {
         "titulo": "Por que um tribunal é obrigado a ter tudo isso",
-        "t": 503
+        "t": 548
       },
       {
         "titulo": "A norma de estratégia de TI do Judiciário",
-        "t": 524
+        "t": 569
       },
       {
         "titulo": "Como se estrutura o planejamento de TI no Judiciário",
-        "t": 562
+        "t": 605
       },
       {
         "titulo": "Quatro instâncias podem pedir, ler e autuar",
-        "t": 585
+        "t": 629
       },
       {
         "titulo": "Você faz esse trabalho há oito anos e nunca estudou o nome dele",
-        "t": 608
+        "t": 653
       },
       {
         "titulo": "Entre a frase da presidência e a nota de empenho",
-        "t": 654
+        "t": 699
       },
       {
         "titulo": "Do plano da casa até a nota de empenho",
-        "t": 683
+        "t": 727
       },
       {
         "titulo": "O escopo e o prazo de cada degrau",
-        "t": 777
-      },
-      {
-        "titulo": "PETI é o rumo, PDTI é o cronograma",
-        "t": 794
-      },
-      {
-        "titulo": "Como a questão vem errada",
-        "t": 812
-      },
-      {
-        "titulo": "Quem assina o plano e quem é cobrado por ele",
         "t": 821
       },
       {
+        "titulo": "PETI é o rumo, PDTI é o cronograma",
+        "t": 838
+      },
+      {
+        "titulo": "Como a questão vem errada",
+        "t": 857
+      },
+      {
+        "titulo": "Quem assina o plano e quem é cobrado por ele",
+        "t": 865
+      },
+      {
         "titulo": "O plano cumprido no papel",
-        "t": 850
+        "t": 894
       },
       {
         "titulo": "Se não está no plano, não compra",
-        "t": 884
+        "t": 928
       },
       {
         "titulo": "Balanced Scorecard, e a banca pergunta autoria",
-        "t": 929
+        "t": 971
       },
       {
         "titulo": "O defeito não é ser errado, é ser atrasado",
-        "t": 951
+        "t": 993
       },
       {
         "titulo": "Quatro perspectivas no lugar de uma",
-        "t": 978
+        "t": 1022
       },
       {
         "titulo": "Não são quatro caixas soltas, é causa e efeito",
-        "t": 1019
+        "t": 1061
       },
       {
         "titulo": "A lista que a banca mais pede em ordem",
-        "t": 1044
+        "t": 1087
       },
       {
         "titulo": "O que é um mapa estratégico de verdade",
-        "t": 1067
+        "t": 1109
       },
       {
         "titulo": "Indicador de resultado e indicador de tendência",
-        "t": 1121
+        "t": 1164
       },
       {
         "titulo": "Um prova que funcionou, o outro deixa agir",
-        "t": 1136
+        "t": 1180
       },
       {
         "titulo": "Se o objetivo máximo for gastar menos",
-        "t": 1188
+        "t": 1231
       },
       {
         "titulo": "A pergunta mais provável sobre BSC em concurso",
-        "t": 1222
+        "t": 1266
       },
       {
         "titulo": "A inversão do BSC público",
-        "t": 1252
+        "t": 1296
       },
       {
         "titulo": "KGI mede depois, KPI mede durante",
-        "t": 1256
+        "t": 1300
       },
       {
         "titulo": "A sigla já entrega a resposta",
-        "t": 1280
+        "t": 1323
       },
       {
         "titulo": "Os dois no mesmo objetivo",
-        "t": 1309
+        "t": 1352
       },
       {
         "titulo": "De onde vem o par KGI e KPI",
-        "t": 1338
+        "t": 1381
       },
       {
         "titulo": "Objectives and Key Results, e a banca troca a ordem",
-        "t": 1361
+        "t": 1404
       },
       {
         "titulo": "Objetivo e resultados-chave",
-        "t": 1388
+        "t": 1431
       },
       {
         "titulo": "As duas primeiras, e a mais cobrada de todas",
-        "t": 1410
+        "t": 1454
       },
       {
         "titulo": "Qual placar é sucesso no OKR",
-        "t": 1450
+        "t": 1493
       },
       {
         "titulo": "As três características que fecham o método",
-        "t": 1468
+        "t": 1512
       },
       {
         "titulo": "Por que o OKR não existe em tribunal",
-        "t": 1510
+        "t": 1553
       },
       {
         "titulo": "No Estado a desvinculação já vem pronta",
-        "t": 1570
+        "t": 1613
       },
       {
         "titulo": "O que cada instrumento pressupõe, e não existe no tribunal",
-        "t": 1601
+        "t": 1644
       },
       {
         "titulo": "A frase que paga ponto em trinta linhas",
-        "t": 1637
+        "t": 1681
       },
       {
         "titulo": "Do macrodesafio até a nota de empenho",
-        "t": 1653
+        "t": 1697
       },
       {
         "titulo": "A hipótese desenhada, com o cidadão no topo",
-        "t": 1729
+        "t": 1773
       },
       {
         "titulo": "Se a casa chegou, e se a casa vai chegar",
-        "t": 1752
+        "t": 1794
       },
       {
         "titulo": "Origem, e a divisão que mais cai",
-        "t": 1777
+        "t": 1820
       },
       {
         "titulo": "Planejamento e BSC, em quatro linhas",
-        "t": 1807
+        "t": 1850
       },
       {
         "titulo": "Medição e OKR",
-        "t": 1851
+        "t": 1896
       },
       {
         "titulo": "A prova não chega com piada, chega com a frase chata",
-        "t": 1891
+        "t": 1935
       },
       {
         "titulo": "Continua respondendo antes de mim",
-        "t": 1926
+        "t": 1970
       },
       {
         "titulo": "Os indicadores e o alvo do OKR",
-        "t": 1948
+        "t": 1992
       },
       {
         "titulo": "As duas últimas",
-        "t": 1962
+        "t": 2006
       },
       {
         "titulo": "COBIT 2019, a pergunta dois do mapa",
-        "t": 1981
+        "t": 2024
       }
     ]
   }

@@ -12,7 +12,6 @@
     },
     {
       "tipo": "fala",
-      "desenho": "foguete",
       "marca": "É o bloco mais barato das suas gerais.",
       "rotulo": "Leitura estratégica",
       "titulo": "O bloco mais barato das gerais",
@@ -79,19 +78,18 @@
       "legenda": "Tira uma perna do tripé e não sobra sustentabilidade",
       "elementos": [
         {
-          "desenho": "nuvem",
+          "imagem": "tripe-da-sustentabilidade",
           "titulo": "Ambiental, social, econômico",
           "texto": "os três pés, formulados por John Elkington",
           "marca": "formulado por John Elkington"
         },
         {
-          "desenho": "balanca",
+          "imagem": "banco-de-tres-pernas",
           "titulo": "Nenhum sozinho basta",
           "texto": "sustentabilidade só existe com os três ao mesmo tempo",
           "marca": "Nenhum dos três sozinho é sustentabilidade."
         },
         {
-          "desenho": "selo",
           "titulo": "ESG",
           "texto": "na formulação moderna, a terceira dimensão vira governança",
           "marca": "E guarde a formulação mais moderna"
@@ -118,7 +116,7 @@
     },
     {
       "tipo": "rotulado",
-      "desenho": "tribunal",
+      "imagem": "constituicao-de-1988",
       "marca": "Quatro elementos para decorar nessa frase.",
       "rotulo": "Artigo 225",
       "titulo": "Os quatro elementos do caput",
@@ -147,6 +145,7 @@
     },
     {
       "tipo": "placa",
+      "imagem": "usina-de-itaipu",
       "marca": "Os parágrafos do artigo duzentos e vinte e cinco que caem, decore três.",
       "rotulo": "Parágrafo 1º, inciso IV",
       "titulo": "Estudo prévio de impacto ambiental",
@@ -231,7 +230,8 @@
           "titulo": "A pegadinha é supor que todo bioma está lá",
           "marca": "porque o candidato supõe que todos os biomas estão lá"
         }
-      ]
+      ],
+      "imagem": "floresta-amazonica"
     },
     {
       "tipo": "cartoes",
@@ -326,7 +326,7 @@
     },
     {
       "tipo": "fala",
-      "desenho": "assinatura",
+      "imagem": "ods-dezessete-objetivos",
       "marca": "E guarde a característica geral da Agenda",
       "rotulo": "A crítica que vira questão",
       "titulo": "Os ODS não são vinculantes",
@@ -428,19 +428,18 @@
       "legenda": "A empresa ganha mais se o órgão gastar menos energia",
       "elementos": [
         {
-          "desenho": "selo",
+          "imagem": "lixeiras-de-coleta-seletiva",
           "titulo": "Margem de preferência",
           "texto": "privilegia reciclado, reciclável, biodegradável e nacional",
           "marca": "Margem de preferência, que permite privilegiar bens reciclados"
         },
         {
-          "desenho": "moeda",
+          "imagem": "medidor-de-energia",
           "titulo": "Contrato de eficiência",
           "texto": "o contratado leva uma parcela da economia que ele gerou",
           "marca": "E o contrato de eficiência, em que o contratado é remunerado"
         },
         {
-          "desenho": "alvo",
           "titulo": "Incentivo no lugar certo",
           "texto": "alinha o interesse do fornecedor à redução de consumo, e isso é raro",
           "marca": "O contrato de eficiência é o instrumento mais elegante"
@@ -513,6 +512,7 @@
     },
     {
       "tipo": "placa",
+      "imagem": "chamines-industriais",
       "marca": "O compromisso nacional, que é o número que cai",
       "rotulo": "Lei 12.187",
       "titulo": "O compromisso nacional voluntário",
@@ -592,16 +592,16 @@
       "titulo": "Mitigar ou adaptar",
       "elementos": [
         {
-          "desenho": "nuvem",
           "titulo": "Mitigar",
           "texto": "bem coletivo global: reduzir emissão aqui beneficia o planeta todo, inclusive quem não reduziu",
-          "marca": "mitigação é um bem coletivo global"
+          "marca": "mitigação é um bem coletivo global",
+          "imagem": "parque-eolico"
         },
         {
-          "desenho": "escudo",
           "titulo": "Adaptar",
           "texto": "bem local: proteger a sua cidade beneficia a sua cidade, e dá para mostrar a obra",
-          "marca": "Adaptação é um bem local"
+          "marca": "Adaptação é um bem local",
+          "imagem": "dique-contra-enchente"
         },
         {
           "titulo": "Todo país adapta mais, porque mitigar tem carona",
@@ -661,7 +661,6 @@
     },
     {
       "tipo": "rotulado",
-      "desenho": "satelite",
       "marca": "O conteúdo, em linhas gerais",
       "rotulo": "Resolução CNJ 433",
       "titulo": "Os nomes próprios da norma",
@@ -797,6 +796,7 @@
     },
     {
       "tipo": "meme",
+      "imagem": "isso-esta-bem",
       "formato": "tudo_bem",
       "marca": "Repare na estrutura do que a gente acabou de ver.",
       "rotulo": "O diagnóstico",
@@ -827,7 +827,7 @@
     },
     {
       "tipo": "fala",
-      "desenho": "pilha_de_papel",
+      "imagem": "arquivo-de-processos",
       "marca": "Mas é o mesmo padrão que você viu nas aulas um e dois",
       "rotulo": "A tese da série",
       "titulo": "Por que o Estado entrega processo",
@@ -950,7 +950,6 @@
     },
     {
       "tipo": "fala",
-      "desenho": "bussola",
       "marca": "Última caminhada na próxima: direitos humanos e acessibilidade.",
       "rotulo": "O que vem",
       "titulo": "A última caminhada",

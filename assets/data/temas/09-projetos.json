@@ -289,9 +289,9 @@
     }
   ],
   "video": {
-    "url": "https://firebasestorage.googleapis.com/v0/b/agama-tec.appspot.com/o/estudos%2Ftrf3%2Faulas%2Faula08-projetos.mp4?alt=media&token=680539c7-3c9a-4498-b1ce-92b742d0e69e",
-    "poster": "https://firebasestorage.googleapis.com/v0/b/agama-tec.appspot.com/o/estudos%2Ftrf3%2Faulas%2Faula08-projetos.jpg?alt=media&token=680539c7-3c9a-4498-b1ce-92b742d0e69e",
-    "duracao": "31 min",
+    "url": "https://firebasestorage.googleapis.com/v0/b/agama-tec.appspot.com/o/estudos%2Ftrf3%2Faulas%2Faula08-projetos.mp4?alt=media&token=3b280e17-c08f-4ae7-b62a-aafffc26c30a",
+    "poster": "https://firebasestorage.googleapis.com/v0/b/agama-tec.appspot.com/o/estudos%2Ftrf3%2Faulas%2Faula08-projetos.jpg?alt=media&token=3b280e17-c08f-4ae7-b62a-aafffc26c30a",
+    "duracao": "32 min",
     "capitulos": [
       {
         "titulo": "PMBOK 7 e métodos ágeis",
@@ -299,23 +299,23 @@
       },
       {
         "titulo": "O que ficou do ITIL",
-        "t": 14
+        "t": 13
       },
       {
         "titulo": "Serviço não acaba, projeto acaba",
-        "t": 32
+        "t": 33
       },
       {
         "titulo": "Metade você já vive",
-        "t": 59
+        "t": 60
       },
       {
         "titulo": "Projeto contra operação",
-        "t": 94
+        "t": 93
       },
       {
         "titulo": "Projeto é ficante, operação é casamento",
-        "t": 174
+        "t": 175
       },
       {
         "titulo": "A curva de custo da mudança",
@@ -335,7 +335,7 @@
       },
       {
         "titulo": "Conhecimento é camisa dez",
-        "t": 347
+        "t": 346
       },
       {
         "titulo": "De processos para princípios",
@@ -359,11 +359,11 @@
       },
       {
         "titulo": "O método virou decisão de projeto",
-        "t": 522
+        "t": 523
       },
       {
         "titulo": "As três abordagens, e o híbrido na prática",
-        "t": 536
+        "t": 537
       },
       {
         "titulo": "Iterativo não é incremental",
@@ -371,7 +371,7 @@
       },
       {
         "titulo": "Risco virou parte da incerteza",
-        "t": 611
+        "t": 612
       },
       {
         "titulo": "As ferramentas em três categorias",
@@ -379,15 +379,15 @@
       },
       {
         "titulo": "Pergunte o que o item produz",
-        "t": 686
+        "t": 687
       },
       {
         "titulo": "Onde o projeto mora",
-        "t": 718
+        "t": 719
       },
       {
         "titulo": "O triângulo de talentos mudou",
-        "t": 763
+        "t": 764
       },
       {
         "titulo": "A sacada do método",
@@ -395,19 +395,19 @@
       },
       {
         "titulo": "Os três valores de base",
-        "t": 818
+        "t": 817
       },
       {
         "titulo": "O exemplo de duzentos mil",
-        "t": 846
+        "t": 845
       },
       {
         "titulo": "Os dois índices do valor agregado",
-        "t": 883
+        "t": 882
       },
       {
         "titulo": "Como ler os índices sem errar",
-        "t": 904
+        "t": 905
       },
       {
         "titulo": "Valor agregado fica por cima",
@@ -431,7 +431,7 @@
       },
       {
         "titulo": "O pareamento favorito das bancas",
-        "t": 1061
+        "t": 1060
       },
       {
         "titulo": "O que saiu do guia em 2020",
@@ -439,11 +439,11 @@
       },
       {
         "titulo": "O que tem dentro do método",
-        "t": 1115
+        "t": 1116
       },
       {
         "titulo": "O coração do Kanban",
-        "t": 1144
+        "t": 1145
       },
       {
         "titulo": "O que a banca troca de lugar",
@@ -451,35 +451,35 @@
       },
       {
         "titulo": "A única que fala de como escrever código",
-        "t": 1225
+        "t": 1227
       },
       {
         "titulo": "Semana de quarenta horas",
-        "t": 1249
+        "t": 1250
       },
       {
         "titulo": "Kaizen e os sete desperdícios",
-        "t": 1279
+        "t": 1281
       },
       {
         "titulo": "Os sete princípios do Lean para software",
-        "t": 1337
+        "t": 1338
       },
       {
         "titulo": "Postergar contra o plano diretor",
-        "t": 1359
+        "t": 1360
       },
       {
         "titulo": "De nove pessoas para quarenta times",
-        "t": 1385
+        "t": 1387
       },
       {
         "titulo": "O que cai do SAFe",
-        "t": 1419
+        "t": 1423
       },
       {
         "titulo": "O SAFe é cascata disfarçada?",
-        "t": 1471
+        "t": 1474
       },
       {
         "titulo": "LeSS e Scrum at Scale",
@@ -487,43 +487,51 @@
       },
       {
         "titulo": "O modelo Spotify nunca foi framework",
-        "t": 1588
+        "t": 1589
+      },
+      {
+        "titulo": "SAFe não é teoria para você",
+        "t": 1641
+      },
+      {
+        "titulo": "O ambiente híbrido é a regra",
+        "t": 1658
       },
       {
         "titulo": "O essencial em três camadas",
-        "t": 1640
+        "t": 1686
       },
       {
         "titulo": "O que precisa estar de cor",
-        "t": 1673
+        "t": 1719
       },
       {
         "titulo": "As quatro respostas, com nome",
-        "t": 1744
+        "t": 1790
       },
       {
         "titulo": "Se o enunciado disser isso",
-        "t": 1759
+        "t": 1804
       },
       {
         "titulo": "E se disser isso aqui",
-        "t": 1794
+        "t": 1841
       },
       {
         "titulo": "E se vier conta",
-        "t": 1815
+        "t": 1861
       },
       {
         "titulo": "As afirmações que a banca planta",
-        "t": 1831
+        "t": 1877
       },
       {
         "titulo": "Squad, tribo, capítulo e guilda",
-        "t": 1852
+        "t": 1898
       },
       {
         "titulo": "O que pode dar errado",
-        "t": 1863
+        "t": 1908
       }
     ]
   }

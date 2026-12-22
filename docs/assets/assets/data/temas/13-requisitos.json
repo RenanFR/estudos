@@ -275,9 +275,9 @@
     }
   ],
   "video": {
-    "url": "https://firebasestorage.googleapis.com/v0/b/agama-tec.appspot.com/o/estudos%2Ftrf3%2Faulas%2Faula12-requisitos.mp4?alt=media&token=eb42b45e-45eb-4645-b4d0-b9afa9810947",
-    "poster": "https://firebasestorage.googleapis.com/v0/b/agama-tec.appspot.com/o/estudos%2Ftrf3%2Faulas%2Faula12-requisitos.jpg?alt=media&token=eb42b45e-45eb-4645-b4d0-b9afa9810947",
-    "duracao": "20 min",
+    "url": "https://firebasestorage.googleapis.com/v0/b/agama-tec.appspot.com/o/estudos%2Ftrf3%2Faulas%2Faula12-requisitos.mp4?alt=media&token=fb329d7f-2512-4523-b4dd-f3c9acafa230",
+    "poster": "https://firebasestorage.googleapis.com/v0/b/agama-tec.appspot.com/o/estudos%2Ftrf3%2Faulas%2Faula12-requisitos.jpg?alt=media&token=fb329d7f-2512-4523-b4dd-f3c9acafa230",
+    "duracao": "21 min",
     "capitulos": [
       {
         "titulo": "Requisitos, BPMN e UML",
@@ -297,7 +297,7 @@
       },
       {
         "titulo": "Verificação e validação",
-        "t": 104
+        "t": 102
       },
       {
         "titulo": "As técnicas que a banca pede de cor",
@@ -305,7 +305,7 @@
       },
       {
         "titulo": "Oito características, e uma delas decide tudo",
-        "t": 161
+        "t": 162
       },
       {
         "titulo": "Para frente, para trás e a matriz",
@@ -321,19 +321,19 @@
       },
       {
         "titulo": "Na empresa se negocia, na norma se cumpre",
-        "t": 273
+        "t": 272
       },
       {
         "titulo": "O ciclo que vira retrabalho",
-        "t": 293
+        "t": 292
       },
       {
         "titulo": "De onde vem o retrabalho em sistema público",
-        "t": 321
+        "t": 320
       },
       {
         "titulo": "A sigla mudou de significado em 2011",
-        "t": 338
+        "t": 337
       },
       {
         "titulo": "As cinco categorias de elemento",
@@ -341,7 +341,7 @@
       },
       {
         "titulo": "Três posições, e a espessura da linha cai",
-        "t": 406
+        "t": 405
       },
       {
         "titulo": "Dez tipos, e duas formas de se comportar",
@@ -349,11 +349,11 @@
       },
       {
         "titulo": "Tarefa, subprocesso e os tipos de tarefa",
-        "t": 453
+        "t": 452
       },
       {
         "titulo": "Tem sistema envolvido ou não tem?",
-        "t": 484
+        "t": 483
       },
       {
         "titulo": "Os gateways que você reconhece de olho",
@@ -361,79 +361,91 @@
       },
       {
         "titulo": "Paralelo não avalia condição nenhuma",
-        "t": 538
+        "t": 537
       },
       {
         "titulo": "Três linhas, três desenhos diferentes",
         "t": 552
       },
       {
+        "titulo": "Desenhar o processo na fábrica",
+        "t": 586
+      },
+      {
+        "titulo": "Não é detalhe gráfico",
+        "t": 596
+      },
+      {
+        "titulo": "A pergunta que resolve",
+        "t": 624
+      },
+      {
         "titulo": "Entre pools, só mensagem",
-        "t": 584
+        "t": 632
       },
       {
         "titulo": "Ninguém manda na casa do outro",
-        "t": 597
+        "t": 646
       },
       {
         "titulo": "Artefatos, dados e os tipos de diagrama",
-        "t": 644
+        "t": 695
       },
       {
         "titulo": "Catorze diagramas, e a aritmética que cai",
-        "t": 699
+        "t": 748
       },
       {
         "titulo": "A anatomia do diagrama",
-        "t": 750
+        "t": 798
       },
       {
         "titulo": "Ator não é sinônimo de gente",
-        "t": 765
+        "t": 812
       },
       {
         "titulo": "Inclusão é obrigatória, extensão é opcional",
-        "t": 776
+        "t": 825
       },
       {
         "titulo": "Para onde aponta a seta, afinal?",
-        "t": 817
+        "t": 865
       },
       {
         "titulo": "Visibilidade e os seis relacionamentos",
-        "t": 857
+        "t": 904
       },
       {
         "titulo": "O roteiro, os dias e o Coliseu",
-        "t": 915
+        "t": 964
       },
       {
         "titulo": "O tempo corre de cima para baixo",
-        "t": 954
+        "t": 1002
       },
       {
         "titulo": "Cinco operadores no canto da caixa",
-        "t": 998
+        "t": 1046
       },
       {
         "titulo": "Os nós, e a mesma pegadinha do BPMN",
-        "t": 1020
+        "t": 1069
       },
       {
         "titulo": "Losango escolhe, barra paraleliza",
-        "t": 1049
+        "t": 1097
       },
       {
         "titulo": "O que levar: requisitos e BPMN",
-        "t": 1103
+        "t": 1151
       },
       {
         "titulo": "O que levar: UML na prova",
-        "t": 1166
+        "t": 1214
       },
       {
         "titulo": "Arquitetura: SOLID, Clean, microsserviços, REST e nuvem",
-        "t": 1207
+        "t": 1256
       }
     ]
   }

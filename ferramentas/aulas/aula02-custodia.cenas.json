@@ -12,7 +12,6 @@
     },
     {
       "tipo": "fala",
-      "desenho": "ampulheta",
       "marca": "Agora a Portaria cento e sessenta e dois, de dez de junho",
       "rotulo": "Portaria 162/2021",
       "titulo": "Três dias entre uma e outra",
@@ -81,7 +80,7 @@
     },
     {
       "tipo": "fala",
-      "desenho": "carimbo",
+      "imagem": "nist-csf-roda",
       "marca": "Se você já viu isso em algum lugar, viu mesmo.",
       "rotulo": "De onde veio",
       "titulo": "O Estado funcionando quando funciona",
@@ -215,7 +214,6 @@
     },
     {
       "tipo": "fala",
-      "desenho": "pessoa_cansada",
       "marca": "Traduzindo do juridiquês: o time de segurança não tem poder de veto.",
       "rotulo": "O que isso significa",
       "titulo": "Responsabilidade sem autoridade",
@@ -385,7 +383,7 @@
     },
     {
       "tipo": "fala",
-      "desenho": "megafone",
+      "imagem": "coletiva-de-imprensa",
       "marca": "Agora a sala de situação, e eu preciso ler o que a norma diz",
       "rotulo": "A sala de situação",
       "titulo": "O requisito que está escrito na norma",
@@ -409,16 +407,16 @@
       "titulo": "O que a planta baixa já decidiu",
       "elementos": [
         {
-          "desenho": "terminal",
           "titulo": "Resolver o incidente",
           "texto": "o sistema continua fora do ar enquanto isso",
-          "marca": "Em crise de verdade, comunicação errada custa mais que o incidente"
+          "marca": "Em crise de verdade, comunicação errada custa mais que o incidente",
+          "imagem": "centro-de-operacoes-de-rede"
         },
         {
-          "desenho": "megafone",
           "titulo": "Falar com a imprensa",
           "texto": "porta-voz único, verificar fatos e descartar boatos",
-          "marca": "ao exigir porta-voz único e ao mandar verificar fatos"
+          "marca": "ao exigir porta-voz único e ao mandar verificar fatos",
+          "imagem": "coletiva-de-imprensa"
         },
         {
           "titulo": "O fluxo pensado é do problema para o microfone",
@@ -492,6 +490,7 @@
       "tipo": "placa",
       "marca": "Primeiro requisito, e é o mais cobrável do protocolo inteiro: o relógio.",
       "rotulo": "Requisito número um",
+      "imagem": "relogio-atomico",
       "titulo": "O relógio vem antes de tudo",
       "elementos": [
         {
@@ -585,7 +584,7 @@
     },
     {
       "tipo": "rotulado",
-      "desenho": "assinatura",
+      "imagem": "funcao-hash-diagrama",
       "marca": "Quinto, a preservação",
       "rotulo": "Resumo criptográfico",
       "titulo": "O hash do arquivo coletado",
@@ -604,7 +603,7 @@
     },
     {
       "tipo": "fala",
-      "desenho": "tribunal",
+      "imagem": "tribunal-foto",
       "marca": "Sexto, o material coletado é lacrado e custodiado",
       "rotulo": "Cadeia de custódia",
       "titulo": "Onde a sua profissão encosta na sala de audiência",

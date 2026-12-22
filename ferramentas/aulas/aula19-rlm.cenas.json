@@ -32,7 +32,6 @@
     },
     {
       "tipo": "fala",
-      "desenho": "pessoa_cansada",
       "marca": "E tem um agravante a seu favor: a Vunesp repete padrão.",
       "rotulo": "Como usar esta aula",
       "titulo": "O manual e o laboratório",
@@ -129,7 +128,7 @@
     },
     {
       "tipo": "fala",
-      "desenho": "nuvem",
+      "imagem": "lua-cheia",
       "marca": "Se eu disser que, se a lua é feita de queijo, então eu sou presidente do Supremo",
       "rotulo": "A promessa",
       "titulo": "Por que a frase absurda é verdadeira",
@@ -457,19 +456,19 @@
       "legenda": "Se todos os analistas são servidores, alguns analistas são servidores",
       "elementos": [
         {
-          "desenho": "alvo",
+          "imagem": "conjunto-a-dentro-de-b",
           "titulo": "Todo A é B",
           "texto": "o conjunto A está inteiramente dentro de B",
           "marca": "Todo A é B significa que o conjunto A está inteiramente dentro de B."
         },
         {
-          "desenho": "carimbo_negado",
+          "imagem": "conjuntos-sem-intersecao",
           "titulo": "Nenhum A é B",
           "texto": "conjuntos separados, sem intersecção nenhuma",
           "marca": "Nenhum A é B significa conjuntos separados"
         },
         {
-          "desenho": "aperto_de_mao",
+          "imagem": "conjuntos-com-intersecao",
           "titulo": "Algum A é B",
           "texto": "existe intersecção, e algum não exclui todo",
           "marca": "Algum A é B significa que existe intersecção"
@@ -670,7 +669,6 @@
     },
     {
       "tipo": "fala",
-      "desenho": "ampulheta",
       "marca": "E a dica estratégica de prova: essas questões consomem tempo.",
       "rotulo": "Tática de prova",
       "titulo": "Em que ordem fazer a prova",
@@ -801,6 +799,7 @@
     },
     {
       "tipo": "placa",
+      "imagem": "torneira",
       "marca": "O procedimento seguro, que evita o erro mais comum",
       "rotulo": "Antes de montar",
       "titulo": "A pergunta que evita o erro clássico",
@@ -1066,7 +1065,6 @@
     },
     {
       "tipo": "fala",
-      "desenho": "foguete",
       "marca": "Uma última coisa, e é a mais importante desta aula",
       "rotulo": "O que fazer com isto",
       "titulo": "Sem treino, isto aqui vale zero",

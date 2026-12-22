@@ -282,9 +282,9 @@
   ],
   "diagrama": "devops.svg",
   "video": {
-    "url": "https://firebasestorage.googleapis.com/v0/b/agama-tec.appspot.com/o/estudos%2Ftrf3%2Faulas%2Faula15-devops.mp4?alt=media&token=792887d0-4c28-4d01-bf25-93453ade94f3",
-    "poster": "https://firebasestorage.googleapis.com/v0/b/agama-tec.appspot.com/o/estudos%2Ftrf3%2Faulas%2Faula15-devops.jpg?alt=media&token=792887d0-4c28-4d01-bf25-93453ade94f3",
-    "duracao": "23 min",
+    "url": "https://firebasestorage.googleapis.com/v0/b/agama-tec.appspot.com/o/estudos%2Ftrf3%2Faulas%2Faula15-devops.mp4?alt=media&token=91655d58-76c2-4e47-b269-e3c3447dbb95",
+    "poster": "https://firebasestorage.googleapis.com/v0/b/agama-tec.appspot.com/o/estudos%2Ftrf3%2Faulas%2Faula15-devops.jpg?alt=media&token=91655d58-76c2-4e47-b269-e3c3447dbb95",
+    "duracao": "24 min",
     "capitulos": [
       {
         "titulo": "DevOps, DevSecOps e testes de software",
@@ -296,15 +296,15 @@
       },
       {
         "titulo": "Patrick Debois e 2009, decore os dois",
-        "t": 20
+        "t": 19
       },
       {
         "titulo": "Duas áreas medidas por metas opostas",
-        "t": 37
+        "t": 38
       },
       {
         "titulo": "Cinco pilares, e a ordem importa",
-        "t": 72
+        "t": 73
       },
       {
         "titulo": "Fluxo, feedback, aprendizado",
@@ -320,7 +320,7 @@
       },
       {
         "titulo": "Lento não é prudente, lento é instável",
-        "t": 184
+        "t": 183
       },
       {
         "titulo": "Deslocar para a esquerda",
@@ -328,7 +328,7 @@
       },
       {
         "titulo": "Quatro siglas, e a banca cobra o que cada uma faz",
-        "t": 234
+        "t": 233
       },
       {
         "titulo": "Três varreduras e o STRIDE",
@@ -336,143 +336,155 @@
       },
       {
         "titulo": "A definição, do jeito que a banca escreve",
-        "t": 320
+        "t": 319
       },
       {
         "titulo": "Estado desejado ou passos a executar",
-        "t": 333
+        "t": 332
       },
       {
         "titulo": "Aplicar de novo tem que dar no mesmo",
-        "t": 352
+        "t": 351
       },
       {
         "titulo": "Linus Torvalds, 2005, e distribuído",
-        "t": 395
+        "t": 396
       },
       {
         "titulo": "O autor do Git Flow desaconselhou o Git Flow",
-        "t": 422
+        "t": 423
       },
       {
         "titulo": "Do mais simples ao de maior desempenho",
-        "t": 444
+        "t": 445
       },
       {
         "titulo": "Nunca faça rebase de histórico publicado",
-        "t": 482
+        "t": 483
       },
       {
         "titulo": "Três práticas que a sigla embaralha",
-        "t": 517
+        "t": 516
       },
       {
-        "titulo": "Entrega tem portão manual, implantação não tem",
+        "titulo": "A aula inteira num trabalho só",
         "t": 556
       },
       {
+        "titulo": "Cada degrau depende do anterior",
+        "t": 574
+      },
+      {
+        "titulo": "Começar pelo último degrau",
+        "t": 595
+      },
+      {
+        "titulo": "Entrega tem portão manual, implantação não tem",
+        "t": 601
+      },
+      {
         "titulo": "Quatro formas de colocar no ar",
-        "t": 571
+        "t": 616
       },
       {
         "titulo": "Implantar deixa de significar liberar",
-        "t": 605
+        "t": 652
       },
       {
         "titulo": "Imagem é o molde, contêiner é a instância",
-        "t": 632
+        "t": 678
       },
       {
         "titulo": "O que cada um virtualiza",
-        "t": 662
+        "t": 708
       },
       {
         "titulo": "Leveza contra isolamento",
-        "t": 688
+        "t": 734
       },
       {
         "titulo": "Os objetos, cada um numa frase",
-        "t": 702
+        "t": 749
       },
       {
         "titulo": "Plano de controle e nós de trabalho",
-        "t": 772
+        "t": 819
       },
       {
         "titulo": "Erro, defeito, falha, nessa ordem",
-        "t": 796
+        "t": 842
       },
       {
         "titulo": "Defeito pode existir sem nunca causar falha",
-        "t": 817
+        "t": 865
       },
       {
         "titulo": "Unitário na base, aceitação no topo",
-        "t": 830
+        "t": 878
       },
       {
         "titulo": "A pirâmide de Cohn e o cone de sorvete",
-        "t": 857
+        "t": 904
       },
       {
         "titulo": "Os critérios de cobertura, em ordem de rigor",
-        "t": 892
+        "t": 939
       },
       {
         "titulo": "Por que decisão é mais forte que comando",
-        "t": 925
+        "t": 973
       },
       {
         "titulo": "McCabe, 1976, e para que ela serve",
-        "t": 946
+        "t": 994
       },
       {
         "titulo": "Cinco técnicas baseadas na especificação",
-        "t": 974
+        "t": 1022
       },
       {
         "titulo": "Revisão de código é teste estático",
-        "t": 1046
+        "t": 1094
       },
       {
         "titulo": "Os que caem, pelo nome",
-        "t": 1079
+        "t": 1127
       },
       {
         "titulo": "Dentro do esperado ou além dele",
-        "t": 1113
+        "t": 1161
       },
       {
         "titulo": "Vermelho, verde, refatorar",
-        "t": 1125
+        "t": 1173
       },
       {
         "titulo": "TDD é técnica de projeto, não de verificação",
-        "t": 1142
+        "t": 1191
       },
       {
         "titulo": "Dado, quando, então",
-        "t": 1171
+        "t": 1220
       },
       {
         "titulo": "Cinco, e quase ninguém sabe os cinco",
-        "t": 1195
+        "t": 1243
       },
       {
         "titulo": "Esboço verifica estado, simulado verifica comportamento",
-        "t": 1240
+        "t": 1287
       },
       {
         "titulo": "O que levar desta caminhada",
-        "t": 1260
+        "t": 1308
       },
       {
         "titulo": "E o que levar dos testes",
-        "t": 1342
+        "t": 1391
       },
       {
         "titulo": "Transformação digital, IA e segurança da informação",
-        "t": 1393
+        "t": 1442
       }
     ]
   }

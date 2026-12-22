@@ -230,3 +230,50 @@ Ela **não** acha quadro vazio, porque na escala reduzida uma tira de quatro
 etiquetas parece tão ocupada quanto uma lista cheia. Para isso, abra o PNG em
 tamanho real das cenas de `chips` com poucos itens e de `cartoes` com duas ou
 três caixas.
+
+## Imagem real no lugar do pictograma
+
+A cena e o elemento aceitam a chave `imagem`, que vence o `desenho` quando as duas
+existem. O valor é a chave de uma entrada em `ferramentas/imagens/catalogo.json`,
+nunca uma URL solta. O arquivo é baixado uma vez para `ferramentas/imagens/arquivos/`
+e o render lê do disco, então não depende de rede nem do site continuar no ar.
+
+Para catalogar:
+
+    python3 ferramentas/imagens.py adicionar <chave> <url> autor=... origem=... descricao=...
+    python3 ferramentas/imagens.py conferir
+
+O validador recusa `imagem` que não esteja no catálogo, então o erro aparece em
+dois segundos e não depois de meia hora de render.
+
+### Onde a imagem entra
+
+Entra em `fala`, `placa`, `rotulado`, `vinheta` e no meme `tudo_bem`. Nesses cinco o
+pictograma sempre foi decoração ao lado do texto, e a imagem ocupa o lugar dele num
+quadro de 2 a 3 vezes o tamanho.
+
+Não entra nos memes `cerebro`, `recusa_aceita` e `dois_botoes`. Esses três formatos
+já são memes desenhados em SVG, com painéis e reações próprias, então imagem real
+dentro deles vira meme dentro de meme. O validador recusa.
+
+### O que torna uma imagem boa aqui
+
+A imagem precisa mostrar a coisa de que a cena fala, não o clima da cena. Um foguete
+em "DevOps, DevSecOps e testes de software" não ancora nada: ancoraria uma esteira
+de deploy, um semáforo de pipeline ou a tela de um build quebrado. Antes de escolher,
+responda em uma frase o que a imagem mostra e por que quem assiste lembraria dela
+depois. Se a resposta couber em qualquer outra cena, a imagem está errada.
+
+Pictograma repetido em assunto diferente é o defeito que motivou tudo isso:
+`pessoa_cansada` apareceu 19 vezes em aulas sem relação entre si.
+
+### Onde procurar
+
+Meme: `https://i.imgflip.com/<id>.jpg`, que é a imagem limpa do modelo, sem legenda.
+Foto: a API do Openverse devolve licença e autor junto do resultado, o que já
+preenche os campos do catálogo.
+
+    https://api.openverse.org/v1/images/?q=<busca>&license=cc0,pdm&page_size=5
+
+Prefira a imagem sem legenda em inglês embutida: a legenda da aula é o texto da cena,
+e meme legendado em inglês brigando com título em português lê mal.

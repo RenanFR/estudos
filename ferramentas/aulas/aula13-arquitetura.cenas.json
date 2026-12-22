@@ -12,7 +12,6 @@
     },
     {
       "tipo": "fala",
-      "desenho": "pessoa_feliz",
       "marca": "Esta é a aula mais confortável do seu edital",
       "rotulo": "A aula confortável",
       "titulo": "Aqui é literalmente o seu trabalho",
@@ -65,19 +64,17 @@
       "legenda": "Se trocar a subclasse quebra quem esperava a superclasse, Liskov foi violada",
       "elementos": [
         {
-          "desenho": "quebra_cabeca",
           "titulo": "A regra",
           "texto": "a subclasse substitui a superclasse sem alterar a correção",
           "marca": "devem poder substituir objetos da superclasse"
         },
         {
-          "desenho": "pessoa",
+          "imagem": "barbara-liskov",
           "titulo": "Barbara Liskov",
           "texto": "a banca pergunta autoria, então guarde o nome",
           "marca": "Guarde o nome de Barbara Liskov"
         },
         {
-          "desenho": "papel_rasgado",
           "titulo": "O quadrado herdando do retângulo",
           "texto": "mudar a largura muda a altura, e quem esperava retângulo quebra",
           "marca": "o quadrado herdando do retângulo"
@@ -163,6 +160,56 @@
       ]
     },
     {
+      "tipo": "fala",
+      "rotulo": "Visto de dentro",
+      "titulo": "O motor antigo não foi desligado",
+      "marca": "Migração de legado você viveu de dentro",
+      "elementos": [
+        {
+          "titulo": "Um motor antigo fazia o trabalho pesado com documento",
+          "texto": "escrito numa linguagem de baixo nível",
+          "marca": "existia um motor antigo, escrito numa linguagem de baixo nível"
+        },
+        {
+          "titulo": "Não foi desligado num domingo para o novo nascer na segunda",
+          "marca": "Ele não foi desligado num domingo"
+        }
+      ],
+      "imagem": "mainframe-ibm-system-360"
+    },
+    {
+      "tipo": "placa",
+      "rotulo": "O padrão",
+      "titulo": "Estrangulamento, não substituição",
+      "marca": "O que se fez foi levantar um serviço novo ao lado",
+      "elementos": [
+        {
+          "titulo": "Serviço novo ao lado, responsabilidade migrando",
+          "texto": "pedaço por pedaço, os dois convivendo",
+          "marca": "e ir transferindo responsabilidade de um para o outro"
+        },
+        {
+          "titulo": "Você cerca o legado e vai cortando",
+          "texto": "até sobrar casca",
+          "marca": "você cerca ele e vai cortando o que ainda faz"
+        }
+      ],
+      "imagem": "figueira-estranguladora-clara"
+    },
+    {
+      "tipo": "destaque",
+      "rotulo": "Por que funciona",
+      "titulo": "O motivo vale mais que o nome",
+      "marca": "E guarde o motivo",
+      "elementos": [
+        {
+          "titulo": "Reescrita de uma vez só falha",
+          "texto": "ninguém descobre tudo que o velho fazia e acerta o novo no mesmo dia",
+          "marca": "reescrita de uma vez só falha"
+        }
+      ]
+    },
+    {
       "tipo": "cartoes",
       "colunas": 3,
       "marca": "A comparação, que é a resposta de prova. Decore os cinco eixos.",
@@ -199,7 +246,7 @@
     {
       "tipo": "meme",
       "formato": "tudo_bem",
-      "desenho": "pessoa_sentada",
+      "imagem": "rack-de-cabos-emaranhados",
       "marca": "E uma nota honesta que vale ponto: microsserviço não é gratuito.",
       "rotulo": "A conta do microsserviço",
       "titulo": "Troca complexidade de código por complexidade de operação",
@@ -229,7 +276,7 @@
     },
     {
       "tipo": "fala",
-      "desenho": "tribunal",
+      "imagem": "sessao-do-conselho-nacional-de-justica",
       "marca": "Agora amarre com a aula um, porque a banca cruza temas",
       "rotulo": "O argumento que vale ponto",
       "titulo": "O Judiciário tornou microsserviço obrigação normativa",
@@ -296,7 +343,7 @@
     },
     {
       "tipo": "placa",
-      "desenho": "bussola",
+      "imagem": "arquitetura-limpa-diagrama",
       "marca": "Decore a regra da dependência, porque ela é a essência",
       "rotulo": "A consequência prática",
       "titulo": "O que a regra da dependência compra",
@@ -326,28 +373,28 @@
       "legenda": "Na empilhada o negócio depende dos dados, nas concêntricas é o contrário",
       "elementos": [
         {
-          "desenho": "tomada",
+          "imagem": "alistair-cockburn",
           "titulo": "Hexagonal, do Cockburn",
           "texto": "o núcleo define portas, a infraestrutura traz os adaptadores",
           "marca": "Arquitetura Hexagonal, também chamada Portas e Adaptadores"
         },
         {
-          "desenho": "cofre",
+          "imagem": "cebola-cortada-ao-meio",
           "titulo": "Onion, do Palermo",
           "texto": "domínio no centro e camadas em volta",
           "marca": "E Arquitetura Onion, de Jeffrey Palermo"
         },
         {
-          "desenho": "livro",
+          "imagem": "robert-c-martin",
           "titulo": "Clean, do Uncle Bob",
           "texto": "mesma ideia em três vocabulários, e a prova pergunta o sobrenome",
           "marca": "Clean é do Uncle Bob, Hexagonal é do Cockburn"
         },
         {
-          "desenho": "pilha_de_papel",
           "titulo": "Empilhada, a clássica",
           "texto": "apresentação, negócio e dados, cada uma apoiada na de baixo",
-          "marca": "a arquitetura em camadas tradicional, com apresentação, negócio e dados"
+          "marca": "a arquitetura em camadas tradicional, com apresentação, negócio e dados",
+          "imagem": "bolo-de-camadas-cortado"
         }
       ]
     },
@@ -451,7 +498,6 @@
     },
     {
       "tipo": "fala",
-      "desenho": "pessoa_cansada",
       "marca": "Decore os quatro níveis e decore que HATEOAS é o nível três.",
       "rotulo": "O fato honesto",
       "titulo": "Quase nenhuma API do mundo chega ao nível três",
@@ -516,7 +562,8 @@
           "texto": "o que importa é o estado final, não o código de resposta",
           "marca": "DELETE é idempotente mesmo retornando erro na segunda chamada"
         }
-      ]
+      ],
+      "imagem": "botao-de-elevador-gasto"
     },
     {
       "tipo": "lista",
@@ -650,7 +697,6 @@
     },
     {
       "tipo": "placa",
-      "desenho": "cadeado",
       "marca": "E seis padrões que caem com mais frequência, cada um em uma frase.",
       "rotulo": "O primeiro dos seis",
       "titulo": "Singleton, e a crítica que cai junto",
@@ -717,19 +763,19 @@
       "legenda": "Os três envolvem o mesmo objeto, e o que muda é a intenção",
       "elementos": [
         {
-          "desenho": "tomada",
+          "imagem": "adaptador-de-tomada",
           "titulo": "Adapter converte a interface",
           "texto": "entra uma interface e sai outra",
           "marca": "Adapter converte interface"
         },
         {
-          "desenho": "coroa",
           "titulo": "Decorator acrescenta comportamento",
           "texto": "mantém a interface e põe coisa em cima",
-          "marca": "Decorator acrescenta comportamento mantendo a interface"
+          "marca": "Decorator acrescenta comportamento mantendo a interface",
+          "imagem": "sundae-com-coberturas"
         },
         {
-          "desenho": "cadeado",
+          "imagem": "cancela-de-acesso-fechada",
           "titulo": "Proxy controla o acesso",
           "texto": "mantém a interface e decide quem passa",
           "marca": "Proxy controla o acesso mantendo a interface"
@@ -942,7 +988,6 @@
     },
     {
       "tipo": "fala",
-      "desenho": "balde_furado",
       "marca": "Decore a formulação, porque ela é elegante e é citada",
       "rotulo": "De onde vêm os vazamentos",
       "titulo": "Quase nenhum incidente grande é falha do provedor",
@@ -955,7 +1000,8 @@
           "titulo": "A nuvem é segura e a configuração é humana",
           "marca": "A nuvem é segura e a configuração é humana."
         }
-      ]
+      ],
+      "imagem": "porta-de-cofre-aberta"
     },
     {
       "tipo": "lista",
@@ -1006,7 +1052,7 @@
     },
     {
       "tipo": "fala",
-      "desenho": "banco_de_dados",
+      "imagem": "postgresql-logo",
       "marca": "Na próxima, banco de dados e engenharia de dados.",
       "rotulo": "Próxima aula",
       "titulo": "Banco de dados e engenharia de dados",

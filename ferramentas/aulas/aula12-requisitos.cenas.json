@@ -12,7 +12,6 @@
     },
     {
       "tipo": "fala",
-      "desenho": "pessoa_cansada",
       "marca": "A partir desta aula a natureza do estudo muda.",
       "rotulo": "A virada da aula",
       "titulo": "Daqui para frente o trabalho é decorar nome e número",
@@ -197,19 +196,18 @@
       "legenda": "Um cresce de pedido em pedido, o outro nasce de boa vontade",
       "elementos": [
         {
-          "desenho": "elefante",
+          "imagem": "caminhao-sobrecarregado",
           "titulo": "Scope creep",
           "texto": "o escopo dobra pedido a pedido, sem nenhuma decisão formal",
           "marca": "Scope creep é o crescimento descontrolado do escopo"
         },
         {
-          "desenho": "coroa",
+          "imagem": "chafariz-dourado",
           "titulo": "Gold plating",
           "texto": "o dev entrega o que ninguém pediu porque achou legal",
           "marca": "gold plating é o desenvolvedor acrescentando funcionalidade"
         },
         {
-          "desenho": "balanca",
           "titulo": "A diferença é de autoria",
           "texto": "scope creep vem do cliente, gold plating vem da equipe",
           "marca": "Decore os dois e decore a diferença de autoria"
@@ -282,7 +280,6 @@
     },
     {
       "tipo": "fala",
-      "desenho": "pessoa_suando",
       "marca": "Guarde esse diagnóstico, porque ele é a origem concreta",
       "rotulo": "O diagnóstico",
       "titulo": "De onde vem o retrabalho em sistema público",
@@ -378,7 +375,8 @@
           "texto": "decore esse par, e o de fim tem linha simples e grossa",
           "marca": "o intermediário tem linha dupla"
         }
-      ]
+      ],
+      "imagem": "diagrama-bpmn"
     },
     {
       "tipo": "lista",
@@ -455,13 +453,11 @@
       "titulo": "Tem sistema envolvido ou não tem?",
       "elementos": [
         {
-          "desenho": "celular",
           "titulo": "Tarefa de usuário",
           "texto": "pessoa executando com apoio de sistema, como preencher um formulário no PJe",
           "marca": "tarefa de usuário tem sistema envolvido, tarefa manual não tem"
         },
         {
-          "desenho": "carimbo",
           "titulo": "Tarefa manual",
           "texto": "pessoa executando sem sistema nenhum, como carimbar um papel",
           "marca": "Preencher um formulário no PJe é tarefa de usuário."
@@ -549,6 +545,51 @@
       ]
     },
     {
+      "tipo": "fala",
+      "rotulo": "Antes de saber o nome",
+      "titulo": "Desenhar o processo na fábrica",
+      "marca": "Modelagem de processo você fez antes de saber o nome",
+      "elementos": [
+        {
+          "titulo": "Desenhar como o processo andava de verdade entre as áreas",
+          "texto": "numa ferramenta de processo de negócio",
+          "marca": "era desenhar como o processo andava de verdade"
+        }
+      ],
+      "imagem": "chao-de-fabrica"
+    },
+    {
+      "tipo": "contraste",
+      "rotulo": "Piscina e raia",
+      "titulo": "Não é detalhe gráfico",
+      "marca": "E ali aparece a diferença que a prova cobra",
+      "elementos": [
+        {
+          "titulo": "Entre áreas da mesma empresa, é raia",
+          "texto": "casa própria, dá para mandar e dá para cobrar",
+          "marca": "era raia: casa própria, dá para mandar"
+        },
+        {
+          "titulo": "Com fornecedor ou cliente, é piscina",
+          "texto": "e a ligação só pode ser mensagem",
+          "marca": "virava piscina separada"
+        }
+      ]
+    },
+    {
+      "tipo": "destaque",
+      "rotulo": "A regra prática",
+      "titulo": "A pergunta que resolve",
+      "marca": "A regra prática é essa",
+      "elementos": [
+        {
+          "titulo": "Tem autoridade sobre o outro lado? Raia",
+          "texto": "só consegue pedir e esperar? Piscina",
+          "marca": "se você tem autoridade sobre quem está do outro lado"
+        }
+      ]
+    },
+    {
       "tipo": "destaque",
       "marca": "A regra: fluxo de sequência não pode cruzar a fronteira de um pool.",
       "rotulo": "A regra de ouro",
@@ -569,25 +610,24 @@
       "legenda": "O tribunal não executa atividade dentro do advogado, ele intima e espera",
       "elementos": [
         {
-          "desenho": "chefe",
+          "imagem": "piscina-com-raias",
           "titulo": "Pool é participante autônomo",
           "texto": "manda no próprio processo, e só nele",
           "marca": "o pool representa um participante autônomo"
         },
         {
-          "desenho": "megafone",
           "titulo": "Então você manda e espera",
           "texto": "fluxo de sequência é controle direto, e você não tem",
           "marca": "você manda uma mensagem e espera"
         },
         {
-          "desenho": "tribunal",
+          "imagem": "bpmn-dois-pools-com-mensagem",
           "titulo": "Tribunal e advogado, dois pools",
           "texto": "o tribunal intima, que é mensagem, e aguarda",
           "marca": "num processo que envolve o tribunal e o advogado"
         },
         {
-          "desenho": "rede",
+          "imagem": "bpmn-raia-dentro-da-piscina",
           "titulo": "Lane é casa própria",
           "texto": "secretaria, gabinete e distribuição, e o fluxo circula à vontade",
           "marca": "as lanes podem ser secretaria, gabinete e distribuição"
@@ -661,7 +701,7 @@
     },
     {
       "tipo": "rotulado",
-      "desenho": "tribunal",
+      "imagem": "diagrama-de-casos-de-uso",
       "marca": "Casos de uso. Mostra a interação entre atores e funcionalidades",
       "rotulo": "Casos de uso",
       "titulo": "A anatomia do diagrama",
@@ -681,6 +721,7 @@
     {
       "tipo": "placa",
       "marca": "Primeira pegadinha: ator não é necessariamente pessoa.",
+      "imagem": "despertador-de-cabeceira",
       "rotulo": "Pegadinha de ator",
       "titulo": "Ator não é sinônimo de gente",
       "elementos": [
@@ -724,13 +765,11 @@
       "titulo": "Para onde aponta a seta, afinal?",
       "elementos": [
         {
-          "desenho": "corrente",
           "titulo": "Inclusão aponta para quem ele depende",
           "texto": "o base depende do incluído para funcionar, então a seta vai do base para o incluído",
           "marca": "Na inclusão, o base depende do incluído para funcionar"
         },
         {
-          "desenho": "ponte",
           "titulo": "Extensão aponta do extensor para o base",
           "texto": "o estendido depende do base para ter onde se encaixar, e a direção é a inversa",
           "marca": "então a seta aponta do extensor para o base"
@@ -787,19 +826,19 @@
       "legenda": "Composição leva a parte junto, agregação deixa o Coliseu de pé",
       "elementos": [
         {
-          "desenho": "casa_de_cartas",
+          "imagem": "calendario-de-parede",
           "titulo": "Composição: roteiro e dias",
           "texto": "apaga o roteiro e os dias somem, porque dia não vive sozinho",
           "marca": "Um roteiro e os dias dele são composição"
         },
         {
-          "desenho": "mapa",
+          "imagem": "coliseu-de-roma",
           "titulo": "Agregação: roteiro e atrações",
           "texto": "apaga o roteiro e o Coliseu continua lá, em outros roteiros",
           "marca": "Um roteiro e as atrações são agregação"
         },
         {
-          "desenho": "selo",
+          "imagem": "losango-composicao-e-agregacao",
           "titulo": "Preenchido é forte",
           "texto": "losango preenchido é composição, e é a relação forte",
           "marca": "E a regra do símbolo, que é a que salva na hora da prova"
@@ -1010,7 +1049,6 @@
     },
     {
       "tipo": "fala",
-      "desenho": "foguete",
       "marca": "Na próxima, arquitetura de sistemas",
       "rotulo": "Próxima aula",
       "titulo": "Arquitetura: SOLID, Clean, microsserviços, REST e nuvem",

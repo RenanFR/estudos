@@ -12,7 +12,6 @@
     },
     {
       "tipo": "fala",
-      "desenho": "pessoa_feliz",
       "marca": "É a sua aula mais confortável e vou ser rápido.",
       "rotulo": "O combinado",
       "titulo": "Sua aula mais confortável",
@@ -61,18 +60,17 @@
       "legenda": "Desenvolvimento joga o pacote por cima do muro, operação se recusa a implantar, e cada lado culpa o outro",
       "elementos": [
         {
-          "desenho": "foguete",
           "titulo": "Desenvolvimento entrega mudança",
           "marca": "Desenvolvimento é medido por entregar mudança."
         },
         {
-          "desenho": "escudo",
           "titulo": "Operação mantém estabilidade",
           "texto": "e mudança é a principal causa de instabilidade",
-          "marca": "Operação é medida por manter estabilidade."
+          "marca": "Operação é medida por manter estabilidade.",
+          "imagem": "muro-de-tijolos"
         },
         {
-          "desenho": "ponte",
+          "imagem": "devops-venn",
           "titulo": "DevOps alinha as duas ao fluxo",
           "texto": "é a proposta de eliminar o muro",
           "marca": "DevOps é a proposta de eliminar o muro"
@@ -248,7 +246,6 @@
     },
     {
       "tipo": "rotulado",
-      "desenho": "lupa",
       "marca": "Mais três práticas de DevSecOps que vale nomear",
       "rotulo": "Varreduras e ameaças",
       "titulo": "Três varreduras e o STRIDE",
@@ -328,7 +325,8 @@
           "texto": "em vez de alterar um servidor existente",
           "marca": "e a resposta para ele é a infraestrutura imutável"
         }
-      ]
+      ],
+      "imagem": "botao-de-elevador-gasto"
     },
     {
       "tipo": "destaque",
@@ -350,7 +348,7 @@
     },
     {
       "tipo": "fala",
-      "desenho": "pessoa_cansada",
+      "imagem": "git-flow-diagrama",
       "marca": "Git Flow, de Vincent Driessen.",
       "rotulo": "Git Flow",
       "titulo": "O autor do Git Flow desaconselhou o Git Flow",
@@ -393,6 +391,7 @@
     },
     {
       "tipo": "placa",
+      "imagem": "grafo-de-commits",
       "marca": "E a pegadinha clássica: mesclagem contra rebase.",
       "rotulo": "Mesclagem e rebase",
       "titulo": "Nunca faça rebase de histórico publicado",
@@ -438,7 +437,52 @@
       ]
     },
     {
+      "tipo": "fala",
+      "rotulo": "Montada, não só usada",
+      "titulo": "A aula inteira num trabalho só",
+      "marca": "Esteira de entrega você não só usou",
+      "elementos": [
+        {
+          "titulo": "Projeto, esteira, containerização e manifesto do agrupamento",
+          "texto": "o arranque de um serviço novo, do zero",
+          "marca": "o projeto em si, a esteira de integração"
+        }
+      ]
+    },
+    {
       "tipo": "placa",
+      "rotulo": "A ordem que a prova cobra",
+      "titulo": "Cada degrau depende do anterior",
+      "marca": "E repare na ordem em que essas coisas tiveram que existir",
+      "elementos": [
+        {
+          "titulo": "Código versionado, depois integração",
+          "texto": "que monta e testa a cada envio",
+          "marca": "primeiro o código versionado"
+        },
+        {
+          "titulo": "Depois a imagem, e só então o manifesto",
+          "texto": "que declara o estado desejado",
+          "marca": "depois a imagem que empacota o programa"
+        }
+      ]
+    },
+    {
+      "tipo": "destaque",
+      "rotulo": "O erro comum",
+      "titulo": "Começar pelo último degrau",
+      "marca": "Quem tenta começar pelo último",
+      "elementos": [
+        {
+          "titulo": "Um arquivo bonito declarando um estado",
+          "texto": "que não tem imagem para subir",
+          "marca": "entrega um arquivo bonito declarando um estado"
+        }
+      ]
+    },
+    {
+      "tipo": "placa",
+      "imagem": "pipeline-entrega-continua",
       "marca": "A fronteira, e decore exatamente assim",
       "rotulo": "A fronteira",
       "titulo": "Entrega tem portão manual, implantação não tem",
@@ -485,7 +529,7 @@
     },
     {
       "tipo": "fala",
-      "desenho": "botao",
+      "imagem": "painel-de-interruptores-rotulados",
       "marca": "Guarde o interruptor de funcionalidade com atenção",
       "rotulo": "O destrave político",
       "titulo": "Implantar deixa de significar liberar",
@@ -549,6 +593,7 @@
     },
     {
       "tipo": "placa",
+      "imagem": "painel-containers",
       "marca": "A consequência prática, que é o que a banca quer",
       "rotulo": "A troca",
       "titulo": "Leveza contra isolamento",
@@ -867,6 +912,7 @@
     },
     {
       "tipo": "placa",
+      "imagem": "ponte-teste-de-carga",
       "marca": "Guarde a diferença entre carga e estresse, porque é perguntada",
       "rotulo": "Carga e estresse",
       "titulo": "Dentro do esperado ou além dele",
@@ -906,7 +952,7 @@
     },
     {
       "tipo": "fala",
-      "desenho": "bussola",
+      "imagem": "tdd-ciclo",
       "marca": "E decore a propriedade que define TDD e que a banca testa",
       "rotulo": "O que define TDD",
       "titulo": "TDD é técnica de projeto, não de verificação",
@@ -1083,7 +1129,6 @@
     },
     {
       "tipo": "fala",
-      "desenho": "foguete",
       "marca": "Na próxima, o último tema das específicas",
       "rotulo": "Próxima aula",
       "titulo": "Transformação digital, IA e segurança da informação",

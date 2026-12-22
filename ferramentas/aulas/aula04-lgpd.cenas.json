@@ -67,7 +67,6 @@
     },
     {
       "tipo": "fala",
-      "desenho": "elefante",
       "marca": "a lei valeu por um ano sem poder punir ninguém",
       "rotulo": "O primeiro ano",
       "titulo": "A lei valeu um ano inteiro sem poder punir ninguém",
@@ -103,7 +102,7 @@
     },
     {
       "tipo": "fala",
-      "desenho": "moeda",
+      "imagem": "bandeira-uniao-europeia",
       "marca": "Então a motivação original não é a sua privacidade",
       "rotulo": "A motivação real",
       "titulo": "A privacidade veio de carona",
@@ -128,19 +127,21 @@
         {
           "reacao": "recusa",
           "titulo": "Google",
-          "marca": "não é o Google"
+          "marca": "não é o Google",
+          "imagem": "logo-do-google"
         },
         {
           "reacao": "recusa",
           "titulo": "Facebook, e o banco também não",
-          "marca": "não é o Facebook"
+          "marca": "não é o Facebook",
+          "imagem": "logo-da-meta"
         },
         {
           "reacao": "aceita",
-          "desenho": "tribunal",
           "titulo": "O Estado",
           "texto": "não pediu consentimento, e você não pode se recusar",
-          "marca": "É o Estado. O Estado tem o seu CPF"
+          "marca": "É o Estado. O Estado tem o seu CPF",
+          "imagem": "bandeira-do-brasil"
         }
       ]
     },
@@ -190,6 +191,7 @@
       "tipo": "placa",
       "marca": "Primeiro, o alcance e as exceções, artigos primeiro ao quarto.",
       "rotulo": "Artigo 1º",
+      "imagem": "armario-de-fichas",
       "titulo": "A pegadinha do suporte",
       "elementos": [
         {
@@ -284,7 +286,6 @@
     },
     {
       "tipo": "fala",
-      "desenho": "balanca",
       "marca": "Não é hipocrisia, é equilíbrio declarado",
       "rotulo": "O que o legislador assumiu",
       "titulo": "Equilíbrio declarado, com todas as letras",
@@ -335,6 +336,7 @@
       "formato": "tudo_bem",
       "marca": "Pare e pondere o tamanho desse último buraco.",
       "rotulo": "O buraco do inciso IV",
+      "imagem": "cameras-de-vigilancia",
       "titulo": "O que ficou de fora da lei geral",
       "elementos": [
         {
@@ -362,7 +364,6 @@
     },
     {
       "tipo": "placa",
-      "desenho": "carimbo_negado",
       "marca": "Para a prova, decore mecanicamente as quatro exceções",
       "rotulo": "Artigo 4º, parágrafo único",
       "titulo": "Quem pode tratar o que saiu da lei",
@@ -384,7 +385,7 @@
     },
     {
       "tipo": "rotulado",
-      "desenho": "pessoa",
+      "imagem": "placa-mercosul-de-carro",
       "marca": "Dado pessoal é informação relacionada a pessoa natural identificada",
       "rotulo": "Dado pessoal",
       "titulo": "A palavra que abre a lei é identificável",
@@ -459,19 +460,19 @@
       "legenda": "Não é que esses dados sejam mais íntimos, é que eles já serviram para perseguir gente",
       "elementos": [
         {
-          "desenho": "algema",
+          "imagem": "estrela-amarela-judenstern",
           "titulo": "Serviram para perseguição",
           "texto": "historicamente foi com eles que se escolheu quem seria caçado",
           "marca": "É que historicamente eles foram usados para perseguir gente."
         },
         {
-          "desenho": "pilha_de_papel",
+          "imagem": "cartoes-perfurados",
           "titulo": "As quatro colunas do censo",
           "texto": "religião, etnia, opinião política e filiação sindical",
           "marca": "são as quatro colunas de qualquer censo que antecedeu uma perseguição"
         },
         {
-          "desenho": "cadeado",
+          "imagem": "impressao-digital",
           "titulo": "Biometria não se troca",
           "texto": "é a única senha que você não pode trocar depois de vazar",
           "marca": "biometria é a única senha que você não pode trocar"
@@ -482,6 +483,7 @@
       "tipo": "placa",
       "marca": "Dado anonimizado é o dado que perdeu a possibilidade de associação",
       "rotulo": "Artigo 12",
+      "imagem": "documento-tarjado",
       "titulo": "A pegadinha do dado anonimizado",
       "elementos": [
         {
@@ -526,19 +528,16 @@
       "legenda": "Controlador decide, operador executa, encarregado atende",
       "elementos": [
         {
-          "desenho": "chefe",
           "titulo": "Controlador",
           "texto": "toma as decisões sobre o tratamento",
           "marca": "Controlador é quem toma as decisões sobre o tratamento."
         },
         {
-          "desenho": "robo",
           "titulo": "Operador",
           "texto": "realiza o tratamento em nome do controlador",
           "marca": "Operador é quem realiza o tratamento em nome do controlador."
         },
         {
-          "desenho": "megafone",
           "titulo": "Encarregado",
           "texto": "canal entre controlador, titulares e autoridade nacional",
           "marca": "Encarregado é a pessoa indicada para atuar como canal"
@@ -707,7 +706,7 @@
     },
     {
       "tipo": "fala",
-      "desenho": "fila",
+      "imagem": "agencia-do-inss-atendimento",
       "marca": "Por quê? Pela natureza da relação.",
       "rotulo": "Consentimento livre",
       "titulo": "Em que sentido o cidadão consente livremente",
@@ -939,7 +938,6 @@
     },
     {
       "tipo": "fala",
-      "desenho": "robo",
       "marca": "E tem uma história que vale saber",
       "rotulo": "A expressão que sumiu",
       "titulo": "A lei garante revisão, e não garante revisor humano",
@@ -991,6 +989,7 @@
       "tipo": "placa",
       "marca": "Decore esse tripé, porque é questão pronta",
       "rotulo": "Fora do tripé",
+      "imagem": "painel-monitoramento-verde",
       "titulo": "O que não autoriza o órgão a coletar",
       "elementos": [
         {
@@ -1199,7 +1198,7 @@
     },
     {
       "tipo": "fala",
-      "desenho": "tartaruga",
+      "imagem": "anpd-logo",
       "marca": "Solicitar, enviar informe, solicitar.",
       "rotulo": "O verbo que falta",
       "titulo": "Note o que não aparece em nenhum desses artigos",
@@ -1213,7 +1212,7 @@
     },
     {
       "tipo": "rotulado",
-      "desenho": "banco_de_dados",
+      "imagem": "planilha-inventario",
       "marca": "Sétimo bloco, as obrigações operacionais",
       "rotulo": "Artigo 37",
       "titulo": "O registro das operações de tratamento",
@@ -1242,7 +1241,6 @@
     },
     {
       "tipo": "rotulado",
-      "desenho": "documento",
       "marca": "Artigo trigésimo oitavo: a autoridade nacional poderá determinar",
       "rotulo": "Artigo 38",
       "titulo": "O que tem dentro de um RIPD",
@@ -1408,6 +1406,7 @@
       "tipo": "placa",
       "marca": "Decore os números da multa",
       "rotulo": "Os números",
+      "imagem": "cedulas-de-real",
       "titulo": "O par que a banca mais cobra",
       "elementos": [
         {
@@ -1443,7 +1442,7 @@
     {
       "tipo": "meme",
       "formato": "tudo_bem",
-      "desenho": "tribunal",
+      "imagem": "palacio-do-planalto",
       "marca": "Ou seja: o Estado, que é o maior tratador de dados pessoais do país",
       "rotulo": "O que sobra para o órgão",
       "titulo": "O maior tratador de dados do país",
@@ -1549,7 +1548,7 @@
     },
     {
       "tipo": "fala",
-      "desenho": "olho",
+      "imagem": "anpd-logo",
       "marca": "E guarde a ironia estrutural",
       "rotulo": "A ironia estrutural",
       "titulo": "Quem fiscaliza o Estado nasceu dentro do Estado",

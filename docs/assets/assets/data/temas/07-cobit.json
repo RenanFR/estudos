@@ -301,9 +301,9 @@
   ],
   "diagrama": "cobit.svg",
   "video": {
-    "url": "https://firebasestorage.googleapis.com/v0/b/agama-tec.appspot.com/o/estudos%2Ftrf3%2Faulas%2Faula06-cobit.mp4?alt=media&token=8914b998-2612-4e47-aae6-c568bdd66a5f",
-    "poster": "https://firebasestorage.googleapis.com/v0/b/agama-tec.appspot.com/o/estudos%2Ftrf3%2Faulas%2Faula06-cobit.jpg?alt=media&token=8914b998-2612-4e47-aae6-c568bdd66a5f",
-    "duracao": "32 min",
+    "url": "https://firebasestorage.googleapis.com/v0/b/agama-tec.appspot.com/o/estudos%2Ftrf3%2Faulas%2Faula06-cobit.mp4?alt=media&token=68ef9ce5-a5db-4d74-8a7e-bb3eaccdfec9",
+    "poster": "https://firebasestorage.googleapis.com/v0/b/agama-tec.appspot.com/o/estudos%2Ftrf3%2Faulas%2Faula06-cobit.jpg?alt=media&token=68ef9ce5-a5db-4d74-8a7e-bb3eaccdfec9",
+    "duracao": "34 min",
     "capitulos": [
       {
         "titulo": "COBIT 2019",
@@ -311,7 +311,7 @@
       },
       {
         "titulo": "A segunda das sete perguntas do bloco",
-        "t": 4
+        "t": 5
       },
       {
         "titulo": "É pergunta de prova, não de construção",
@@ -319,7 +319,7 @@
       },
       {
         "titulo": "Quem publica e de onde veio",
-        "t": 70
+        "t": 72
       },
       {
         "titulo": "Por que ele nunca diz como fazer",
@@ -327,27 +327,27 @@
       },
       {
         "titulo": "Uma lista e uma régua",
-        "t": 133
+        "t": 135
       },
       {
         "titulo": "O COBIT diz o quê, o ITIL diz o como",
-        "t": 150
+        "t": 152
       },
       {
         "titulo": "O detalhe de prova sobre o nome",
-        "t": 171
+        "t": 172
       },
       {
         "titulo": "O que cada versão acrescentou",
-        "t": 204
+        "t": 205
       },
       {
         "titulo": "A mesma decisão em dois papéis",
-        "t": 263
+        "t": 264
       },
       {
         "titulo": "Três verbos, e a sigla sai deles",
-        "t": 299
+        "t": 300
       },
       {
         "titulo": "Três verbos de um lado, quatro do outro",
@@ -355,19 +355,19 @@
       },
       {
         "titulo": "Monitorar aparece nos dois de propósito",
-        "t": 335
+        "t": 336
       },
       {
         "titulo": "EDM é governança, todo o resto é gestão",
-        "t": 355
+        "t": 358
       },
       {
         "titulo": "Quando quem dirige é quem executa",
-        "t": 393
+        "t": 396
       },
       {
         "titulo": "O diagnóstico em uma frase",
-        "t": 451
+        "t": 452
       },
       {
         "titulo": "A separação que a banca tenta embaralhar",
@@ -375,11 +375,11 @@
       },
       {
         "titulo": "Os seis princípios na ordem oficial",
-        "t": 496
+        "t": 498
       },
       {
         "titulo": "Os três que olham para dentro",
-        "t": 571
+        "t": 573
       },
       {
         "titulo": "Três princípios para dizer que é um framework decente",
@@ -387,7 +387,7 @@
       },
       {
         "titulo": "Quarenta objetivos em cinco domínios",
-        "t": 623
+        "t": 625
       },
       {
         "titulo": "O ciclo em cinco verbos",
@@ -395,171 +395,187 @@
       },
       {
         "titulo": "A frase que carrega as cinco siglas na ordem",
-        "t": 671
+        "t": 672
       },
       {
         "titulo": "O único de governança, e o maior de todos",
-        "t": 692
+        "t": 694
       },
       {
         "titulo": "O domínio da obra e da mudança",
-        "t": 736
+        "t": 737
       },
       {
         "titulo": "Quem opera e quem confere",
-        "t": 769
+        "t": 771
       },
       {
-        "titulo": "Número solto não gruda, camisa gruda",
-        "t": 826
+        "titulo": "Avisou, botou, deu e mediu",
+        "t": 827
       },
       {
-        "titulo": "O volante e a soma que salva",
-        "t": 861
+        "titulo": "Medir vem por último de propósito",
+        "t": 872
+      },
+      {
+        "titulo": "Os cinco domínios no teu sistema",
+        "t": 901
+      },
+      {
+        "titulo": "Tudo que é escolha cabe no APO",
+        "t": 920
+      },
+      {
+        "titulo": "BAI constrói, DSS mantém no ar",
+        "t": 940
+      },
+      {
+        "titulo": "Quem opera e quem confere",
+        "t": 967
       },
       {
         "titulo": "A contratação atravessando os cinco domínios",
-        "t": 886
+        "t": 981
       },
       {
         "titulo": "A contratação passando pelo primeiro domínio",
-        "t": 909
+        "t": 1003
       },
       {
         "titulo": "Tudo que se decide antes do código",
-        "t": 938
+        "t": 1032
       },
       {
         "titulo": "É aqui que o projeto acontece",
-        "t": 966
+        "t": 1062
       },
       {
         "titulo": "Depois que a solução está no ar",
-        "t": 991
+        "t": 1086
       },
       {
         "titulo": "O ciclo fechando onde começou",
-        "t": 1014
+        "t": 1109
       },
       {
         "titulo": "O desenho inteiro em uma frase",
-        "t": 1037
+        "t": 1132
       },
       {
         "titulo": "Um sistema de governança não é só processo",
-        "t": 1058
+        "t": 1153
       },
       {
         "titulo": "Os sete componentes recuperados pelo agrupamento",
-        "t": 1085
+        "t": 1180
       },
       {
         "titulo": "Cultura está no mesmo nível de processo e de infraestrutura",
-        "t": 1117
+        "t": 1213
       },
       {
         "titulo": "Os onze fatores e o problema que resolvem",
-        "t": 1142
-      },
-      {
-        "titulo": "Os onze fatores em quatro grupos",
-        "t": 1175
-      },
-      {
-        "titulo": "Os quatro arquétipos de estratégia da empresa",
-        "t": 1228
-      },
-      {
-        "titulo": "Os quatro papéis da tecnologia",
         "t": 1239
       },
       {
+        "titulo": "Os onze fatores em quatro grupos",
+        "t": 1271
+      },
+      {
+        "titulo": "Os quatro arquétipos de estratégia da empresa",
+        "t": 1324
+      },
+      {
+        "titulo": "Os quatro papéis da tecnologia",
+        "t": 1335
+      },
+      {
         "titulo": "Qual é o papel da tecnologia num tribunal",
-        "t": 1275
+        "t": 1371
       },
       {
         "titulo": "Chamado de estratégico, tratado como fábrica",
-        "t": 1312
+        "t": 1408
       },
       {
         "titulo": "Fornecimento, métodos e adoção",
-        "t": 1334
+        "t": 1430
       },
       {
         "titulo": "Por que o tribunal é adotante tardio",
-        "t": 1352
+        "t": 1448
       },
       {
         "titulo": "Os quatro degraus, de cima para baixo",
-        "t": 1376
+        "t": 1471
       },
       {
         "titulo": "O degrau do meio, que quase ninguém sabe descrever",
-        "t": 1404
+        "t": 1499
       },
       {
         "titulo": "A mudança histórica dos números",
-        "t": 1461
+        "t": 1556
       },
       {
         "titulo": "Do desejo difuso até o item de plano",
-        "t": 1502
+        "t": 1597
       },
       {
         "titulo": "Os seis níveis, de zero a cinco",
-        "t": 1536
+        "t": 1631
       },
       {
         "titulo": "O que cada degrau acrescenta",
-        "t": 1578
+        "t": 1674
       },
       {
         "titulo": "Se a coisa sobrevive à saída de quem a inventou",
-        "t": 1630
+        "t": 1725
       },
       {
         "titulo": "Capacidade é processo, maturidade é área",
-        "t": 1660
+        "t": 1755
       },
       {
         "titulo": "O recorte temático e o nome do conjunto",
-        "t": 1680
+        "t": 1776
       },
       {
         "titulo": "Origem e a divisão de papéis",
-        "t": 1714
+        "t": 1810
       },
       {
         "titulo": "Domínios, componentes e fatores",
-        "t": 1749
+        "t": 1845
       },
       {
         "titulo": "Cascata e medição",
-        "t": 1786
+        "t": 1883
       },
       {
         "titulo": "Responda antes de mim, em voz alta",
-        "t": 1811
+        "t": 1907
       },
       {
         "titulo": "Os três domínios de gestão",
-        "t": 1839
+        "t": 1935
       },
       {
         "titulo": "Números e princípios",
-        "t": 1856
+        "t": 1951
       },
       {
         "titulo": "O que mudou do COBIT 5",
-        "t": 1873
+        "t": 1969
       },
       {
         "titulo": "Capacidade, maturidade e metas",
-        "t": 1893
+        "t": 1990
       },
       {
         "titulo": "ITIL 4, o irmão operacional do COBIT",
-        "t": 1914
+        "t": 2010
       }
     ]
   }

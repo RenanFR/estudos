@@ -283,9 +283,9 @@
   ],
   "diagrama": "riscos.svg",
   "video": {
-    "url": "https://firebasestorage.googleapis.com/v0/b/agama-tec.appspot.com/o/estudos%2Ftrf3%2Faulas%2Faula09-riscos.mp4?alt=media&token=a75730a6-bf8e-4eb5-8138-f3b7686154b2",
-    "poster": "https://firebasestorage.googleapis.com/v0/b/agama-tec.appspot.com/o/estudos%2Ftrf3%2Faulas%2Faula09-riscos.jpg?alt=media&token=a75730a6-bf8e-4eb5-8138-f3b7686154b2",
-    "duracao": "30 min",
+    "url": "https://firebasestorage.googleapis.com/v0/b/agama-tec.appspot.com/o/estudos%2Ftrf3%2Faulas%2Faula09-riscos.mp4?alt=media&token=2b76fd59-4f81-47a5-9c91-e69caae04cd1",
+    "poster": "https://firebasestorage.googleapis.com/v0/b/agama-tec.appspot.com/o/estudos%2Ftrf3%2Faulas%2Faula09-riscos.jpg?alt=media&token=2b76fd59-4f81-47a5-9c91-e69caae04cd1",
+    "duracao": "31 min",
     "capitulos": [
       {
         "titulo": "As três normas de risco",
@@ -293,15 +293,15 @@
       },
       {
         "titulo": "O que ficou do PMBOK",
-        "t": 14
+        "t": 15
       },
       {
         "titulo": "A segunda metade é tradução",
-        "t": 41
+        "t": 42
       },
       {
         "titulo": "A cabeça humana erra de um jeito previsível",
-        "t": 74
+        "t": 75
       },
       {
         "titulo": "O que a gestão de risco faz",
@@ -309,211 +309,219 @@
       },
       {
         "titulo": "O que sai no fim do processo",
-        "t": 136
+        "t": 137
       },
       {
         "titulo": "Três palavras, e cada uma importa",
-        "t": 160
+        "t": 161
       },
       {
         "titulo": "Risco inclui oportunidade",
-        "t": 229
+        "t": 230
       },
       {
         "titulo": "Otimize, nunca elimine",
-        "t": 244
+        "t": 246
+      },
+      {
+        "titulo": "A casa que vive de tomar risco",
+        "t": 269
+      },
+      {
+        "titulo": "Calibrar não é zerar",
+        "t": 291
       },
       {
         "titulo": "A norma prevê, o incentivo apaga",
-        "t": 275
+        "t": 321
       },
       {
         "titulo": "Os dois cenários de quem assina",
-        "t": 297
+        "t": 343
       },
       {
         "titulo": "Por que o órgão público é conservador",
-        "t": 340
+        "t": 386
       },
       {
         "titulo": "Aversão por cálculo",
-        "t": 375
+        "t": 421
       },
       {
         "titulo": "As três partes, em ordem de dependência",
-        "t": 398
+        "t": 445
       },
       {
         "titulo": "Não troque estrutura por processo",
-        "t": 434
+        "t": 481
       },
       {
         "titulo": "Os oito em volta do valor",
-        "t": 470
+        "t": 516
       },
       {
         "titulo": "Informação disponível e fator humano",
-        "t": 548
+        "t": 595
       },
       {
         "titulo": "Liderança no centro, cinco atividades em volta",
-        "t": 597
+        "t": 643
       },
       {
         "titulo": "O processo, e a ordem importa",
-        "t": 633
+        "t": 681
       },
       {
         "titulo": "Dois deles não são etapa",
-        "t": 653
+        "t": 701
       },
       {
         "titulo": "A tríade que é questão garantida",
-        "t": 666
+        "t": 713
       },
       {
         "titulo": "Avaliação quer dizer duas coisas",
-        "t": 708
+        "t": 755
       },
       {
         "titulo": "Análise mede, avaliação decide",
-        "t": 741
+        "t": 787
       },
       {
         "titulo": "As sete da norma, que quase ninguém ensina",
-        "t": 757
+        "t": 803
       },
       {
         "titulo": "O que cada um faz com a atividade",
-        "t": 788
+        "t": 834
       },
       {
         "titulo": "Os quatro verbos com o CPF do usuário",
-        "t": 853
+        "t": 901
       },
       {
         "titulo": "O que acontece em quase todo órgão",
-        "t": 884
+        "t": 930
       },
       {
         "titulo": "Documentar protege, omitir expõe",
-        "t": 917
+        "t": 964
       },
       {
         "titulo": "A regra prática da matéria inteira",
-        "t": 940
+        "t": 987
       },
       {
         "titulo": "Antes do controle e depois dele",
-        "t": 954
+        "t": 1000
       },
       {
         "titulo": "Apetite é da casa, tolerância é da meta",
-        "t": 977
+        "t": 1024
       },
       {
         "titulo": "O que a matriz de risco é",
-        "t": 1012
+        "t": 1057
       },
       {
         "titulo": "Por que a matriz engana",
-        "t": 1035
+        "t": 1080
       },
       {
         "titulo": "As regras abertas do Firestore",
-        "t": 1055
+        "t": 1101
       },
       {
         "titulo": "Do risco descrito ao nível alto",
-        "t": 1090
+        "t": 1137
       },
       {
         "titulo": "Da decisão até o risco residual",
-        "t": 1126
+        "t": 1173
       },
       {
         "titulo": "Monitorar e registrar",
-        "t": 1184
+        "t": 1230
       },
       {
         "titulo": "A família 27000 e a 31000",
-        "t": 1219
+        "t": 1261
       },
       {
         "titulo": "A frase que responde várias questões",
-        "t": 1260
+        "t": 1308
       },
       {
         "titulo": "Ativo, ameaça, vulnerabilidade, impacto",
-        "t": 1281
+        "t": 1328
       },
       {
         "titulo": "Risco exige o par",
-        "t": 1314
+        "t": 1361
       },
       {
         "titulo": "Os quatro papéis no Firestore",
-        "t": 1333
+        "t": 1381
       },
       {
         "titulo": "Duas abordagens de identificação",
-        "t": 1350
+        "t": 1399
       },
       {
         "titulo": "Um Estado que documenta",
-        "t": 1387
+        "t": 1434
       },
       {
         "titulo": "Guia para conduzir avaliações de risco",
-        "t": 1441
+        "t": 1488
       },
       {
         "titulo": "A análise de risco destrinchada",
-        "t": 1478
+        "t": 1525
       },
       {
         "titulo": "Risco se gerencia em três níveis",
-        "t": 1514
+        "t": 1560
       },
       {
         "titulo": "As funções, na ordem do ataque",
-        "t": 1542
+        "t": 1588
       },
       {
         "titulo": "O essencial da aula",
-        "t": 1585
+        "t": 1631
       },
       {
         "titulo": "As outras duas normas",
-        "t": 1643
+        "t": 1691
       },
       {
         "titulo": "Se o enunciado disser isso",
-        "t": 1680
+        "t": 1727
       },
       {
         "titulo": "E se pedir o processo",
-        "t": 1707
-      },
-      {
-        "titulo": "E se disser tratamento",
-        "t": 1721
-      },
-      {
-        "titulo": "E se disser medida",
-        "t": 1738
-      },
-      {
-        "titulo": "As últimas do treino",
         "t": 1754
       },
       {
+        "titulo": "E se disser tratamento",
+        "t": 1768
+      },
+      {
+        "titulo": "E se disser medida",
+        "t": 1784
+      },
+      {
+        "titulo": "As últimas do treino",
+        "t": 1800
+      },
+      {
         "titulo": "As cinco funções do CSF",
-        "t": 1776
+        "t": 1823
       },
       {
         "titulo": "Como o Estado compra tecnologia",
-        "t": 1784
+        "t": 1831
       }
     ]
   }

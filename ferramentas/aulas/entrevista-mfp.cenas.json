@@ -137,7 +137,7 @@
     },
     {
       "tipo": "fala",
-      "desenho": "foguete",
+      "imagem": "mfp-coach-ia",
       "segundos": 146.3,
       "rotulo": "Por que contractor",
       "titulo": "Backend de IA ali não é laboratório",
@@ -153,6 +153,7 @@
       "tipo": "placa",
       "segundos": 158.4,
       "rotulo": "Observação de cuidado",
+      "imagem": "mfp-glp1",
       "titulo": "Privacidade entra como engenharia",
       "elementos": [
         {
@@ -282,7 +283,7 @@
     },
     {
       "tipo": "fala",
-      "desenho": "pessoa_suando",
+      "imagem": "ruby-logo",
       "segundos": 308.3,
       "rotulo": "A pergunta que pode vir",
       "titulo": "A linguagem que você não domina",
@@ -366,6 +367,7 @@
       "tipo": "placa",
       "segundos": 377.6,
       "rotulo": "Coerência",
+      "imagem": "xteam-logo",
       "titulo": "Duas coisas que você já declarou",
       "elementos": [
         {
@@ -384,7 +386,6 @@
     },
     {
       "tipo": "fala",
-      "desenho": "pessoa_cansada",
       "segundos": 400.8,
       "rotulo": "O aviso que veio de dentro",
       "titulo": "Leve em conta sem dizer em voz alta",
@@ -410,13 +411,11 @@
       "elementos": [
         {
           "segundos": 423.1,
-          "desenho": "fila",
           "titulo": "Pela primeira empresa, em ordem",
           "texto": "é o que todo mundo faz, e gasta os seus melhores minutos"
         },
         {
           "segundos": 429.9,
-          "desenho": "foguete",
           "titulo": "Pelo arco",
           "texto": "oito anos numa camada, dois anos construindo a outra metade"
         }
@@ -462,7 +461,7 @@
     },
     {
       "tipo": "fala",
-      "desenho": "ampulheta",
+      "imagem": "cronometro-foto",
       "segundos": 480.2,
       "rotulo": "O tamanho da abertura",
       "titulo": "Trinta e cinco segundos",
@@ -729,7 +728,6 @@
     },
     {
       "tipo": "fala",
-      "desenho": "chave",
       "segundos": 779.0,
       "rotulo": "Como você chegou nesse desenho",
       "titulo": "A resposta não é que você leu um artigo",
@@ -750,25 +748,23 @@
       "elementos": [
         {
           "segundos": 789.5,
-          "desenho": "servidor",
           "titulo": "Vinte e oito blocos",
           "texto": "gravados em inglês, e dois não existem no manuscrito"
         },
         {
           "segundos": 800.2,
-          "desenho": "bug",
+          "imagem": "valkey-logo",
           "titulo": "O incidente do Valkey",
           "texto": "consumidor ainda apontando para o cache aposentado"
         },
         {
           "segundos": 810.5,
-          "desenho": "lupa",
           "titulo": "A frase final",
           "texto": "o conserto quase nunca é a coisa que quebrou, é a suposição"
         },
         {
           "segundos": 816.1,
-          "desenho": "moeda",
+          "imagem": "aws-lambda-logo",
           "titulo": "O gateway da Fácil Pay",
           "texto": "lambda, fila e worker idempotente"
         }
@@ -817,7 +813,7 @@
     },
     {
       "tipo": "rotulado",
-      "desenho": "robo",
+      "imagem": "ond-assistente-chat",
       "segundos": 856.8,
       "rotulo": "O mecanismo",
       "titulo": "O que acontece a cada turno",
@@ -848,6 +844,7 @@
       "tipo": "placa",
       "segundos": 894.6,
       "rotulo": "O encerramento",
+      "imagem": "catracas-de-acesso",
       "titulo": "Passa por três portões, não um",
       "elementos": [
         {
@@ -888,7 +885,7 @@
     },
     {
       "tipo": "fala",
-      "desenho": "alvo",
+      "imagem": "cronometro-foto",
       "segundos": 929.8,
       "rotulo": "Como ensaiar",
       "titulo": "Até caber em noventa segundos",
@@ -1054,7 +1051,7 @@
     },
     {
       "tipo": "fala",
-      "desenho": "celular",
+      "imagem": "mfp-registro-alimento",
       "segundos": 1087.0,
       "rotulo": "O gancho para eles",
       "titulo": "Celular e navegador, o dia inteiro",
@@ -1523,7 +1520,7 @@
     },
     {
       "tipo": "fala",
-      "desenho": "fogo",
+      "imagem": "node-logo",
       "segundos": 1551.9,
       "rotulo": "O complemento certo",
       "titulo": "A mesa quatro trava o salão",
@@ -1736,7 +1733,7 @@
     },
     {
       "tipo": "fala",
-      "desenho": "escudo",
+      "imagem": "ond-marca",
       "segundos": 1788.6,
       "rotulo": "O seu produto próprio",
       "titulo": "Fale do OND como engenharia",
@@ -1831,7 +1828,6 @@
     },
     {
       "tipo": "fala",
-      "desenho": "calendario",
       "segundos": 1881.9,
       "rotulo": "O objetivo de quarta",
       "titulo": "Um só, e nada além disso",
@@ -1891,7 +1887,7 @@
       "tipo": "fala",
       "segundos": 1952.79,
       "titulo": "Ela é uma inquilina com data para sair",
-      "desenho": "ampulheta",
+      "imagem": "francisco-partners",
       "rotulo": "O que isso quer dizer",
       "elementos": [
         {
@@ -2125,7 +2121,7 @@
       "tipo": "fala",
       "segundos": 2190.87,
       "titulo": "Agora a parte que importa de verdade",
-      "desenho": "moeda",
+      "imagem": "placa-de-video",
       "rotulo": "Traduzindo para você",
       "elementos": [
         {
@@ -2211,7 +2207,6 @@
       "tipo": "fala",
       "segundos": 2319.47,
       "titulo": "O resumo do bloco",
-      "desenho": "bussola",
       "rotulo": "Leve isso",
       "elementos": [
         {

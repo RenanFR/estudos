@@ -49,3 +49,5 @@ app.*.map.json
 
 # Áudio intermediário da transcrição local
 ferramentas/tempos/*.mp3
+ferramentas/imagens/catalogo.trava
+ferramentas/imagens/arquivos/

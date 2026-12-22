@@ -12,7 +12,7 @@
     },
     {
       "tipo": "fala",
-      "desenho": "livro",
+      "imagem": "candidatos-prova-concurso",
       "marca": "Vou começar com a melhor piada do edital inteiro",
       "rotulo": "Artigo 9º",
       "titulo": "A norma que se auto-cobrou em prova",
@@ -30,7 +30,6 @@
     },
     {
       "tipo": "fala",
-      "desenho": "megafone",
       "marca": "E pensa no mecanismo, porque ele explica muita coisa.",
       "rotulo": "Por que isso existe",
       "titulo": "Marketing por decreto",
@@ -99,7 +98,7 @@
     },
     {
       "tipo": "fala",
-      "desenho": "tartaruga",
+      "imagem": "corredor-de-arquivo-com-processos",
       "marca": "E aqui vale reconhecer uma competência real",
       "rotulo": "Escalas diferentes",
       "titulo": "O horizonte de quem cuida de documento",
@@ -150,7 +149,7 @@
     },
     {
       "tipo": "fala",
-      "desenho": "ampulheta",
+      "imagem": "disquetes-de-varias-geracoes",
       "marca": "No seu ofício, catorze anos são três gerações de framework.",
       "rotulo": "O que são catorze anos",
       "titulo": "O relógio da norma e o relógio do código",
@@ -272,6 +271,7 @@
     },
     {
       "tipo": "placa",
+      "imagem": "tela-de-sistema-de-gestao-documental",
       "marca": "Agora os artigos. São dez, são curtos, e cinco deles caem.",
       "rotulo": "Artigo 1º",
       "titulo": "O nome por extenso, e as trocas da banca",
@@ -306,7 +306,6 @@
     },
     {
       "tipo": "fala",
-      "desenho": "labirinto",
       "marca": "é cirúrgica e você precisa entender por que ela existe",
       "rotulo": "O escape que foi fechado",
       "titulo": "O argumento que o arquiteto montaria",
@@ -431,13 +430,11 @@
       "titulo": "A regra de desempate escrita em resolução",
       "elementos": [
         {
-          "desenho": "foguete",
           "titulo": "Usabilidade e desempenho",
           "texto": "a discussão que o seu time tem toda sprint",
           "marca": "deverão ser aplicados os requisitos não funcionais relacionados à segurança"
         },
         {
-          "desenho": "escudo",
           "titulo": "Segurança",
           "texto": "a norma já escolheu, por antecipação e por escrito",
           "marca": "Quando segurança briga com usabilidade, segurança ganha."
@@ -468,7 +465,6 @@
     },
     {
       "tipo": "fala",
-      "desenho": "bug",
       "marca": "Observação divertida: a norma escreveu PDBJ Brasil nesse parágrafo",
       "rotulo": "Dívida técnica legislativa",
       "titulo": "O erro de digitação que ficou para sempre",
@@ -564,7 +560,7 @@
     },
     {
       "tipo": "fala",
-      "desenho": "assinatura",
+      "imagem": "caixa-de-honestidade",
       "marca": "Artigo quinto: o órgão desenvolvedor deverá informar a relação",
       "rotulo": "Artigo 5º",
       "titulo": "Como a aderência é verificada",
@@ -635,7 +631,7 @@
     {
       "tipo": "meme",
       "formato": "tudo_bem",
-      "desenho": "servidor",
+      "imagem": "computador-abandonado-empoeirado",
       "marca": "Artigo sétimo, e esse é bom.",
       "rotulo": "Artigo 7º",
       "titulo": "Sistemas em desuso e descontinuados",
@@ -725,7 +721,6 @@
     },
     {
       "tipo": "fala",
-      "desenho": "sapo_panela",
       "marca": "Artigo oitavo, e aqui está a piada que eu guardei para o final",
       "rotulo": "Artigo 8º",
       "titulo": "A piada que ficou para o fim",
@@ -738,6 +733,7 @@
     },
     {
       "tipo": "placa",
+      "imagem": "cnj-sede",
       "marca": "Caput: os instrumentos de avaliação da aderência",
       "rotulo": "Artigo 8º",
       "titulo": "O marco zero sem dono",
@@ -986,7 +982,7 @@
     },
     {
       "tipo": "fala",
-      "desenho": "escudo",
+      "imagem": "catracas-de-acesso",
       "marca": "Repare que segurança aparece duas vezes",
       "rotulo": "A distinção fina",
       "titulo": "Por que segurança aparece nos dois lados",

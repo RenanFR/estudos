@@ -12,7 +12,6 @@
     },
     {
       "tipo": "fala",
-      "desenho": "sapo_panela",
       "marca": "Aviso desde já: essa aula parece a mais fácil do seu edital",
       "rotulo": "O aviso",
       "titulo": "Parece a mais fácil e é a mais traiçoeira",
@@ -173,7 +172,6 @@
     },
     {
       "tipo": "fala",
-      "desenho": "pessoa_dormindo",
       "marca": "Banco de dados orientado a objetos.",
       "rotulo": "Orientado a objetos",
       "titulo": "A tecnologia que sobrevive em edital",
@@ -190,7 +188,8 @@
           "titulo": "Venceu o objeto-relacional e o mapeamento em biblioteca, o Hibernate e o JPA",
           "marca": "que é o que você usa com Hibernate e JPA"
         }
-      ]
+      ],
+      "imagem": "fossil-de-amonite"
     },
     {
       "tipo": "fluxo",
@@ -306,6 +305,7 @@
     },
     {
       "tipo": "placa",
+      "imagem": "modelo-entidade-relacionamento",
       "marca": "E a regra de transformação que cai",
       "rotulo": "Transformação de modelo",
       "titulo": "Muitos para muitos vira tabela própria",
@@ -345,7 +345,7 @@
     {
       "tipo": "meme",
       "formato": "tudo_bem",
-      "desenho": "pessoa_sentada",
+      "imagem": "anomalia-de-atualizacao",
       "marca": "Comece pelo problema. Tabela mal projetada, com dado repetido",
       "rotulo": "Por que normalizar",
       "titulo": "As três anomalias da tabela mal projetada",
@@ -394,21 +394,27 @@
       "titulo": "Nenhuma célula guarda lista",
       "elementos": [
         {
-          "rotulo": "Formal",
+          "rotulo": "Regra",
           "titulo": "Todo atributo tem valor atômico, sem grupo repetitivo",
           "marca": "e não existem grupos repetitivos nem atributos multivalorados"
         },
         {
-          "rotulo": "Erro 1",
-          "titulo": "Coluna telefones com três números separados por vírgula",
-          "texto": "isso é célula guardando lista, e viola a primeira forma normal",
-          "marca": "Se você tem uma coluna telefones com três números separados por vírgula"
+          "rotulo": "No OND",
+          "titulo": "city_showcase.best_months guarda uma lista de meses numa célula só",
+          "texto": "é JSON dentro da coluna, e por isso o valor não é atômico",
+          "marca": "a coluna best months guarda uma lista de meses dentro de uma célula só"
         },
         {
-          "rotulo": "Erro 2",
-          "titulo": "Colunas telefone um, telefone dois e telefone três",
-          "texto": "isso é grupo repetitivo, e viola do mesmo jeito",
-          "marca": "Se você tem colunas telefone um, telefone dois e telefone três"
+          "rotulo": "Normal",
+          "titulo": "Normalizado, cada mês viraria uma linha numa tabela filha",
+          "texto": "você escolheu o JSON de propósito, para ler tudo de uma vez",
+          "marca": "Normalizado, cada mês viraria uma linha numa tabela filha"
+        },
+        {
+          "rotulo": "Prova",
+          "titulo": "Na prova, célula guardando lista é violação da primeira forma normal",
+          "texto": "desnormalizar por desempenho é legítimo, mas não muda a resposta",
+          "marca": "Mas na prova, célula guardando lista é violação da primeira forma normal"
         }
       ]
     },
@@ -437,19 +443,19 @@
     },
     {
       "tipo": "fluxo",
-      "marca": "Exemplo da violação: numa tabela de item de pedido",
+      "marca": "Exemplo da violação, de novo com uma tabela sua",
       "rotulo": "Exemplo da 2FN",
-      "titulo": "O nome do produto na tabela errada",
+      "titulo": "A chave composta do passaporte do viajante",
       "elementos": [
         {
-          "titulo": "Chave: pedido e produto",
-          "texto": "número do pedido mais código do produto",
-          "marca": "com chave composta por número do pedido e código do produto"
+          "titulo": "Chave composta de verdade no seu banco",
+          "texto": "passport_stamp_quiz_answer: stamp_id mais question_key",
+          "marca": "com chave composta por identificador do carimbo e chave da pergunta"
         },
         {
-          "titulo": "Guardou o nome do produto",
-          "texto": "o nome depende só do código, que é metade da chave",
-          "marca": "o nome depende apenas do código do produto, que é metade da chave"
+          "titulo": "Se o enunciado da pergunta morasse ali",
+          "texto": "ele dependeria só de question_key, que é metade da chave",
+          "marca": "o enunciado dependeria apenas da chave da pergunta, que é metade da chave"
         },
         {
           "titulo": "Dependência parcial",
@@ -465,22 +471,28 @@
       "titulo": "Nada de atributo comum mandando em atributo comum",
       "elementos": [
         {
+          "rotulo": "Regra",
           "titulo": "Nenhum atributo não-chave depende de outro não-chave",
           "texto": "ou seja, não existe dependência transitiva",
-          "marca": "Ou seja, não existe dependência transitiva.",
-          "rotulo": "Regra"
+          "marca": "Ou seja, não existe dependência transitiva."
         },
         {
-          "titulo": "Quem depende de atributo comum tem que sair",
-          "texto": "se não depende da chave, não é dali que o atributo deve viver",
-          "marca": "atributo que depende de outro atributo comum, e não da chave, tem que sair",
-          "rotulo": "Efeito"
+          "rotulo": "No OND",
+          "titulo": "address guarda country_code_iso e city_unlocode",
+          "texto": "o ISO depende do país e o unlocode depende da cidade, não do endereço",
+          "marca": "O código ISO não depende do identificador do endereço, depende do país"
         },
         {
-          "titulo": "Nome do departamento numa tabela de funcionário",
-          "texto": "depende do código do departamento, e vai para a tabela de departamento",
-          "marca": "o nome do departamento depende do código do departamento",
-          "rotulo": "Exemplo"
+          "rotulo": "A origem",
+          "titulo": "Os valores de verdade já moram em country e em city",
+          "texto": "pela regra, no endereço ficaria só a chave estrangeira",
+          "marca": "Os valores de verdade já moram nas tabelas country e city"
+        },
+        {
+          "rotulo": "O preço",
+          "titulo": "Quando o dado muda na origem, a cópia diverge",
+          "texto": "é exatamente o que a definição prevê, e você mantém a cópia para evitar junção",
+          "marca": "quando o dado muda na origem, a cópia diverge"
         }
       ]
     },
@@ -704,19 +716,19 @@
       "legenda": "Particionamento é fato da vida, então a escolha real é entre consistência e disponibilidade",
       "elementos": [
         {
-          "desenho": "balanca",
+          "imagem": "teorema-cap",
           "titulo": "Teorema CAP, de Eric Brewer",
           "texto": "consistência, disponibilidade e tolerância a particionamento",
           "marca": "E guarde o teorema CAP"
         },
         {
-          "desenho": "corrente",
           "titulo": "Os três ao mesmo tempo não dá",
           "texto": "e como a rede falha sozinha, sobra escolher entre dois",
-          "marca": "você não pode ter simultaneamente consistência, disponibilidade"
+          "marca": "você não pode ter simultaneamente consistência, disponibilidade",
+          "imagem": "teorema-cap-diagrama"
         },
         {
-          "desenho": "nuvem",
+          "imagem": "fita-de-ph-acido-base",
           "titulo": "BASE, o oposto de ACID",
           "texto": "basicamente disponível, estado leve e eventualmente consistente",
           "marca": "E a sigla oposta a ACID"
@@ -823,6 +835,32 @@
     },
     {
       "tipo": "lista",
+      "marca": "Agora as mesmas junções com as suas tabelas",
+      "rotulo": "Junções no OND",
+      "titulo": "As mesmas sete, com as suas tabelas",
+      "elementos": [
+        {
+          "rotulo": "Interna",
+          "titulo": "trip com template diz quais viagens viraram roteiro de loja",
+          "texto": "a mesma junção à esquerda diz quais ainda não viraram, com nulo à direita",
+          "marca": "e a mesma coisa por junção à esquerda responde quais ainda não viraram"
+        },
+        {
+          "rotulo": "Auto",
+          "titulo": "day_plan com ela mesma acha buraco no roteiro",
+          "texto": "dia que ficou sem o dia seguinte, pelo mesmo plano",
+          "marca": "você acha buraco no roteiro, dia que ficou sem o dia seguinte"
+        },
+        {
+          "rotulo": "Cartesiano",
+          "titulo": "destination com address sem a condição cola cada destino em cada endereço",
+          "texto": "é o produto cartesiano que ninguém pediu",
+          "marca": "o produto cartesiano acidental é destination junto com address sem a condição de junção"
+        }
+      ]
+    },
+    {
+      "tipo": "lista",
       "marca": "Subconsultas. Três classificações que caem.",
       "rotulo": "Subconsultas",
       "titulo": "Três classificações, e uma importa mais",
@@ -862,6 +900,11 @@
           "titulo": "Com EXISTS isso não acontece",
           "texto": "é pegadinha de prova e é bug real de produção",
           "marca": "Com EXISTS isso não acontece."
+        },
+        {
+          "titulo": "Cidades fora da vitrine somem da sua consulta",
+          "texto": "um city_id nulo em city_showcase devolve zero cidade e parece tudo cadastrado",
+          "marca": "Basta um city id nulo na vitrine para essa consulta devolver zero cidade"
         }
       ]
     },
@@ -884,10 +927,20 @@
           "rotulo": "Média"
         },
         {
+          "titulo": "COUNT(*) em travel_request conta tudo, COUNT(coupon_code) só quem usou cupom",
+          "texto": "mesma tabela, mesma consulta, e a resposta muda por causa do nulo",
+          "marca": "Count de coupon code conta só os que vieram com cupom"
+        },
+        {
           "titulo": "WHERE filtra linha antes, HAVING filtra grupo depois",
           "texto": "por isso não dá para usar função de agregação no WHERE",
           "marca": "WHERE filtra linhas antes do agrupamento",
           "rotulo": "Filtro"
+        },
+        {
+          "titulo": "Parceiros com mais de dez roteiros é filtro de grupo",
+          "texto": "agrupa template por travel_partner_id e filtra no HAVING, nunca no WHERE",
+          "marca": "isso vai no HAVING, porque é filtro de grupo"
         }
       ]
     },
@@ -1002,7 +1055,7 @@
     },
     {
       "tipo": "fala",
-      "desenho": "lixeira",
+      "imagem": "big-data-vs",
       "marca": "E guarde a veracidade com ironia",
       "rotulo": "O quarto V",
       "titulo": "Veracidade entrou depois porque ninguém checava",
@@ -1132,6 +1185,7 @@
     },
     {
       "tipo": "placa",
+      "imagem": "esquema-estrela",
       "marca": "Decore a diferença entre estrela e floco de neve pela normalização",
       "rotulo": "Medidas e esquemas",
       "titulo": "Estrela é desnormalizada, floco é normalizada",
@@ -1287,7 +1341,7 @@
     },
     {
       "tipo": "fala",
-      "desenho": "balde_furado",
+      "imagem": "pantano-de-dados",
       "marca": "Guarde o pântano de dados, em inglês data swamp",
       "rotulo": "Pântano de dados",
       "titulo": "O destino de todo data lake sem governança",
@@ -1384,7 +1438,6 @@
     },
     {
       "tipo": "fala",
-      "desenho": "foguete",
       "marca": "Na próxima, DevOps, DevSecOps e testes de software.",
       "rotulo": "Próxima aula",
       "titulo": "DevOps, DevSecOps e testes de software",

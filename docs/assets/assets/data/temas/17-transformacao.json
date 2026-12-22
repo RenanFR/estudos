@@ -284,9 +284,9 @@
     }
   ],
   "video": {
-    "url": "https://firebasestorage.googleapis.com/v0/b/agama-tec.appspot.com/o/estudos%2Ftrf3%2Faulas%2Faula16-transformacao.mp4?alt=media&token=7b3c8cbf-e715-4995-9b69-769f9bc78802",
-    "poster": "https://firebasestorage.googleapis.com/v0/b/agama-tec.appspot.com/o/estudos%2Ftrf3%2Faulas%2Faula16-transformacao.jpg?alt=media&token=7b3c8cbf-e715-4995-9b69-769f9bc78802",
-    "duracao": "32 min",
+    "url": "https://firebasestorage.googleapis.com/v0/b/agama-tec.appspot.com/o/estudos%2Ftrf3%2Faulas%2Faula16-transformacao.mp4?alt=media&token=80ffcb84-51da-4530-96d4-264744c0fc4b",
+    "poster": "https://firebasestorage.googleapis.com/v0/b/agama-tec.appspot.com/o/estudos%2Ftrf3%2Faulas%2Faula16-transformacao.jpg?alt=media&token=80ffcb84-51da-4530-96d4-264744c0fc4b",
+    "duracao": "33 min",
     "capitulos": [
       {
         "titulo": "Transformação digital, IA e segurança",
@@ -301,268 +301,280 @@
         "t": 28
       },
       {
+        "titulo": "Transformar não é digitalizar",
+        "t": 37
+      },
+      {
+        "titulo": "O que muda em cada uma",
+        "t": 61
+      },
+      {
+        "titulo": "Como saber qual das duas foi",
+        "t": 70
+      },
+      {
         "titulo": "As iniciativas que caem pelo nome",
-        "t": 39
+        "t": 76
       },
       {
         "titulo": "Sinapses",
-        "t": 108
+        "t": 145
       },
       {
         "titulo": "Qual resolução vale hoje",
-        "t": 132
+        "t": 169
       },
       {
         "titulo": "A decisão continua humana",
-        "t": 173
+        "t": 210
       },
       {
         "titulo": "O nome, o ano e o método",
-        "t": 186
+        "t": 226
       },
       {
         "titulo": "Nasce fora em três dias, morre dentro em dois anos",
-        "t": 222
+        "t": 261
       },
       {
         "titulo": "Como o modelo aprende",
-        "t": 263
+        "t": 306
       },
       {
         "titulo": "Semissupervisionado e autossupervisionado",
-        "t": 317
+        "t": 355
       },
       {
         "titulo": "Sobreajuste e subajuste",
-        "t": 331
+        "t": 370
       },
       {
         "titulo": "Treino, validação e teste",
-        "t": 358
+        "t": 397
       },
       {
         "titulo": "As métricas que saem das quatro células",
-        "t": 382
+        "t": 420
       },
       {
         "titulo": "Noventa e nove por cento e completamente inútil",
-        "t": 414
+        "t": 452
       },
       {
         "titulo": "Qual erro você prefere cometer",
-        "t": 440
+        "t": 480
       },
       {
         "titulo": "As arquiteturas que caem pelo nome",
-        "t": 467
+        "t": 506
       },
       {
         "titulo": "O que a banca cobra pelo nome",
-        "t": 490
+        "t": 529
       },
       {
         "titulo": "Por que ela não tem conserto",
-        "t": 526
+        "t": 565
       },
       {
         "titulo": "Duas formas de especializar o modelo",
-        "t": 555
+        "t": 593
       },
       {
         "titulo": "O que muda é o contexto, não o modelo",
-        "t": 589
+        "t": 628
       },
       {
         "titulo": "Três termos, nessa ordem",
-        "t": 611
+        "t": 649
       },
       {
         "titulo": "Os seis que caem em múltipla escolha",
-        "t": 624
+        "t": 663
       },
       {
         "titulo": "O erro humano com cara de número",
-        "t": 647
+        "t": 685
       },
       {
         "titulo": "O robô que usa a tela como gente",
-        "t": 677
+        "t": 715
       },
       {
         "titulo": "Com quem cada um conversa",
-        "t": 700
+        "t": 738
       },
       {
         "titulo": "A única que não precisa pedir licença",
-        "t": 720
+        "t": 760
       },
       {
         "titulo": "Contorno automatizado",
-        "t": 743
+        "t": 781
       },
       {
         "titulo": "Três na tríade, sete nas normas",
-        "t": 772
+        "t": 810
       },
       {
         "titulo": "Uma chave só, e muito volume",
-        "t": 812
+        "t": 850
       },
       {
         "titulo": "O paradoxo que travou a área por séculos",
-        "t": 838
+        "t": 876
       },
       {
         "titulo": "Duas chaves, e cada uma com seu serviço",
-        "t": 860
+        "t": 899
       },
       {
         "titulo": "Qual chave eu uso para quê",
-        "t": 898
+        "t": 935
       },
       {
         "titulo": "Duas linhas que resolvem a questão",
-        "t": 928
+        "t": 967
       },
       {
         "titulo": "A assimétrica abre a porta, a simétrica trabalha",
-        "t": 937
+        "t": 976
       },
       {
         "titulo": "As quatro propriedades",
-        "t": 962
+        "t": 1000
       },
       {
         "titulo": "Hash não é criptografia",
-        "t": 1002
+        "t": 1040
       },
       {
         "titulo": "Sal e HMAC",
-        "t": 1019
+        "t": 1057
       },
       {
         "titulo": "Hash mais chave privada, em três passos",
-        "t": 1042
+        "t": 1080
       },
       {
         "titulo": "Assinatura não é sigilo",
-        "t": 1085
+        "t": 1123
       },
       {
         "titulo": "Como eu sei que essa chave é mesmo sua",
-        "t": 1124
+        "t": 1163
       },
       {
         "titulo": "Quem assina acima de quem",
-        "t": 1142
+        "t": 1179
       },
       {
         "titulo": "O número diz onde a chave mora",
-        "t": 1174
+        "t": 1212
       },
       {
         "titulo": "A prova de anterioridade",
-        "t": 1207
+        "t": 1245
       },
       {
         "titulo": "A lista de dez riscos",
-        "t": 1224
+        "t": 1262
       },
       {
         "titulo": "Da primeira à décima",
-        "t": 1257
+        "t": 1294
       },
       {
         "titulo": "O que mudou de 2017 para 2021",
-        "t": 1330
+        "t": 1367
       },
       {
         "titulo": "A ferramenta resolve, o humano esquece",
-        "t": 1346
+        "t": 1384
       },
       {
         "titulo": "As quatro que a banca chama pela sigla",
-        "t": 1402
+        "t": 1441
       },
       {
         "titulo": "Quem executa o código",
-        "t": 1435
+        "t": 1474
       },
       {
         "titulo": "Autenticação e autorização",
-        "t": 1459
+        "t": 1497
       },
       {
         "titulo": "A questão mais frequente do tema",
-        "t": 1479
+        "t": 1518
       },
       {
         "titulo": "Quem é quem no OAuth 2",
-        "t": 1499
+        "t": 1538
       },
       {
         "titulo": "Qual fluxo para qual situação",
-        "t": 1513
+        "t": 1551
       },
       {
         "titulo": "Os dois que não se recomenda mais",
-        "t": 1541
+        "t": 1578
       },
       {
         "titulo": "Quem apresenta o quê, e para quem",
-        "t": 1549
+        "t": 1587
       },
       {
         "titulo": "A camada de identidade sobre o OAuth 2",
-        "t": 1564
+        "t": 1601
       },
       {
         "titulo": "Quem autoriza e quem autentica",
-        "t": 1591
+        "t": 1629
       },
       {
         "titulo": "O ano, o formato e os dois papéis",
-        "t": 1604
+        "t": 1643
       },
       {
         "titulo": "Os dois fazem federação, muda o peso",
-        "t": 1637
+        "t": 1674
       },
       {
         "titulo": "As três partes separadas por ponto",
-        "t": 1655
+        "t": 1694
       },
       {
         "titulo": "JWT é assinado, não é cifrado",
-        "t": 1671
+        "t": 1710
       },
       {
         "titulo": "O arranjo e a experiência",
-        "t": 1701
+        "t": 1740
       },
       {
         "titulo": "RBAC, ABAC e privilégio mínimo",
-        "t": 1722
+        "t": 1761
       },
       {
         "titulo": "Transformação digital e IA no Judiciário",
-        "t": 1758
+        "t": 1796
       },
       {
         "titulo": "Aprendizado, métricas e geração",
-        "t": 1791
+        "t": 1830
       },
       {
         "titulo": "Criptografia, hash e certificado",
-        "t": 1823
+        "t": 1861
       },
       {
         "titulo": "OWASP e identidade",
-        "t": 1859
+        "t": 1897
       },
       {
         "titulo": "O que vem agora",
-        "t": 1899
+        "t": 1936
       }
     ]
   }

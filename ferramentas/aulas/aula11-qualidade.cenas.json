@@ -84,7 +84,7 @@
     },
     {
       "tipo": "placa",
-      "desenho": "caixa_preta",
+      "imagem": "pedreiro-levantando-parede",
       "marca": "As duas são difíceis pelo mesmo motivo: software é invisível.",
       "rotulo": "Por que as duas são difíceis",
       "titulo": "Software é invisível",
@@ -132,13 +132,11 @@
       "titulo": "Pagar por linha de código",
       "elementos": [
         {
-          "desenho": "bug",
           "titulo": "O programador melhor resolve com menos código",
           "texto": "então pagar por linha é pagar mais por solução pior",
           "marca": "O programador melhor resolve o mesmo problema com menos código."
         },
         {
-          "desenho": "pilha_de_papel",
           "titulo": "E cria incentivo direto para o entulho",
           "texto": "quem quiser ganhar mais escreve mais, não escreve melhor",
           "marca": "você está pagando mais por soluções piores, e criando incentivo para o entulho"
@@ -151,7 +149,7 @@
     },
     {
       "tipo": "placa",
-      "desenho": "balanca",
+      "imagem": "cartoes-perfurados-programa",
       "marca": "Segundo, ela não compara.",
       "rotulo": "O segundo defeito",
       "titulo": "E linha de código não compara nada",
@@ -233,7 +231,7 @@
     },
     {
       "tipo": "placa",
-      "desenho": "olho",
+      "imagem": "pentagono-vista-aerea",
       "marca": "Repare no que isso significa, porque é a chave da reputação do modelo",
       "rotulo": "A chave da reputação",
       "titulo": "Nasceu para classificar fornecedor",
@@ -279,7 +277,7 @@
     },
     {
       "tipo": "fala",
-      "desenho": "balanca",
+      "imagem": "charles-goodhart",
       "marca": "É a Lei de Goodhart aplicada à engenharia",
       "rotulo": "Guarde o nome",
       "titulo": "A Lei de Goodhart",
@@ -425,7 +423,6 @@
     },
     {
       "tipo": "placa",
-      "desenho": "escada",
       "marca": "Três: definido.",
       "rotulo": "A fronteira mais cobrada",
       "titulo": "A diferença entre dois e três",
@@ -480,7 +477,7 @@
     },
     {
       "tipo": "fala",
-      "desenho": "pessoa_cansada",
+      "imagem": "grafico-de-controle-xbar",
       "marca": "Um exemplo do seu mundo torna isso claro.",
       "rotulo": "Do seu mundo",
       "titulo": "Toda entrega atrasa de dois a cinco dias",
@@ -498,7 +495,6 @@
     },
     {
       "tipo": "placa",
-      "desenho": "placa_atencao",
       "marca": "A atualização que cai: nas versões anteriores, a escala começava no nível um, inicial.",
       "rotulo": "Pegadinha de prova",
       "titulo": "A atualização que a banca adora",
@@ -595,7 +591,6 @@
     },
     {
       "tipo": "fala",
-      "desenho": "pessoa_cansada",
       "marca": "Guarde a categoria Melhorar com atenção",
       "rotulo": "Vale apreciar",
       "titulo": "Sustentar o hábito e a persistência",
@@ -652,7 +647,6 @@
     },
     {
       "tipo": "placa",
-      "desenho": "carimbo",
       "marca": "As avaliações, chamadas appraisals, são de três tipos na versão dois",
       "rotulo": "Appraisals",
       "titulo": "Os três tipos de avaliação",
@@ -698,7 +692,6 @@
     },
     {
       "tipo": "placa",
-      "desenho": "cofre",
       "marca": "O problema que ele resolveu é real e merece reconhecimento.",
       "rotulo": "O problema real",
       "titulo": "Por que o CMMI era inacessível",
@@ -754,7 +747,7 @@
     },
     {
       "tipo": "placa",
-      "desenho": "escada",
+      "imagem": "etiqueta-energetica-a-g",
       "marca": "E a granularidade é a inteligência do modelo",
       "rotulo": "Decore a direção",
       "titulo": "A escala anda para trás no alfabeto",
@@ -868,13 +861,11 @@
       "titulo": "As duas respostas para a granularidade",
       "elementos": [
         {
-          "desenho": "escada",
           "titulo": "A oficial é pedagógica, e é legítima",
           "texto": "degrau menor deixa a empresa pequena mostrar progresso em prazo curto",
           "marca": "o que sustenta politicamente e financeiramente o investimento em melhoria"
         },
         {
-          "desenho": "moeda",
           "titulo": "A completa inclui o modelo de negócio",
           "texto": "cada degrau é uma avaliação, cada avaliação é um contrato e uma taxa",
           "marca": "A resposta completa inclui o modelo de negócio"
@@ -920,7 +911,6 @@
     },
     {
       "tipo": "placa",
-      "desenho": "selo",
       "marca": "O veredito honesto sobre o MPS.BR: foi uma boa política pública.",
       "rotulo": "O veredito",
       "titulo": "Boa política pública, e envelheceu",
@@ -1028,7 +1018,6 @@
     },
     {
       "tipo": "placa",
-      "desenho": "balanca",
       "marca": "Decore essa negativa, porque é a questão clássica",
       "rotulo": "A questão clássica",
       "titulo": "Tamanho não é esforço",
@@ -1094,25 +1083,23 @@
       "legenda": "O mesmo arquivo é ALI numa aplicação e AIE na vizinha, porque depende de quem conta",
       "elementos": [
         {
-          "desenho": "banco_de_dados",
           "titulo": "Arquivo Lógico Interno, o ALI",
           "texto": "dado que a sua aplicação é dona e altera",
-          "marca": "É um grupo de dados logicamente relacionado, identificável pelo usuário, mantido dentro da fronteira da aplicação."
+          "marca": "É um grupo de dados logicamente relacionado, identificável pelo usuário, mantido dentro da fronteira da aplicação.",
+          "imagem": "arquivo-de-aco-gaveta-aberta"
         },
         {
-          "desenho": "olho",
           "titulo": "Arquivo de Interface Externa, a AIE",
           "texto": "dado de terceiro que você só lê",
-          "marca": "Arquivo de Interface Externa, a AIE, em inglês External Interface File."
+          "marca": "Arquivo de Interface Externa, a AIE, em inglês External Interface File.",
+          "imagem": "biblioteca-sala-de-consulta"
         },
         {
-          "desenho": "balanca",
           "titulo": "A regra de desempate",
           "texto": "se mantém, é ALI. Se apenas referencia, é AIE",
           "marca": "se a sua aplicação mantém, é ALI. Se ela apenas referencia, é AIE"
         },
         {
-          "desenho": "pessoa",
           "titulo": "Depende de quem está contando",
           "texto": "o que é ALI numa é AIE na vizinha que consome",
           "marca": "um mesmo arquivo que é ALI numa aplicação é AIE na aplicação vizinha que o consome"
@@ -1154,7 +1141,7 @@
     },
     {
       "tipo": "placa",
-      "desenho": "lupa",
+      "imagem": "calculadora-cientifica-teclas",
       "marca": "E aqui está a distinção que a banca cobra em oito de cada dez questões de pontos de função",
       "rotulo": "Oito em cada dez",
       "titulo": "Saída ou consulta, o gatilho",
@@ -1173,6 +1160,68 @@
           "titulo": "Teve conta, é Saída. Foi só buscar e exibir, é Consulta",
           "texto": "é a mesma regra dita de outro jeito",
           "marca": "Teve conta, é Saída Externa. Foi só buscar e exibir, é Consulta Externa."
+        }
+      ]
+    },
+    {
+      "tipo": "fala",
+      "rotulo": "Contar de verdade",
+      "titulo": "Os cinco tipos num app só",
+      "marca": "Ponto de função é das poucas coisas desta aula",
+      "elementos": [
+        {
+          "titulo": "Tem um sistema seu para contar",
+          "texto": "o aplicativo de viagem serve de régua",
+          "marca": "porque tem um sistema seu para contar"
+        }
+      ]
+    },
+    {
+      "tipo": "placa",
+      "rotulo": "Quem é dono do dado",
+      "titulo": "Arquivo interno e interface externa",
+      "marca": "Pega o teu aplicativo de viagem.",
+      "elementos": [
+        {
+          "titulo": "A tabela que ele mantém é arquivo interno",
+          "texto": "o dado nasce e vive dentro dele",
+          "marca": "é um arquivo lógico interno"
+        },
+        {
+          "titulo": "O catálogo que ele consulta é interface externa",
+          "texto": "ele lê e não é dono",
+          "marca": "é um arquivo de interface externa"
+        }
+      ]
+    },
+    {
+      "tipo": "placa",
+      "rotulo": "Tem cálculo no meio",
+      "titulo": "Entrada, saída e consulta",
+      "marca": "Cadastrar um gasto é uma entrada externa",
+      "elementos": [
+        {
+          "titulo": "Somar os gastos é saída externa",
+          "texto": "porque tem cálculo no meio",
+          "marca": "é uma saída externa, porque tem cálculo no meio"
+        },
+        {
+          "titulo": "Só listar o que está lá é consulta",
+          "texto": "sem conta nenhuma",
+          "marca": "é uma consulta externa"
+        }
+      ]
+    },
+    {
+      "tipo": "destaque",
+      "rotulo": "A régua",
+      "titulo": "Duas perguntas separam os cinco",
+      "marca": "Quando o enunciado descrever uma função",
+      "elementos": [
+        {
+          "titulo": "É dono do dado, e tem cálculo no meio",
+          "texto": "nessa ordem, e elas resolvem sozinhas",
+          "marca": "o sistema é dono do dado, e tem cálculo no meio"
         }
       ]
     },
@@ -1216,7 +1265,7 @@
     },
     {
       "tipo": "rotulado",
-      "desenho": "banco_de_dados",
+      "imagem": "ond-roteiro-dia-a-dia",
       "marca": "Agora o exemplo contado, que é o que faz isso grudar.",
       "rotulo": "Contando o OND",
       "titulo": "Um pedaço do seu próprio app",
@@ -1240,7 +1289,6 @@
     },
     {
       "tipo": "placa",
-      "desenho": "placa_atencao",
       "marca": "A tela de editar o roteiro e a de excluir o roteiro: mais duas entradas externas.",
       "rotulo": "Erro clássico de contagem",
       "titulo": "Incluir, alterar e excluir são três",
@@ -1333,7 +1381,6 @@
     },
     {
       "tipo": "placa",
-      "desenho": "chave",
       "marca": "O pareamento não é convenção, ele sai da definição de cada métrica.",
       "rotulo": "Por que o par é esse",
       "titulo": "A definição já diz onde cada um cabe",
@@ -1375,9 +1422,9 @@
         },
         {
           "rotulo": "Catorze de novo",
-          "titulo": "A mesma camisa do Cruyff do APO no COBIT",
+          "titulo": "Catorze de novo, como o APO do COBIT",
           "texto": "o número se repete, e isso ajuda a guardar",
-          "marca": "Catorze de novo, a mesma camisa do Cruyff que você usou para o APO lá no COBIT."
+          "marca": "Catorze de novo, o mesmo número de objetivos do APO lá no COBIT, que é o maior domínio."
         },
         {
           "rotulo": "A simetria",
@@ -1455,7 +1502,6 @@
     {
       "tipo": "meme",
       "formato": "tudo_bem",
-      "desenho": "pessoa_cansada",
       "marca": "Num contrato pago por ponto de função, quanto vale refatorar um módulo para que ele deixe de ser inseguro?",
       "rotulo": "Aritmética contratual",
       "titulo": "Quanto vale cada coisa boa",
@@ -1488,7 +1534,6 @@
     },
     {
       "tipo": "placa",
-      "desenho": "placa_atencao",
       "marca": "Pronto. Você acabou de entender, por aritmética contratual",
       "rotulo": "O parágrafo de estudo de caso",
       "titulo": "Por que o software do Estado é assim",
@@ -1512,7 +1557,7 @@
     },
     {
       "tipo": "fala",
-      "desenho": "balanca",
+      "imagem": "charles-goodhart",
       "marca": "E repare que isso é a Lei de Goodhart de novo",
       "rotulo": "Goodhart de novo",
       "titulo": "A Lei de Goodhart de novo",
@@ -1694,7 +1739,6 @@
     },
     {
       "tipo": "placa",
-      "desenho": "lupa",
       "marca": "E agora o treino do enunciado para a imagem, o último do bloco.",
       "rotulo": "Treino do enunciado",
       "titulo": "Se o enunciado disser isso",
@@ -1718,7 +1762,6 @@
     },
     {
       "tipo": "placa",
-      "desenho": "escada",
       "marca": "Se disser processo padrão da organização, adaptado por projeto.",
       "rotulo": "Treino do enunciado",
       "titulo": "E se descrever um nível",
@@ -1769,7 +1812,6 @@
     },
     {
       "tipo": "placa",
-      "desenho": "documento",
       "marca": "Se disser modelo de referência, método de avaliação e modelo de negócio.",
       "rotulo": "Treino do enunciado",
       "titulo": "E se disser componente ou tamanho",
@@ -1793,7 +1835,6 @@
     },
     {
       "tipo": "placa",
-      "desenho": "banco_de_dados",
       "marca": "Se disser grupo de dados mantido dentro da fronteira da aplicação.",
       "rotulo": "Treino do enunciado",
       "titulo": "E se descrever um arquivo",
@@ -1839,7 +1880,6 @@
     },
     {
       "tipo": "placa",
-      "desenho": "balanca",
       "marca": "Se disser tipos de dado e arquivos referenciados.",
       "rotulo": "Treino do enunciado",
       "titulo": "As duas últimas",
@@ -1871,7 +1911,6 @@
     },
     {
       "tipo": "fala",
-      "desenho": "multidao",
       "marca": "Com os Normativos do bloco um e a Governança do bloco dois",
       "rotulo": "O que isso vale",
       "titulo": "Onde quase todo mundo chega despreparado",

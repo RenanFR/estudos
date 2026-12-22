@@ -29,7 +29,6 @@
     },
     {
       "tipo": "fala",
-      "desenho": "olho",
       "marca": "Na Aula quatro você viu a LGPD.",
       "rotulo": "O que sobrou da aula 4",
       "titulo": "O que ficou de mais útil não foi a lista de artigos",
@@ -57,19 +56,19 @@
       "legenda": "Ninguém da diretoria entrava ali, e ninguém da diretoria era demitido por causa daquilo",
       "elementos": [
         {
-          "desenho": "servidor",
+          "imagem": "fitas-de-mainframe",
           "titulo": "Uma sala no subsolo",
           "texto": "ar condicionado barulhento, fita entrando e relatório saindo",
           "marca": "o centro de processamento de dados"
         },
         {
-          "desenho": "pilha_de_papel",
+          "imagem": "formulario-continuo",
           "titulo": "Formulário contínuo",
           "texto": "a entrega era papel impresso, não operação",
           "marca": "relatórios impressos em formulário contínuo"
         },
         {
-          "desenho": "tomada",
+          "imagem": "medidor-de-energia",
           "titulo": "Despesa de infraestrutura",
           "texto": "no mesmo balde da conta de luz e da manutenção do elevador",
           "marca": "Tecnologia era despesa de infraestrutura"
@@ -101,7 +100,6 @@
     },
     {
       "tipo": "fala",
-      "desenho": "megafone",
       "marca": "como é que a gente sabe se está valendo a pena?",
       "rotulo": "A pergunta que nasceu junto",
       "titulo": "Estamos gastando uma fortuna nisso, como saber se está valendo a pena",
@@ -132,6 +130,54 @@
           "titulo": "Nasceu de uma __falha de comunicação__",
           "marca": "governança de tecnologia nasceu de uma falha de comunicação com muito dinheiro no meio",
           "texto": "com muito dinheiro no meio"
+        }
+      ]
+    },
+    {
+      "tipo": "fala",
+      "rotulo": "O caso que você vive",
+      "titulo": "Os dois chapéus na mesma cabeça",
+      "marca": "Tem um lugar onde essa separação fica difícil de enxergar",
+      "elementos": [
+        {
+          "titulo": "Quem decide a direção e quem executa são a mesma pessoa",
+          "texto": "numa empresa de um ou dois sócios",
+          "marca": "quem decide a direção e quem executa são a mesma pessoa"
+        },
+        {
+          "titulo": "Define o alvo, define o resultado, e depois escreve a tela",
+          "marca": "Os dois chapéus na mesma cabeça."
+        }
+      ]
+    },
+    {
+      "tipo": "placa",
+      "rotulo": "O que isso provoca",
+      "titulo": "Quem construiu decide se continua",
+      "marca": "Repare no que isso provoca",
+      "elementos": [
+        {
+          "titulo": "A decisão de parar",
+          "texto": "fica com quem está investido em continuar",
+          "marca": "a decisão de continuar ou parar com uma frente"
+        },
+        {
+          "titulo": "Por isso a norma separa",
+          "texto": "e a governança fica num conselho que não executa",
+          "marca": "É por isso que a norma separa"
+        }
+      ]
+    },
+    {
+      "tipo": "destaque",
+      "rotulo": "O que governança é",
+      "titulo": "Não é burocracia",
+      "marca": "Não é burocracia.",
+      "elementos": [
+        {
+          "titulo": "É quem pode dizer que não vale a pena",
+          "texto": "sem ter a mão na massa",
+          "marca": "É alguém sem a mão na massa"
         }
       ]
     },
@@ -282,13 +328,11 @@
       "legenda": "Numa empresa de dois sócios não existe governança de verdade, porque quem dirige é quem executa",
       "elementos": [
         {
-          "desenho": "chefe",
           "titulo": "Governança",
           "texto": "decidir que a empresa vive de assinatura e não de venda avulsa",
           "marca": "a empresa vai viver de assinatura e não de venda avulsa"
         },
         {
-          "desenho": "engrenagem",
           "titulo": "Gestão",
           "texto": "escolher provedor, desenhar paywall, definir preço, medir conversão",
           "marca": "Agora alguém precisa escolher o provedor de pagamento"
@@ -472,7 +516,6 @@
     },
     {
       "tipo": "fala",
-      "desenho": "pessoa_cansada",
       "marca": "Um último aviso antes de entrar no conteúdo",
       "rotulo": "O aviso sobre você",
       "titulo": "Você faz esse trabalho há oito anos e nunca estudou o nome dele",
@@ -580,7 +623,7 @@
     },
     {
       "tipo": "fala",
-      "desenho": "moeda",
+      "imagem": "cronograma-gantt",
       "marca": "O par que mais cai é a diferença entre PETI e PDTI",
       "rotulo": "A regra mecânica",
       "titulo": "PETI é o rumo, PDTI é o cronograma",
@@ -620,12 +663,10 @@
       "titulo": "Quem assina o plano e quem é cobrado por ele",
       "elementos": [
         {
-          "desenho": "calendario",
           "titulo": "Mandato de presidente: dois anos",
           "marca": "O mandato de presidente de tribunal é de dois anos."
         },
         {
-          "desenho": "mapa",
           "titulo": "PETI: quatro a cinco anos",
           "texto": "todo plano sobrevive a pelo menos duas presidências que não o escreveram",
           "marca": "O PETI é de quatro a cinco. Faça a conta."
@@ -639,7 +680,7 @@
     {
       "tipo": "meme",
       "formato": "tudo_bem",
-      "desenho": "pessoa_sentada",
+      "imagem": "isso-esta-bem",
       "marca": "O resultado é previsível",
       "rotulo": "O que acontece na prática",
       "titulo": "O plano cumprido no papel",
@@ -711,7 +752,7 @@
     },
     {
       "tipo": "fala",
-      "desenho": "pessoa_cansada",
+      "imagem": "retrovisor-do-carro",
       "marca": "Até os anos noventa, empresa se media por número financeiro",
       "rotulo": "O defeito do número financeiro",
       "titulo": "O defeito não é ser errado, é ser atrasado",
@@ -799,7 +840,7 @@
     },
     {
       "tipo": "rotulado",
-      "desenho": "mapa",
+      "imagem": "mapa-estrategico-bsc",
       "marca": "A representação visual dessa cadeia chama mapa estratégico.",
       "rotulo": "Mapa estratégico",
       "titulo": "O que é um mapa estratégico de verdade",
@@ -893,7 +934,6 @@
     {
       "tipo": "meme",
       "formato": "tudo_bem",
-      "desenho": "tribunal",
       "marca": "Agora o problema do BSC no setor público",
       "rotulo": "O absurdo do financeiro no topo",
       "titulo": "Se o objetivo máximo for gastar menos",
@@ -1164,6 +1204,7 @@
     },
     {
       "tipo": "placa",
+      "imagem": "gaveta-de-arquivo",
       "marca": "Pergunte-se por que o OKR, que é o instrumento mais em moda do mercado",
       "rotulo": "Meta de gaveta",
       "titulo": "Por que o OKR não existe em tribunal",

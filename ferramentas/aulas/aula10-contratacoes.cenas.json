@@ -72,13 +72,11 @@
       "titulo": "O auditor não consegue separar os dois",
       "elementos": [
         {
-          "desenho": "pessoa_feliz",
           "titulo": "O gestor escolheu o que julga melhor",
           "texto": "e esse fornecedor, por acaso, é amigo dele",
           "marca": "Se o gestor escolhe o fornecedor que ele julga melhor"
         },
         {
-          "desenho": "mascara",
           "titulo": "O gestor favoreceu o amigo",
           "texto": "três anos depois, não existe nenhuma forma de separar uma coisa da outra",
           "marca": "não existe nenhuma forma de um auditor, três anos depois"
@@ -132,7 +130,6 @@
     },
     {
       "tipo": "fala",
-      "desenho": "pessoa_cansada",
       "marca": "Então a licitação é um sistema desenhado para impedir o mau gestor",
       "rotulo": "O fio da aula",
       "titulo": "Impede o mau e impede o bom",
@@ -184,7 +181,6 @@
     },
     {
       "tipo": "placa",
-      "desenho": "placa_atencao",
       "marca": "E guarde o detalhe da transição, porque é pegadinha clássica",
       "rotulo": "Pegadinha de prova",
       "titulo": "Dois regimes ao mesmo tempo",
@@ -400,7 +396,6 @@
     },
     {
       "tipo": "placa",
-      "desenho": "placa_atencao",
       "marca": "Decore numa frase só: primeiro você olha o preço, depois você pede a certidão.",
       "rotulo": "Pegadinha de prova",
       "titulo": "Primeiro o preço, depois a certidão",
@@ -561,13 +556,11 @@
       "titulo": "A melhor modalidade é a que mais expõe",
       "elementos": [
         {
-          "desenho": "bussola",
           "titulo": "A mais adequada para tecnologia",
           "texto": "conversar com o fornecedor antes do edital é o certo tecnicamente",
           "marca": "E, por isso mesmo, é raríssimo na prática."
         },
         {
-          "desenho": "tribunal",
           "titulo": "E a que mais expõe o gestor",
           "texto": "é exatamente a situação que todo manual de controle ensina a desconfiar",
           "marca": "é exatamente a situação que todo manual de controle ensina a desconfiar"
@@ -630,7 +623,7 @@
     },
     {
       "tipo": "placa",
-      "desenho": "carimbo_negado",
+      "imagem": "pedreiro-levantando-parede",
       "marca": "E aqui entra o nó de tecnologia, que você precisa entender bem",
       "rotulo": "Artigo 29, parágrafo único",
       "titulo": "Onde o pregão é vedado",
@@ -679,13 +672,11 @@
       "titulo": "Menor preço contra técnica e preço",
       "elementos": [
         {
-          "desenho": "moeda",
           "titulo": "Menor preço: objetivo e à prova de auditoria",
           "texto": "ganhou quem cobrou menos, o relatório fica limpo e a sua noite fica tranquila",
           "marca": "Se você usa menor preço, a decisão é objetiva"
         },
         {
-          "desenho": "fogo",
           "titulo": "Técnica e preço: todo critério técnico é atacável",
           "texto": "recurso, alegação de direcionamento, representação no Tribunal de Contas, seis meses de atraso",
           "marca": "Se você usa técnica e preço, você precisa definir critérios de pontuação técnica"
@@ -734,7 +725,7 @@
     },
     {
       "tipo": "fala",
-      "desenho": "polvo",
+      "imagem": "cavalo-de-troia",
       "marca": "E isso explica, de quebra, o fenômeno que o artigo quinto da Resolução trezentos e trinta e cinco",
       "rotulo": "Amarração com a aula um",
       "titulo": "O fornecedor que doa o sistema",
@@ -798,7 +789,6 @@
     },
     {
       "tipo": "rotulado",
-      "desenho": "documento",
       "marca": "Três coisas dessa definição caem.",
       "rotulo": "Anatomia do ETP",
       "titulo": "Três coisas da definição caem",
@@ -902,7 +892,6 @@
     },
     {
       "tipo": "fala",
-      "desenho": "cerebro",
       "marca": "Decore esses cinco, porque é a questão mais específica e mais provável de todo este tema.",
       "rotulo": "A sequência que não se esquece",
       "titulo": "Cinco perguntas, cinco incisos",
@@ -920,7 +909,6 @@
     },
     {
       "tipo": "placa",
-      "desenho": "lupa",
       "marca": "E dos oito não obrigatórios, vale conhecer três pelo nome",
       "rotulo": "Não obrigatórios",
       "titulo": "Os três que mais aparecem",
@@ -939,7 +927,6 @@
     },
     {
       "tipo": "placa",
-      "desenho": "papel_rasgado",
       "marca": "Na prática, em muitos órgãos, é a cotação de três fornecedores",
       "rotulo": "O que acontece de verdade",
       "titulo": "Três preços e uma solução só",
@@ -997,7 +984,6 @@
     },
     {
       "tipo": "fala",
-      "desenho": "pessoa",
       "marca": "Dois desses são onde a contratação de tecnologia vive ou morre",
       "rotulo": "Os dois decisivos",
       "titulo": "Onde a contratação de tecnologia vive ou morre",
@@ -1085,25 +1071,22 @@
       "legenda": "Quem atesta a entrega não é quem assina o aditivo, e isso é de propósito",
       "elementos": [
         {
-          "desenho": "martelo",
           "titulo": "Agente de contratação",
           "texto": "conduz o processo licitatório, e no pregão é o pregoeiro",
           "marca": "a pessoa designada pela autoridade competente para tomar as providências"
         },
         {
-          "desenho": "escudo",
+          "imagem": "sala-de-comissao-de-licitacao",
           "titulo": "Comissão de contratação",
           "texto": "em objeto complexo, pode substituir o agente",
           "marca": "pode ser substituído por comissão de contratação"
         },
         {
-          "desenho": "pasta",
           "titulo": "Gestor do contrato",
           "texto": "prazo, saldo, aditivo, prorrogação, a parte administrativa",
           "marca": "o gestor cuida do contrato, do prazo, do saldo, do aditivo"
         },
         {
-          "desenho": "lupa",
           "titulo": "Fiscal do contrato",
           "texto": "verifica se o que foi entregue é o que foi contratado, e atesta",
           "marca": "O fiscal cuida da execução, de verificar se o que foi entregue"
@@ -1112,7 +1095,6 @@
     },
     {
       "tipo": "placa",
-      "desenho": "placa_atencao",
       "marca": "A razão da separação é de responsabilidade.",
       "rotulo": "Por que separa",
       "titulo": "Aceitar e pagar não moram juntos",
@@ -1135,9 +1117,52 @@
       ]
     },
     {
+      "tipo": "fala",
+      "rotulo": "De que lado você esteve",
+      "titulo": "Você era a mão que o contrato comprava",
+      "marca": "Esta aula fala do lado de quem compra",
+      "elementos": [
+        {
+          "titulo": "A carreira toda dentro de quem vendia serviço para empresa grande",
+          "texto": "o lado do fornecedor, não o de quem compra",
+          "marca": "foi dentro de uma empresa que vendia serviço de tecnologia"
+        }
+      ]
+    },
+    {
+      "tipo": "placa",
+      "rotulo": "O que não está na lei",
+      "titulo": "O que separa contrato bom de contrato podre",
+      "marca": "E quem esteve ali sabe uma coisa",
+      "elementos": [
+        {
+          "titulo": "Quase nunca está na cláusula",
+          "texto": "está em ter alguém do lado comprador acompanhando de perto",
+          "marca": "quase nunca está na cláusula"
+        },
+        {
+          "titulo": "E com autoridade para recusar",
+          "texto": "acompanhar sem poder recusar não é fiscalização",
+          "marca": "e tem autoridade para recusar"
+        }
+      ]
+    },
+    {
+      "tipo": "destaque",
+      "rotulo": "Gestor e fiscal",
+      "titulo": "Não é formalidade de organograma",
+      "marca": "Não é formalidade de organograma.",
+      "elementos": [
+        {
+          "titulo": "Contrato sem alguém olhando",
+          "texto": "vira o que o fornecedor quiser que ele seja",
+          "marca": "contrato sem alguém olhando vira o que o fornecedor"
+        }
+      ]
+    },
+    {
       "tipo": "meme",
       "formato": "tudo_bem",
-      "desenho": "pessoa_sentada",
       "marca": "E guarde o ponto que mais importa para a sua vida se você for nomeado",
       "rotulo": "A cadeira que o cargo oferece",
       "titulo": "Você vai ser fiscal técnico",
@@ -1211,7 +1236,6 @@
     },
     {
       "tipo": "placa",
-      "desenho": "ampulheta",
       "marca": "Nono, duas coisas finais que caem.",
       "rotulo": "Prazos",
       "titulo": "Cinco anos, prorrogáveis até dez",
@@ -1230,7 +1254,6 @@
     },
     {
       "tipo": "placa",
-      "desenho": "martelo",
       "marca": "Sanções, artigos cento e cinquenta e cinco e cento e cinquenta e seis.",
       "rotulo": "Sanções",
       "titulo": "Quatro sanções e dois prazos",
@@ -1362,7 +1385,6 @@
     },
     {
       "tipo": "placa",
-      "desenho": "lupa",
       "marca": "E agora o treino do enunciado para a imagem.",
       "rotulo": "Treino do enunciado",
       "titulo": "Se o enunciado disser isso",
@@ -1386,7 +1408,7 @@
     },
     {
       "tipo": "placa",
-      "desenho": "carimbo_negado",
+      "imagem": "leilao-reverso",
       "marca": "Se disser bens e serviços comuns, com padrões objetivamente definidos no edital.",
       "rotulo": "Treino do enunciado",
       "titulo": "Bens comuns vão a pregão",
@@ -1405,7 +1427,6 @@
     },
     {
       "tipo": "placa",
-      "desenho": "pasta",
       "marca": "Se disser documento constitutivo da primeira etapa do planejamento da contratação.",
       "rotulo": "Treino do enunciado",
       "titulo": "E se disser documento",

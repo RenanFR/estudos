@@ -45,7 +45,6 @@
     },
     {
       "tipo": "fala",
-      "desenho": "livro",
       "marca": "Primeiro bloco: transformação digital e inovação aberta no Judiciário.",
       "rotulo": "Aviso do bloco",
       "titulo": "O único pedaço desta aula que é decoreba",
@@ -53,6 +52,50 @@
         {
           "titulo": "É curto, e é o único trecho da aula que é decoreba de nome próprio",
           "marca": "É curto e é o único trecho desta aula que é decoreba de nome próprio."
+        }
+      ]
+    },
+    {
+      "tipo": "fala",
+      "rotulo": "A confusão que mais cai",
+      "titulo": "Transformar não é digitalizar",
+      "marca": "E você tem um exemplo seu que separa transformação digital",
+      "elementos": [
+        {
+          "titulo": "Não foi colocar um site bonito na frente do que já existia",
+          "texto": "foi trazer o fluxo de venda para o canal próprio",
+          "marca": "o trabalho não foi colocar um site bonito"
+        }
+      ]
+    },
+    {
+      "tipo": "contraste",
+      "rotulo": "A diferença",
+      "titulo": "O que muda em cada uma",
+      "marca": "Digitalização é pegar o processo que existe",
+      "elementos": [
+        {
+          "titulo": "Digitalizar é botar o processo numa tela",
+          "texto": "o processo continua o mesmo",
+          "marca": "é pegar o processo que existe e botar numa tela"
+        },
+        {
+          "titulo": "Transformar muda dono, canal e receita",
+          "texto": "quem fala com o cliente e quem fica com a margem",
+          "marca": "Transformação é o processo mudar de dono"
+        }
+      ]
+    },
+    {
+      "tipo": "destaque",
+      "rotulo": "O teste",
+      "titulo": "Como saber qual das duas foi",
+      "marca": "Se o seu processo continua o mesmo",
+      "elementos": [
+        {
+          "titulo": "Só trocou o papel pela tela?",
+          "texto": "então você digitalizou, não transformou",
+          "marca": "e só trocou o papel pela tela"
         }
       ]
     },
@@ -148,6 +191,7 @@
     },
     {
       "tipo": "placa",
+      "imagem": "tribunal-foto",
       "marca": "E guarde o princípio central que atravessa todas elas",
       "rotulo": "O princípio que atravessa tudo",
       "titulo": "A decisão continua humana",
@@ -325,7 +369,7 @@
     },
     {
       "tipo": "rotulado",
-      "desenho": "alvo",
+      "imagem": "matriz-de-confusao",
       "marca": "A matriz de confusão tem quatro células",
       "rotulo": "Matriz de confusão",
       "titulo": "As métricas que saem das quatro células",
@@ -363,7 +407,8 @@
           "reacao": "aceita",
           "titulo": "99% de acurácia, que modelo excelente",
           "texto": "o número é alto, a alternativa parece certa, e o candidato marca",
-          "marca": "e decore o problema da acurácia em dado desbalanceado"
+          "marca": "e decore o problema da acurácia em dado desbalanceado",
+          "imagem": "matriz-de-confusao"
         },
         {
           "reacao": "recusa",
@@ -387,16 +432,15 @@
       "titulo": "Qual erro você prefere cometer",
       "elementos": [
         {
-          "desenho": "funil",
           "titulo": "Revocação alta",
           "texto": "não deixa passar nenhum caso relevante, e enche a fila de falso positivo para revisão humana",
           "marca": "revocação alta significa não deixar passar nenhum caso relevante"
         },
         {
-          "desenho": "lupa",
           "titulo": "Precisão alta",
           "texto": "poucos falsos alarmes, ao custo de deixar casos passarem sem ninguém olhar",
-          "marca": "Precisão alta significa poucos falsos alarmes"
+          "marca": "Precisão alta significa poucos falsos alarmes",
+          "imagem": "precisao-e-revocacao"
         },
         {
           "titulo": "A escolha é institucional, não é técnica",
@@ -476,7 +520,6 @@
     },
     {
       "tipo": "fala",
-      "desenho": "robo",
       "marca": "Alucinação é a geração de conteúdo fluente, plausível e falso.",
       "rotulo": "Alucinação",
       "titulo": "Por que ela não tem conserto",
@@ -495,7 +538,8 @@
           "texto": "a mitigação é arquitetural, não é ajuste de configuração",
           "marca": "Alucinação não é defeito a ser corrigido"
         }
-      ]
+      ],
+      "imagem": "miragem-no-asfalto"
     },
     {
       "tipo": "contraste",
@@ -606,7 +650,7 @@
     },
     {
       "tipo": "fala",
-      "desenho": "balanca",
+      "imagem": "medidas-faciais-lombroso",
       "marca": "porque é o risco mais relevante no Judiciário",
       "rotulo": "Viés algorítmico",
       "titulo": "O erro humano com cara de número",
@@ -634,19 +678,17 @@
       "legenda": "Ele não recebeu uma integração, recebeu um teclado",
       "elementos": [
         {
-          "desenho": "terminal",
           "titulo": "Abre tela, preenche campo, clica",
           "texto": "software imitando a interação humana com outro sistema",
           "marca": "É software que replica a interação humana"
         },
         {
-          "desenho": "robo",
           "titulo": "Robô atendido",
           "texto": "roda na estação, com o usuário presente",
           "marca": "robô atendido, que roda na estação com o usuário presente"
         },
         {
-          "desenho": "servidor",
+          "imagem": "datacenter-foto",
           "titulo": "Robô não atendido",
           "texto": "roda sozinho no servidor, sem ninguém por perto",
           "marca": "e robô não atendido, que roda sozinho em servidor"
@@ -772,7 +814,7 @@
     },
     {
       "tipo": "fala",
-      "desenho": "chave",
+      "imagem": "troca-de-chaves-por-tinta",
       "marca": "E o problema da simétrica, que é o problema que organiza toda a criptografia moderna",
       "rotulo": "A distribuição da chave",
       "titulo": "O paradoxo que travou a área por séculos",
@@ -918,6 +960,7 @@
     },
     {
       "tipo": "placa",
+      "imagem": "funcao-de-hash",
       "marca": "Agora a pegadinha: hash não é criptografia.",
       "rotulo": "A pegadinha mais comum da matéria",
       "titulo": "Hash não é criptografia",
@@ -950,14 +993,14 @@
           "titulo": "Sal, valor aleatório na senha",
           "texto": "senhas iguais viram resumos diferentes, e tabela pronta não serve",
           "marca": "valor aleatório acrescentado antes de resumir uma senha",
-          "desenho": "mascara"
+          "imagem": "sal-de-cozinha"
         },
         {
           "rotulo": "HMAC",
           "titulo": "HMAC, resumo com chave secreta",
           "texto": "garante integridade e autenticidade de origem",
           "marca": "código de autenticação de mensagem baseado em hash",
-          "desenho": "cadeado"
+          "imagem": "lacre-de-cera-em-cartas"
         }
       ],
       "legenda": "Um esconde que as senhas são iguais, o outro prova quem mandou"
@@ -1015,7 +1058,7 @@
     },
     {
       "tipo": "rotulado",
-      "desenho": "selo",
+      "imagem": "certificado-no-navegador",
       "marca": "A solução é um terceiro de confiança.",
       "rotulo": "Certificado digital",
       "titulo": "Como eu sei que essa chave é mesmo sua",
@@ -1189,7 +1232,6 @@
     },
     {
       "tipo": "fala",
-      "desenho": "engrenagem",
       "marca": "E entenda por que ela aconteceu",
       "rotulo": "Por que a troca aconteceu",
       "titulo": "A ferramenta resolve, o humano esquece",
@@ -1219,25 +1261,22 @@
       "legenda": "Trocar o número na URL ainda é o campeão de vazamento",
       "elementos": [
         {
-          "desenho": "banco_de_dados",
           "titulo": "Injeção de SQL",
           "texto": "dado não confiável interpretado como comando",
-          "marca": "Scripting entre sítios, em inglês Cross-Site Scripting"
+          "marca": "Scripting entre sítios, em inglês Cross-Site Scripting",
+          "imagem": "injecao-de-sql"
         },
         {
-          "desenho": "terminal",
           "titulo": "XSS, com três tipos",
           "texto": "armazenado, refletido e baseado em DOM",
           "marca": "com três tipos: armazenado, refletido e baseado em DOM"
         },
         {
-          "desenho": "email_isca",
           "titulo": "CSRF",
           "texto": "o navegador autenticado da vítima é induzido a pedir",
           "marca": "em que o navegador autenticado da vítima é induzido"
         },
         {
-          "desenho": "cadeado_aberto",
           "titulo": "IDOR",
           "texto": "troca o número na URL e vê o registro do vizinho",
           "marca": "trocar o número na URL e ver o registro de outra pessoa"
@@ -1310,25 +1349,23 @@
       "legenda": "Quem guarda o dado não conhece o usuário, só confere o token",
       "elementos": [
         {
-          "desenho": "pessoa",
           "titulo": "Dono do recurso",
           "texto": "é o usuário, o dono do dado",
           "marca": "Dono do recurso, que é o usuário."
         },
         {
-          "desenho": "celular",
           "titulo": "Cliente",
           "texto": "a aplicação que quer acessar",
           "marca": "Cliente, que é a aplicação que quer acessar."
         },
         {
-          "desenho": "carimbo",
+          "imagem": "maquina-de-senha",
           "titulo": "Servidor de autorização",
           "texto": "emite o token",
           "marca": "Servidor de autorização, que emite o token."
         },
         {
-          "desenho": "cofre",
+          "imagem": "cofre-de-banco",
           "titulo": "Servidor de recurso",
           "texto": "guarda o dado e aceita o token",
           "marca": "E servidor de recurso, que guarda o dado"
@@ -1501,7 +1538,6 @@
     },
     {
       "tipo": "rotulado",
-      "desenho": "assinatura",
       "marca": "JWT, JSON Web Token. Três partes separadas por ponto",
       "rotulo": "JWT",
       "titulo": "As três partes separadas por ponto",

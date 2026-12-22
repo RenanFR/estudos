@@ -236,13 +236,11 @@
       "titulo": "Ser dono ou ser administrador",
       "elementos": [
         {
-          "desenho": "moeda",
           "titulo": "Ser dono",
           "texto": "deter cota ou ação e receber lucro, sem exercer gerência nenhuma",
           "marca": "Mas pode ser sócio, no sentido de deter cota ou ação"
         },
         {
-          "desenho": "chefe",
           "titulo": "Ser administrador",
           "texto": "constar no contrato social, assinar pela empresa, representá-la, dirigi-la ou operá-la",
           "marca": "e não pode constar como administrador no contrato social"
@@ -328,25 +326,23 @@
       "titulo": "Independentes e cumulativas",
       "elementos": [
         {
-          "desenho": "tribunal",
           "titulo": "Independentes e cumulativas",
           "texto": "a mesma conduta pode gerar três processos ao mesmo tempo",
           "marca": "e essas três esferas são independentes e cumulativas"
         },
         {
-          "desenho": "moeda",
+          "imagem": "cedulas-de-real",
           "titulo": "Civil: reparar o dano",
           "texto": "por ação ou omissão, dolosa ou culposa",
           "marca": "Responsabilidade civil é a obrigação de reparar o dano"
         },
         {
-          "desenho": "algema",
+          "imagem": "algemas-de-metal",
           "titulo": "Penal: crimes e contravenções",
           "texto": "corre em juízo criminal",
           "marca": "Responsabilidade penal abrange crimes e contravenções."
         },
         {
-          "desenho": "carimbo",
           "titulo": "Administrativa: ato no cargo",
           "texto": "é a que a sua chefia apura",
           "marca": "Responsabilidade administrativa resulta de ato omissivo ou comissivo"
@@ -636,7 +632,6 @@
     },
     {
       "tipo": "fala",
-      "desenho": "pessoa_dormindo",
       "marca": "Agora, vale entender o que essa mudança significa",
       "rotulo": "A leitura a favor",
       "titulo": "O efeito perverso do regime anterior",
@@ -657,7 +652,6 @@
     },
     {
       "tipo": "fala",
-      "desenho": "pessoa_sentada",
       "marca": "Se decidir pode gerar ação de improbidade por culpa",
       "rotulo": "A paralisia",
       "titulo": "A decisão racional virou não decidir",
@@ -681,13 +675,11 @@
       "titulo": "Por que a reforma é contestada",
       "elementos": [
         {
-          "desenho": "balanca",
           "titulo": "A favor",
           "texto": "errar de boa-fé deixou de ser improbidade, e o gestor voltou a poder decidir",
           "marca": "e intenção é o elemento mais difícil de provar em direito"
         },
         {
-          "desenho": "papel_rasgado",
           "titulo": "Contra",
           "texto": "parte dos casos que antes condenava hoje absolve, com prejuízo incontroverso",
           "marca": "Então uma parte dos casos que antes resultavam em condenação"
@@ -733,6 +725,7 @@
     },
     {
       "tipo": "placa",
+      "imagem": "plenario-do-supremo-tribunal-federal",
       "marca": "porque o seu edital diz que a legislação deve ser considerada com as alterações vigentes",
       "rotulo": "Jurisprudência",
       "titulo": "O Supremo derrubou a exclusividade",
@@ -841,7 +834,6 @@
     },
     {
       "tipo": "fala",
-      "desenho": "mascara",
       "marca": "Por que objetiva?",
       "rotulo": "Por que objetiva",
       "titulo": "A porta de escape que a lei fechou",

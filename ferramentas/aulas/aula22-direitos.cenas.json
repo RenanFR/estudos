@@ -82,6 +82,7 @@
     {
       "tipo": "meme",
       "formato": "tudo_bem",
+      "imagem": "estante-de-livros-de-direito",
       "marca": "É a armadilha clássica de concurso",
       "rotulo": "A armadilha",
       "titulo": "O bloco que parece produtivo",
@@ -107,7 +108,6 @@
     },
     {
       "tipo": "fala",
-      "desenho": "ampulheta",
       "marca": "Então a recomendação é explícita e eu assumo a responsabilidade por ela",
       "rotulo": "A recomendação",
       "titulo": "Não tente dominar este bloco",
@@ -441,6 +441,7 @@
     },
     {
       "tipo": "placa",
+      "imagem": "eleanor-roosevelt-com-a-declaracao",
       "marca": "e portanto não tem, formalmente, força jurídica vinculante",
       "rotulo": "A questão mais provável",
       "titulo": "Não vincula formalmente, mas vale",
@@ -493,19 +494,17 @@
       "legenda": "Declaração não vincula, pacto vincula",
       "elementos": [
         {
-          "desenho": "documento",
           "titulo": "Declaração, 1948",
           "texto": "resolução da Assembleia, sem força vinculante formal",
-          "marca": "junto com o Pacto Internacional dos Direitos Civis e Políticos"
+          "marca": "junto com o Pacto Internacional dos Direitos Civis e Políticos",
+          "imagem": "declaracao-universal-1948"
         },
         {
-          "desenho": "assinatura",
           "titulo": "Dois pactos, 1966",
           "texto": "civis e políticos, e econômicos, sociais e culturais",
           "marca": "ambos de mil novecentos e sessenta e seis"
         },
         {
-          "desenho": "livro",
           "titulo": "Carta Internacional",
           "texto": "os três juntos formam a Carta Internacional dos Direitos Humanos",
           "marca": "Esses dois pactos sim são tratados e vinculam."
@@ -581,6 +580,7 @@
     },
     {
       "tipo": "placa",
+      "imagem": "constituicao-em-braille",
       "marca": "Leia de novo.",
       "rotulo": "Leia de novo",
       "titulo": "Não é lei ordinária, nem supralegal",
@@ -631,16 +631,16 @@
       "titulo": "O problema é a cadeira ou a escada",
       "elementos": [
         {
-          "desenho": "pessoa_sentada",
           "titulo": "No modelo médico, a cadeira resolve",
           "texto": "a solução é oferecida para o problema que seria da pessoa",
-          "marca": "No modelo médico, a cadeira de rodas é a solução"
+          "marca": "No modelo médico, a cadeira de rodas é a solução",
+          "imagem": "cadeira-de-rodas"
         },
         {
-          "desenho": "escada",
           "titulo": "No modelo social, a escada é o problema",
           "texto": "ela não está impedida de entrar no fórum pela cadeira, está impedida pelos degraus",
-          "marca": "No modelo social, a escada é parte do problema."
+          "marca": "No modelo social, a escada é parte do problema.",
+          "imagem": "escada-sem-rampa"
         },
         {
           "titulo": "Trocar o sujeito muda quem tem que agir",
@@ -689,13 +689,12 @@
       "legenda": "A rampa nasce no projeto, o horário muda por um servidor",
       "elementos": [
         {
-          "desenho": "ponte",
+          "imagem": "rampa-de-acesso-em-predio",
           "titulo": "Desenho universal",
           "texto": "a rampa que já nasce no projeto do prédio",
           "marca": "O desenho universal é a rampa que já nasce no projeto do prédio"
         },
         {
-          "desenho": "calendario",
           "titulo": "Adaptação razoável",
           "texto": "a mudança de horário concedida a um servidor específico",
           "marca": "a adaptação razoável é a mudança de horário concedida"
@@ -772,7 +771,6 @@
     },
     {
       "tipo": "rotulado",
-      "desenho": "pessoa",
       "marca": "Quatro elementos para marcar nessa definição.",
       "rotulo": "Artigo 2º",
       "titulo": "Os quatro elementos da definição",
@@ -866,7 +864,6 @@
     },
     {
       "tipo": "fala",
-      "desenho": "cerebro",
       "marca": "E destaque as barreiras atitudinais",
       "rotulo": "A mais perguntada",
       "titulo": "A barreira atitudinal",
@@ -944,6 +941,7 @@
     },
     {
       "tipo": "placa",
+      "imagem": "vagas-de-estacionamento-acessiveis",
       "marca": "Ponto dois: educação inclusiva.",
       "rotulo": "Pontos dois e três",
       "titulo": "Uma vedação e três números",
@@ -1107,7 +1105,6 @@
     },
     {
       "tipo": "fala",
-      "desenho": "megafone",
       "marca": "E repare na linguagem do decreto, porque isso rende questão",
       "rotulo": "Terminologia",
       "titulo": "Portador foi abandonado",
@@ -1340,7 +1337,7 @@
     },
     {
       "tipo": "fala",
-      "desenho": "pilha_de_papel",
+      "imagem": "diario-oficial-da-uniao",
       "marca": "Então eu encerro esta série com a mesma tese",
       "rotulo": "A tese da série",
       "titulo": "Escrever rende crédito, cumprir rende silêncio",
@@ -1500,7 +1497,6 @@
     },
     {
       "tipo": "fala",
-      "desenho": "trofeu",
       "marca": "E a orientação final sobre este bloco, repetida porque importa",
       "rotulo": "O fim da série",
       "titulo": "Leia uma vez, fixe o núcleo, e não volte",
